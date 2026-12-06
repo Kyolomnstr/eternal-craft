@@ -24,5 +24,7 @@ if ($NoPublish) { Write-Host "Release $tag preparee localement (non publiee)."; 
 
 git push origin HEAD --follow-tags
 if ($LASTEXITCODE) { throw "git push a echoue" }
-gh release create $tag "dist/EternalCraft-$Version.zip" --title "Eternal Craft $Version" --notes-file "dist/release-notes-$Version.md"
+$gh = (Get-Command gh -ErrorAction SilentlyContinue).Source
+if (-not $gh) { $gh = "C:\Program Files\GitHub CLI\gh.exe" }
+& $gh release create $tag "dist/EternalCraft-$Version.zip" --title "Eternal Craft $Version" --notes-file "dist/release-notes-$Version.md"
 if ($LASTEXITCODE) { throw "gh release a echoue" }
