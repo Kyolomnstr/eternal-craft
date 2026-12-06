@@ -1,0 +1,385 @@
+# Changelog Eternal Craft
+
+## 0.1.0 (2026-12-06)
+
+Version initiale d'Eternal Craft, basee sur Valhelsia 6 (6.2.3) avec les ajouts deja faits.
+
+- Minecraft 1.20.1, Forge 47.4.10
+- 371 mods actifs
+
+<details><summary>Liste complete des mods</summary>
+
+- [Let's Do] API  (API - 1.2.15 - FORGE - 1.20.1)
+- [Let's Do] Bakery - Farm&Charm Compat (Bakery - 2.0.6 - FORGE - 1.20.1)
+- [Let's Do] Brewery - Farm&Charm Compat ( Brewery - 2.0.6 - FORGE - 1.20.1)
+- [Let's Do] Candlelight - Farm&Charm Compat (Candlelight - 2.0.5 - FORGE - 1.20.1)
+- [Let's Do] Farm & Charm (Farm&Charm - 1.0.14 - FORGE - 1.20.1)
+- [Let's Do] HerbalBrews (HerbalBrews - 1.0.12 - FORGE - 1.20.1)
+- [Let's Do] Meadow (Meadow- 1.3.25 - FORGE - 1.20.1 )
+- [Let's Do] Vinery (Vinery - 1.4.41 - FORGE - 1.20.1)
+- [TaCZ] ChaosCraft's Apocalyptic Arsernal (ChaosCraft's Apocalyptic Arsernal v.1.0.1)
+- [TACZ] Gucci & Vuitton Attachments
+- [TACZ] LesRaisins Tactical Equipements
+- [TaCZ] Timeless and Classics Zero Guns
+- Abnormals Delight (Abnormals Delight 1.20.1 - 5.0.0)
+- Ad Astra ([Forge] Ad Astra 1.15.20)
+- Advanced Peripherals
+- Advancement Frames
+- Advancement Plaques [Neo/Forge]
+- AE2 MEGA Things ([1.20.1] v1.0.8)
+- AE2 Things [Forge] (AE2 Things v1.2.1)
+- AE2: Crafting Tree
+- AEInfinityBooster (AEInfinityBooster v1.20.1-1.0.0+51)
+- Aether No Nerf
+- Aether Villages ([FORGE] AetherVillages-1.20.1-1.0.7-forge.jar)
+- Aether: Lost Content Addon (Lost Aether Content 1.20.1-v1.2.3)
+- Alex's Caves (alexscaves-2.0.2)
+- Alex's Delight
+- Alex's Mobs (alexsmobs-1.22.9)
+- AllTheLeaks (Memory Leak Fix)
+- Allurement (Allurement 1.20.1 - 4.0.0)
+- Almanac Lib
+- Ambient Environment
+- AmbientSounds 6
+- Amendments
+- Animal Pens (animal_pen-forge-1.20-2.4.3)
+- Apocalypse Now
+- Apotheosis
+- Apothic Attributes
+- Apothic Curios
+- AppleSkin
+- Applied Botanics Addon (1.5.0 [FORGE])
+- Applied Energistics 2 (AE2 15.4.10 [FORGE])
+- Applied Energistics 2 Wireless Terminals
+- Applied Mekanistics (1.4.2)
+- Aquaculture 2
+- Aquamirae [Forge Edition] (Aquamirae 6.0.0)
+- Architectury API ([Forge 1.20(.1)] v9.2.14)
+- Ars Creo
+- Ars Elemental (Ars_Elemental 1.20.1-0.6.7.8)
+- Ars Nouveau
+- Ars Énergistique (1.2.0 ([Neo]Forge 1.20.1))
+- Artifacts
+- Ash API ([Forge 1.20.1] v3.0.2)
+- Atmospheric (Atmospheric 1.20.1 - 6.1.1)
+- Autumnity (Autumnity 1.20.1 - 5.0.2)
+- Bad Wither No Cookie - Reloaded
+- Bagus Lib
+- Balm
+- Berry Good (Berry Good 1.20.1 - 7.0.0)
+- Better Advancements
+- Better Compatibility Checker (BetterCompatibilityChecker Forge 4.0.8+mc1.20.1)
+- Better Days
+- Better Jukeboxes
+- Better Lily Pads
+- Better Ping Display
+- BetterF3 (BetterF3 Forge v7.0.2 (1.20/1.20.1))
+- Biomes O' Plenty (Biomes O' Plenty Forge 1.20.1-19.0.0.96)
+- BisectHosting Server Integration Menu [FORGE] (BH Menu 1.20.1 V2.4.2)
+- BlockUI
+- Blueprint (Blueprint 1.20.1 - 7.1.3)
+- Boatload (Boatload 1.20.1 - 5.0.1)
+- Bookshelf
+- Botania
+- Botarium ([Forge/NeoForge] Botarium 2.3.4)
+- Buzzier Bees (Buzzier Bees 1.20.1 - 6.0.1)
+- Caelus API
+- Carpeted Stairs & Slabs
+- Carry On (carryon-forge-1.20.1-2.1.2.7)
+- Catalogue (Catalogue 1.8.0)
+- CC: Eureka (1.1.1)
+- CC: VS (0.6.6)
+- Chalk (Chalk - 1.20.1 - 1.6.5)
+- Charm of Undying (Fabric/Forge/Quilt)
+- Chat Heads ([Forge 1.20.1] 0.13.17)
+- Cherished Worlds
+- Chimes (Chimes-v2.1.1-1.20.1-Forge)
+- Chunk Sending
+- Chunky (Forge/NeoForge) (Chunky 1.3.146)
+- Citadel (citadel-2.6.1-1.20.1)
+- Clayworks (Clayworks 1.20.1 - 3.0.4)
+- Clean Tooltips
+- Clear Despawn [Forge]
+- Clickable advancements
+- Clockwork (1.20.1-forge-0.5.6)
+- Cloth Config API (Fabric/Forge/NeoForge) ([Forge 1.20(.1)] v11.1.136)
+- Clumps
+- CodeChicken Lib 1.8.+ (CodeChicken Lib 1.20.1-4.4.0.516)
+- Comforts
+- Common Capabilities
+- Configured (Configured 2.2.3)
+- Connectivity
+- Controllable (Controllable 0.21.7)
+- Controlling
+- Cosmetic Armor Reworked
+- CraftedCore (1.20.1-forge-5.8.2)
+- Crafting Tweaks
+- CraterLib ([Forge 1.20/1.20.1] CraterLib - 2.1.4)
+- Create (Create 6.0.8 for mc1.20.1)
+- Create Big Cannons (Create Big Cannons v5.11.4 for Forge 1.20.1, Create v6.0.7+)
+- Create Crafts & Additions (createaddition-forge-1.20.1-1.3.3)
+- Create Slice & Dice (Forge 3.6.0)
+- Create Slime Craft (Create Slime Craft Forge 1.20.1 BetaV1.4)
+- Create: Copycats+ (copycats-3.0.7+mc.1.20.1-forge)
+- Create: Create O' Plenty (Create + Biomes O' Plenty Mod compat)
+- Create: Dragons Plus (Create: Dragons Plus 1.11.7 for Create 1.20.1-6.0.8)
+- Create: Enchantment Industry (Create: Enchantment Industry 2.5.2 for Create 6.0.8-291)
+- Create: Ender Transmission (1.20.1 v2.1.1)
+- Create: Extra Copycats
+- Create: Extra Gauges (Extra Gauges 2.0.7 [1.20.1])
+- Create: Interactive (1.2.1)
+- Create: Radars
+- Create: Steam 'n' Rails (Steam 'n' Rails 1.7.2 Forge 1.20.1 C6)
+- Create: Valkyrien Logistics (Create: Valkyrien Logistics - Forge - 1.1.2)
+- CreativeCore
+- Creeper Overhaul ([Forge] Creeperoverhaul 3.0.2)
+- Critters and Companions ([Forge] Critters and Companions 2.7.0)
+- Cupboard
+- Curios API
+- Cyclops Core
+- Dark Utilities
+- Deep Aether
+- Deeper and Darker (v1.3.3 for Forge 1.20.1)
+- Default Options
+- Dis-Enchanting Table ([Forge/Fabric] Dis-Enchanting Table - MC 1.20.1 - 5.0.2)
+- Domum Ornamentum
+- Drawers Tooltip (1.20.1-forge-8.0.0)
+- Dusk
+- Dynamic FPS (v3.9.3)
+- Dynamic View and Simulation Distances
+- Eccentric Tome
+- Ecologics (Ecologics 2.2.0 (Forge 1.20.1))
+- Elytra Slot
+- Embeddium ([1.20.1] Embeddium 0.3.31)
+- Embers Rekindled
+- Enchantment Descriptions
+- Ender Storage 1.8.+ (EnderStorage 1.20.1-2.11.0.188-universal)
+- Enderman Overhaul ([Forge] Enderman Overhaul 1.0.4)
+- Enlightend (5.0.14)
+- Essential_1-4-1-1_forge_1-20-1
+- Etched (3.0.4)
+- Every Compat (Wood Good) (everycomp-1.20-2.9.24-forge)
+- ExtendedAE
+- Extreme Reactors
+- Fairy Lights (fairylights-7.0.0-1.20.1)
+- Falling Leaves (NeoForge/Forge) (FallingLeaves-(Forge)-1.20.1-2.1.2)
+- FallingTree (1.20.1-4.3.4)
+- FancyMenu ([Forge] v3.5.0 MC 1.20.1)
+- Farmer's Delight (Farmer's Delight 1.2.7 - 1.20.1)
+- Farsight [Forge/Neo]
+- Farsighted Mobs (Forge & NeoForge)
+- FastSuite
+- FerriteCore ((Neo)Forge)
+- fix GPU memory leak
+- Flower Patch
+- Flux Networks (Flux-Networks-1.20.1-7.2.1)
+- Forbidden and Arcanus
+- Forge CIT
+- FramedBlocks
+- Framework (Framework 0.7.15)
+- fusion-1.3.12-forge-mc1.20.1
+- Gabou's Libs (Forge-1.8.1)
+- Galosphere (Galosphere 1.20.1 - 1.4.1 - FORGE)
+- Gardens of the Dead
+- GeckoLib
+- GlitchCore (GlitchCore Forge 1.20.1-0.0.1.1)
+- Global Packs (Global Packs - Forge - 1.19.4 - v1.16.2)
+- Glodium
+- Goblin Traders (Goblin Traders 1.9.3)
+- GravityVS (1.0.2)
+- Guard Villagers
+- GuideME (GuideME 20.1.15)
+- Happy Pride Moth! ([Forge 1.20] Happy Pride Moth!)
+- Haunted Harvest
+- Hearth & Home (Hearth & Home 2.0.3 (Forge 1.20.1))
+- Hexerei (1.20.1-0.4.2.3)
+- Hunter'sReturn
+- Iceberg [Neo/Forge]
+- Immersive Engineering (ImmersiveEngineering-1.20.1-10.2.0-183)
+- Incubation (Incubation 1.20.1 - 4.0.4)
+- Integrated Crafting
+- Integrated Dynamics
+- Integrated Terminals
+- Integrated Tunnels
+- Inventory HUD+ ([Forge][1.20.1]InventoryHud(v3.4.26))
+- Inventory Sorter
+- Iris & Oculus Flywheel Compat (Forge 1.20.1+2.0.3-beta)
+- Jade Addons (Neo/Forge) ([Forge 1.20.1] 5.3.1)
+- Jade VS (1.3.0)
+- Jade 🔍 ([Forge 1.20.1] 11.13.1)
+- JamLib (V1.3.5+1.20.1 (Forge 1.20.1))
+- Joy of Painting (Forge 1.20.1 - Version 1.0.1)
+- Just Enough Items (JEI) (15.20.0.106 for Forge 1.20.1)
+- Kiwi 🥝 (Neo/Forge) ([Forge 1.20.1] 11.8.30)
+- KleeSlabs
+- Konkrete ([Forge] v1.8.0 MC 1.20-1.20.1)
+- Kotlin for Forge (Kotlin for Forge 4.12.0)
+- Krypton Reforged
+- KubeJS (KubeJS Forge 2001.6.5-build.16)
+- KubeJS Ars Nouveau
+- KubeJS Botania
+- KubeJS Create (KubeJS Create Forge 2001.2.5-build.2)
+- KubeJS Delight (kubejsdelight-1.20.1-1.1.2.jar)
+- Let Me Despawn
+- Light Overlay (Rift/Forge/Fabric) ([Forge 1.20 - 1.20.1] v8.0.0)
+- Little Logistics ([Forge/NeoForged] 1.20.1.2)
+- Lodestone
+- Loot Integrations
+- LootJS: KubeJS Addon (LootJS-Forge-1.20.1-2.12.0)
+- Lootr (Forge & NeoForge)
+- Macaw's Bridges (v3.0.0 / mc1.20.1 - Forge)
+- Macaw's Trapdoors (v1.1.4 / mc1.20.1 - Forge)
+- Malum
+- MEGA Cells (2.4.6 (Forge 1.20.1))
+- Mekanism
+- Mekanism Additions
+- Mekanism Generators
+- Mekanism Tools
+- Melody ([Forge] v1.0.3 MC 1.20.1-1.20.4)
+- MineColonies
+- Minecolonies: ColonyWeb
+- MmmMmmMmmmmm
+- ModernFix
+- MonoLib (forge-1.20.1-4.1.0)
+- Moonlight Lib
+- Mouse Tweaks ([1.20.1 Forge] Mouse Tweaks 2.25.1)
+- Mowzie's Mobs (Mowzie's Mobs - 1.7.1)
+- MrCrayfish's Furniture Mod: Refurbished (MrCrayfish's Furniture Mod: Refurbished 1.0.20)
+- Multi-Piston
+- Music Maker (Forge 1.20.1 - Version 1.0.2)
+- mutil
+- Nature's Compass
+- Neapolitan (Neapolitan 1.20.1 - 5.1.0)
+- Neat
+- Nether's Delight (1.20.1-4.0)
+- Netherific (0.2.5 - 1.20.1)
+- NetherPortalFix
+- Not Enough Animations (1.9.3-1.20.1 - Forge)
+- Obscure API [Forge Edition] (Obscure API 15)
+- Ocean's Delight (oceansdelight-1.0.2-1.20)
+- Oculus (Oculus mc1.20.1-1.8.0)
+- Open Parties and Claims (b0.24.0 for Forge 1.20(.1))
+- OpenBlocks Elevator
+- Paintings ++
+- Panoramica [Forge] ([Forge] v1.2.1 MC 1.19-1.20.1)
+- Patchouli
+- Personality (Personality 1.20.1 - 4.1.0)
+- Pig Pen Cipher
+- Placebo
+- Plushie Buddies
+- PneumaticCraft: Repressurized
+- Polymorph (Fabric/Forge/Quilt)
+- Polymorphic Energistics (0.1.1 (Forge 1.20.1))
+- Powah! (Rearchitected) ([FORGE 1.20.1] v5.0.11)
+- Productive Bees
+- project-1378402 (Barnyard Computers 1.jar)
+- Quark
+- Quark Oddities
+- Raised (Raised 4.0.1 (Forge 1.20.1))
+- rechiseled-1.2.5-forge-mc1.20.1
+- Rechiseled: Create (1.1.1-forge-mc1.20)
+- Recipe Essentials
+- Refined Storage (v1.12.4)
+- Refined Storage Addons (v0.10.0)
+- ReMorphed | Identity-style Morphing, Rebuilt (1.20.1-forge-4.2)
+- Resourceful Config ([Forge] Resourceful Config 2.1.3)
+- Resourceful Lib ([Forge] Resourceful Lib 2.1.29)
+- Rhino (Rhino Forge 2001.2.3-build.10)
+- Ribbits (Ribbits [Forge] 3.0.4 for 1.20.1)
+- RightClickHarvest (V4.5.3+1.20.1 (Forge 1.20.1))
+- Ritchie's Projectile Library (Ritchie's Projectile Library v2.1.1 for Forge 1.20.1)
+- Runelic
+- Savage & Ravage (Savage & Ravage 1.20.1 - 6.0.0)
+- Sawmill
+- Searchables
+- Serene & Slice Compat (0.3.3 For Forge 1.20.1)
+- Serene Seasons (Serene Seasons Forge 1.20.1-9.1.0.3)
+- Serene Seasons Plus (Forge-1.20.1-5.1.2)
+- Server Performance - Smooth Chunk Save
+- ServerConfig Updater
+- Simple Backups
+- Simple Discord RPC ([1.18.2 - 1.21.5] Simple RPC Universal 4.0.1)
+- Simple Voice Chat ([FORGE][1.20.1] Simple Voice Chat 1.20.1-2.6.22)
+- SkinShifter (1.20.1-forge-1.3)
+- Slime Delight
+- Snow Under Trees
+- Snow! Real Magic! ⛄ (Neo/Forge) ([Forge 1.20.1] 10.6.1)
+- Sodium/Embeddium Extras (SodiumExtras Forge 1.0.7 for 1.20.1)
+- Sodium/Embeddium Options API (SodiumOptionsAPI Forge 1.0.10 for 1.20.1)
+- Sons Of Sins
+- Sophisticated Backpacks
+- Sophisticated Backpacks Create Integration
+- Sophisticated Backpacks Etched Integration (1.20.1-1.0.0)
+- Sophisticated Core
+- Sophisticated Storage
+- Sophisticated Storage Create Integration
+- spark (1.10.53 (Forge 1.20.1))
+- Storage Drawers (Storage Drawers-1.20.1-forge-12.14.3)
+- Storage Labels
+- Storage Racks (Storage Racks 1.20.1 1.9)
+- Structure Essentials
+- Structure Gel API (Structure Gel 1.20.1-v2.16.2)
+- Structurize
+- Sullys Mod (sullysmod-3.2.1-beta)
+- SuperMartijn642's Config Lib (SuperMartijn642's Config Library 1.1.8 for Forge 1.20)
+- supermartijn642corelib-1.1.24a-forge-mc1.20.1
+- Supplementaries
+- Supplementaries Squared
+- TaCZ addon
+- TaCZ Ammo Query
+- TaCZ Tweaks (TaCZ Tweaks 2.14.2 for TaCZ 1.1.8)
+- TerraBlender (Forge) (TerraBlender Forge 1.20.1-3.0.1.10)
+- Terramity
+- Tetra
+- tetracelium
+- Tetranomicon (Tetranomicon 1.6.1 - 1.20.1)
+- The Aether (The Aether - 1.20.1-1.5.2-neoforge)
+- The Bumblezone (NeoForge/Forge) (The Bumblezone v7.13.4 (1.20.1 MC Forge))
+- The Conjurer (The Conjurer 1.20.1-v1.1.6)
+- The Endergetic Expansion (Endergetic 1.20.1 - 5.0.1)
+- The Twilight Forest (Twilight Forest - MC 1.20.1 - 4.3.2508)
+- The Undergarden (The Undergarden 0.8.14)
+- Tips
+- Toast Control
+- Too Fast
+- Tool Stats
+- Torchmaster (torchmaster-20.1.9)
+- Tough As Nails (Tough As Nails Forge 1.20.1-9.2.0.171)
+- TownTalk (TownTalk 1.20 1.1.0)
+- Transparent ([Forge 1.20.1] v8.0.1)
+- TrashSlot
+- Twigs ([1.20.1]Twigs v3.1.1-forge)
+- Twilight's Flavors & Delight
+- Upgrade Aquatic (Upgrade Aquatic 1.20.1 - 6.0.3)
+- Valhelsia Core ([Forge] Valhelsia Core - 1.1.2)
+- Valhelsia Furniture ([Forge] Valhelsia Furniture - 1.1.3)
+- Valhelsia Structures ([Forge] Valhelsia Structures - 1.1.2)
+- Valhelsia Tweaks ([Forge] Valhelsia Tweaks - 0.1.0)
+- Valkyrien Skies (Forge/Fabric) ([Forge 1.20.1] v2.4.11)
+- VeinMiner (1.1.0+mod)
+- Vertical Slabs Compat
+- Visuality: Reforged (Visuality: Reforged 2.0.2 for 1.20-1.20.1)
+- VS ChunkLoader
+- VS Eureka Mod ([Forge 1.20.1] v1.6.3)
+- VS Safe and Sound (1.1.1)
+- VS: Ship Retrieval Service (1.1.0)
+- Walkers (1.20.1-forge-5.8.12)
+- Waystones
+- Woodworks (Woodworks 1.20.1 - 3.0.2)
+- Xaero's Minimap (v25.2.0 for Forge 1.20(.1))
+- Xaero's World Map (1.39.4 for Forge 1.20(.1))
+- YetAnotherConfigLib (3.6.6 for forge 1.20.1)
+- YUNG's API (Forge/NeoForge) ([1.20] YUNG's API v4.0.6 (Forge))
+- YUNG's Better Desert Temples (Forge/NeoForge) ([1.20] YUNG's Better Desert Temples v3.0.3 (Forge))
+- YUNG's Better Dungeons (Forge/NeoForge) ([1.20] YUNG's Better Dungeons v4.0.4 (Forge))
+- YUNG's Better End Island (Forge/NeoForge) ([1.20] YUNG's Better End Island v2.0.6 (Forge))
+- YUNG's Better Jungle Temples (Forge/NeoForge) ([1.20] YUNG's Better Jungle Temples v2.0.5 (Forge))
+- YUNG's Better Nether Fortresses (Forge/NeoForge) ([1.20] YUNG's Better Nether Fortresses v2.0.6 (Forge))
+- YUNG's Better Ocean Monuments (Forge/NeoForge) ([1.20] YUNG's Better Ocean Monuments v3.0.4 (Forge))
+- YUNG's Better Strongholds (Forge/NeoForge) ([1.20] YUNG's Better Strongholds v4.0.3 (Forge))
+- YUNG's Cave Biomes (Forge/NeoForge) ([1.20.1] YUNG's Cave Biomes v2.0.4 (Forge))
+- ZeroCore 2
+- Zeta
+
+</details>
+
