@@ -239,14 +239,14 @@ def premiers_pas() -> Chapter:
             f"{SOL}Voie du Soleil&r : machines, engrenages et technologie.",
             f"{LUNE}Voie de la Lune&r : magie, rituels et mystères.",
             "",
-            "Rien n'est obligatoire : suis l'ordre qui te plaît. En equipe, la progression est partagée.",
+            "Rien n'est obligatoire : suis l'ordre qui te plaît. En équipe, la progression est partagée.",
         ],
         sub="Lis-moi d'abord", shape="hexagon", size=2.0, icon="minecraft:clock")
     c.q("bois", "Coupe du bois", 2.5, 0, [t_tag("minecraft:logs", 16, "minecraft:oak_log", "16 bûches (n'importe lesquelles)")],
         [r_item("minecraft:apple", 4), r_xp(10)], deps=["bienvenue"],
         desc=["&7&oToute grande aventure commence par un arbre un peu moins grand."])
     c.q("etabli", "Un établi", 4.5, -1, [t_item("minecraft:crafting_table")], [r_item("minecraft:stick", 16)],
-        deps=["bois"], desc=["&7&oQuatre planches, une infinite de possibilites."])
+        deps=["bois"], desc=["&7&oQuatre planches, une infinité de possibilités."])
     c.q("pierre", "L'âge de pierre", 4.5, 1, [t_item("minecraft:stone_pickaxe"), t_tag("forge:cobblestone", 32, "minecraft:cobblestone", "32 pierres taillées")],
         [r_item("minecraft:coal", 8), r_xp(15)], deps=["bois"],
         desc=["&7&oLe bois, c'est bien. La pierre, c'est mieux. Le diamant... patience."])
@@ -380,7 +380,7 @@ def chapters() -> list[Chapter]:
         empty("ae2", "soleil", f"{SOL}Applied Energistics 2", "ae2:controller", "Le stockage numérique."),
         empty("immersive", "soleil", f"{SOL}Immersive Engineering", "immersiveengineering:hammer", "Grandes machines à plusieurs blocs.", True),
         empty("pneumaticcraft", "soleil", f"{SOL}PneumaticCraft", "pneumaticcraft:pressure_tube", "La puissance de l'air comprimé.", True),
-        empty("etoiles", "soleil", f"{SOL}Vers les étoiles", "ad_astra:tier_1_rocket", "Fusées, Lune et planetes (Ad Astra)."),
+        empty("etoiles", "soleil", f"{SOL}Vers les étoiles", "ad_astra:tier_1_rocket", "Fusées, Lune et planètes (Ad Astra)."),
         # Lune (magie)
         empty("ars_nouveau", "lune", f"{LUNE}Ars Nouveau", "ars_nouveau:novice_spell_book", "Sorts, glyphes et familiers."),
         empty("botania", "lune", f"{LUNE}Botania", "botania:lexicon", "La magie des fleurs et du mana."),
