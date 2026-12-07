@@ -1,5 +1,61 @@
 # Changelog Eternal Craft
 
+## 0.2.0 (2026-12-07)
+
+### Mise a jour automatique (packwiz)
+
+Le pack se met maintenant a jour tout seul a chaque lancement, depuis ce depot GitHub.
+
+- **Client** : importe `EternalCraft-client-x.y.z.zip` dans Prism Launcher (Ajouter une instance > Importer).
+  Au premier lancement, tous les mods se telechargent, puis chaque lancement recupere les nouveautes.
+- **Serveur** : decompresse `EternalCraft-server-x.y.z.zip` et lis `LISEZMOI.txt`. Le script de demarrage
+  installe Forge, met les mods a jour (sans les mods purement client) puis lance le serveur.
+- 49 mods purement visuels ou d'interface (shaders, minimap, menus, animations...) ne sont installes que cote client.
+
+### Choix de contenu
+
+- Retires : Refined Storage et ses Addons, LR Tactical, Ender Storage, Little Logistics, Apocalyptic Arsenal,
+  Controllable, Essential, AmbientSounds, Lapis Reserve, Tough As Nails, ColonyWeb.
+- Ajoutes : Figura, Panic Figura. Productive Trees reactive, et exclu d'Every Compat.
+- Reglages conseilles : distance de rendu 10, distance de simulation 6.
+
+### Mods ajoutes
+
+- Figura
+- Panic Figura (Add-on For Figura Mod)
+- Productive Trees
+
+### Mods retires
+
+- [TaCZ] ChaosCraft's Apocalyptic Arsernal (ChaosCraft's Apocalyptic Arsernal v.1.0.1)
+- [TACZ] LesRaisins Tactical Equipements
+- AmbientSounds 6
+- Controllable (Controllable 0.21.7)
+- Ender Storage 1.8.+ (EnderStorage 1.20.1-2.11.0.188-universal)
+- Essential_1-4-1-1_forge_1-20-1
+- Little Logistics ([Forge/NeoForged] 1.20.1.2)
+- Minecolonies: ColonyWeb
+- Refined Storage (v1.12.4)
+- Refined Storage Addons (v0.10.0)
+- Tough As Nails (Tough As Nails Forge 1.20.1-9.2.0.171)
+
+### Configs et scripts (8 fichiers)
+
+<details><summary>Detail</summary>
+
+- config/colonyweb-common.toml (supprime)
+- config/everycomp-hazardous.toml (modifie)
+- config/fabric/indigo-renderer.properties (modifie)
+- config/oculus.properties (modifie)
+- config/toughasnails/client.toml (supprime)
+- config/toughasnails/temperature.toml (supprime)
+- config/toughasnails/thirst.toml (supprime)
+- config/xaerominimap_entities.json (modifie)
+
+</details>
+
+363 mods actifs.
+
 ## 0.1.0 (2026-12-06)
 
 Version initiale d'Eternal Craft, basee sur Valhelsia 6 (6.2.3) avec les ajouts deja faits.
