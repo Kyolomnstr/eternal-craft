@@ -6,38 +6,351 @@
 	icon: "minecraft:compass"
 	id: "1F3312C40747F84E"
 	images: [ ]
-	order_index: 1
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+				"&7&oElle indique le chemin vers n'importe quel biome. Pratique pour les cueilleurs de fleurs rares."
 			]
-			icon: "minecraft:compass"
-			id: "1A7D78BA758BE818"
+			id: "1700E30DDFC8EBBF"
 			rewards: [
 				{
-					id: "12ACA06599483CF1"
+					id: "6C197D6E6E2CCC72"
 					type: "xp"
-					xp: 5
+					xp: 25
+				}
+				{
+					id: "150D5FB706C0AA69"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "65DBE8F9E265C229"
+					item: "naturescompass:naturescompass"
+					type: "item"
+				}
+			]
+			title: "La boussole des biomes"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"&7&oUn monde de feu, de lave et de forteresses."
+				""
+				"Un portail d'obsidienne, un briquet, et beaucoup de prudence."
+			]
+			id: "16967742DC694373"
+			rewards: [
+				{
+					id: "1674633C118774F0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1385D1C2F95B0645"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					icon: "minecraft:obsidian"
+					id: "120172020E63493E"
+					type: "dimension"
+				}
+			]
+			title: "Le Nether"
+			x: 2.0d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"&7&oUn monde où le soleil ne se lève jamais tout à fait."
+				""
+				"Jette un diamant dans un bassin d'eau entouré de fleurs."
+			]
+			id: "56EBF1146F8B7713"
+			rewards: [
+				{
+					id: "133F3DE9D9BDA468"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "466197F4175198A9"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "twilightforest:twilight_forest"
+					icon: "twilightforest:twilight_portal_miniature_structure"
+					id: "135805A53ACE2C4F"
+					type: "dimension"
+				}
+			]
+			title: "La Forêt du Crépuscule"
+			x: 2.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"&7&oDes îles flottantes, au-dessus des nuages, plus près du soleil."
+				""
+				"Un portail en pierre lumineuse, allumé avec un seau d'eau."
+			]
+			id: "7007407795EDFA91"
+			rewards: [
+				{
+					id: "189676D55D099B86"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "10D8FCF69B70808A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "aether:the_aether"
+					icon: "minecraft:glowstone"
+					id: "1EFAAF27F40E554D"
+					type: "dimension"
+				}
+			]
+			title: "L'Aether"
+			x: 2.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"&7&oSous le monde, un autre monde, où personne n'a jamais vu le ciel."
+				""
+				"Un portail en pierre taillée, allumé avec le catalyseur."
+			]
+			id: "169A593A10E583E7"
+			rewards: [
+				{
+					id: "6F3AA740E1F234EA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D0F902DFE36981B"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "undergarden:undergarden"
+					icon: "undergarden:catalyst"
+					id: "6759DE656F491321"
+					type: "dimension"
+				}
+			]
+			title: "L'Undergarden"
+			x: 2.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"&7&oUne dimension entière de miel et d'abeilles. Bzzz."
+				""
+				"Lance une perle de l'Ender dans un nid d'abeilles."
+			]
+			id: "1A30BA08D6CBDAD1"
+			rewards: [
+				{
+					id: "2B57C871247BC23D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A4A0032F8CD155C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "the_bumblezone:the_bumblezone"
+					icon: "minecraft:bee_nest"
+					id: "203C0785300895BD"
+					type: "dimension"
+				}
+			]
+			title: "La Bumblezone"
+			x: 2.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"16967742DC694373"
+			]
+			description: [
+				"&7&oDerrière les cités antiques, le silence a un royaume."
+			]
+			id: "1855ED7877D299CD"
+			rewards: [
+				{
+					id: "1BE614CA0E751CAF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FB66787581CD199"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					icon: "deeperdarker:heart_of_the_deep"
+					id: "1AA7D80F8A9A1AE7"
+					type: "dimension"
+				}
+			]
+			title: "L'Autre Côté"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"16967742DC694373"
+			]
+			description: [
+				"&7&oLe bout du monde. Il y a quelqu'un qui t'attend là-bas."
+			]
+			id: "1CBECE38555D3F7B"
+			rewards: [
+				{
+					id: "1964F659CAB88115"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D04E4DD6E4019E5"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					icon: "minecraft:ender_eye"
+					id: "4AC9119A60CB6D44"
+					type: "dimension"
+				}
+			]
+			title: "L'End"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"&7&oLes cartes au trésor des grottes mènent vers des cavernes magnétiques, primordiales ou toxiques."
+				""
+				"La galène vient des Forlorn Hollows, le néodyme des grottes magnétiques."
+			]
+			id: "7726922D9DC7868D"
+			rewards: [
+				{
+					id: "3BC1C3645322B871"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3675B9C8E7402F40"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "735E9AD32CEF97C1"
+					item: "alexscaves:galena"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3A51C3828C6EA860"
+					item: "alexscaves:raw_scarlet_neodymium"
+					type: "item"
+				}
+			]
+			title: "Les grottes d'Alex"
+			x: 2.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"56EBF1146F8B7713"
+				"7007407795EDFA91"
+				"169A593A10E583E7"
+				"1855ED7877D299CD"
+				"1CBECE38555D3F7B"
+			]
+			description: [
+				"&7&oTu as marché sous six ciels différents. Peu de gens peuvent en dire autant."
+			]
+			id: "1146F4EDBBE9763A"
+			rewards: [
+				{
+					id: "1A0EBAC5AC048334"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "18B27850D14D537B"
+					table_id: 5990497685062925435L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
-					id: "4B350DB45CF5284F"
-					title: "Compris"
+					id: "326719F0B5DCB6AC"
+					title: "J'ai tout vu"
 					type: "checkmark"
 				}
 			]
-			title: "Bientot..."
-			x: 0.0d
+			title: "Grand voyageur"
+			x: 6.0d
 			y: 0.0d
 		}
 	]
 	subtitle: [
-		"Grottes, structures, autres dimensions."
+		"Grottes, structures, autres dimensions : le monde est plus grand qu'il n'y paraît."
 	]
 	title: "&eExploration"
 }

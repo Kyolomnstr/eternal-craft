@@ -6,38 +6,351 @@
 	icon: "sophisticatedbackpacks:backpack"
 	id: "688BB78FCF6FB46C"
 	images: [ ]
-	order_index: 3
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+				"&7&oLe meilleur ami de l'explorateur."
+				""
+				"Clic droit en le tenant pour l'ouvrir, ou pose-le au sol."
 			]
-			icon: "sophisticatedbackpacks:backpack"
-			id: "27943E7DC22C0FD6"
+			id: "12CF49A1D31B46D6"
 			rewards: [
 				{
-					id: "3C1E5A0C059BB1F9"
+					id: "11BE163A0BCE2BA6"
 					type: "xp"
-					xp: 5
+					xp: 25
+				}
+				{
+					id: "1DE641C7BF82FE2A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DF63AA8CE1782F1"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+			]
+			title: "Un sac à dos"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"12CF49A1D31B46D6"
+			]
+			description: [
+				"&7&oLes objets filent dans le sac tout seuls."
+			]
+			id: "1F17F7F02D94F9AF"
+			rewards: [
+				{
+					id: "1D07A03C66E5ABB9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "230BF08A91E6B083"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19892C32BB597946"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					type: "item"
+				}
+			]
+			title: "Ramassage automatique"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1F17F7F02D94F9AF"
+			]
+			description: [
+				"&7&oPlus besoin de courir après les objets."
+			]
+			id: "5ED86EA282BBCC65"
+			rewards: [
+				{
+					id: "10EC9D52C18511C7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5EEB76CBAE2EBEF6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "51701B37C032CF06"
+					item: "sophisticatedbackpacks:magnet_upgrade"
+					type: "item"
+				}
+			]
+			title: "L'aimant"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"12CF49A1D31B46D6"
+			]
+			description: [
+				"&7&oPlus de place, plus d'emplacements d'amélioration."
+			]
+			id: "4D3CF1ABBF2974AB"
+			rewards: [
+				{
+					id: "1CE2A8BD46DF5D6D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A8E65A9F42D7257"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "140FF5DF2CE30165"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+			]
+			title: "Un sac en fer"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4D3CF1ABBF2974AB"
+			]
+			description: [
+				"&7&oÇa brille, et ça contient beaucoup."
+			]
+			id: "5F1B643368A43565"
+			rewards: [
+				{
+					id: "6351AEE460DEBB84"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19FDFA575B8D09B0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BE47AE2662AAA44"
+					item: "sophisticatedbackpacks:gold_backpack"
+					type: "item"
+				}
+			]
+			title: "Un sac en or"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"5F1B643368A43565"
+			]
+			description: [
+				"&7&oUne petite maison sur le dos."
+			]
+			id: "17F4983C14D8CC34"
+			rewards: [
+				{
+					id: "13F9FE71BFAD2B96"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "344A46F4C714E360"
+					table_id: 5990497685062925435L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
-					id: "13DD7E9C14A727BF"
-					title: "Compris"
-					type: "checkmark"
+					id: "109C1F9CAE024256"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					type: "item"
 				}
 			]
-			title: "Bientot..."
+			title: "Un sac en diamant"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&7&oUn coffre qui grandit avec toi."
+				""
+				"Les améliorations de palier le transforment sans rien vider."
+			]
+			id: "143836B3CF49EB02"
+			rewards: [
+				{
+					id: "1C4A453B3A60F211"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "388A857BDB5AA38D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A720D83CA1381D6"
+					item: "sophisticatedstorage:chest"
+					type: "item"
+				}
+			]
+			title: "Coffres améliorables"
 			x: 0.0d
 			y: 0.0d
 		}
+		{
+			dependencies: [
+				"143836B3CF49EB02"
+			]
+			description: [
+				"&7&oUn clic droit et c'est fait."
+			]
+			id: "119939D5E3616C90"
+			rewards: [
+				{
+					id: "525D668D58D620FE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C8035BC62C74001"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12034765E75CD636"
+					item: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					type: "item"
+				}
+			]
+			title: "Un coffre en fer"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&7&oUn seul type d'objet par tiroir, mais énormément de place."
+			]
+			id: "1EAA91A14C16752B"
+			rewards: [
+				{
+					id: "1746776158CC980F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7A29A127066A6D17"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1CBE9A862BCCCC78"
+					item: "storagedrawers:oak_full_drawers_1"
+					type: "item"
+				}
+			]
+			title: "Les tiroirs"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1EAA91A14C16752B"
+			]
+			description: [
+				"&7&oMets des pépites, récupère des lingots. Et inversement."
+			]
+			id: "14D6AAC09F9417D1"
+			rewards: [
+				{
+					id: "1127E2F05AA1E5F1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16BCAB92484F3667"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BBF6CC6155ADA11"
+					item: "storagedrawers:compacting_drawers_3"
+					type: "item"
+				}
+			]
+			title: "Le tiroir compacteur"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1EAA91A14C16752B"
+			]
+			description: [
+				"&7&oUn seul point d'entrée pour tout un mur de tiroirs."
+			]
+			id: "759E41067194CD2B"
+			rewards: [
+				{
+					id: "2E3EFEAC16F08289"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "56B7A397002CAB92"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14C531EFA38E0DE0"
+					item: "storagedrawers:controller"
+					type: "item"
+				}
+			]
+			title: "Le contrôleur de tiroirs"
+			x: 2.0d
+			y: 3.0d
+		}
 	]
 	subtitle: [
-		"Sacs, coffres et tiroirs. &7(optionnel)"
+		"Sacs, coffres et tiroirs : ne plus jamais chercher ses affaires. &7(optionnel)"
 	]
 	title: "&eRangement"
 }

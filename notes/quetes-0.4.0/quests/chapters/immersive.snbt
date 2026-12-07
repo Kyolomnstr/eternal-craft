@@ -6,38 +6,493 @@
 	icon: "immersiveengineering:hammer"
 	id: "1D6D168994F5F61E"
 	images: [ ]
-	order_index: 3
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+				"&7&oL'outil qui assemble les grandes machines."
+				""
+				"Construis la structure, puis frappe le bloc central avec le marteau."
 			]
-			icon: "immersiveengineering:hammer"
-			id: "418390AA7F41D94F"
+			id: "53D394ECC1FEA0B6"
 			rewards: [
 				{
-					id: "105F2682168252B4"
+					id: "7086D47536ECC344"
 					type: "xp"
-					xp: 5
+					xp: 25
+				}
+				{
+					id: "18ABFE264851421B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D1805FB727A3EB2"
+					item: "immersiveengineering:hammer"
+					type: "item"
+				}
+			]
+			title: "Le marteau d'ingénieur"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oToutes les structures y sont dessinées."
+			]
+			id: "132A9B2194D2E018"
+			rewards: [
+				{
+					id: "1BCD020A11E045AC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D39A3D753C52C45"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "690D7F1CFDE83CD2"
+					item: "immersiveengineering:manual"
+					type: "item"
+				}
+			]
+			title: "Le manuel de l'ingénieur"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"53D394ECC1FEA0B6"
+			]
+			description: [
+				"&7&o27 briques pour un four qui cuit le charbon."
+			]
+			id: "73A0F3EBA62E9D9C"
+			rewards: [
+				{
+					id: "4EE4B981B632725C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3CC770392BDE68C2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "1C007B28F9B2C49E"
+					item: "immersiveengineering:cokebrick"
+					type: "item"
+				}
+			]
+			title: "Le four à coke"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"73A0F3EBA62E9D9C"
+			]
+			description: [
+				"&7&oUn charbon plus pur, et une huile qui sent fort."
+			]
+			id: "688BAB4D6C16905E"
+			rewards: [
+				{
+					id: "288BD7965379692F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "587E55BA27804180"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4B6AB2DFB6E5E18C"
+					item: "immersiveengineering:coal_coke"
+					type: "item"
+				}
+			]
+			title: "Le coke et la créosote"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"688BAB4D6C16905E"
+			]
+			description: [
+				"&7&oDes planches imprégnées de créosote. Indestructibles ou presque."
+			]
+			id: "1C694DD7E1F8C874"
+			rewards: [
+				{
+					id: "5E2497B1996C1B60"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AC59B0EF2EFCF95"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "619976660212781E"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+			]
+			title: "Le bois traité"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"688BAB4D6C16905E"
+			]
+			description: [
+				"&7&oIl transforme le fer en acier."
+			]
+			id: "19A99CFCF7BD1629"
+			rewards: [
+				{
+					id: "1D78ED99CD562555"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1748EE60942AFE8C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "59644FCB07B0F547"
+					item: "immersiveengineering:blastbrick"
+					type: "item"
+				}
+			]
+			title: "Le haut-fourneau"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"19A99CFCF7BD1629"
+			]
+			description: [
+				"&7&oLa base de toute l'ingénierie."
+			]
+			id: "6170710F7939485D"
+			rewards: [
+				{
+					id: "1CAFBAFD0901CD1B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "165D8756C9723EC0"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4ABD60A3957CF564"
+					item: "immersiveengineering:ingot_steel"
+					type: "item"
+				}
+			]
+			title: "L'acier"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1C694DD7E1F8C874"
+			]
+			description: [
+				"&7&oLa nature produit l'énergie, la dynamo la transforme."
+			]
+			id: "15E7BDD56171BEA9"
+			rewards: [
+				{
+					id: "15360F7EBBB6AC62"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3702DEE51E56EB12"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15E935CFB6C7D88C"
+					item: "immersiveengineering:windmill"
+					type: "item"
+				}
+				{
+					id: "7C1590910E3C3350"
+					item: "immersiveengineering:watermill"
+					type: "item"
+				}
+			]
+			title: "Moulin à vent et roue à eau"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"15E7BDD56171BEA9"
+			]
+			description: [
+				"&7&oLa rotation devient électricité."
+			]
+			id: "162D7AA79E4654FB"
+			rewards: [
+				{
+					id: "2F9F78E91679E095"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3B8A7944AD3F6E51"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E8459B448B50859"
+					item: "immersiveengineering:dynamo"
+					type: "item"
+				}
+			]
+			title: "La dynamo"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"162D7AA79E4654FB"
+			]
+			description: [
+				"&7&oDes câbles suspendus entre des connecteurs. Comme dans les vieux villages."
+			]
+			id: "41121D5B7EE0CF56"
+			rewards: [
+				{
+					id: "169760BDEA1C02CF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "300A8D8EF8C553A6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "120DC525D691C90A"
+					item: "immersiveengineering:wirecoil_copper"
+					type: "item"
+				}
+			]
+			title: "Les fils de cuivre"
+			x: 12.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"41121D5B7EE0CF56"
+			]
+			description: [
+				"&7&oDe l'énergie en réserve."
+			]
+			id: "1C7D7366CF909BCE"
+			rewards: [
+				{
+					id: "2A0A912D6AF63FF5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ADFB62411EAAB6E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "76078DEB174CDE55"
+					item: "immersiveengineering:capacitor_lv"
+					type: "item"
+				}
+			]
+			title: "Le condensateur"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6170710F7939485D"
+			]
+			description: [
+				"&7&oLes pièces des grandes machines : broyeur, presse, raffinerie..."
+			]
+			id: "1D40767F9AE80F99"
+			rewards: [
+				{
+					id: "131D385CC0844CDE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "118CBEFFD3612868"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "41FDF4724237C4E7"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "4DFBEEC1A5C3C35F"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+			]
+			title: "Les blocs d'ingénierie"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6170710F7939485D"
+			]
+			description: [
+				"&7&oPour fabriquer les outils et les armes."
+			]
+			id: "1EDE6B74BFBC6FAB"
+			rewards: [
+				{
+					id: "530F0EA5C525412D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17DFDC3F61EC03B7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B8B79495D12DE05"
+					item: "immersiveengineering:workbench"
+					type: "item"
+				}
+			]
+			title: "L'établi de l'ingénieur"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1EDE6B74BFBC6FAB"
+			]
+			description: [
+				"&7&oSix coups, et beaucoup de style."
+			]
+			id: "16A915753B38445C"
+			optional: true
+			rewards: [
+				{
+					id: "1CDF6C07460E6910"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A6FDB4DBBA58F54"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "352333AFF51A62A4"
+					item: "immersiveengineering:revolver"
+					type: "item"
+				}
+			]
+			title: "Le revolver"
+			x: 12.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1D40767F9AE80F99"
+				"1C7D7366CF909BCE"
+			]
+			description: [
+				"&7&oBroyeur, presse métallique ou excavatrice : construis-en une et regarde-la s'animer."
+			]
+			id: "18C06BD64D57AB2A"
+			rewards: [
+				{
+					id: "4514739FAB2C2549"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "171C21223828ED6B"
+					table_id: 2015607439924234350L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
-					id: "1C753CA125AB4BDC"
-					title: "Compris"
+					id: "1DA9CA7B02EC148B"
+					title: "Ma machine tourne"
 					type: "checkmark"
 				}
 			]
-			title: "Bientot..."
-			x: 0.0d
+			title: "&6Une grande machine"
+			x: 16.0d
 			y: 0.0d
 		}
 	]
 	subtitle: [
-		"Grandes machines à plusieurs blocs. &7(optionnel)"
+		"De grandes machines à plusieurs blocs, au charme industriel. &7(optionnel)"
 	]
 	title: "&6Immersive Engineering"
 }

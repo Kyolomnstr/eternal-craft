@@ -107,6 +107,26 @@ def t_kill(entity: str, n: int = 1, icon: str | None = None) -> dict:
     return d
 
 
+DIMS: set[str] = set()
+
+
+def t_dim(dim: str, icon: str | None = None) -> dict:
+    """Aller dans une dimension."""
+    DIMS.add(dim)
+    d = {"type": "dimension", "dimension": dim}
+    if icon:
+        d["icon"] = item(icon)
+    return d
+
+
+ENTITIES: set[str] = set()
+
+
+def kill(entity: str, n: int = 1, icon: str | None = None) -> dict:
+    ENTITIES.add(entity)
+    return t_kill(entity, n, icon)
+
+
 def r_item(i: str, n: int = 1) -> dict:
     d = {"type": "item", "item": item(i)}
     if n > 1:
@@ -161,6 +181,46 @@ table("butin_lune", f"{LUNE}Butin de la Lune", "minecraft:amethyst_shard", 0x3B6
     ("minecraft:ender_pearl", 4, 6.0), ("minecraft:experience_bottle", 8, 6.0), ("minecraft:blaze_powder", 4, 5.0),
     ("minecraft:ghast_tear", 2, 2.0), ("minecraft:diamond", 2, 1.5), ("minecraft:nether_wart", 8, 6.0),
 ])
+# Paliers de rarete (comme les tables commun -> mythique d'ATM, avec nos propres listes) :
+# commun (ci-dessus) -> rare -> epique, une serie par voie, puis le Tresor de l'Eternite, commun aux trois.
+table("butin_equinoxe_rare", f"{EQ}Butin rare de l'Équinoxe", "minecraft:barrel", 0xE8C872, [
+    ("minecraft:diamond", 3, 8.0), ("minecraft:emerald", 8, 8.0), ("minecraft:golden_apple", 2, 8.0),
+    ("minecraft:ender_pearl", 8, 8.0), ("minecraft:experience_bottle", 16, 8.0), ("minecraft:name_tag", 2, 6.0),
+    ("minecraft:saddle", 1, 5.0), ("waystones:warp_stone", 1, 4.0),
+    ("minecraft:obsidian", 16, 6.0), ("minecraft:blaze_rod", 6, 6.0),
+])
+table("butin_equinoxe_epique", f"{EQ}Trésor épique de l'Équinoxe", "minecraft:ender_chest", 0xE8C872, [
+    ("minecraft:netherite_scrap", 2, 8.0), ("minecraft:totem_of_undying", 1, 6.0), ("minecraft:enchanted_golden_apple", 1, 4.0),
+    ("minecraft:diamond_block", 1, 6.0), ("minecraft:music_disc_pigstep", 1, 4.0), ("minecraft:heart_of_the_sea", 1, 4.0),
+    ("minecraft:shulker_shell", 4, 6.0), ("minecraft:trident", 1, 3.0), ("minecraft:emerald_block", 2, 6.0),
+])
+table("butin_soleil_rare", f"{SOL}Butin rare du Soleil", "create:precision_mechanism", 0xF28C28, [
+    ("create:precision_mechanism", 2, 8.0), ("create:blaze_burner", 1, 6.0), ("create:brass_casing", 16, 8.0),
+    ("mekanism:basic_control_circuit", 4, 8.0), ("mekanism:steel_casing", 1, 6.0), ("mekanism:ingot_osmium", 16, 8.0),
+    ("ae2:fluix_crystal", 16, 8.0), ("ae2:certus_quartz_crystal", 16, 8.0), ("immersiveengineering:ingot_steel", 12, 8.0),
+    ("pneumaticcraft:ingot_iron_compressed", 12, 8.0), ("ad_astra:steel_ingot", 8, 6.0),
+])
+table("butin_soleil_epique", f"{SOL}Trésor épique du Soleil", "mekanism:elite_control_circuit", 0xF28C28, [
+    ("mekanism:advanced_control_circuit", 4, 8.0), ("mekanism:elite_control_circuit", 2, 5.0), ("mekanism:basic_energy_cube", 1, 6.0),
+    ("ae2:cell_component_16k", 2, 6.0), ("ae2:engineering_processor", 8, 6.0), ("create:mechanical_crafter", 8, 6.0),
+    ("pneumaticcraft:printed_circuit_board", 4, 6.0), ("mekanism:ingot_refined_obsidian", 4, 4.0), ("ad_astra:desh_ingot", 8, 4.0),
+])
+table("butin_lune_rare", f"{LUNE}Butin rare de la Lune", "ars_nouveau:source_gem", 0x3B6FD8, [
+    ("ars_nouveau:source_gem", 16, 8.0), ("botania:manasteel_ingot", 8, 8.0), ("botania:mana_pearl", 4, 6.0),
+    ("malum:soul_stained_steel_ingot", 6, 6.0), ("malum:hallowed_gold_ingot", 6, 6.0), ("forbidden_arcanus:arcane_crystal", 6, 6.0),
+    ("embers:ember_crystal", 6, 6.0), ("embers:dawnstone_ingot", 6, 6.0), ("minecraft:amethyst_block", 8, 8.0),
+    ("minecraft:ghast_tear", 4, 6.0),
+])
+table("butin_lune_epique", f"{LUNE}Trésor épique de la Lune", "botania:mana_diamond", 0x3B6FD8, [
+    ("botania:mana_diamond", 2, 6.0), ("botania:terrasteel_ingot", 1, 4.0), ("botania:elementium_ingot", 4, 6.0),
+    ("ars_nouveau:source_gem_block", 4, 6.0), ("forbidden_arcanus:stellarite_piece", 2, 5.0), ("forbidden_arcanus:deorum_ingot", 6, 6.0),
+    ("malum:block_of_soul_stained_steel", 1, 5.0), ("minecraft:nether_star", 1, 2.0), ("embers:ember_crystal_cluster", 2, 5.0),
+])
+table("tresor_eternite", "&dTrésor de l'Éternité", "minecraft:nether_star", 0xC77DFF, [
+    ("minecraft:nether_star", 2, 6.0), ("minecraft:netherite_block", 1, 4.0), ("minecraft:enchanted_golden_apple", 3, 6.0),
+    ("minecraft:totem_of_undying", 2, 6.0), ("minecraft:elytra", 1, 3.0), ("minecraft:dragon_head", 1, 4.0),
+    ("minecraft:beacon", 1, 4.0), ("minecraft:diamond_block", 8, 6.0),
+])
 
 
 # ------------------------------------------------------------------ chapitres
@@ -206,6 +266,51 @@ class Chapter:
         self.quests.append(d)
         return key
 
+    # Quete "a la ATM" : XP + un tirage dans la table de la voie, selon le palier.
+    #   1 = etape (25 XP, commun)   2 = palier (60 XP, rare)   3 = quete cle (120 XP, epique, hexagone)
+    #   4 = accomplissement final (300 XP, Tresor de l'Eternite, grand hexagone)
+    def a(self, key: str, title: str, tasks, deps=(), tier: int = 1, desc: str = "", extra=(),
+          opt: bool = False, icon: str | None = None, sub: str = "") -> str:
+        voie = self.group
+        table_key = "tresor_eternite" if tier >= 4 else f"butin_{voie}" + {1: "", 2: "_rare", 3: "_epique"}[tier]
+        rewards = list(extra) + [r_xp({1: 25, 2: 60, 3: 120, 4: 300}[tier]), r_table(table_key)]
+        lines = []
+        if desc:
+            flav, _, info = desc.partition("|")
+            lines.append("&7&o" + flav.strip())
+            if info.strip():
+                lines += ["", info.strip()]
+        shape, size = {3: ("hexagon", 1.5), 4: ("hexagon", 2.0)}.get(tier, (None, None))
+        if isinstance(tasks, (str, tuple, dict)):
+            tasks = [tasks]
+        tasks = [t if isinstance(t, dict) else (t_item(*t) if isinstance(t, tuple) else t_item(t)) for t in tasks]
+        if isinstance(deps, str):
+            deps = [deps]
+        self.q(key, title, 0, 0, tasks, rewards, list(deps), lines, sub=sub, icon=icon, shape=shape, size=size, optional=opt)
+        self.auto = True
+        return key
+
+    def layout(self, dx: float = 2.0, dy: float = 1.5):
+        """Place les quetes automatiquement : une colonne par profondeur de dependances."""
+        if not getattr(self, "auto", False):
+            return
+        by_id = {q["id"]: q for q in self.quests}
+        depth: dict[str, int] = {}
+
+        def d(q) -> int:
+            if q["id"] not in depth:
+                deps = [by_id[x] for x in q.get("dependencies", []) if x in by_id]
+                depth[q["id"]] = 1 + max((d(p) for p in deps), default=-1)
+            return depth[q["id"]]
+
+        cols: dict[int, list] = {}
+        for q in self.quests:
+            cols.setdefault(d(q), []).append(q)
+        for col, qs in cols.items():
+            for i, q in enumerate(qs):
+                q["x"] = float(col * dx)
+                q["y"] = float((i - (len(qs) - 1) / 2) * dy)
+
     def to_snbt(self, order: int) -> str:
         d = {
             "default_hide_dependency_lines": False,
@@ -242,6 +347,32 @@ def premiers_pas() -> Chapter:
             "Rien n'est obligatoire : suis l'ordre qui te plaît. En équipe, la progression est partagée.",
         ],
         sub="Lis-moi d'abord", shape="hexagon", size=2.0, icon="minecraft:clock")
+    # Les outils du pack, a gauche de la quete de bienvenue (cases a cocher, petites recompenses).
+    c.q("jei", "Le grand livre des recettes", -2.5, -3, [t_check("Compris")], [r_xp(10)], deps=["bienvenue"],
+        icon="minecraft:knowledge_book", sub="JEI",
+        desc=["&7&oPersonne ne connaît par cœur les recettes de 360 mods. Même pas les plus vieux sages.", "",
+              "À droite de ton inventaire, la liste JEI montre tous les objets. Survole un objet et appuie sur "
+              "&eR&r pour sa recette, sur &eU&r pour voir à quoi il sert. Tape un nom dans la barre en bas pour chercher."])
+    c.q("carte", "Ne jamais se perdre", -2.5, -1.5, [t_check("Compris")], [r_item("minecraft:compass"), r_xp(10)],
+        deps=["bienvenue"], icon="minecraft:filled_map", sub="Carte Xaero",
+        desc=["&7&oLe monde est grand. Ta mémoire, un peu moins.", "",
+              "La mini-carte est en haut de l'écran. &eM&r ouvre la grande carte, &eB&r crée un point de passage "
+              "(maison, mine, base d'un ami). Tes morts y sont marquées aussi."])
+    c.q("claims", "Tes terres", -2.5, 0, [t_check("Compris")], [r_item("minecraft:oak_sign", 4), r_xp(10)],
+        deps=["bienvenue"], icon="minecraft:white_banner", sub="Open Parties and Claims",
+        desc=["&7&oUn coin de monde rien qu'à toi, que personne ne viendra creuser.", "",
+              "Sur la grande carte (&eM&r), clic droit sur les chunks pour les protéger. Les membres de ton groupe "
+              "peuvent y construire, les autres non."])
+    c.q("vocal", "Une voix dans la nuit", -2.5, 1.5, [t_check("Compris")], [r_xp(10)], deps=["bienvenue"],
+        icon="minecraft:note_block", sub="Simple Voice Chat",
+        desc=["&7&oParler à quelqu'un au fond d'une mine, c'est quand même plus chaleureux.", "",
+              "Le chat vocal marche par proximité : plus on est près, mieux on s'entend. &eV&r ouvre les réglages "
+              "(micro, volume, groupes, et le mode : appuyer pour parler ou détection de la voix)."])
+    c.q("equipe", "Jouer ensemble", -2.5, 3, [t_check("C'est fait")], [r_item("minecraft:cake"), r_xp(20)],
+        deps=["bienvenue"], icon="minecraft:cake", sub="FTB Teams",
+        desc=["&7&oUne aventure qui dure des années se vit mieux à plusieurs.", "",
+              "Tape &e/ftbteams party create&r pour créer ton équipe, puis &e/ftbteams party invite <pseudo>&r. "
+              "Dans une équipe, les quêtes faites par l'un comptent pour tous."])
     c.q("bois", "Coupe du bois", 2.5, 0, [t_tag("minecraft:logs", 16, "minecraft:oak_log", "16 bûches (n'importe lesquelles)")],
         [r_item("minecraft:apple", 4), r_xp(10)], deps=["bienvenue"],
         desc=["&7&oToute grande aventure commence par un arbre un peu moins grand."])
@@ -366,27 +497,38 @@ def empty(key: str, group: str, title: str, icon: str, subtitle: str, optional: 
 
 
 def chapters() -> list[Chapter]:
+    """Ordre des chapitres dans le livre. Le contenu des chapitres de mods est dans quetes_contenu.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import quetes_contenu as C
+
+    me = sys.modules[__name__]
     return [
         # Equinoxe (commun)
         premiers_pas(),
-        empty("exploration", "equinoxe", f"{EQ}Exploration", "minecraft:compass", "Grottes, structures, autres dimensions."),
-        empty("ferme_cuisine", "equinoxe", f"{EQ}Ferme et cuisine", "farmersdelight:cooking_pot", "Cultiver, cuisiner, bien manger.", True),
-        empty("stockage", "equinoxe", f"{EQ}Rangement", "sophisticatedbackpacks:backpack", "Sacs, coffres et tiroirs.", True),
-        empty("colonies", "equinoxe", f"{EQ}Colonies", "minecolonies:supplycampdeployer", "Fonde un village et fais-le grandir.", True),
-        empty("boss", "equinoxe", f"{EQ}Les grands ennemis", "minecraft:dragon_head", "Les boss du monde, à affronter ensemble.", True),
+        C.ferme_cuisine(me),
+        C.stockage(me),
+        C.colonies(me),
+        C.exploration(me),
+        C.boss(me),
+        C.eternite(me),
         # Soleil (technologie)
         engrenages(),
-        empty("mekanism", "soleil", f"{SOL}Mekanism", "mekanism:metallurgic_infuser", "Minerais multipliés, énergie et machines."),
-        empty("ae2", "soleil", f"{SOL}Applied Energistics 2", "ae2:controller", "Le stockage numérique."),
-        empty("immersive", "soleil", f"{SOL}Immersive Engineering", "immersiveengineering:hammer", "Grandes machines à plusieurs blocs.", True),
-        empty("pneumaticcraft", "soleil", f"{SOL}PneumaticCraft", "pneumaticcraft:pressure_tube", "La puissance de l'air comprimé.", True),
-        empty("etoiles", "soleil", f"{SOL}Vers les étoiles", "ad_astra:tier_1_rocket", "Fusées, Lune et planètes (Ad Astra)."),
+        C.usines(me),
+        C.rails(me),
+        C.airs(me),
+        C.mekanism(me),
+        C.ae2(me),
+        C.immersive(me),
+        C.pneumaticcraft(me),
+        C.energie(me),
+        C.etoiles(me),
         # Lune (magie)
-        empty("ars_nouveau", "lune", f"{LUNE}Ars Nouveau", "ars_nouveau:novice_spell_book", "Sorts, glyphes et familiers."),
-        empty("botania", "lune", f"{LUNE}Botania", "botania:lexicon", "La magie des fleurs et du mana."),
-        empty("malum", "lune", f"{LUNE}Malum", "malum:encyclopedia_arcana", "Âmes, esprits et rituels sombres.", True),
-        empty("forbidden", "lune", f"{LUNE}Forbidden & Arcanus", "forbidden_arcanus:hephaestus_forge", "Forges anciennes et reliques.", True),
-        empty("embers", "lune", f"{LUNE}Embers", "embers:ember_crystal", "L'énergie des braises anciennes.", True),
+        C.ars_nouveau(me),
+        C.botania(me),
+        C.malum(me),
+        C.forbidden(me),
+        C.embers(me),
+        C.hexerei(me),
     ]
 
 
@@ -399,8 +541,14 @@ def main(argv: list[str]):
     if len(argv) > 1:
         known = set(Path(argv[1]).read_text(encoding="utf-8").split())
         missing = sorted(i for i in USED_ITEMS if i not in known)
+        if len(argv) > 2:  # fichier des entites et dimensions du pack
+            known_ents = set(Path(argv[2]).read_text(encoding="utf-8").split())
+            missing += sorted(f"[entite] {e}" for e in ENTITIES if e not in known_ents)
+            missing += sorted(f"[dimension] {d}" for d in DIMS if d not in known_ents)
         if missing:
-            raise SystemExit("objets introuvables dans le pack : " + ", ".join(missing))
+            raise SystemExit("introuvables dans le pack :\n  " + "\n  ".join(missing))
+    for c in chaps:
+        c.layout()
     if out.exists():
         shutil.rmtree(out)
     (out / "chapters").mkdir(parents=True)

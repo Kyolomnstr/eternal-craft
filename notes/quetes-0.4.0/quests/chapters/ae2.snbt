@@ -6,38 +6,644 @@
 	icon: "ae2:controller"
 	id: "32F4545024F13413"
 	images: [ ]
-	order_index: 2
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+				"&7&oUn cristal qui pousse... si on l'aide un peu."
+				""
+				"Les géodes de certus se trouvent sous terre, comme les géodes d'améthyste."
 			]
-			icon: "ae2:controller"
-			id: "123A9AEEF69EE5D8"
+			id: "33F8E054F5C30742"
 			rewards: [
 				{
-					id: "528539C51FACC872"
+					id: "193DB9030876AC86"
 					type: "xp"
-					xp: 5
+					xp: 25
+				}
+				{
+					id: "71413138BA961CCE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4E2A4C0B970BF12D"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+			]
+			title: "Le quartz certus"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"33F8E054F5C30742"
+			]
+			description: [
+				"&7&oUn peu d'énergie, et le certus se charge."
+			]
+			id: "33798B2C7914691D"
+			rewards: [
+				{
+					id: "10D9E4031A008B34"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "142155D8C9FA4A48"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "54F8AC324B946AB5"
+					item: "ae2:charger"
+					type: "item"
+				}
+			]
+			title: "Le chargeur"
+			x: 2.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"33798B2C7914691D"
+			]
+			description: [
+				"&7&oCertus chargé, redstone et quartz du Nether, jetés dans l'eau."
+			]
+			id: "2B0CE1F24865E907"
+			rewards: [
+				{
+					id: "113F2E02793FF253"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1615CC97DB088A05"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5D1F6F1FE6943448"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "Le cristal de fluix"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"33F8E054F5C30742"
+			]
+			description: [
+				"&7&oLa machine qui grave les circuits."
+				""
+				"Les presses d'inscription se trouvent dans les météorites."
+			]
+			id: "19BB3172AE6A05E8"
+			rewards: [
+				{
+					id: "1B55325B90CB8E9C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1F4BDE9C409BB0AA"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "166866E109759F68"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+			]
+			title: "L'inscripteur"
+			x: 2.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"19BB3172AE6A05E8"
+			]
+			description: [
+				"&7&oLogique, calcul, ingénierie : les cerveaux de ton réseau."
+			]
+			id: "1BE5E4EFD3DFF2EA"
+			rewards: [
+				{
+					id: "15955B5E00AE4708"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C918F712AA74D79"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1999A437A6909DC9"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					id: "128D928B1D5C53DD"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "1EA88094DF13971E"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+			]
+			title: "Les trois processeurs"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"2B0CE1F24865E907"
+			]
+			description: [
+				"&7&oLe système nerveux du réseau."
+			]
+			id: "15768A81EFC1E3AD"
+			rewards: [
+				{
+					id: "1A3BD30A56AB8052"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5B5991E948FF3A42"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "73A89EAC4231FF2C"
+					item: "ae2:fluix_glass_cable"
+					type: "item"
+				}
+			]
+			title: "Les câbles de fluix"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1BE5E4EFD3DFF2EA"
+				"15768A81EFC1E3AD"
+			]
+			description: [
+				"&7&oLa fenêtre sur tout ton stockage."
+			]
+			id: "12967E589692A5C0"
+			rewards: [
+				{
+					id: "38501CF16D1FCB7C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "199DE050F1A4CC97"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "36D725A6002D612A"
+					item: "ae2:terminal"
+					type: "item"
+				}
+			]
+			title: "Le terminal"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1BE5E4EFD3DFF2EA"
+			]
+			description: [
+				"&7&oIl accueille les cellules de stockage."
+			]
+			id: "119A9D9037125C6C"
+			rewards: [
+				{
+					id: "1593A0CD653E93DE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "538ADEFCE63E235B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18CFE900387FD26F"
+					item: "ae2:drive"
+					type: "item"
+				}
+			]
+			title: "Le lecteur ME"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"119A9D9037125C6C"
+			]
+			description: [
+				"&7&oPetite, mais c'est un début."
+			]
+			id: "1A536F9C8CA1263A"
+			rewards: [
+				{
+					id: "1A41400AED34FE4F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4F113168335D36AE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "31383679267A95E5"
+					item: "ae2:item_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "Une cellule de 1k"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"12967E589692A5C0"
+				"1A536F9C8CA1263A"
+			]
+			description: [
+				"&7&oUn lecteur, une cellule, un terminal, de l'énergie : tous tes objets au même endroit."
+			]
+			id: "11FAB497B095EA0C"
+			rewards: [
+				{
+					id: "19AC73B84C707943"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1B5E1E66E2E9ED6F"
+					table_id: 2015607439924234350L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
-					id: "1F2ABDE92936187C"
-					title: "Compris"
+					id: "1D2B48B0D7294009"
+					title: "Mon réseau marche"
 					type: "checkmark"
 				}
 			]
-			title: "Bientot..."
-			x: 0.0d
+			title: "&6Ton premier réseau"
+			x: 10.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"11FAB497B095EA0C"
+			]
+			description: [
+				"&7&oPour les grands réseaux, avec beaucoup de canaux."
+			]
+			id: "331A34086B9DBBFB"
+			rewards: [
+				{
+					id: "1320A58282B8DAAB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1F75180235F96AA7"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "34BEB866110A7B97"
+					item: "ae2:controller"
+					type: "item"
+				}
+			]
+			title: "Le contrôleur"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"11FAB497B095EA0C"
+			]
+			description: [
+				"&7&oFabrique directement avec ce qui est stocké."
+			]
+			id: "66A863FCC9C8F9F8"
+			rewards: [
+				{
+					id: "172D4058F1A5AB4D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "114887DDA0852B90"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FB3BA7B0088EE24"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Le terminal d'artisanat"
+			x: 12.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"11FAB497B095EA0C"
+			]
+			description: [
+				"&7&oLe réseau aspire et recrache les objets."
+			]
+			id: "581FB90CC5F06978"
+			rewards: [
+				{
+					id: "7D6FFDB02292A7DB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7548DC70A317B42C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "165172A7409D6386"
+					item: "ae2:import_bus"
+					type: "item"
+				}
+				{
+					id: "734B50AFEF1AD8C0"
+					item: "ae2:export_bus"
+					type: "item"
+				}
+			]
+			title: "Bus d'import et d'export"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1A536F9C8CA1263A"
+			]
+			description: [
+				"&7&oBeaucoup, beaucoup de place."
+			]
+			id: "598DF0E8CF9D6F1B"
+			rewards: [
+				{
+					id: "11B1684071C6D7DC"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15D3D249BD0D806A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "47C51DA5901A7663"
+					item: "ae2:item_storage_cell_64k"
+					type: "item"
+				}
+			]
+			title: "Une cellule de 64k"
+			x: 10.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"66A863FCC9C8F9F8"
+			]
+			description: [
+				"&7&oIl fabrique tout seul, selon tes schémas."
+			]
+			id: "71CFCAD4AA35739E"
+			rewards: [
+				{
+					id: "1B5BE2B8A6A7B335"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D3925CD6C596D2A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E43D37D1B9A5C17"
+					item: "ae2:molecular_assembler"
+					type: "item"
+				}
+				{
+					id: "529D8A78F0C0D24B"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "37A2F5D4F021EDE7"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+			]
+			title: "L'assembleur moléculaire"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"71CFCAD4AA35739E"
+			]
+			description: [
+				"&7&oIl organise les grandes commandes, étape par étape."
+			]
+			id: "141DCC208DADA2C5"
+			rewards: [
+				{
+					id: "1701B46D575F5C0A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13FC759B35A9667C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4659103220663288"
+					item: "ae2:crafting_unit"
+					type: "item"
+				}
+				{
+					id: "15EF1267BF6AFF66"
+					item: "ae2:crafting_accelerator"
+					type: "item"
+				}
+			]
+			title: "Le processeur d'artisanat"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"141DCC208DADA2C5"
+			]
+			description: [
+				"&7&oTu demandes 64 circuits, le réseau s'occupe de tout. Le rêve."
+			]
+			id: "5A58857FD0D63BB0"
+			rewards: [
+				{
+					id: "125ECAFA63CE8D7F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "51E19918CB2F47EE"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "220285D2FD4AB253"
+					title: "Je demande, il fabrique"
+					type: "checkmark"
+				}
+			]
+			title: "&6L'autocraft"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5A58857FD0D63BB0"
+			]
+			description: [
+				"&7&oTon réseau dans ta poche."
+			]
+			id: "343A181347E39798"
+			rewards: [
+				{
+					id: "149BE4F8B8C1100E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1F27084D51AF5E30"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13646E957F8E8E7F"
+					item: "ae2:wireless_terminal"
+					type: "item"
+				}
+			]
+			title: "Le terminal sans fil"
+			x: 20.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"5A58857FD0D63BB0"
+			]
+			description: [
+				"&7&oDe la matière si compressée qu'elle tord l'espace. Elle servira pour l'Éternité."
+			]
+			id: "379EADD4E65034CA"
+			rewards: [
+				{
+					id: "15C021C9391C73B3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "655E81EC7749AA42"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F8D8CE6BACF217A"
+					item: "ae2:singularity"
+					type: "item"
+				}
+			]
+			title: "La singularité"
+			x: 20.0d
+			y: 0.75d
 		}
 	]
 	subtitle: [
-		"Le stockage numérique."
+		"Le stockage numérique : tous tes objets dans un seul terminal."
 	]
 	title: "&6Applied Energistics 2"
 }

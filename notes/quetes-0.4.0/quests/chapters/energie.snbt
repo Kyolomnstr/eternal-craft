@@ -1,0 +1,307 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "energie"
+	group: "2F7BA8F7F01B5866"
+	icon: "powah:energizing_orb"
+	id: "7F825F32DAAD1A57"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oDes tiges autour, des objets dedans : l'énergie les transforme."
+			]
+			id: "16A73C95679996A1"
+			rewards: [
+				{
+					id: "66327F43FEAC353C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "168F26F5866B0332"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "520F278E63DE9423"
+					item: "powah:energizing_orb"
+					type: "item"
+				}
+			]
+			title: "L'orbe énergisant"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"16A73C95679996A1"
+			]
+			description: [
+				"&7&oPlus il y a de tiges, plus ça va vite."
+			]
+			id: "1E41E4AB6115B615"
+			rewards: [
+				{
+					id: "4C9D6BF020BD42E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "617E9E9E3D1C7A80"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "162B3F9A88490B82"
+					item: "powah:energizing_rod_starter"
+					type: "item"
+				}
+			]
+			title: "La tige énergisante"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&7&oLe liant de toutes les machines de Powah."
+			]
+			id: "1E173CFF358F899C"
+			rewards: [
+				{
+					id: "513A12E3E656770B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "290EC9ACFE3822DC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1E95F61262C32A14"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+			]
+			title: "La pâte diélectrique"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E173CFF358F899C"
+			]
+			description: [
+				"&7&oPour stocker."
+			]
+			id: "1298C73C122A7F5E"
+			rewards: [
+				{
+					id: "1375AA39ADCC9013"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B52220316380D58"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B76C17FCC1B581F"
+					item: "powah:energy_cell_starter"
+					type: "item"
+				}
+			]
+			title: "La cellule d'énergie"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1E173CFF358F899C"
+			]
+			description: [
+				"&7&oEncore le Soleil, toujours le Soleil."
+			]
+			id: "18A7B17999F38FD9"
+			rewards: [
+				{
+					id: "7BA4885BDD93961C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17428CD2ECAB6E5F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F388A06C96F3D99"
+					item: "powah:solar_panel_starter"
+					type: "item"
+				}
+			]
+			title: "Le panneau solaire de Powah"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E173CFF358F899C"
+			]
+			description: [
+				"&7&oDe la lave et de la glace, et c'est parti."
+			]
+			id: "1057D0BC0A124E66"
+			rewards: [
+				{
+					id: "6CDB37F177526361"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3D363857174CC625"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "114B36FEED87AFE5"
+					item: "powah:thermo_generator_starter"
+					type: "item"
+				}
+			]
+			title: "Le générateur thermique"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"16A73C95679996A1"
+				"1057D0BC0A124E66"
+			]
+			description: [
+				"&7&oUn gros bloc d'énergie, à refroidir avec soin."
+			]
+			id: "1B3A8E8666DBD710"
+			rewards: [
+				{
+					id: "1869D1B02D708617"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "65CE423D6DE423F9"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 36L
+					id: "1AF7B9551BBAE7F4"
+					item: "powah:reactor_starter"
+					type: "item"
+				}
+			]
+			title: "Le réacteur de Powah"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&7&oUn métal radioactif jaune. Ne le mange pas."
+				""
+				"On le trouve sous terre ; il alimente les réacteurs d'Extreme Reactors."
+			]
+			id: "17731235C0E79F0E"
+			rewards: [
+				{
+					id: "136709AF9885EDBE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "115681F7E12E2F05"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "32EB9F29F46493A6"
+					item: "bigreactors:yellorium_ingot"
+					type: "item"
+				}
+			]
+			title: "Le yellorium"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"17731235C0E79F0E"
+			]
+			description: [
+				"&7&oUn réacteur à fission, à construire bloc par bloc. Son énergie alimente toute une base."
+			]
+			id: "12C3C6C9A87DA1C5"
+			rewards: [
+				{
+					id: "4DC278A7B0903123"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1760AD5419526497"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "141AEFD77B32940C"
+					item: "bigreactors:basic_reactorcontroller"
+					type: "item"
+				}
+				{
+					count: 26L
+					id: "4B14BF222859B3CB"
+					item: "bigreactors:basic_reactorcasing"
+					type: "item"
+				}
+				{
+					id: "110CE85C1F6A1331"
+					item: "bigreactors:basic_reactorfuelrod"
+					type: "item"
+				}
+			]
+			title: "&6Le grand réacteur"
+			x: 2.0d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"Powah et Extreme Reactors : beaucoup, beaucoup d'énergie. &7(optionnel)"
+	]
+	title: "&6Énergie"
+}

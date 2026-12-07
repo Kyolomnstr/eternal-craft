@@ -1,0 +1,190 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eternite"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:nether_star"
+	id: "17F0326DA9F909B1"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oLe savoir des machines, de la rotation à la conquête des étoiles."
+			]
+			id: "1AFF2F4925FA0955"
+			rewards: [
+				{
+					id: "1E113D479EB5A8C2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1E54F317EFEF9031"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "1CD48F68EBF17825"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					id: "17445B2899E3104E"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+				{
+					id: "1481F97D76F945A2"
+					item: "ae2:singularity"
+					type: "item"
+				}
+				{
+					id: "4DF68C01F52C82A6"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+			]
+			title: "&6La part du Soleil"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"&7&oLe savoir des mystères, du mana aux âmes."
+			]
+			id: "7DE7F4A040546AFE"
+			rewards: [
+				{
+					id: "14B6EEB0985EFEFC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "147DB3C50F7C88E4"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1165AD42272D6D04"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+				{
+					id: "1AECD00404E5FDA4"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+				{
+					id: "761EB3ACE1ACDDD2"
+					item: "malum:block_of_soul_stained_steel"
+					type: "item"
+				}
+				{
+					id: "1D6DDEF82AB334C4"
+					item: "forbidden_arcanus:stellarite_piece"
+					type: "item"
+				}
+			]
+			title: "&9La part de la Lune"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&7&oLes trophées de tes plus grands combats."
+			]
+			id: "1C1D434B7409A6AF"
+			rewards: [
+				{
+					id: "10C2444C53AD7E10"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "631A59EFAD012E54"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "143A62261905E4F0"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "1AB4780035C45901"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "1B7E7A204BD0F47E"
+					item: "twilightforest:fiery_ingot"
+					type: "item"
+				}
+				{
+					id: "1863C920F271B61E"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			title: "&eLa part de l'Équinoxe"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1AFF2F4925FA0955"
+				"7DE7F4A040546AFE"
+				"1C1D434B7409A6AF"
+			]
+			description: [
+				"&7&oLe soleil se lève, la lune se couche, et tout recommence. Ce monde est le tien, pour toujours."
+				""
+				"Merci d'avoir joué à Eternal Craft."
+			]
+			id: "199E18DAEC989092"
+			rewards: [
+				{
+					id: "142AF54E594C2A83"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "473032B5389019C8"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "17D11056B77C0340"
+					title: "Pour toujours"
+					type: "checkmark"
+				}
+			]
+			title: "&dL'Éternité"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Le chapitre final : réunir le meilleur du Soleil, de la Lune et de l'Équinoxe."
+	]
+	title: "&eL'Éternité"
+}

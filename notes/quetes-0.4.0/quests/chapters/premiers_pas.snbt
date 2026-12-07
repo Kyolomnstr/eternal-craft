@@ -56,6 +56,172 @@
 				"19805AB8077BFC53"
 			]
 			description: [
+				"&7&oPersonne ne connaît par cœur les recettes de 360 mods. Même pas les plus vieux sages."
+				""
+				"À droite de ton inventaire, la liste JEI montre tous les objets. Survole un objet et appuie sur &eR&r pour sa recette, sur &eU&r pour voir à quoi il sert. Tape un nom dans la barre en bas pour chercher."
+			]
+			icon: "minecraft:knowledge_book"
+			id: "1F1A1407A704C1FA"
+			rewards: [
+				{
+					id: "12F497FFA58A85D5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "JEI"
+			tasks: [
+				{
+					id: "25D0250E2C5801A5"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Le grand livre des recettes"
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oLe monde est grand. Ta mémoire, un peu moins."
+				""
+				"La mini-carte est en haut de l'écran. &eM&r ouvre la grande carte, &eB&r crée un point de passage (maison, mine, base d'un ami). Tes morts y sont marquées aussi."
+			]
+			icon: "minecraft:filled_map"
+			id: "4BCEC238B163E336"
+			rewards: [
+				{
+					id: "1D2607C3413D36F8"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					id: "155FF97698CED7A1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Carte Xaero"
+			tasks: [
+				{
+					id: "1741C5FC0DA60E46"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Ne jamais se perdre"
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oUn coin de monde rien qu'à toi, que personne ne viendra creuser."
+				""
+				"Sur la grande carte (&eM&r), clic droit sur les chunks pour les protéger. Les membres de ton groupe peuvent y construire, les autres non."
+			]
+			icon: "minecraft:white_banner"
+			id: "1BF5463A64ED3EB5"
+			rewards: [
+				{
+					count: 4
+					id: "25C1D5D086E5D11A"
+					item: "minecraft:oak_sign"
+					type: "item"
+				}
+				{
+					id: "15C22770802D19EB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Open Parties and Claims"
+			tasks: [
+				{
+					id: "1E4C15D5EEA1E0B5"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Tes terres"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oParler à quelqu'un au fond d'une mine, c'est quand même plus chaleureux."
+				""
+				"Le chat vocal marche par proximité : plus on est près, mieux on s'entend. &eV&r ouvre les réglages (micro, volume, groupes, et le mode : appuyer pour parler ou détection de la voix)."
+			]
+			icon: "minecraft:note_block"
+			id: "16F6162AC6151494"
+			rewards: [
+				{
+					id: "1918B91BB196C448"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Simple Voice Chat"
+			tasks: [
+				{
+					id: "1C61C8AD19DA993C"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Une voix dans la nuit"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oUne aventure qui dure des années se vit mieux à plusieurs."
+				""
+				"Tape &e/ftbteams party create&r pour créer ton équipe, puis &e/ftbteams party invite <pseudo>&r. Dans une équipe, les quêtes faites par l'un comptent pour tous."
+			]
+			icon: "minecraft:cake"
+			id: "18DC49E7794CE4C5"
+			rewards: [
+				{
+					id: "1904A125469FD32B"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					id: "12F75DE473E84209"
+					type: "xp"
+					xp: 20
+				}
+			]
+			subtitle: "FTB Teams"
+			tasks: [
+				{
+					id: "4101BE8DAAFA0F70"
+					title: "C'est fait"
+					type: "checkmark"
+				}
+			]
+			title: "Jouer ensemble"
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
 				"&7&oToute grande aventure commence par un arbre un peu moins grand."
 			]
 			id: "1C7201893F014755"
