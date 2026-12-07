@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:dragon_head"
+	id: "4278FBDBE9CC0114"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "minecraft:dragon_head"
+			id: "40B8CC4E52A3C8B6"
+			rewards: [
+				{
+					id: "43ADA4F325524B3E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1D083D820F6CDEA3"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Les boss du monde, à affronter ensemble. &7(optionnel)"
+	]
+	title: "&eLes grands ennemis"
+}

@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botania"
+	group: "620FFB7AAF03AF9B"
+	icon: "botania:lexicon"
+	id: "2EE3D32B8FC983B7"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "botania:lexicon"
+			id: "1C978614877E18F1"
+			rewards: [
+				{
+					id: "1F852D05A353061E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7E8E119FE393FC37"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"La magie des fleurs et du mana."
+	]
+	title: "&9Botania"
+}

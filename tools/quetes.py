@@ -1,0 +1,443 @@
+"""Genere les quetes FTB Quests d'Eternal Craft (format SNBT de FTB Quests 2001.x, Minecraft 1.20.1).
+
+Usage (depuis la racine de l'instance Prism) :
+    python tools/quetes.py <dossier de sortie> [ids.txt]
+
+Le dossier de sortie recoit data.snbt, chapter_groups.snbt, chapters/ et reward_tables/ :
+c'est le contenu de minecraft/config/ftbquests/quests. Avec ids.txt (un ID d'objet par ligne,
+extrait des jars du pack), chaque objet utilise est verifie et le script s'arrete s'il en manque un.
+
+Theme : l'equinoxe. Voie du Soleil (technologie, orange), Voie de la Lune (magie, bleu),
+chapitres communs de l'Equinoxe. Les IDs FTB Quests sont stables : derives du nom de chaque element.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+import sys
+from pathlib import Path
+
+SOL, LUNE, EQ = "&6", "&9", "&e"  # orange = soleil, bleu = lune, or pale = equinoxe
+USED_ITEMS: set[str] = set()
+
+
+def qid(*key: str) -> str:
+    """ID FTB Quests stable (16 chiffres hexa, jamais 0 en tete pour rester un long positif)."""
+    h = hashlib.sha1("/".join(key).encode()).hexdigest()[:16].upper()
+    return ("1" + h[1:]) if h[0] in "089ABCDEF" else h
+
+
+def as_long(hex_id: str) -> str:
+    return f"{int(hex_id, 16)}L"
+
+
+# ------------------------------------------------------------------ ecriture SNBT
+def snbt(v, ind: int = 0) -> str:
+    pad, pad1 = "\t" * ind, "\t" * (ind + 1)
+    if isinstance(v, Raw):
+        return v.s
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, int):
+        return str(v)
+    if isinstance(v, float):
+        return f"{v}d"
+    if isinstance(v, str):
+        return json.dumps(v, ensure_ascii=False)
+    if isinstance(v, list):
+        if not v:
+            return "[ ]"
+        return "[\n" + "\n".join(pad1 + snbt(x, ind + 1) for x in v) + "\n" + pad + "]"
+    if isinstance(v, dict):
+        return "{\n" + "\n".join(f"{pad1}{k}: {snbt(x, ind + 1)}" for k, x in sorted(v.items())) + "\n" + pad + "}"
+    raise TypeError(v)
+
+
+class Raw:
+    def __init__(self, s: str):
+        self.s = s
+
+
+def L(n: int) -> Raw:
+    return Raw(f"{n}L")
+
+
+def item(i: str) -> str:
+    USED_ITEMS.add(i)
+    return i
+
+
+def tag_filter(tag: str) -> dict:
+    """Accepte n'importe quel objet d'un tag (mod Item Filters)."""
+    return {"Count": Raw("1b"), "id": "itemfilters:tag", "tag": {"value": tag}}
+
+
+# ------------------------------------------------------------------ taches et recompenses
+def t_item(i: str, n: int = 1) -> dict:
+    d = {"type": "item", "item": item(i)}
+    if n > 1:
+        d["count"] = L(n)
+    return d
+
+
+def t_tag(tag: str, n: int = 1, icon: str | None = None, title: str | None = None) -> dict:
+    d = {"type": "item", "item": tag_filter(tag)}
+    if n > 1:
+        d["count"] = L(n)
+    if icon:
+        d["icon"] = item(icon)
+    if title:
+        d["title"] = title
+    return d
+
+
+def t_check(title: str | None = None) -> dict:
+    d = {"type": "checkmark"}
+    if title:
+        d["title"] = title
+    return d
+
+
+def t_kill(entity: str, n: int = 1, icon: str | None = None) -> dict:
+    d = {"type": "kill", "entity": entity, "value": L(n)}
+    if icon:
+        d["icon"] = item(icon)
+    return d
+
+
+def r_item(i: str, n: int = 1) -> dict:
+    d = {"type": "item", "item": item(i)}
+    if n > 1:
+        d["count"] = n
+    return d
+
+
+def r_xp(n: int) -> dict:
+    return {"type": "xp", "xp": n}
+
+
+def r_table(name: str) -> dict:
+    return {"type": "random", "table_id": Raw(as_long(TABLES[name]["id"]))}
+
+
+# ------------------------------------------------------------------ tables de butin (facon ATM)
+TABLES: dict[str, dict] = {}
+
+
+def table(key: str, title: str, icon: str, color: int, entries: list[tuple[str, int, float]]):
+    TABLES[key] = {
+        "id": qid("table", key),
+        "title": title,
+        "icon": item(icon),
+        "loot_size": 1,
+        "loot_crate": {
+            "color": color,
+            "drops": {"boss": 0, "monster": 0, "passive": 0},
+            "string_id": key,
+        },
+        "rewards": [
+            ({"item": item(i), "count": n, "weight": Raw(f"{w}f")} if n > 1 else {"item": item(i), "weight": Raw(f"{w}f")})
+            for i, n, w in entries
+        ],
+    }
+
+
+table("butin_equinoxe", f"{EQ}Butin de l'Équinoxe", "minecraft:chest", 0xE8C872, [
+    ("minecraft:bread", 16, 10.0), ("minecraft:torch", 32, 10.0), ("minecraft:iron_ingot", 8, 8.0),
+    ("minecraft:gold_ingot", 6, 6.0), ("minecraft:copper_ingot", 16, 8.0), ("minecraft:coal", 24, 8.0),
+    ("minecraft:lapis_lazuli", 12, 5.0), ("minecraft:redstone", 16, 5.0), ("minecraft:ender_pearl", 2, 3.0),
+    ("minecraft:diamond", 2, 1.5), ("minecraft:name_tag", 1, 2.0), ("minecraft:saddle", 1, 2.0),
+])
+table("butin_soleil", f"{SOL}Butin du Soleil", "create:cogwheel", 0xF28C28, [
+    ("create:andesite_alloy", 16, 10.0), ("create:cogwheel", 8, 8.0), ("create:shaft", 16, 8.0),
+    ("create:zinc_ingot", 8, 8.0), ("minecraft:copper_ingot", 16, 8.0), ("minecraft:iron_ingot", 12, 8.0),
+    ("create:brass_ingot", 6, 5.0), ("create:belt_connector", 8, 5.0), ("create:andesite_casing", 8, 5.0),
+    ("create:precision_mechanism", 1, 1.5), ("create:electron_tube", 4, 2.0),
+])
+table("butin_lune", f"{LUNE}Butin de la Lune", "minecraft:amethyst_shard", 0x3B6FD8, [
+    ("minecraft:amethyst_shard", 16, 10.0), ("minecraft:lapis_lazuli", 16, 10.0), ("minecraft:glowstone_dust", 16, 8.0),
+    ("minecraft:ender_pearl", 4, 6.0), ("minecraft:experience_bottle", 8, 6.0), ("minecraft:blaze_powder", 4, 5.0),
+    ("minecraft:ghast_tear", 2, 2.0), ("minecraft:diamond", 2, 1.5), ("minecraft:nether_wart", 8, 6.0),
+])
+
+
+# ------------------------------------------------------------------ chapitres
+GROUPS = [
+    ("equinoxe", f"{EQ}L'Équinoxe"),
+    ("soleil", f"{SOL}Voie du Soleil"),
+    ("lune", f"{LUNE}Voie de la Lune"),
+]
+
+
+class Chapter:
+    def __init__(self, key: str, group: str, title: str, icon: str, subtitle: str = "", optional: bool = False):
+        self.key, self.group, self.title, self.icon = key, group, title, item(icon)
+        self.subtitle = subtitle + (" &7(optionnel)" if optional else "")
+        self.quests: list[dict] = []
+
+    def q(self, key: str, title: str, x: float, y: float, tasks: list[dict], rewards: list[dict] = (),
+          deps: list[str] = (), desc: list[str] = (), sub: str = "", icon: str | None = None,
+          shape: str | None = None, size: float | None = None, optional: bool = False) -> str:
+        quest_id = qid(self.key, key)
+        d: dict = {
+            "id": quest_id,
+            "title": title,
+            "x": float(x),
+            "y": float(y),
+            "tasks": [dict(t, id=qid(self.key, key, "t", str(n))) for n, t in enumerate(tasks)],
+            "rewards": [dict(r, id=qid(self.key, key, "r", str(n))) for n, r in enumerate(rewards)],
+        }
+        if deps:
+            d["dependencies"] = [qid(self.key, k) for k in deps]
+        if desc:
+            d["description"] = list(desc)
+        if sub:
+            d["subtitle"] = sub
+        if icon:
+            d["icon"] = item(icon)
+        if shape:
+            d["shape"] = shape
+        if size:
+            d["size"] = float(size)
+        if optional:
+            d["optional"] = True
+        self.quests.append(d)
+        return key
+
+    def to_snbt(self, order: int) -> str:
+        d = {
+            "default_hide_dependency_lines": False,
+            "default_quest_shape": "",
+            "filename": self.key,
+            "group": qid("group", self.group),
+            "icon": self.icon,
+            "id": qid("chapter", self.key),
+            "images": [],
+            "order_index": order,
+            "quest_links": [],
+            "quests": self.quests,
+            "title": self.title,
+        }
+        if self.subtitle:
+            d["subtitle"] = [self.subtitle]
+        return snbt(d) + "\n"
+
+
+def premiers_pas() -> Chapter:
+    c = Chapter("premiers_pas", "equinoxe", f"{EQ}Premiers pas", "minecraft:oak_sapling",
+                "Le début de tout. Deux voies s'ouvriront ensuite.")
+    c.q("bienvenue", f"{EQ}Bienvenue dans Eternal Craft", 0, 0, [t_check("C'est parti !")],
+        [r_item("minecraft:bread", 8), r_item("minecraft:torch", 16)],
+        desc=[
+            "&7&oLe soleil se lève, la lune n'est jamais loin.",
+            "",
+            "Eternal Craft est un monde fait pour durer des années. Ce livre de quêtes te guide sans te presser :",
+            "",
+            f"{EQ}L'Équinoxe&r : les bases, l'exploration, la vie de tous les jours.",
+            f"{SOL}Voie du Soleil&r : machines, engrenages et technologie.",
+            f"{LUNE}Voie de la Lune&r : magie, rituels et mystères.",
+            "",
+            "Rien n'est obligatoire : suis l'ordre qui te plaît. En equipe, la progression est partagée.",
+        ],
+        sub="Lis-moi d'abord", shape="hexagon", size=2.0, icon="minecraft:clock")
+    c.q("bois", "Coupe du bois", 2.5, 0, [t_tag("minecraft:logs", 16, "minecraft:oak_log", "16 bûches (n'importe lesquelles)")],
+        [r_item("minecraft:apple", 4), r_xp(10)], deps=["bienvenue"],
+        desc=["&7&oToute grande aventure commence par un arbre un peu moins grand."])
+    c.q("etabli", "Un établi", 4.5, -1, [t_item("minecraft:crafting_table")], [r_item("minecraft:stick", 16)],
+        deps=["bois"], desc=["&7&oQuatre planches, une infinite de possibilites."])
+    c.q("pierre", "L'âge de pierre", 4.5, 1, [t_item("minecraft:stone_pickaxe"), t_tag("forge:cobblestone", 32, "minecraft:cobblestone", "32 pierres taillées")],
+        [r_item("minecraft:coal", 8), r_xp(15)], deps=["bois"],
+        desc=["&7&oLe bois, c'est bien. La pierre, c'est mieux. Le diamant... patience."])
+    c.q("four", "Un four", 6.5, 1, [t_item("minecraft:furnace")], [r_item("minecraft:charcoal", 8)], deps=["pierre"],
+        desc=["&7&oFais cuire ta viande : les zombies n'apprécient pas les gens bien nourris."])
+    c.q("lit", "Une bonne nuit", 6.5, -1, [t_tag("minecraft:beds", 1, "minecraft:red_bed", "Un lit")],
+        [r_item("minecraft:cooked_beef", 8), r_xp(15)], deps=["etabli"],
+        desc=["&7&oLa nuit appartient à la lune. Toi, tu as le droit de dormir."])
+    c.q("zombie", "Première nuit", 8.5, -1, [t_kill("minecraft:zombie", 1, "minecraft:zombie_head")],
+        [r_item("minecraft:shield"), r_xp(20)], deps=["lit"], optional=True,
+        desc=["&7&oIl grognait, il est tombé. Tu n'es plus tout à fait un débutant."])
+    c.q("fer", "Le fer", 8.5, 1, [t_item("minecraft:iron_ingot", 8)], [r_item("minecraft:bucket"), r_xp(25)], deps=["four"],
+        desc=["&7&oLe métal qui fait tourner le monde. Et bientot, les engrenages."])
+    c.q("outils_fer", "Outils de fer", 10.5, 2, [t_item("minecraft:iron_pickaxe"), t_item("minecraft:iron_axe")],
+        [r_item("minecraft:torch", 32)], deps=["fer"], desc=["&7&oUne pioche qui ne casse pas au premier caillou."])
+    c.q("armure_fer", "Armure de fer", 10.5, 0, [t_item("minecraft:iron_chestplate")],
+        [r_item("minecraft:golden_apple"), r_xp(25)], deps=["fer"],
+        desc=["&7&oLe monde est vaste et pas toujours aimable. Habille-toi chaudement."])
+    c.q("sac", "Un sac à dos", 6.5, 3, [t_item("sophisticatedbackpacks:backpack")], [r_item("minecraft:leather", 8)],
+        deps=["fer"], desc=["&7&oParce qu'on ramasse toujours plus qu'on ne pensait."])
+    c.q("waystone", "Les pierres de passage", 8.5, 3, [t_item("waystones:waystone")], [r_item("minecraft:ender_pearl", 2), r_xp(30)],
+        deps=["sac"], optional=True,
+        desc=["&7&oCes vieilles pierres relient les lieux que tu as déjà visités. Pratique pour rentrer dîner."])
+    c.q("diamant", "Des diamants !", 12.5, 1, [t_item("minecraft:diamond", 3)], [r_table("butin_equinoxe"), r_xp(50)],
+        deps=["outils_fer", "armure_fer"], shape="diamond", size=1.5,
+        desc=["&7&oIls brillent dans le noir des cavernes, comme de petites étoiles tombées."])
+    c.q("enchantement", "La table d'enchantement", 14.5, 2.5, [t_item("minecraft:enchanting_table")],
+        [r_item("minecraft:lapis_lazuli", 16), r_item("minecraft:experience_bottle", 8)], deps=["diamant"], optional=True,
+        desc=["&7&oUn peu de lapis, un peu d'expérience, et tes outils murmurent des mots anciens."])
+    c.q("choix", f"{EQ}Choisis ta voie", 14.5, -0.5, [t_check("Je suis prêt")],
+        [r_table("butin_equinoxe"), r_table("butin_equinoxe"), r_xp(100)], deps=["diamant"],
+        desc=[
+            "&7&oA l'équinoxe, le jour et la nuit sont égaux. À toi de pencher d'un côté... ou des deux.",
+            "",
+            f"{SOL}Voie du Soleil&r : commence par le chapitre {SOL}Les engrenages&r (Create).",
+            f"{LUNE}Voie de la Lune&r : ses chapitres arrivent bientot.",
+            "",
+            "Rien ne t'empêche de suivre les deux. Les meilleures bases mélangent souvent magie et machines.",
+        ],
+        shape="hexagon", size=2.0, icon="minecraft:compass")
+    return c
+
+
+def engrenages() -> Chapter:
+    c = Chapter("engrenages", "soleil", f"{SOL}Les engrenages", "create:cogwheel",
+                "Create : la rotation, les machines et l'automatisation.")
+    c.q("andesite", f"{SOL}L'alliage d'andésite", 0, 0, [t_item("create:andesite_alloy", 8)],
+        [r_item("create:andesite_alloy", 8), r_xp(20)],
+        desc=[
+            "&7&oDe l'andésite, un peu de fer, et le premier rouage du Soleil se met a tourner.",
+            "",
+            "L'alliage d'andésite est la base de presque toutes les machines de Create. Garde-en toujours sous la main.",
+        ],
+        shape="hexagon", size=2.0)
+    c.q("arbre", "Arbres de transmission", 2, -1.5, [t_item("create:shaft", 8)], [r_item("create:shaft", 8)], deps=["andesite"],
+        desc=["&7&oUn simple bâton de pierre... qui transporte la force d'un bout à l'autre de ta base."])
+    c.q("rouages", "Rouages", 2, 1.5, [t_item("create:cogwheel", 4), t_item("create:large_cogwheel", 2)],
+        [r_item("create:cogwheel", 4), r_xp(20)], deps=["andesite"],
+        desc=["&7&oUn grand rouage fait tourner un petit plus vite. Un petit fait tourner un grand plus fort."])
+    c.q("cle", "La clé de Create", 0, 2.5, [t_item("create:wrench")], [r_item("create:andesite_alloy", 4)], deps=["andesite"],
+        desc=["&7&oTourne, démonte, ajuste. Le meilleur ami de l'ingénieur."])
+    c.q("lunettes", "Lunettes d'ingénieur", 0, -2.5, [t_item("create:goggles")], [r_xp(20)], deps=["andesite"],
+        desc=["&7&oAvec elles, tu vois la vitesse et la contrainte de chaque machine. Indispensables."])
+    c.q("roue", "La roue à eau", 4, -2.5, [t_item("create:water_wheel")], [r_item("create:shaft", 8), r_xp(25)],
+        deps=["arbre"], desc=["&7&oLa rivière travaille pour toi, jour et nuit, sans jamais se plaindre."])
+    c.q("moulin", "Le moulin à vent", 6, -2.5, [t_item("create:windmill_bearing"), t_item("create:white_sail", 8)],
+        [r_item("create:white_sail", 8), r_xp(30)], deps=["roue"], optional=True,
+        desc=["&7&oLe vent, souffle du soleil. Plus il y a de voiles, plus ca tourne fort."])
+    c.q("boitier", "Boîtier en andésite", 4, 0, [t_item("create:andesite_casing", 8)], [r_item("create:andesite_casing", 8)],
+        deps=["arbre", "rouages"], desc=["&7&oDes planches, un alliage, et tes machines ont enfin un habit."])
+    c.q("presse", "La presse mécanique", 6, -0.5, [t_item("create:mechanical_press")], [r_item("minecraft:iron_ingot", 8), r_xp(30)],
+        deps=["boitier"], desc=["&7&oPose un lingot dessous, elle en fait une plaque. Tchac."])
+    c.q("melangeur", "Bassin et mélangeur", 6, 1.5, [t_item("create:basin"), t_item("create:mechanical_mixer")],
+        [r_item("create:andesite_alloy", 8), r_xp(30)], deps=["boitier"],
+        desc=["&7&oUn bassin, un fouet géant, et la cuisine devient de l'industrie."])
+    c.q("meule", "La meule", 4, 2.5, [t_item("create:millstone")], [r_item("minecraft:bone_meal", 16)], deps=["rouages"],
+        desc=["&7&oElle réduit le gravier, les minerais et les fleurs en poudre. Patiente et infatigable."])
+    c.q("ventilateur", "Le ventilateur", 8, -2, [t_item("create:encased_fan")], [r_item("minecraft:coal", 16), r_xp(25)],
+        deps=["presse"], desc=["&7&oDerriere un feu, il cuit. Derrière de l'eau, il lave. Derrière de la lave, il fond."])
+    c.q("tapis", "Tapis roulants", 8, 0, [t_item("create:belt_connector", 4), t_item("create:depot")],
+        [r_item("create:belt_connector", 4), r_xp(25)], deps=["presse"],
+        desc=["&7&oLes objets voyagent tout seuls. Toi, tu peux enfin t'asseoir."])
+    c.q("perceuse", "Perceuse et scie", 8, 2, [t_item("create:mechanical_drill"), t_item("create:mechanical_saw")],
+        [r_item("minecraft:iron_ingot", 8), r_xp(30)], deps=["melangeur"],
+        desc=["&7&oPour creuser et couper sans lever le petit doigt."])
+    c.q("fluides", "Tuyaux et pompes", 10, 2, [t_item("create:fluid_pipe", 8), t_item("create:mechanical_pump"), t_item("create:fluid_tank")],
+        [r_item("create:fluid_pipe", 8), r_xp(30)], deps=["perceuse"], optional=True,
+        desc=["&7&oL'eau, la lave, le miel... tout ce qui coule peut maintenant voyager."])
+    c.q("laiton", f"{SOL}Le laiton", 10, 0, [t_item("create:brass_ingot", 4)], [r_table("butin_soleil"), r_xp(60)],
+        deps=["melangeur", "tapis"], shape="hexagon", size=1.5,
+        desc=[
+            "&7&oCuivre et zinc fondus ensemble : la couleur du soleil couchant.",
+            "",
+            "Mélange du cuivre et du zinc dans un bassin chauffé (un brûleur à blaze sous le bassin).",
+        ])
+    c.q("tube", "Tubes électroniques", 12, -1.5, [t_item("create:electron_tube", 4)], [r_item("create:electron_tube", 2), r_xp(30)],
+        deps=["laiton"], desc=["&7&oUne petite lueur rouge : la première étincelle d'intelligence de tes machines."])
+    c.q("boitier_laiton", "Boîtier en laiton", 12, 1.5, [t_item("create:brass_casing", 8)], [r_item("create:brass_casing", 4), r_xp(30)],
+        deps=["laiton"], desc=["&7&oDes machines plus fines, plus précises, plus... dorées."])
+    c.q("mecanisme", f"{SOL}Le mécanisme de précision", 14, 0, [t_item("create:precision_mechanism")],
+        [r_table("butin_soleil"), r_table("butin_soleil"), r_xp(100)], deps=["tube", "boitier_laiton"],
+        shape="hexagon", size=2.0,
+        desc=[
+            "&7&oUne horloge du soleil, rouage après rouage, plaque après plaque.",
+            "",
+            "C'est la clé des machines avancées de Create. La suite de la Voie du Soleil t'attend.",
+        ])
+    return c
+
+
+def empty(key: str, group: str, title: str, icon: str, subtitle: str, optional: bool = False) -> Chapter:
+    c = Chapter(key, group, title, icon, subtitle, optional)
+    c.q("bientot", "Bientot...", 0, 0, [t_check("Compris")], [r_xp(5)],
+        desc=["&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."],
+        icon=icon, shape="hexagon", size=1.5)
+    return c
+
+
+def chapters() -> list[Chapter]:
+    return [
+        # Equinoxe (commun)
+        premiers_pas(),
+        empty("exploration", "equinoxe", f"{EQ}Exploration", "minecraft:compass", "Grottes, structures, autres dimensions."),
+        empty("ferme_cuisine", "equinoxe", f"{EQ}Ferme et cuisine", "farmersdelight:cooking_pot", "Cultiver, cuisiner, bien manger.", True),
+        empty("stockage", "equinoxe", f"{EQ}Rangement", "sophisticatedbackpacks:backpack", "Sacs, coffres et tiroirs.", True),
+        empty("colonies", "equinoxe", f"{EQ}Colonies", "minecolonies:supplycampdeployer", "Fonde un village et fais-le grandir.", True),
+        empty("boss", "equinoxe", f"{EQ}Les grands ennemis", "minecraft:dragon_head", "Les boss du monde, à affronter ensemble.", True),
+        # Soleil (technologie)
+        engrenages(),
+        empty("mekanism", "soleil", f"{SOL}Mekanism", "mekanism:metallurgic_infuser", "Minerais multipliés, énergie et machines."),
+        empty("ae2", "soleil", f"{SOL}Applied Energistics 2", "ae2:controller", "Le stockage numérique."),
+        empty("immersive", "soleil", f"{SOL}Immersive Engineering", "immersiveengineering:hammer", "Grandes machines à plusieurs blocs.", True),
+        empty("pneumaticcraft", "soleil", f"{SOL}PneumaticCraft", "pneumaticcraft:pressure_tube", "La puissance de l'air comprimé.", True),
+        empty("etoiles", "soleil", f"{SOL}Vers les étoiles", "ad_astra:tier_1_rocket", "Fusées, Lune et planetes (Ad Astra)."),
+        # Lune (magie)
+        empty("ars_nouveau", "lune", f"{LUNE}Ars Nouveau", "ars_nouveau:novice_spell_book", "Sorts, glyphes et familiers."),
+        empty("botania", "lune", f"{LUNE}Botania", "botania:lexicon", "La magie des fleurs et du mana."),
+        empty("malum", "lune", f"{LUNE}Malum", "malum:encyclopedia_arcana", "Âmes, esprits et rituels sombres.", True),
+        empty("forbidden", "lune", f"{LUNE}Forbidden & Arcanus", "forbidden_arcanus:hephaestus_forge", "Forges anciennes et reliques.", True),
+        empty("embers", "lune", f"{LUNE}Embers", "embers:ember_crystal", "L'énergie des braises anciennes.", True),
+    ]
+
+
+def main(argv: list[str]):
+    if not argv:
+        print(__doc__)
+        sys.exit(1)
+    out = Path(argv[0])
+    chaps = chapters()
+    if len(argv) > 1:
+        known = set(Path(argv[1]).read_text(encoding="utf-8").split())
+        missing = sorted(i for i in USED_ITEMS if i not in known)
+        if missing:
+            raise SystemExit("objets introuvables dans le pack : " + ", ".join(missing))
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "chapters").mkdir(parents=True)
+    (out / "reward_tables").mkdir()
+    data = {
+        "default_autoclaim_rewards": "disabled",
+        "default_consume_items": False,
+        "default_quest_disable_jei": False,
+        "default_quest_shape": "circle",
+        "default_reward_team": False,
+        "detection_delay": 20,
+        "disable_gui": False,
+        "drop_loot_crates": False,
+        "emergency_items_cooldown": 300,
+        "grid_scale": 0.5,
+        "icon": "minecraft:clock",
+        "lock_message": "",
+        "loot_crate_no_drop": {"boss": 0, "monster": 600, "passive": 4000},
+        "pause_game": False,
+        "progression_mode": "flexible",
+        "title": f"{SOL}Eternal &9Craft",
+        "version": 13,
+    }
+    (out / "data.snbt").write_text(snbt(data) + "\n", encoding="utf-8", newline="\n")
+    groups = {"chapter_groups": [{"id": qid("group", k), "title": t} for k, t in GROUPS]}
+    (out / "chapter_groups.snbt").write_text(snbt(groups) + "\n", encoding="utf-8", newline="\n")
+    order: dict[str, int] = {}
+    for c in chaps:
+        n = order.get(c.group, 0)
+        order[c.group] = n + 1
+        (out / "chapters" / f"{c.key}.snbt").write_text(c.to_snbt(n), encoding="utf-8", newline="\n")
+    for n, (key, t) in enumerate(TABLES.items()):
+        d = dict(t, order_index=n)
+        (out / "reward_tables" / f"{key}.snbt").write_text(snbt(d) + "\n", encoding="utf-8", newline="\n")
+    nq = sum(len(c.quests) for c in chaps)
+    print(f"quêtes : {len(chaps)} chapitres, {nq} quêtes, {len(TABLES)} tables de butin -> {out}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

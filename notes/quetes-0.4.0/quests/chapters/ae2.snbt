@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2"
+	group: "2F7BA8F7F01B5866"
+	icon: "ae2:controller"
+	id: "32F4545024F13413"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "ae2:controller"
+			id: "123A9AEEF69EE5D8"
+			rewards: [
+				{
+					id: "528539C51FACC872"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F2ABDE92936187C"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Le stockage numérique."
+	]
+	title: "&6Applied Energistics 2"
+}

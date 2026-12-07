@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ferme_cuisine"
+	group: "142961ACC79B33C5"
+	icon: "farmersdelight:cooking_pot"
+	id: "1860097AFD5265F4"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "1F9644E0F3871768"
+			rewards: [
+				{
+					id: "15A5B730C8C5A00F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "109D6486E5AFBAE5"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Cultiver, cuisiner, bien manger. &7(optionnel)"
+	]
+	title: "&eFerme et cuisine"
+}

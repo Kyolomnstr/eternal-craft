@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "exploration"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:compass"
+	id: "1F3312C40747F84E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "minecraft:compass"
+			id: "1A7D78BA758BE818"
+			rewards: [
+				{
+					id: "12ACA06599483CF1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4B350DB45CF5284F"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Grottes, structures, autres dimensions."
+	]
+	title: "&eExploration"
+}

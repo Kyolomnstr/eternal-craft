@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "colonies"
+	group: "142961ACC79B33C5"
+	icon: "minecolonies:supplycampdeployer"
+	id: "11A91F42ACAD414E"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "minecolonies:supplycampdeployer"
+			id: "6125ABF82C22D229"
+			rewards: [
+				{
+					id: "5D8B2A5FD1E55B0C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "44F34A78408E8046"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Fonde un village et fais-le grandir. &7(optionnel)"
+	]
+	title: "&eColonies"
+}

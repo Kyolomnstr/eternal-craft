@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "2F7BA8F7F01B5866"
+	icon: "mekanism:metallurgic_infuser"
+	id: "10138904D2605D92"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "mekanism:metallurgic_infuser"
+			id: "2501AE1C3CBD1151"
+			rewards: [
+				{
+					id: "1B62F0C56336A10F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7EB52A87A925183E"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Minerais multipliés, énergie et machines."
+	]
+	title: "&6Mekanism"
+}

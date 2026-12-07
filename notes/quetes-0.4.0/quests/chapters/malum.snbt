@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "malum"
+	group: "620FFB7AAF03AF9B"
+	icon: "malum:encyclopedia_arcana"
+	id: "7C0EABBBC134CBB9"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "malum:encyclopedia_arcana"
+			id: "1B183706DAA712E7"
+			rewards: [
+				{
+					id: "166CC231F7C6880F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1573A4B29FE0A5FE"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Âmes, esprits et rituels sombres. &7(optionnel)"
+	]
+	title: "&9Malum"
+}

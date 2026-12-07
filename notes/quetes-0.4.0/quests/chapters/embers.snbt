@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "embers"
+	group: "620FFB7AAF03AF9B"
+	icon: "embers:ember_crystal"
+	id: "104E84B2CD013B65"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "embers:ember_crystal"
+			id: "1C8AF3A7CF745BAB"
+			rewards: [
+				{
+					id: "175518F30E6CBA3D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F458161F97D3A65"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"L'énergie des braises anciennes. &7(optionnel)"
+	]
+	title: "&9Embers"
+}

@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: "620FFB7AAF03AF9B"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "156D4C94B07E4CBE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "ars_nouveau:novice_spell_book"
+			id: "3B2DA62F61B09A0B"
+			rewards: [
+				{
+					id: "253A48477DDA7CE4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "109DDA523ADD4C5F"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Sorts, glyphes et familiers."
+	]
+	title: "&9Ars Nouveau"
+}

@@ -1,0 +1,43 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumaticcraft"
+	group: "2F7BA8F7F01B5866"
+	icon: "pneumaticcraft:pressure_tube"
+	id: "156BF6F681F7E14E"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oCe chapitre se prépare encore. Reviens après une prochaine mise à jour du pack."
+			]
+			icon: "pneumaticcraft:pressure_tube"
+			id: "2A65E8E8C2254328"
+			rewards: [
+				{
+					id: "30654AB9EB35451F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "133942E4D7DCB6CA"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Bientot..."
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"La puissance de l'air comprimé. &7(optionnel)"
+	]
+	title: "&6PneumaticCraft"
+}
