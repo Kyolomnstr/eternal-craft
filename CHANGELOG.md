@@ -8,6 +8,13 @@
   qui attaquaient les villageois MineColonies. Ajoutes aussi a la Dread Lamp.
 - Torchmaster : verification de spawn agressive activee, pour que la Mega Torch l'emporte sur les autres mods.
 
+### Correctif
+
+- Zip client : la commande de pre-lancement (mise a jour packwiz) etait mal ecrite dans `instance.cfg`
+  (Prism lisait `$INST_JAVA-jar ...`) et echouait au lancement. Si tu as importe le zip 0.2.0, reimporte
+  `EternalCraft-client-0.2.1.zip`, ou dans Prism > Modifier > Parametres > Commandes personnalisees, mets en pre-lancement :
+  `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Kyolomnstr/eternal-craft/main/pack/pack.toml`
+
 ## 0.2.0 (2026-12-07)
 
 ### Mise a jour automatique (packwiz)

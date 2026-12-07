@@ -550,7 +550,9 @@ def client_instance_cfg() -> str:
         "MinMemAlloc=512",
         "MaxMemAlloc=9112",
         "OverrideCommands=true",
-        f'PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {PACK_URL}',
+        # Format QSettings : valeur entre guillemets, guillemets internes echappes, sinon
+        # Prism lit `$INST_JAVA-jar ...` (guillemets perdus) et la commande echoue.
+        f'PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar {PACK_URL}"',
         "",
     ])
 
