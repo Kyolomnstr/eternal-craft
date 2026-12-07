@@ -2,6 +2,7 @@
 
 Usage (depuis la racine de l'instance Prism) :
     python tools/eternal.py lock               # met a jour modlist.json depuis minecraft/mods
+    python tools/eternal.py update notes/maj.json  # met a jour des mods de l'instance (liste JSON)
     python tools/eternal.py pack 0.2.0         # regenere pack/ (packwiz, mise a jour auto)
     python tools/eternal.py notes 0.2.0        # notes de version + CHANGELOG.md
     python tools/eternal.py starters 0.2.0     # zips de depart client (Prism) et serveur
@@ -115,6 +116,79 @@ def scan_mods() -> list[dict]:
     return mods
 
 
+def cmd_update(spec_path: str):
+    """Met a jour des mods de l'instance Prism depuis une liste (JSON).
+
+    Chaque entree : {"old": "ancien.jar", "modrinth": "<version id>"}
+                 ou {"old": "ancien.jar", "curseforge": <file id>, "filename": "nouveau.jar"}.
+    Sans "old", le mod est ajoute : il faut alors "slug", "name", "side" et, pour CurseForge, "project".
+    Le nouveau jar est telecharge et verifie (empreinte), la fiche Prism (.index) est
+    reecrite, l'ancien jar est range dans minecraft/mods-retires/ancien-<version du pack>/.
+    """
+    import shutil
+    import urllib.parse
+    import urllib.request
+
+    ua = {"User-Agent": "eternal-craft-pack-tool"}
+
+    def get(url: str) -> bytes:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=ua), timeout=300) as r:
+            return r.read()
+
+    def q(s: str) -> str:
+        # chaine TOML : litterale si possible, sinon chaine "basique" echappee
+        if "'" not in s and "\n" not in s:
+            return "'" + s + "'"
+        return json.dumps(s, ensure_ascii=False)
+
+    spec = json.loads(Path(spec_path).read_text(encoding="utf-8"))
+    pack_version = tomllib.loads((PACK / "pack.toml").read_text(encoding="utf-8"))["version"]
+    retired = MC / "mods-retires" / f"ancien-{pack_version}"
+    retired.mkdir(parents=True, exist_ok=True)
+    by_file = {}
+    for f in INDEX.glob("*.pw.toml"):
+        data = tomllib.loads(f.read_text(encoding="utf-8"))
+        by_file[data["filename"]] = (f, data)
+
+    for e in spec:
+        if e.get("old"):
+            meta_path, meta = by_file[e["old"]]
+        else:  # nouveau mod : {"slug", "name", "side", "curseforge"/"modrinth", "project" (id CurseForge)}
+            meta_path = INDEX / f"{e['slug']}.pw.toml"
+            meta = {"name": e["name"], "side": e.get("side", ""), "update": {"curseforge": {"project-id": e.get("project")}}}
+            e = dict(e, old="")
+        head = f"name = {q(meta['name'])}\nside = {q(meta.get('side', ''))}\nx-prismlauncher-loaders = [ 'forge' ]\nx-prismlauncher-mc-versions = [ '1.20.1' ]\n"
+        if "modrinth" in e:
+            v = json.loads(get(f"https://api.modrinth.com/v2/version/{e['modrinth']}"))
+            f = next((x for x in v["files"] if x.get("primary")), v["files"][0])
+            data = get(f["url"])
+            if hashlib.sha512(data).hexdigest() != f["hashes"]["sha512"]:
+                raise SystemExit(f"empreinte incorrecte : {f['filename']}")
+            new_name = f["filename"]
+            text = (
+                f"filename = {q(new_name)}\n{head}"
+                f"x-prismlauncher-release-type = {q(v['version_type'])}\nx-prismlauncher-version-number = {q(v['version_number'])}\n\n"
+                f"[download]\nhash = {q(f['hashes']['sha512'])}\nhash-format = 'sha512'\nmode = 'url'\nurl = {q(f['url'])}\n\n"
+                f"[update.modrinth]\nmod-id = {q(v['project_id'])}\nversion = {q(v['id'])}\n"
+            )
+        else:
+            fid = str(e["curseforge"])
+            new_name = e["filename"]
+            data = get(f"https://mediafilez.forgecdn.net/files/{fid[:4]}/{int(fid[4:])}/{urllib.parse.quote(new_name)}")
+            text = (
+                f"filename = {q(new_name)}\n{head}"
+                f"x-prismlauncher-release-type = 'release'\nx-prismlauncher-version-number = {q(new_name.removesuffix('.jar'))}\n\n"
+                f"[download]\nhash = {q(hashlib.sha1(data).hexdigest())}\nhash-format = 'sha1'\nmode = 'metadata:curseforge'\nurl = ''\n\n"
+                f"[update.curseforge]\nfile-id = {fid}\nproject-id = {meta['update']['curseforge']['project-id']}\n"
+            )
+        (MODS / new_name).write_bytes(data)
+        old_jar = MODS / e["old"] if e["old"] else None
+        if old_jar is not None and old_jar.is_file() and old_jar.name != new_name:
+            shutil.move(str(old_jar), retired / old_jar.name)
+        meta_path.write_text(text, encoding="utf-8", newline="\n")
+        print(f"{meta['name']} : {e['old']} -> {new_name}")
+
+
 def cmd_lock() -> list[dict]:
     mods = scan_mods()
     MODLIST.write_text(json.dumps(mods, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -202,6 +276,14 @@ def build_notes(version: str, mods: list[dict], tag: str | None) -> str:
     added = [new[k] for k in new if k not in old]
     removed = [old[k] for k in old if k not in new]
     updated = [(old[k], new[k]) for k in new if k in old and old[k]["sha1"] != new[k]["sha1"]]
+    # Meme mod passe d'une source a l'autre (CurseForge -> Modrinth) : la cle change, le nom reste.
+    removed_by_name = {m["name"]: m for m in removed}
+    for m in list(added):
+        o = removed_by_name.pop(m["name"], None)
+        if o is not None:
+            added.remove(m)
+            removed.remove(o)
+            updated.append((o, m))
 
     def section(title: str, items: list[str]):
         if items:
@@ -676,6 +758,8 @@ def main(argv: list[str]):
         cmd_pack(argv[1])
     elif len(argv) >= 2 and argv[0] == "starters":
         cmd_starters(argv[1])
+    elif len(argv) >= 2 and argv[0] == "update":
+        cmd_update(argv[1])
     elif len(argv) >= 2 and argv[0] == "notes":
         cmd_release_notes(argv[1])
     else:

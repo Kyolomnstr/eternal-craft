@@ -1,5 +1,44 @@
 # Changelog Eternal Craft
 
+## 0.3.0 (2026-12-07)
+
+### Mods mis a jour
+
+- Ad Astra : [Forge] Ad Astra 1.15.20 -> 1.15.21
+- Applied Botanics Addon : 1.5.0 [FORGE] -> 1.5.2-forge
+- Applied Energistics 2 : AE2 15.4.10 [FORGE] -> 15.4.12
+- Applied Mekanistics : 1.4.2 -> 1.4.3
+- Ars Elemental : Ars_Elemental 1.20.1-0.6.7.8 -> ars_elemental-1.20.1-0.6.8.0
+- Ars Nouveau : ars_nouveau-1.20.1-4.12.6-all.jar -> 4.12.7
+- Artifacts : artifacts-forge-9.5.16.jar -> 9.5.20
+- Blueprint : Blueprint 1.20.1 - 7.1.3 -> 7.1.5
+- Chalk : Chalk - 1.20.1 - 1.6.5 -> 1.6.7
+- Citadel : citadel-2.6.1-1.20.1 -> 2.6.3
+- CodeChicken Lib 1.8.+ : CodeChicken Lib 1.20.1-4.4.0.516 -> 4.4.0.528
+- CraftedCore : 1.20.1-forge-5.8.2 -> 1.20.1-forge-5.8.3
+- Create: Copycats+ : copycats-3.0.7+mc.1.20.1-forge -> 3.0.10+mc.1.20.1-forge
+- Create: Steam 'n' Rails : Steam 'n' Rails 1.7.2 Forge 1.20.1 C6 -> 1.7.4+forge-mc1.20.1
+- CreativeCore : CreativeCore_FORGE_v2.12.32_mc1.20.1.jar -> 2.12.42
+- ExtendedAE : ExtendedAE-1.20-1.4.19-forge.jar -> ExtendedAE-1.20-1.4.22-forge
+- Gardens of the Dead : gardens-of-the-dead-forge-4.0.1.jar -> 4.0.4
+- GeckoLib : geckolib-forge-1.20.1-4.7.1.2.jar -> 4.8.6
+- Mekanism : Mekanism-1.20.1-10.4.15.75.jar -> 10.4.16.80
+- Mekanism Additions : MekanismAdditions-1.20.1-10.4.15.75.jar -> 10.4.16.80
+- Mekanism Generators : MekanismGenerators-1.20.1-10.4.15.75.jar -> 10.4.16.80
+- Mekanism Tools : MekanismTools-1.20.1-10.4.15.75.jar -> 10.4.16.80
+- ModernFix : modernfix-forge-5.21.0+mc1.20.1.jar -> 5.28.9+mc1.20.1
+- Moonlight Lib : moonlight-1.20-2.16.34-forge.jar -> 1.20-2.16.39-forge
+- Mowzie's Mobs : Mowzie's Mobs - 1.7.1 -> 1.8.2
+- PneumaticCraft: Repressurized : pneumaticcraft-repressurized-6.0.20+mc1.20.1.jar -> 6.0.23
+- Ribbits : Ribbits [Forge] 3.0.4 for 1.20.1 -> 3.0.5
+- Savage & Ravage : Savage & Ravage 1.20.1 - 6.0.0 -> 6.0.1
+- Simple Backups : SimpleBackups-1.20.1-3.1.8.jar -> 1.20.1-3.1.19
+- Snow Under Trees : snowundertrees-1.20.1-1.4.10.jar -> v1.4.12
+- Supplementaries : supplementaries-1.20-3.1.43-forge.jar -> 1.20-3.1.45-forge
+- YUNG's Cave Biomes (Forge/NeoForge) : [1.20.1] YUNG's Cave Biomes v2.0.4 (Forge) -> 1.20.1-Forge-2.0.5
+
+362 mods actifs.
+
 ## 0.2.2 (2026-12-07)
 
 ### Menus et identite du pack
