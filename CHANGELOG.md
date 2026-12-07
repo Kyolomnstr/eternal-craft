@@ -1,5 +1,13 @@
 # Changelog Eternal Craft
 
+## 0.2.1 (2026-12-07)
+
+### Reglages
+
+- Mega Torch (Torchmaster) : bloque aussi les gnomes (Gnome, Royal Gnome) et les fees (bleue, verte, rose) de Terramity,
+  qui attaquaient les villageois MineColonies. Ajoutes aussi a la Dread Lamp.
+- Torchmaster : verification de spawn agressive activee, pour que la Mega Torch l'emporte sur les autres mods.
+
 ## 0.2.0 (2026-12-07)
 
 ### Mise a jour automatique (packwiz)
