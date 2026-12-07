@@ -151,8 +151,13 @@ def cmd_update(spec_path: str):
         by_file[data["filename"]] = (f, data)
 
     for e in spec:
-        if e.get("old"):
+        if e.get("old") and e["old"] in by_file:
             meta_path, meta = by_file[e["old"]]
+        elif e.get("old") and "modrinth" in e:  # jar pose a la main, sans fiche Prism : on la cree
+            v0 = json.loads(get(f"https://api.modrinth.com/v2/version/{e['modrinth']}"))
+            p = json.loads(get(f"https://api.modrinth.com/v2/project/{v0['project_id']}"))
+            meta_path = INDEX / f"{p['slug']}.pw.toml"
+            meta = {"name": p["title"], "side": ""}
         else:  # nouveau mod : {"slug", "name", "side", "curseforge"/"modrinth", "project" (id CurseForge)}
             meta_path = INDEX / f"{e['slug']}.pw.toml"
             meta = {"name": e["name"], "side": e.get("side", ""), "update": {"curseforge": {"project-id": e.get("project")}}}
@@ -284,6 +289,18 @@ def build_notes(version: str, mods: list[dict], tag: str | None) -> str:
             added.remove(m)
             removed.remove(o)
             updated.append((o, m))
+    # Jar pose a la main (nom = nom du fichier) qui recoit une fiche : meme debut de nom de fichier.
+    def stem(x: dict) -> str:
+        return x["filename"].lower().replace("_", "-").split("-")[0]
+    removed_by_stem = {stem(m): m for m in removed}
+    for m in list(added):
+        o = removed_by_stem.pop(stem(m), None)
+        if o is not None and o in removed:
+            added.remove(m)
+            removed.remove(o)
+            updated.append((o, m))
+    # Meme fichier recu d'une autre source (CurseForge / Modrinth) : pas une mise a jour.
+    updated = [(o, n) for o, n in updated if o["filename"] != n["filename"]]
 
     def section(title: str, items: list[str]):
         if items:

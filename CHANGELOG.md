@@ -1,5 +1,84 @@
 # Changelog Eternal Craft
 
+## 0.3.1 (2026-12-07)
+
+### Mises a jour de mods (lot B)
+
+- 57 mods mis a jour vers leur derniere version 1.20.1 Forge : corrections et petites ameliorations sans risque
+  pour les mondes existants (Botania, Malum, Embers, KubeJS, Patchouli, Waystones, Storage Drawers, Balm,
+  CC: Tweaked...).
+- Gardes a leur version actuelle pour l'instant :
+  - Galosphere, Sully's Mod et Every Compat : leurs nouvelles versions suppriment des blocs et objets
+    (barometre, ancre distordue et bombe d'argent de Galosphere, ambre de Sully's Mod, certains coffres et haies
+    d'Every Compat). Ceux poses dans le monde disparaitraient.
+  - Polymorph : sa nouvelle version demande une version de JEI plus recente (JEI fait partie du lot C).
+  - Xaero's Minimap et Xaero's World Map : leurs nouvelles versions demandent Open Parties and Claims 0.32.4
+    ou plus (lot C).
+  - Critters and Companions et Right Click Harvest : leur nouvelle version demande une dependance de plus.
+- Teste sur une copie du monde du serveur (serveur dedie) et en client.
+
+### Mods mis a jour
+
+- Abnormals Delight : Abnormals Delight 1.20.1 - 5.0.0 -> 5.0.1
+- Animal Pens : animal_pen-forge-1.20-2.4.3 -> 2.5.2-1.20+Forge
+- Apocalypse Now : inventoryessentials-forge-1.20.1-8.2.18.jar -> inventoryessentials-forge-1.20.1-8.2.19
+- Applied Energistics 2 Wireless Terminals : ae2wtlib-15.2.3-forge.jar -> 15.3.3-forge
+- Aquaculture 2 : Aquaculture-1.20.1-2.5.5.jar -> Aquaculture-1.20.1-2.5.7
+- Bagus Lib : bagus_lib-1.20.1-5.3.0.jar -> 1.20.1-5.6.1
+- Balm : balm-forge-1.20.1-7.3.42.jar -> balm-forge-1.20.1-7.3.44
+- Better Advancements : BetterAdvancements-Forge-1.20.1-0.4.2.10.jar -> 0.6.0.73
+- Bookshelf : Bookshelf-Forge-1.20.1-20.2.13.jar -> 20.2.15
+- Botania : Botania-1.20.1-448-FORGE.jar -> 1.20.1-456-forge
+- Chat Heads : [Forge 1.20.1] 0.13.17 -> 0.15.7
+- Clickable advancements : clickadv-1.20.1-3.8.jar -> clickadv-1.20.1-3.9
+- Common Capabilities : CommonCapabilities-1.20.1-2.9.4.jar -> CommonCapabilities-1.20.1-2.9.11
+- Crafting Tweaks : craftingtweaks-forge-1.20.1-18.2.5.jar -> craftingtweaks-forge-1.20.1-18.2.9
+- Dark Utilities : DarkUtilities-Forge-1.20.1-17.0.5.jar -> 17.0.6
+- Default Options : defaultoptions-forge-1.20-18.0.1.jar -> defaultoptions-forge-1.20.1-18.0.5
+- Dynamic FPS : v3.9.3 -> 3.11.4
+- Embers Rekindled : embersrekindled-1.20.1-1.4.0.jar -> 1.20.1-1.4.7
+- Enchantment Descriptions : EnchantmentDescriptions-Forge-1.20.1-17.1.19.jar -> 17.1.21
+- FastSuite : FastSuite-1.20.1-5.1.0.jar -> FastSuite-1.20.1-5.1.2
+- Fusion (Connected Textures) : fusion-1.3.12-forge-mc1.20.1.jar -> 1.3.17-forge-mc1.20.1
+- Guard Villagers : guardvillagers-1.20.1-1.6.10.jar -> 1.6.20
+- Hunter'sReturn : hunters_return-1.20.1-11.7.0.jar -> 1.20.1-11.8.0
+- Inventory Sorter : inventorysorter-1.20.1-23.0.8.jar -> inventorysorter-1.20.1-23.0.11
+- Jade Addons (Neo/Forge) : [Forge 1.20.1] 5.3.1 -> 5.5.1+forge
+- Jade 🔍 : [Forge 1.20.1] 11.13.1 -> 11.13.3+forge
+- JamLib : V1.3.5+1.20.1 (Forge 1.20.1) -> jamlib-forge-1.3.6+1.20.1-patch.1
+- Kiwi 🥝 (Neo/Forge) : [Forge 1.20.1] 11.8.30 -> 11.10.3+forge
+- KleeSlabs : kleeslabs-forge-1.20.1-15.0.6.jar -> kleeslabs-forge-1.20.1-15.0.12
+- KubeJS : KubeJS Forge 2001.6.5-build.16 -> 2001.6.5-build.26+forge
+- LootJS: KubeJS Addon : LootJS-Forge-1.20.1-2.12.0 -> 1.20.1-2.13.1+forge
+- Macaw's Bridges : v3.0.0 / mc1.20.1 - Forge -> 3.1.2
+- Macaw's Trapdoors : v1.1.4 / mc1.20.1 - Forge -> 1.1.5
+- Malum : malum-1.20.1-1.6.6.jar -> 1.20.1-1.6.7
+- MonoLib : forge-1.20.1-4.1.0 -> forge-1.20.1-4.1.2
+- Nature's Compass : NaturesCompass-1.20.1-1.11.2-forge.jar -> 1.20.1-1.12.0-forge
+- Not Enough Animations : 1.9.3-1.20.1 - Forge -> 1.12.7
+- OpenBlocks Elevator : elevatorid-1.20.1-lex-1.9.jar -> elevatorid-1.20.1-1.9.2-forge
+- Patchouli : Patchouli-1.20.1-84.1-FORGE.jar -> 1.20.1-85-forge
+- Pig Pen Cipher : PigPen-Forge-1.20.1-15.0.2.jar -> 15.0.3
+- Plushie Buddies : plushie_buddies-1.0.1-1.20.1.jar -> 1.0.2-1.20.1
+- project-1378402 : Barnyard Computers 1.jar -> 1.122.0
+- Rechiseled : rechiseled-1.2.5-forge-mc1.20.1.jar -> 1.2.6-forge-mc1.20.1
+- Runelic : Runelic-Forge-1.20.1-18.0.2.jar -> 18.0.4
+- Sawmill : sawmill-1.20-1.4.6.jar -> 1.20-1.4.11
+- Server Performance - Smooth Chunk Save : smoothchunk-1.20.1-4.1.jar -> smoothchunk-1.20.1-4.4
+- Snow! Real Magic! ⛄ (Neo/Forge) : [Forge 1.20.1] 10.6.1 -> 10.7.0
+- Sons Of Sins : sons-of-sins-1.20.1-2.1.11.jar -> 2.2.1
+- Storage Drawers : Storage Drawers-1.20.1-forge-12.14.3 -> StorageDrawers-forge-1.20.1-12.15.1
+- SuperMartijn642's Core Lib : supermartijn642corelib-1.1.24a-forge-mc1.20.1.jar -> 1.1.27-forge-mc1.20.1
+- Tips : Tips-Forge-1.20.1-12.1.8.jar -> 12.1.9
+- Tool Stats : ToolStats-Forge-1.20.1-16.0.9.jar -> 16.0.10
+- TrashSlot : trashslot-forge-1.20-15.1.2.jar -> trashslot-forge-1.20.1-15.1.5
+- Visuality: Reforged : Visuality: Reforged 2.0.2 for 1.20-1.20.1 -> 2.2.0
+- Walkers : 1.20.1-forge-5.8.12 -> walkers-5.8.13
+- Waystones : waystones-forge-1.20.1-14.1.20.jar -> waystones-forge-1.20.1-14.1.21
+- Zeta : Zeta-1.0-30.jar -> 1.20.1-1.0-31
+
+362 mods actifs.
+
 ## 0.3.0 (2026-12-07)
 
 ### Mods mis a jour
