@@ -1,5 +1,45 @@
 # Changelog Eternal Craft
 
+## 0.2.2 (2026-12-07)
+
+### Menus et identite du pack
+
+- Le serveur **Eternal Craft** (82.66.213.1) apparait automatiquement dans la liste Multijoueur. Le fichier n'est
+  installe que s'il n'existe pas encore : les serveurs que tu as ajoutes toi-meme ne sont jamais effaces.
+- Retire la publicite BisectHosting : le mod BHMenu (banniere « Need a server? » et bouton vert « Public Servers »
+  de l'ecran Multijoueur) et le bouton carre « Rent a Server » du menu principal.
+- Menu principal : le bouton Multijoueur a maintenant la meme largeur que Solo.
+- Nouveau logo Eternal Craft a la place du logo Valhelsia 6 (genere par `tools/logo.py`).
+- Titre de la fenetre : « Eternal Craft ». Better Compatibility Checker affiche aussi Eternal Craft et la version du pack.
+
+### Correctif
+
+- Create: Extra Copycats revient en 1.0.1 (la 1.0.2 fait planter le serveur dedie). La 1.0.1 n'a pas le bloc
+  « Copycat Collapsible Grid » (aucun n'etait pose dans les mondes verifies) ; les autres blocs sont identiques.
+
+### Mods retires
+
+- BisectHosting Server Integration Menu [FORGE] (BH Menu 1.20.1 V2.4.2)
+
+### Mods mis a jour
+
+- Create: Extra Copycats : 1.0.2 -> 1.0.1 (retour en arriere, desormais telecharge depuis Modrinth)
+
+### Configs et scripts (6 fichiers)
+
+<details><summary>Detail</summary>
+
+- config/bcc-common.toml (modifie)
+- config/bhmenu-client.toml (supprime)
+- config/fancymenu/assets/eternal_craft_logo.png (ajoute)
+- config/fancymenu/config.txt (modifie)
+- config/fancymenu/customization/valhelsia-main_menu.txt (modifie)
+- config/fancymenu/options.txt (modifie)
+
+</details>
+
+362 mods actifs.
+
 ## 0.2.1 (2026-12-07)
 
 ### Reglages

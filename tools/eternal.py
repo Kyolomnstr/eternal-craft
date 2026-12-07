@@ -426,6 +426,31 @@ def pw_toml(name: str, filename: str, side: str, download: dict, update: dict) -
     return "\n".join(lines) + "\n"
 
 
+# Serveur ajoute a la liste multijoueur des joueurs (servers.dat, installe une seule fois :
+# preserve = true dans index.toml, pour ne jamais ecraser les serveurs ajoutes par le joueur).
+SERVER_NAME = "Eternal Craft"
+SERVER_IP = "82.66.213.1"
+# Fichiers installes seulement s'ils n'existent pas encore chez le joueur.
+PACK_PRESERVE = {"servers.dat"}
+
+
+def servers_dat() -> bytes:
+    """NBT non compresse : {servers:[{name, ip, acceptTextures:1b}]}."""
+    import struct
+
+    def s(b: str) -> bytes:
+        e = b.encode("utf-8")
+        return struct.pack(">H", len(e)) + e
+
+    entry = (
+        b"\x08" + s("name") + s(SERVER_NAME)
+        + b"\x08" + s("ip") + s(SERVER_IP)
+        + b"\x01" + s("acceptTextures") + b"\x01"
+        + b"\x00"
+    )
+    return b"\x0a" + s("") + b"\x09" + s("servers") + b"\x0a" + struct.pack(">i", 1) + entry + b"\x00"
+
+
 def cmd_pack(version: str):
     """Regenere pack/ (format packwiz) depuis minecraft/mods et les configs."""
     import shutil
@@ -481,6 +506,16 @@ def cmd_pack(version: str):
         n_client += side == "client"
         (PACK / "mods" / f"{slug}.pw.toml").write_text(pw_toml(name, jar.name, side, download, update), encoding="utf-8", newline="\n")
 
+    # Better Compatibility Checker : nom et version du pack affiches et compares client/serveur.
+    bcc = MC / "config" / "bcc-common.toml"
+    if bcc.is_file():
+        import re
+
+        text = bcc.read_bytes().decode("utf-8")
+        text = re.sub(r'modpackName = "[^"]*"', f'modpackName = "{PACK_NAME}"', text)
+        text = re.sub(r'modpackVersion = "[^"]*"', f'modpackVersion = "{version}"', text)
+        bcc.write_bytes(text.encode("utf-8"))
+
     for d in OVERRIDE_DIRS:
         base = MC / d
         if not base.is_dir():
@@ -491,6 +526,7 @@ def cmd_pack(version: str):
                 dest = PACK / rel
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(f, dest)
+    (PACK / "servers.dat").write_bytes(servers_dat())
 
     (PACK / ".packwizignore").write_text(
         "# Fichiers du dossier pack/ qui ne doivent pas etre installes chez les joueurs\n.packwizignore\n", encoding="utf-8", newline="\n"
@@ -503,6 +539,8 @@ def cmd_pack(version: str):
         entry = f"[[files]]\nfile = {toml_str(rel)}\nhash = {toml_str(sha256_bytes(f.read_bytes()))}\n"
         if rel.startswith("mods/") and rel.endswith(".pw.toml"):
             entry += "metafile = true\n"
+        if rel in PACK_PRESERVE:
+            entry += "preserve = true\n"
         files.append(entry)
     index = 'hash-format = "sha256"\n\n' + "\n".join(files)
     (PACK / "index.toml").write_text(index, encoding="utf-8", newline="\n")

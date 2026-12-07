@@ -48,7 +48,7 @@ element {
 }
 
 element {
-  source = [source:local]/config/fancymenu/assets/header.png
+  source = [source:local]/config/fancymenu/assets/eternal_craft_logo.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -63,43 +63,12 @@ element {
   x = -112
   y = -138
   width = 225
-  height = 37
+  height = 36
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
   element_loading_requirement_container_identifier = 0d2809dd-64f7-4a46-a4e1-738cea5a5d84-1712392626763
   [loading_requirement_container_meta:0d2809dd-64f7-4a46-a4e1-738cea5a5d84-1712392626763] = [groups:][instances:]
-}
-
-element {
-  button_element_executable_block_identifier = b85d250c-d9df-4b72-bedd-453f13558438-1708783199387
-  [executable_action_instance:d7a71707-e03b-4368-ac71-17747711330f-1708783317137][action_type:openlink] = https://www.bisecthosting.com/Valhelsia?r=valhelsia+6+modpack
-  [executable_block:b85d250c-d9df-4b72-bedd-453f13558438-1708783199387][type:generic] = [executables:d7a71707-e03b-4368-ac71-17747711330f-1708783317137;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/rent_server_button.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/rent_server_button_highlighted.png
-  restartbackgroundanimations = true
-  loopbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  description = Rent a Server
-  navigatable = true
-  element_type = custom_button
-  instance_identifier = d94a112f-c214-4eaa-8910-753b6c59c661-1708783199387
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in = false
-  fade_in_speed = 1.0
-  anchor_point = mid-centered
-  x = 56
-  y = -22
-  width = 44
-  height = 44
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = b212b265-9a3b-4e00-8381-f0148999c3c3-1708783199387
-  [loading_requirement_container_meta:b212b265-9a3b-4e00-8381-f0148999c3c3-1708783199387] = [groups:][instances:]
 }
 
 vanilla_button {
@@ -203,8 +172,8 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = 94186556-44ab-4448-ba04-bad3b4619103-1708771263368
   [executable_block:94186556-44ab-4448-ba04-bad3b4619103-1708771263368][type:generic] = [executables:]
-  backgroundnormal = [source:local]/config/fancymenu/assets/multiplayer_button.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/multiplayer_button_highlighted.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/singleplayer_button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/singleplayer_button_highlighted.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
   nine_slice_custom_background = false
@@ -220,7 +189,7 @@ vanilla_button {
   anchor_point = mid-centered
   x = -100
   y = -22
-  width = 152
+  width = 200
   height = 44
   stretch_x = false
   stretch_y = false
