@@ -3,26 +3,36 @@
 Modpack Minecraft 1.20.1 (Forge) pensé pour être joué sur des années, seul ou entre amis.
 Base de départ : Valhelsia 6.
 
-## Installer dans Prism Launcher
+## Installer (joueurs)
 
-1. Ouvre la page [Releases](../../releases) et télécharge `EternalCraft-x.y.z.zip` de la dernière version.
+1. Ouvre la page [Releases](../../releases) et télécharge `EternalCraft-client-x.y.z.zip` de la dernière version.
 2. Dans Prism Launcher : **Ajouter une instance** > **Importer** > choisis le zip > **OK**.
-3. Prism télécharge les mods tout seul. Si certains auteurs bloquent le téléchargement automatique,
-   Prism ouvre une fenêtre avec les liens : télécharge-les dans ton dossier Téléchargements et Prism les détecte.
-4. Prévoir 8 Go de RAM pour l'instance (Modifier > Paramètres > Mémoire).
+3. Lance l'instance. Au premier lancement, la fenêtre de packwiz télécharge tous les mods et les configs
+   (quelques minutes). Si un auteur interdit le téléchargement automatique, packwiz affiche le lien :
+   télécharge le fichier et relance.
+4. Prévoir 8 à 9 Go de RAM pour l'instance (Modifier > Paramètres > Mémoire).
 
-Chaque release est accompagnée de ses notes de version, et l'historique complet est dans [CHANGELOG.md](CHANGELOG.md).
+**Mises à jour** : à chaque lancement, l'instance récupère toute seule la dernière version du pack publiée ici.
+Fais quand même une sauvegarde de tes mondes de temps en temps.
 
-## Mettre à jour une instance existante
+## Héberger un serveur
 
-Importe le nouveau zip comme nouvelle instance, puis copie ton dossier `saves/` (tes mondes) depuis l'ancienne.
-Fais une sauvegarde de tes mondes avant de changer de version.
+Télécharge `EternalCraft-server-x.y.z.zip`, décompresse-le et suis `LISEZMOI.txt`. Le script `start.bat` / `start.sh`
+installe Forge, met le pack à jour à chaque démarrage (sans les mods purement client) et lance le serveur. Java 17 requis.
+
+## Crédits
+
+Base : [Valhelsia 6](https://www.curseforge.com/minecraft/modpacks/valhelsia-6) (menus, packs de ressources Valhelsia).
+Shaders : Complementary Reimagined / Unbound / Shaders et Spooklementary, par Complementary Development
+(redistribués selon leur licence ; tout problème lié à leur usage dans ce pack relève de l'auteur du pack).
+Packs de ressources de xali (CC BY-NC 4.0).
 
 ## Ce que contient le dépôt
 
 | Chemin | Rôle |
 | --- | --- |
 | `minecraft/config`, `defaultconfigs`, `kubejs`, `resourcepacks`, `shaderpacks`, `global_packs`, `tacz` | Contenu du pack (configs, scripts, packs) |
+| `pack/` | Le pack au format packwiz, lu par les instances à chaque lancement |
 | `modlist.json` | Liste exacte des mods (source, id, version, empreinte sha1) |
 | `mmc-pack.json` | Version de Minecraft et de Forge |
 | `CHANGELOG.md` | Historique des versions |

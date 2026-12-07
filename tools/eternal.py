@@ -1,11 +1,14 @@
-"""Outils de release du modpack Eternal Craft.
+﻿"""Outils de release du modpack Eternal Craft.
 
 Usage (depuis la racine de l'instance Prism) :
     python tools/eternal.py lock               # met a jour modlist.json depuis minecraft/mods
-    python tools/eternal.py build 0.2.0        # zip Prism + notes de version + CHANGELOG.md
+    python tools/eternal.py pack 0.2.0         # regenere pack/ (packwiz, mise a jour auto)
+    python tools/eternal.py notes 0.2.0        # notes de version + CHANGELOG.md
+    python tools/eternal.py starters 0.2.0     # zips de depart client (Prism) et serveur
+    python tools/eternal.py build 0.2.0        # ancien zip CurseForge (avant packwiz)
 
-Le zip produit est au format CurseForge (manifest.json + overrides/), que
-Prism Launcher importe directement : Ajouter une instance > Importer > zip.
+Le dossier pack/ est lu par packwiz-installer a chaque lancement : les joueurs
+recoivent les mises a jour poussees sur la branche main de GitHub.
 """
 
 from __future__ import annotations
@@ -323,11 +326,286 @@ def cmd_build(version: str):
     print(f"notes  : {notes_file}")
 
 
+# ------------------------------------------------------------------------ packwiz
+
+PACK = ROOT / "pack"
+CLIENT_ONLY = ROOT / "tools" / "client-only.txt"
+CACHE = DIST / "cache"
+BOOTSTRAP = CACHE / "packwiz-installer-bootstrap.jar"
+REPO = "Kyolomnstr/eternal-craft"
+PACK_URL = f"https://raw.githubusercontent.com/{REPO}/main/pack/pack.toml"
+PACKWIZ_AUTHOR = "Kyolomnstr"
+FORGE_INSTALLER_URL = (
+    "https://maven.minecraftforge.net/net/minecraftforge/forge/"
+    "{mc}-{forge}/forge-{mc}-{forge}-installer.jar"
+)
+
+# Fichiers jamais publies : donnees personnelles, caches, mods retires.
+PACK_EXCLUDE = [
+    "config/spark/activity.json",
+    "config/toughasnails",
+    "config/colonyweb-common.toml",
+    "config/craftedcore/cache",
+    "config/voicechat/username-cache.json",
+    "config/voicechat/player-volumes.properties",
+    "config/resourceful-config-web.json",
+    "config/cyclopscore-common.toml",  # contient un identifiant d'analytics unique
+    "tacz/tacz_default_gun",
+    "tacz/.export-state.json",
+    "tacz/ChaosCraft's Apocalyptic Arsenal",  # pack d'armes de LR Tactical / Apocalyptic Arsenal (retires)
+]
+
+
+def toml_str(s: str) -> str:
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def client_only() -> set[str]:
+    if not CLIENT_ONLY.exists():
+        return set()
+    out = set()
+    for line in CLIENT_ONLY.read_text(encoding="utf-8").splitlines():
+        slug = line.split("#", 1)[0].strip()
+        if slug:
+            out.add(slug)
+    return out
+
+
+def pack_excluded(rel: str) -> bool:
+    return any(rel == e or rel.startswith(e + "/") for e in PACK_EXCLUDE)
+
+
+def modrinth_lookup(jar: Path) -> dict:
+    """Retrouve un jar sur Modrinth par son sha1 (requete en lecture seule)."""
+    import urllib.request
+
+    req = urllib.request.Request(
+        f"https://api.modrinth.com/v2/version_file/{sha1(jar)}?algorithm=sha1",
+        headers={"User-Agent": "eternal-craft-pack-tool"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        v = json.load(r)
+    f = next(x for x in v["files"] if x["hashes"]["sha1"] == sha1(jar))
+    return {"mod-id": v["project_id"], "version": v["id"], "url": f["url"], "sha512": f["hashes"]["sha512"]}
+
+
+def pw_toml(name: str, filename: str, side: str, download: dict, update: dict) -> str:
+    lines = [f"name = {toml_str(name)}", f"filename = {toml_str(filename)}", f"side = {toml_str(side)}", "", "[download]"]
+    for k in ("url", "hash-format", "hash", "mode"):
+        if download.get(k):
+            lines.append(f"{k} = {toml_str(download[k])}")
+    for src, vals in update.items():
+        lines += ["", f"[update.{src}]"]
+        for k, v in vals.items():
+            lines.append(f"{k} = {v}" if isinstance(v, int) else f"{k} = {toml_str(str(v))}")
+    return "\n".join(lines) + "\n"
+
+
+def cmd_pack(version: str):
+    """Regenere pack/ (format packwiz) depuis minecraft/mods et les configs."""
+    import shutil
+
+    version = version.removeprefix("v")
+    if PACK.exists():
+        shutil.rmtree(PACK)
+    (PACK / "mods").mkdir(parents=True)
+    clients = client_only()
+    by_file = {}
+    for f in INDEX.glob("*.pw.toml"):
+        data = tomllib.loads(f.read_text(encoding="utf-8"))
+        by_file[data["filename"]] = (f.name.removesuffix(".pw.toml"), data)
+
+    missing, n_client = [], 0
+    for jar in sorted(MODS.glob("*.jar"), key=lambda p: p.name.lower()):
+        if jar.name in by_file:
+            slug, data = by_file[jar.name]
+            dl = data.get("download", {})
+            upd = data.get("update", {})
+            name = data.get("name", jar.stem)
+            if "curseforge" in upd:
+                download = {"hash-format": dl["hash-format"], "hash": dl["hash"], "mode": "metadata:curseforge"}
+                update = {"curseforge": {"file-id": int(upd["curseforge"]["file-id"]), "project-id": int(upd["curseforge"]["project-id"])}}
+            elif "modrinth" in upd:
+                download = {"url": dl["url"], "hash-format": dl["hash-format"], "hash": dl["hash"]}
+                update = {"modrinth": {"mod-id": upd["modrinth"]["mod-id"], "version": upd["modrinth"]["version"]}}
+            else:
+                missing.append(jar.name)
+                continue
+        else:
+            try:
+                mr = modrinth_lookup(jar)
+            except Exception:
+                missing.append(jar.name)
+                continue
+            slug = jar.stem.lower().replace("+", "-")
+            name = jar.stem
+            download = {"url": mr["url"], "hash-format": "sha512", "hash": mr["sha512"]}
+            update = {"modrinth": {"mod-id": mr["mod-id"], "version": mr["version"]}}
+        side = "client" if slug in clients else "both"
+        n_client += side == "client"
+        (PACK / "mods" / f"{slug}.pw.toml").write_text(pw_toml(name, jar.name, side, download, update), encoding="utf-8", newline="\n")
+
+    for d in OVERRIDE_DIRS:
+        base = MC / d
+        if not base.is_dir():
+            continue
+        for f in sorted(base.rglob("*")):
+            rel = f.relative_to(MC).as_posix()
+            if f.is_file() and not pack_excluded(rel):
+                dest = PACK / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(f, dest)
+
+    (PACK / ".packwizignore").write_text(
+        "# Fichiers du dossier pack/ qui ne doivent pas etre installes chez les joueurs\n.packwizignore\n", encoding="utf-8", newline="\n"
+    )
+    files = []
+    for f in sorted(PACK.rglob("*"), key=lambda p: p.relative_to(PACK).as_posix()):
+        rel = f.relative_to(PACK).as_posix()
+        if not f.is_file() or rel in ("pack.toml", "index.toml", ".packwizignore"):
+            continue
+        entry = f"[[files]]\nfile = {toml_str(rel)}\nhash = {toml_str(sha256_bytes(f.read_bytes()))}\n"
+        if rel.startswith("mods/") and rel.endswith(".pw.toml"):
+            entry += "metafile = true\n"
+        files.append(entry)
+    index = 'hash-format = "sha256"\n\n' + "\n".join(files)
+    (PACK / "index.toml").write_text(index, encoding="utf-8", newline="\n")
+    pack = (
+        f"name = {toml_str(PACK_NAME)}\n"
+        f"author = {toml_str(PACKWIZ_AUTHOR)}\n"
+        f"version = {toml_str(version)}\n"
+        'pack-format = "packwiz:1.1.0"\n\n'
+        "[index]\n"
+        'file = "index.toml"\n'
+        'hash-format = "sha256"\n'
+        f"hash = {toml_str(sha256_bytes(index.encode('utf-8')))}\n\n"
+        "[versions]\n"
+        f"forge = {toml_str(forge_version())}\n"
+        f"minecraft = {toml_str(mc_version())}\n"
+    )
+    (PACK / "pack.toml").write_text(pack, encoding="utf-8", newline="\n")
+    n_mods = len(list((PACK / "mods").glob("*.pw.toml")))
+    print(f"pack/  : {n_mods} mods ({n_client} client), {len(files) - n_mods} fichiers de config")
+    if missing:
+        print("NON AJOUTES (sur aucune plateforme) :", ", ".join(missing))
+    return missing
+
+
+# --------------------------------------------------------------- zips de depart
+
+def need_bootstrap() -> Path:
+    if not BOOTSTRAP.is_file():
+        raise SystemExit(
+            f"Il manque {BOOTSTRAP}.\n"
+            "Telecharge packwiz-installer-bootstrap.jar depuis "
+            "https://github.com/packwiz/packwiz-installer-bootstrap/releases et place-le la."
+        )
+    return BOOTSTRAP
+
+
+def client_instance_cfg() -> str:
+    return "\n".join([
+        "[General]",
+        "ConfigVersion=1.3",
+        "InstanceType=OneSix",
+        f"name={PACK_NAME}",
+        "iconKey=eternal_craft",
+        "OverrideMemory=true",
+        "MinMemAlloc=512",
+        "MaxMemAlloc=9112",
+        "OverrideCommands=true",
+        f'PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {PACK_URL}',
+        "",
+    ])
+
+
+def mmc_pack() -> str:
+    return json.dumps({
+        "components": [
+            {"uid": "net.minecraft", "version": mc_version(), "important": True},
+            {"uid": "net.minecraftforge", "version": forge_version()},
+        ],
+        "formatVersion": 1,
+    }, indent=4) + "\n"
+
+
+def build_client_zip(version: str) -> Path:
+    out = DIST / f"EternalCraft-client-{version}.zip"
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        z.writestr("instance.cfg", client_instance_cfg())
+        z.writestr("mmc-pack.json", mmc_pack())
+        if (MC / "icon.png").is_file():
+            z.write(MC / "icon.png", "eternal_craft.png")
+        z.write(need_bootstrap(), "minecraft/packwiz-installer-bootstrap.jar")
+        # Reglages conseilles (distance de simulation 6, de rendu 10) ; le reste reste par defaut.
+        z.writestr("minecraft/options.txt", "renderDistance:10\nsimulationDistance:6\n")
+    return out
+
+
+SERVER_FILES = ROOT / "tools" / "server"
+
+
+def build_server_zip(version: str) -> Path:
+    out = DIST / f"EternalCraft-server-{version}.zip"
+    root = f"EternalCraft-server-{version}/"
+    subst = {
+        "{{MC}}": mc_version(),
+        "{{FORGE}}": forge_version(),
+        "{{PACK_URL}}": PACK_URL,
+        "{{FORGE_URL}}": FORGE_INSTALLER_URL.format(mc=mc_version(), forge=forge_version()),
+        "{{VERSION}}": version,
+    }
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for f in sorted(SERVER_FILES.iterdir()):
+            text = f.read_text(encoding="utf-8")
+            for k, v in subst.items():
+                text = text.replace(k, v)
+            nl = "\r\n" if f.suffix in (".bat", ".txt") else "\n"
+            info = zipfile.ZipInfo(root + f.name, date_time=dt.datetime.now().timetuple()[:6])
+            info.compress_type = zipfile.ZIP_DEFLATED
+            if f.suffix == ".sh":
+                info.external_attr = 0o755 << 16
+            z.writestr(info, text.replace("\r\n", "\n").replace("\n", nl))
+        z.write(need_bootstrap(), root + "packwiz-installer-bootstrap.jar")
+    return out
+
+
+def cmd_starters(version: str):
+    version = version.removeprefix("v")
+    DIST.mkdir(exist_ok=True)
+    for z in (build_client_zip(version), build_server_zip(version)):
+        print(f"zip    : {z} ({z.stat().st_size / 1e3:.0f} Ko)")
+
+
+def cmd_release_notes(version: str):
+    """Notes de version + CHANGELOG.md (sans construire l'ancien zip CurseForge)."""
+    version = version.removeprefix("v")
+    mods = cmd_lock()
+    notes = build_notes(version, mods, previous_tag())
+    DIST.mkdir(exist_ok=True)
+    notes_file = DIST / f"release-notes-{version}.md"
+    notes_file.write_text(notes, encoding="utf-8")
+    prepend_changelog(notes)
+    if UNRELEASED.exists():
+        UNRELEASED.write_text("", encoding="utf-8")
+    print(f"notes  : {notes_file}")
+
+
 def main(argv: list[str]):
     if len(argv) >= 1 and argv[0] == "lock":
         cmd_lock()
     elif len(argv) >= 2 and argv[0] == "build":
         cmd_build(argv[1])
+    elif len(argv) >= 2 and argv[0] == "pack":
+        cmd_pack(argv[1])
+    elif len(argv) >= 2 and argv[0] == "starters":
+        cmd_starters(argv[1])
+    elif len(argv) >= 2 and argv[0] == "notes":
+        cmd_release_notes(argv[1])
     else:
         print(__doc__)
         sys.exit(1)

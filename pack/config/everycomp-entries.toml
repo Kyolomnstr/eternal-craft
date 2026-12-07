@@ -1,0 +1,2015 @@
+
+#Disables certain types. Note that all these configs, like in any other mod, only hide stuff from tabs and disable their recipes
+[types]
+
+	[types.cut_block_type]
+
+		[types.cut_block_type.yungscavebiomes]
+			smooth_ancient_sandstone = true
+			cut_ancient_sandstone = true
+			ancient_sandstone = true
+
+		[types.cut_block_type.ribbits]
+			mossy_oak_planks = true
+
+		[types.cut_block_type.botania]
+			livingrock = true
+			polished_livingrock = true
+			livingrock_bricks = true
+			mossy_livingrock_bricks = true
+			livingwood = true
+			stripped_livingwood = true
+			livingwood_planks = true
+			dreamwood = true
+			stripped_dreamwood = true
+			dreamwood_planks = true
+			corporea_brick = true
+			shimmerrock = true
+			shimmerwood_planks = true
+			dark_quartz = true
+			mana_quartz = true
+			blaze_quartz = true
+			lavender_quartz = true
+			red_quartz = true
+			elf_quartz = true
+			sunny_quartz = true
+			white_pavement = true
+			black_pavement = true
+			blue_pavement = true
+			yellow_pavement = true
+			red_pavement = true
+			green_pavement = true
+			metamorphic_forest_stone = true
+			metamorphic_forest_cobblestone = true
+			metamorphic_forest_bricks = true
+			metamorphic_plains_stone = true
+			metamorphic_plains_cobblestone = true
+			metamorphic_plains_bricks = true
+			metamorphic_mountain_stone = true
+			metamorphic_mountain_cobblestone = true
+			metamorphic_mountain_bricks = true
+			metamorphic_fungal_stone = true
+			metamorphic_fungal_cobblestone = true
+			metamorphic_fungal_bricks = true
+			metamorphic_swamp_stone = true
+			metamorphic_swamp_cobblestone = true
+			metamorphic_swamp_bricks = true
+			metamorphic_desert_stone = true
+			metamorphic_desert_cobblestone = true
+			metamorphic_desert_bricks = true
+			metamorphic_taiga_stone = true
+			metamorphic_taiga_cobblestone = true
+			metamorphic_taiga_bricks = true
+			metamorphic_mesa_stone = true
+			metamorphic_mesa_cobblestone = true
+			metamorphic_mesa_bricks = true
+
+		[types.cut_block_type.mowziesmobs]
+			painted_acacia = true
+
+		[types.cut_block_type.biomesoplenty]
+			white_sandstone = true
+			smooth_white_sandstone = true
+			cut_white_sandstone = true
+			orange_sandstone = true
+			smooth_orange_sandstone = true
+			cut_orange_sandstone = true
+			black_sandstone = true
+			smooth_black_sandstone = true
+			cut_black_sandstone = true
+			brimstone_brick = true
+			fir = true
+			pine = true
+			maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.cut_block_type.pneumaticcraft]
+			reinforced_brick = true
+			reinforced_stone = true
+			compressed_brick = true
+			compressed_stone = true
+
+		[types.cut_block_type.immersiveengineering]
+			sheetmetal_copper = true
+			sheetmetal_aluminum = true
+			storage_aluminum = true
+			sheetmetal_lead = true
+			storage_lead = true
+			sheetmetal_silver = true
+			storage_silver = true
+			sheetmetal_nickel = true
+			storage_nickel = true
+			sheetmetal_uranium = true
+			storage_uranium = true
+			sheetmetal_constantan = true
+			storage_constantan = true
+			sheetmetal_electrum = true
+			storage_electrum = true
+			sheetmetal_steel = true
+			storage_steel = true
+			sheetmetal_iron = true
+			sheetmetal_gold = true
+			treated_wood_horizontal = true
+			treated_wood_vertical = true
+			treated_wood_packaged = true
+			sheetmetal_colored_white = true
+			sheetmetal_colored_orange = true
+			sheetmetal_colored_magenta = true
+			sheetmetal_colored_light_blue = true
+			sheetmetal_colored_yellow = true
+			sheetmetal_colored_lime = true
+			sheetmetal_colored_pink = true
+			sheetmetal_colored_gray = true
+			sheetmetal_colored_light_gray = true
+			sheetmetal_colored_cyan = true
+			sheetmetal_colored_purple = true
+			sheetmetal_colored_blue = true
+			sheetmetal_colored_brown = true
+			sheetmetal_colored_green = true
+			sheetmetal_colored_red = true
+			sheetmetal_colored_black = true
+			steel_scaffolding_standard = true
+			alu_scaffolding_standard = true
+			steel_scaffolding_grate_top = true
+			alu_scaffolding_grate_top = true
+			steel_scaffolding_wooden_top = true
+			alu_scaffolding_wooden_top = true
+			cokebrick = true
+			blastbrick = true
+			blastbrick_reinforced = true
+			slag_brick = true
+			clinker_brick = true
+			coke = true
+			hempcrete = true
+			hempcrete_brick = true
+			concrete = true
+			concrete_brick = true
+			concrete_tile = true
+			concrete_leaded = true
+			insulating_glass = true
+			alloybrick = true
+
+		[types.cut_block_type.ecologics]
+			coconut = true
+			seashell_tile = true
+			ice_brick = true
+			snow_brick = true
+			walnut = true
+			azalea = true
+			flowering_azalea = true
+
+		[types.cut_block_type.integrateddynamics]
+			menril = true
+			crystalized_menril_block = true
+			crystalized_menril_brick = true
+			crystalized_chorus_block = true
+			crystalized_chorus_brick = true
+
+		[types.cut_block_type.embers]
+			caminite_bricks = true
+			caminite_large_bricks = true
+			caminite_large_tile = true
+			caminite_tiles = true
+			archaic_bricks = true
+			archaic_tile = true
+			archaic_large_bricks = true
+			ashen_stone = true
+			ashen_brick = true
+			ashen_tile = true
+			sealed_planks = true
+			sealed_wood_tile = true
+			metal_platform = true
+
+		[types.cut_block_type.ad_astra]
+			iron_plating = true
+			steel_plating = true
+			desh_plating = true
+			ostrum_plating = true
+			calorite_plating = true
+			moon_stone = true
+			moon_cobblestone = true
+			moon_stone_brick = true
+			polished_moon_stone = true
+			aeronos = true
+			strophar = true
+			mars_stone = true
+			mars_cobblestone = true
+			mars_stone_brick = true
+			polished_mars_stone = true
+			mercury_stone = true
+			mercury_cobblestone = true
+			mercury_stone_brick = true
+			polished_mercury_stone = true
+			venus_stone = true
+			venus_cobblestone = true
+			venus_stone_brick = true
+			polished_venus_stone = true
+			venus_sandstone_brick = true
+			glacio_stone = true
+			glacio_cobblestone = true
+			glacio_stone_brick = true
+			polished_glacio_stone = true
+			permafrost_brick = true
+			chiseled_permafrost_brick = true
+			polished_permafrost = true
+			glacian = true
+
+		[types.cut_block_type.tetra]
+			forged_platform = true
+
+		[types.cut_block_type.ars_nouveau]
+			sourcestone = true
+			sourcestone_mosaic = true
+			sourcestone_basketweave = true
+			sourcestone_alternating = true
+			sourcestone_large_bricks = true
+			sourcestone_small_bricks = true
+			smooth_sourcestone_basketweave = true
+			smooth_sourcestone_mosaic = true
+			smooth_sourcestone_alternating = true
+			smooth_sourcestone_large_bricks = true
+			smooth_sourcestone = true
+			smooth_sourcestone_small_bricks = true
+			gilded_sourcestone_mosaic = true
+			gilded_sourcestone_basketweave = true
+			gilded_sourcestone_alternating = true
+			gilded_sourcestone_large_bricks = true
+			gilded_sourcestone_small_bricks = true
+			smooth_gilded_sourcestone_mosaic = true
+			smooth_gilded_sourcestone_basketweave = true
+			smooth_gilded_sourcestone_alternating = true
+			smooth_gilded_sourcestone_large_bricks = true
+			smooth_gilded_sourcestone_small_bricks = true
+			archwood = true
+
+		[types.cut_block_type.aether]
+			skyroot = true
+			holystone = true
+			mossy_holystone = true
+			icestone = true
+			holystone_brick = true
+			aerogel = true
+
+		[types.cut_block_type.galosphere]
+			silver_tiles = true
+			silver_panel = true
+			smooth_amethyst = true
+			smooth_allurite = true
+			smooth_lumiere = true
+			amethyst_brick = true
+			allurite_brick = true
+			lumiere_brick = true
+			pink_salt = true
+			rose_pink_salt = true
+			pastel_pink_salt = true
+			polished_pink_salt = true
+			polished_rose_pink_salt = true
+			polished_pastel_pink_salt = true
+			pink_salt_brick = true
+			rose_pink_salt_brick = true
+			pastel_pink_salt_brick = true
+
+		[types.cut_block_type.twigs]
+			bamboo_thatch = true
+			smooth_basalt_brick = true
+			mossy_brick = true
+			gravel_brick = true
+			smooth_stone_brick = true
+			cobblestone_brick = true
+			mossy_cobblestone_brick = true
+			twisting_polished_blackstone_brick = true
+			weeping_polished_blackstone_brick = true
+			tuff = true
+			polished_tuff = true
+			polished_tuff_brick = true
+			calcite = true
+			polished_calcite = true
+			polished_calcite_brick = true
+			schist = true
+			polished_schist = true
+			polished_schist_brick = true
+			rhyolite = true
+			polished_rhyolite = true
+			polished_rhyolite_brick = true
+			bloodstone = true
+			polished_bloodstone = true
+			polished_bloodstone_brick = true
+			silt_brick = true
+			silt_shingle = true
+			white_silt_shingle = true
+			orange_silt_shingle = true
+			magenta_silt_shingle = true
+			light_blue_silt_shingle = true
+			yellow_silt_shingle = true
+			lime_silt_shingle = true
+			pink_silt_shingle = true
+			gray_silt_shingle = true
+			light_gray_silt_shingle = true
+			cyan_silt_shingle = true
+			purple_silt_shingle = true
+			blue_silt_shingle = true
+			brown_silt_shingle = true
+			green_silt_shingle = true
+			red_silt_shingle = true
+			black_silt_shingle = true
+
+		[types.cut_block_type.twilightforest]
+			twilight_oak = true
+			canopy = true
+			mangrove = true
+			dark = true
+			time = true
+			transformation = true
+			mining = true
+			sorting = true
+
+		[types.cut_block_type.mekanismadditions]
+			black_plastic = true
+			black_plastic_glow = true
+			black_plastic_transparent = true
+			blue_plastic = true
+			blue_plastic_glow = true
+			blue_plastic_transparent = true
+			green_plastic = true
+			green_plastic_glow = true
+			green_plastic_transparent = true
+			cyan_plastic = true
+			cyan_plastic_glow = true
+			cyan_plastic_transparent = true
+			dark_red_plastic = true
+			dark_red_plastic_glow = true
+			dark_red_plastic_transparent = true
+			purple_plastic = true
+			purple_plastic_glow = true
+			purple_plastic_transparent = true
+			orange_plastic = true
+			orange_plastic_glow = true
+			orange_plastic_transparent = true
+			light_gray_plastic = true
+			light_gray_plastic_glow = true
+			light_gray_plastic_transparent = true
+			gray_plastic = true
+			gray_plastic_glow = true
+			gray_plastic_transparent = true
+			light_blue_plastic = true
+			light_blue_plastic_glow = true
+			light_blue_plastic_transparent = true
+			lime_plastic = true
+			lime_plastic_glow = true
+			lime_plastic_transparent = true
+			aqua_plastic = true
+			aqua_plastic_glow = true
+			aqua_plastic_transparent = true
+			red_plastic = true
+			red_plastic_glow = true
+			red_plastic_transparent = true
+			magenta_plastic = true
+			magenta_plastic_glow = true
+			magenta_plastic_transparent = true
+			yellow_plastic = true
+			yellow_plastic_glow = true
+			yellow_plastic_transparent = true
+			white_plastic = true
+			white_plastic_glow = true
+			white_plastic_transparent = true
+			brown_plastic = true
+			brown_plastic_glow = true
+			brown_plastic_transparent = true
+			pink_plastic = true
+			pink_plastic_glow = true
+			pink_plastic_transparent = true
+
+		[types.cut_block_type.valhelsia_structures]
+			lapidified_jungle = true
+
+		[types.cut_block_type.deeperdarker]
+			echo = true
+			bloom = true
+			sculk_stone = true
+			cobbled_sculk_stone = true
+			polished_sculk_stone = true
+			sculk_stone_brick = true
+			sculk_stone_tile = true
+			smooth_sculk_stone = true
+			cut_sculk_stone = true
+			sculk_grime_brick = true
+			gloomslate = true
+			cobbled_gloomslate = true
+			polished_gloomslate = true
+			gloomslate_brick = true
+			gloomslate_tile = true
+			smooth_gloomslate = true
+			cut_gloomslate = true
+
+		[types.cut_block_type.undergarden]
+			depthrock = true
+			polished_depthrock = true
+			depthrock_brick = true
+			depthrock_tile = true
+			shiverstone = true
+			shiverstone_brick = true
+			tremblecrust = true
+			tremblecrust_brick = true
+			cloggrum_tile = true
+			smogstem = true
+			wigglewood = true
+			grongle = true
+
+		[types.cut_block_type.sullysmod]
+			rough_jade_brick = true
+			jade_brick = true
+			amber_brick = true
+			petrified = true
+
+		[types.cut_block_type.nourished_nether]
+			smooth_basalt = true
+			smooth_basalt_brick = true
+			polished_basalt = true
+			basalt = true
+			basalt_brick = true
+			sludge_brick = true
+			soul_quartz_brick = true
+			smooth_soul_quartz = true
+			warped_brick = true
+			obsidian = true
+			obsidian_brick = true
+			gilded_blackstone_brick = true
+			netherrack = true
+
+		[types.cut_block_type.hearth_and_home]
+			cobblestone_brick = true
+			thatch = true
+			polished_calcite = true
+			shingle = true
+			white_shingle = true
+			orange_shingle = true
+			magenta_shingle = true
+			light_blue_shingle = true
+			yellow_shingle = true
+			lime_shingle = true
+			pink_shingle = true
+			gray_shingle = true
+			light_gray_shingle = true
+			cyan_shingle = true
+			purple_shingle = true
+			blue_shingle = true
+			brown_shingle = true
+			green_shingle = true
+			red_shingle = true
+			black_shingle = true
+			terracotta_brick = true
+			white_terracotta_brick = true
+			orange_terracotta_brick = true
+			magenta_terracotta_brick = true
+			light_blue_terracotta_brick = true
+			yellow_terracotta_brick = true
+			lime_terracotta_brick = true
+			pink_terracotta_brick = true
+			gray_terracotta_brick = true
+			light_gray_terracotta_brick = true
+			cyan_terracotta_brick = true
+			purple_terracotta_brick = true
+			blue_terracotta_brick = true
+			brown_terracotta_brick = true
+			green_terracotta_brick = true
+			red_terracotta_brick = true
+			black_terracotta_brick = true
+			tile = true
+			white_tile = true
+			orange_tile = true
+			magenta_tile = true
+			light_blue_tile = true
+			yellow_tile = true
+			lime_tile = true
+			pink_tile = true
+			gray_tile = true
+			light_gray_tile = true
+			cyan_tile = true
+			purple_tile = true
+			blue_tile = true
+			brown_tile = true
+			green_tile = true
+			red_tile = true
+			black_tile = true
+
+		[types.cut_block_type.enlightened_end]
+			smooth_purpur = true
+			end_stone = true
+			end_stone_tile = true
+			palerock = true
+			polished_palerock = true
+			palerock_brick = true
+			palerock_tile = true
+			void_shale = true
+			polished_void_shale = true
+			void_shale_brick = true
+			void_shale_tile = true
+			indigo = true
+			cerulean = true
+			glacium_brick = true
+			polished_malachite = true
+			malachite_brick = true
+			malachite_tile = true
+			irradium_brick = true
+			depleted_irradium_brick = true
+			bismuth_sheet = true
+			waxed_bismuth_sheet = true
+			verdant_bismuth_sheet = true
+			poise_bismuth_sheet = true
+			ethereal_bismuth_sheet = true
+			serene_bismuth_sheet = true
+			iridescent_bismuth_sheet = true
+
+		[types.cut_block_type.create]
+			copper_shingle = true
+			exposed_copper_shingle = true
+			weathered_copper_shingle = true
+			oxidized_copper_shingle = true
+			waxed_copper_shingle = true
+			waxed_exposed_copper_shingle = true
+			waxed_weathered_copper_shingle = true
+			waxed_oxidized_copper_shingle = true
+			copper_tile = true
+			exposed_copper_tile = true
+			weathered_copper_tile = true
+			oxidized_copper_tile = true
+			waxed_copper_tile = true
+			waxed_exposed_copper_tile = true
+			waxed_weathered_copper_tile = true
+			waxed_oxidized_copper_tile = true
+			cut_granite = true
+			polished_cut_granite = true
+			cut_granite_brick = true
+			small_granite_brick = true
+			cut_diorite = true
+			polished_cut_diorite = true
+			cut_diorite_brick = true
+			small_diorite_brick = true
+			cut_andesite = true
+			polished_cut_andesite = true
+			cut_andesite_brick = true
+			small_andesite_brick = true
+			cut_calcite = true
+			polished_cut_calcite = true
+			cut_calcite_brick = true
+			small_calcite_brick = true
+			cut_dripstone = true
+			polished_cut_dripstone = true
+			cut_dripstone_brick = true
+			small_dripstone_brick = true
+			cut_deepslate = true
+			polished_cut_deepslate = true
+			cut_deepslate_brick = true
+			small_deepslate_brick = true
+			cut_tuff = true
+			polished_cut_tuff = true
+			cut_tuff_brick = true
+			small_tuff_brick = true
+			cut_asurine = true
+			polished_cut_asurine = true
+			cut_asurine_brick = true
+			small_asurine_brick = true
+			cut_crimsite = true
+			polished_cut_crimsite = true
+			cut_crimsite_brick = true
+			small_crimsite_brick = true
+			cut_limestone = true
+			polished_cut_limestone = true
+			cut_limestone_brick = true
+			small_limestone_brick = true
+			cut_ochrum = true
+			polished_cut_ochrum = true
+			cut_ochrum_brick = true
+			small_ochrum_brick = true
+			cut_scoria = true
+			polished_cut_scoria = true
+			cut_scoria_brick = true
+			small_scoria_brick = true
+			cut_scorchia = true
+			polished_cut_scorchia = true
+			cut_scorchia_brick = true
+			small_scorchia_brick = true
+			cut_veridium = true
+			polished_cut_veridium = true
+			cut_veridium_brick = true
+			small_veridium_brick = true
+
+		[types.cut_block_type.savage_and_ravage]
+			gloomy_tile = true
+
+		[types.cut_block_type.clayworks]
+			terracotta = true
+			white_terracotta = true
+			orange_terracotta = true
+			magenta_terracotta = true
+			light_blue_terracotta = true
+			yellow_terracotta = true
+			lime_terracotta = true
+			pink_terracotta = true
+			gray_terracotta = true
+			light_gray_terracotta = true
+			cyan_terracotta = true
+			purple_terracotta = true
+			blue_terracotta = true
+			brown_terracotta = true
+			green_terracotta = true
+			red_terracotta = true
+			black_terracotta = true
+			terracotta_brick = true
+			white_terracotta_brick = true
+			orange_terracotta_brick = true
+			magenta_terracotta_brick = true
+			light_blue_terracotta_brick = true
+			yellow_terracotta_brick = true
+			lime_terracotta_brick = true
+			pink_terracotta_brick = true
+			gray_terracotta_brick = true
+			light_gray_terracotta_brick = true
+			cyan_terracotta_brick = true
+			purple_terracotta_brick = true
+			blue_terracotta_brick = true
+			brown_terracotta_brick = true
+			green_terracotta_brick = true
+			red_terracotta_brick = true
+			black_terracotta_brick = true
+
+		[types.cut_block_type.upgrade_aquatic]
+			beachgrass_thatch = true
+			luminous_prismarine = true
+			tooth_brick = true
+			scute_shingle = true
+			scute_pavement = true
+			coralstone = true
+			bubble_coralstone = true
+			horn_coralstone = true
+			tube_coralstone = true
+			brain_coralstone = true
+			fire_coralstone = true
+			acan_coralstone = true
+			finger_coralstone = true
+			star_coralstone = true
+			moss_coralstone = true
+			petal_coralstone = true
+			branch_coralstone = true
+			rock_coralstone = true
+			pillow_coralstone = true
+			silk_coralstone = true
+			chrome_coralstone = true
+			prismarine_coralstone = true
+			elder_prismarine_coralstone = true
+			dead_coralstone = true
+			kelpy_cobblestone = true
+			kelpy_stone_brick = true
+			kelpy_cobblestone_brick = true
+			kelpy_cobblestone_tile = true
+			driftwood = true
+			river = true
+
+		[types.cut_block_type.endergetic]
+			poise = true
+			eumus_brick = true
+
+		[types.cut_block_type.neapolitan]
+			chocolate_brick = true
+			chocolate_tile = true
+			frond_thatch = true
+
+		[types.cut_block_type.autumnity]
+			snail_shell_brick = true
+			snail_shell_tile = true
+			maple = true
+
+		[types.cut_block_type.buzzier_bees]
+			honeycomb_brick = true
+			honeycomb_tile = true
+
+		[types.cut_block_type.alexscaves]
+			galena = true
+			galena_brick = true
+			limestone = true
+			smooth_limestone = true
+			pewen = true
+			radrock = true
+			radrock_brick = true
+			cinder_block = true
+			abyssmarine = true
+			abyssmarine_brick = true
+			smooth_bone = true
+			guanostone = true
+			guanostone_brick = true
+			coprolith = true
+			smooth_coprolith = true
+			thornwood = true
+			gingerbread_brick = true
+			frosted_gingerbread_brick = true
+
+		[types.cut_block_type.gardens_of_the_dead]
+			soulblight = true
+			whistlecane = true
+			whistlecane_mosaic = true
+
+		[types.cut_block_type.ae2]
+			sky_stone_brick = true
+			sky_stone_small_brick = true
+			smooth_quartz = true
+			quartz_brick = true
+			quartz_pillar = true
+
+		[types.cut_block_type.forbidden_arcanus]
+			darkstone = true
+			polished_darkstone = true
+			polished_darkstone_brick = true
+			arcane_polished_darkstone = true
+			soulless_sandstone = true
+			cut_soulless_sandstone = true
+			polished_soulless_sandstone = true
+			fungyss = true
+			aurum = true
+			edelwood = true
+
+		[types.cut_block_type.atmospheric]
+			rosewood = true
+			morado = true
+			ivory_travertine = true
+			peach_travertine = true
+			persimmon_travertine = true
+			saffron_travertine = true
+			dolerite = true
+			polished_dolerite = true
+			arid_sandstone = true
+			smooth_arid_sandstone = true
+			cut_arid_sandstone = true
+			red_arid_sandstone = true
+			smooth_red_arid_sandstone = true
+			cut_red_arid_sandstone = true
+			yucca = true
+			aspen = true
+			laurel = true
+			kousa = true
+			grimwood = true
+			carmine_shingle = true
+			carmine_pavement = true
+
+		[types.cut_block_type.quark]
+			ancient_planks = true
+			azalea_planks = true
+			blossom_planks = true
+			duskbound_block = true
+			iron_plate = true
+			rusty_iron_plate = true
+			midori_block = true
+			blue_nether_bricks = true
+			sandstone_bricks = true
+			red_sandstone_bricks = true
+			soul_sandstone_bricks = true
+			cobblestone_bricks = true
+			mossy_cobblestone_bricks = true
+			blackstone_bricks = true
+			dirt_bricks = true
+			netherrack_bricks = true
+			limestone = true
+			polished_limestone = true
+			jasper = true
+			polished_jasper = true
+			shale = true
+			polished_shale = true
+			myalite = true
+			polished_myalite = true
+			permafrost = true
+			permafrost_bricks = true
+			raw_iron_bricks = true
+			raw_gold_bricks = true
+			raw_copper_bricks = true
+			shingles = true
+			white_shingles = true
+			orange_shingles = true
+			magenta_shingles = true
+			light_blue_shingles = true
+			yellow_shingles = true
+			lime_shingles = true
+			pink_shingles = true
+			gray_shingles = true
+			light_gray_shingles = true
+			cyan_shingles = true
+			purple_shingles = true
+			blue_shingles = true
+			brown_shingles = true
+			green_shingles = true
+			red_shingles = true
+			black_shingles = true
+			soul_sandstone = true
+			cut_soul_sandstone = true
+			smooth_soul_sandstone = true
+			thatch = true
+			calcite = true
+			polished_calcite = true
+			dripstone_block = true
+			polished_dripstone = true
+			tuff = true
+			polished_tuff = true
+			granite_bricks = true
+			diorite_bricks = true
+			andesite_bricks = true
+			calcite_bricks = true
+			dripstone_bricks = true
+			tuff_bricks = true
+			limestone_bricks = true
+			jasper_bricks = true
+			shale_bricks = true
+			myalite_bricks = true
+
+		[types.cut_block_type.supplementaries]
+			fine_wood = true
+			lapis_bricks = true
+			ash_bricks = true
+			stone_tile = true
+			blackstone_tile = true
+
+		[types.cut_block_type.malum]
+			tainted_rock = true
+			smooth_tainted_rock = true
+			polished_tainted_rock = true
+			tainted_rock_bricks = true
+			tainted_rock_tiles = true
+			small_tainted_rock_bricks = true
+			runic_tainted_rock_bricks = true
+			runic_tainted_rock_tiles = true
+			runic_small_tainted_rock_bricks = true
+			twisted_rock = true
+			smooth_twisted_rock = true
+			polished_twisted_rock = true
+			twisted_rock_bricks = true
+			twisted_rock_tiles = true
+			small_twisted_rock_bricks = true
+			runic_twisted_rock_bricks = true
+			runic_twisted_rock_tiles = true
+			runic_small_twisted_rock_bricks = true
+			runewood_boards = true
+			vertical_runewood_boards = true
+			runewood_planks = true
+			rustic_runewood_planks = true
+			vertical_runewood_planks = true
+			vertical_rustic_runewood_planks = true
+			runewood_tiles = true
+			rustic_runewood_tiles = true
+			soulwood_boards = true
+			vertical_soulwood_boards = true
+			soulwood_planks = true
+			rustic_soulwood_planks = true
+			vertical_soulwood_planks = true
+			vertical_rustic_soulwood_planks = true
+			soulwood_tiles = true
+			rustic_soulwood_tiles = true
+
+		[types.cut_block_type.terramity]
+			void_tile = true
+			igneostone = true
+			polished_igneostone = true
+			igneostone_brick = true
+			igneostone_tile = true
+			daemonium_plating = true
+			void_panelling = true
+			nyxium_panelling = true
+			nyxium_brick = true
+			nyxium_tile = true
+			nyxium_plating = true
+			stone_tile = true
+			dungeon_brick = true
+			dungeon_tile = true
+			dungeon_block = true
+			reinforced_blackstone = true
+			reinforced_blackstone_brick = true
+			reinforced_blackstone_tile = true
+			reinforced_red_nether_brick = true
+			moonstone = true
+			polished_moonstone = true
+			moonstone_brick = true
+			moonstone_tile = true
+
+		[types.cut_block_type.rechiseled]
+			amethyst_block_beams = true
+			amethyst_block_bordered_diagonal_tiles = true
+			amethyst_block_bricks = true
+			amethyst_block_cut = true
+			amethyst_block_diagonal_tiles = true
+			amethyst_block_edged = true
+			amethyst_block_jewel = true
+			amethyst_block_pillar = true
+			amethyst_block_polished = true
+			amethyst_block_shiny = true
+			amethyst_block_smooth = true
+			amethyst_block_tiles = true
+			acacia_planks_beams = true
+			acacia_planks_brick_pattern = true
+			acacia_planks_brick_paving = true
+			acacia_planks_bricks = true
+			acacia_planks_crate = true
+			acacia_planks_diagonal_stripes = true
+			acacia_planks_diagonal_tiles = true
+			acacia_planks_dotted = true
+			acacia_planks_flooring = true
+			acacia_planks_large_tiles = true
+			acacia_planks_mosaic = true
+			acacia_planks_pattern = true
+			acacia_planks_rotated_bricks = true
+			acacia_planks_small_bricks = true
+			acacia_planks_small_tiles = true
+			acacia_planks_squares = true
+			acacia_planks_tiles = true
+			acacia_planks_wavy = true
+			acacia_planks_woven = true
+			andesite_brick_pattern = true
+			andesite_brick_paving = true
+			andesite_bricks = true
+			andesite_diagonal_bricks = true
+			andesite_dotted = true
+			andesite_paving = true
+			andesite_rotated_bricks = true
+			andesite_squares = true
+			andesite_tiles = true
+			andesite_wavy = true
+			basalt_beams = true
+			basalt_bordered = true
+			basalt_bordered_polished = true
+			basalt_bricks = true
+			basalt_chiseled_piglin = true
+			basalt_diagonal_tiles = true
+			basalt_pattern = true
+			basalt_patterned = true
+			basalt_tiles = true
+			bamboo_planks_beams = true
+			bamboo_planks_brick_pattern = true
+			bamboo_planks_brick_paving = true
+			bamboo_planks_bricks = true
+			bamboo_planks_crate = true
+			bamboo_planks_diagonal_stripes = true
+			bamboo_planks_diagonal_tiles = true
+			bamboo_planks_dotted = true
+			bamboo_planks_flooring = true
+			bamboo_planks_large_tiles = true
+			bamboo_planks_pattern = true
+			bamboo_planks_rotated_bricks = true
+			bamboo_planks_small_bricks = true
+			bamboo_planks_small_tiles = true
+			bamboo_planks_squares = true
+			bamboo_planks_tiles = true
+			bamboo_planks_wavy = true
+			bamboo_planks_woven = true
+			birch_planks_beams = true
+			birch_planks_brick_pattern = true
+			birch_planks_brick_paving = true
+			birch_planks_bricks = true
+			birch_planks_crate = true
+			birch_planks_diagonal_stripes = true
+			birch_planks_diagonal_tiles = true
+			birch_planks_dotted = true
+			birch_planks_flooring = true
+			birch_planks_large_tiles = true
+			birch_planks_mosaic = true
+			birch_planks_pattern = true
+			birch_planks_rotated_bricks = true
+			birch_planks_small_bricks = true
+			birch_planks_small_tiles = true
+			birch_planks_squares = true
+			birch_planks_tiles = true
+			birch_planks_wavy = true
+			birch_planks_woven = true
+			blackstone_brick_pattern = true
+			blackstone_brick_paving = true
+			blackstone_diagonal_bricks = true
+			blackstone_tiles = true
+			blackstone_rotated_bricks = true
+			blue_ice_bordered = true
+			blue_ice_bricks = true
+			blue_ice_chiseled = true
+			blue_ice_cone = true
+			blue_ice_cracked = true
+			blue_ice_patterned = true
+			blue_ice_pillar = true
+			blue_ice_rocky = true
+			blue_ice_slanted_tiles = true
+			blue_ice_tiles = true
+			bone_block_bordered = true
+			bone_block_bundled = true
+			bone_block_chiseled = true
+			bone_block_cracked = true
+			bone_block_decorated = true
+			bone_block_decorated_bordered = true
+			bone_block_inverted_tiles = true
+			bone_block_patterned = true
+			bone_block_pillar = true
+			bone_block_rib = true
+			bone_block_skull = true
+			bone_block_smooth = true
+			cherry_planks_beams = true
+			cherry_planks_brick_pattern = true
+			cherry_planks_brick_paving = true
+			cherry_planks_bricks = true
+			cherry_planks_crate = true
+			cherry_planks_diagonal_stripes = true
+			cherry_planks_diagonal_tiles = true
+			cherry_planks_dotted = true
+			cherry_planks_flooring = true
+			cherry_planks_large_tiles = true
+			cherry_planks_mosaic = true
+			cherry_planks_pattern = true
+			cherry_planks_rotated_bricks = true
+			cherry_planks_small_bricks = true
+			cherry_planks_small_tiles = true
+			cherry_planks_squares = true
+			cherry_planks_tiles = true
+			cherry_planks_wavy = true
+			cherry_planks_woven = true
+			coal_block_carved = true
+			coal_block_chiseled = true
+			coal_block_circles = true
+			coal_block_compacted = true
+			coal_block_ovals = true
+			coal_block_pattern = true
+			coal_block_pillar = true
+			coal_block_polished = true
+			coal_block_rotated_bricks = true
+			coal_block_small_tiles = true
+			coal_block_stripes = true
+			cobbled_deepslate_beams = true
+			cobbled_deepslate_brick_pattern = true
+			cobbled_deepslate_brick_paving = true
+			cobbled_deepslate_bricks = true
+			cobbled_deepslate_large_tiles = true
+			cobbled_deepslate_paving = true
+			cobbled_deepslate_pillar = true
+			cobbled_deepslate_pulverized = true
+			cobbled_deepslate_rotated_bricks = true
+			cobbled_deepslate_small_tiles = true
+			cobbled_deepslate_squares = true
+			cobbled_deepslate_stripes = true
+			cobbled_deepslate_tiles = true
+			cobbled_deepslate_worn_stripes = true
+			cobblestone_beams = true
+			cobblestone_brick_pattern = true
+			cobblestone_brick_paving = true
+			cobblestone_chiseled_border = true
+			cobblestone_crosses = true
+			cobblestone_dented = true
+			cobblestone_inverted_dented = true
+			cobblestone_large_squares = true
+			cobblestone_paving = true
+			cobblestone_pillar = true
+			cobblestone_polished = true
+			cobblestone_pulverized = true
+			cobblestone_rotated_bricks = true
+			cobblestone_sheared = true
+			cobblestone_small_tiles = true
+			cobblestone_squares = true
+			cobblestone_stripes = true
+			cobblestone_tiles = true
+			cobblestone_worn_stripes = true
+			copper_block_bars = true
+			copper_block_circles = true
+			copper_block_cone = true
+			copper_block_gears = true
+			copper_block_lines = true
+			copper_block_pattern = true
+			copper_block_pillar = true
+			copper_block_polished = true
+			copper_block_shafts = true
+			copper_block_small_bricks = true
+			copper_block_smooth = true
+			crimson_planks_beams = true
+			crimson_planks_brick_pattern = true
+			crimson_planks_brick_paving = true
+			crimson_planks_bricks = true
+			crimson_planks_crate = true
+			crimson_planks_diagonal_stripes = true
+			crimson_planks_diagonal_tiles = true
+			crimson_planks_dotted = true
+			crimson_planks_flooring = true
+			crimson_planks_large_tiles = true
+			crimson_planks_mosaic = true
+			crimson_planks_pattern = true
+			crimson_planks_rotated_bricks = true
+			crimson_planks_small_bricks = true
+			crimson_planks_small_tiles = true
+			crimson_planks_squares = true
+			crimson_planks_tiles = true
+			crimson_planks_wavy = true
+			crimson_planks_woven = true
+			dark_oak_planks_beams = true
+			dark_oak_planks_brick_pattern = true
+			dark_oak_planks_brick_paving = true
+			dark_oak_planks_bricks = true
+			dark_oak_planks_crate = true
+			dark_oak_planks_diagonal_stripes = true
+			dark_oak_planks_diagonal_tiles = true
+			dark_oak_planks_dotted = true
+			dark_oak_planks_flooring = true
+			dark_oak_planks_large_tiles = true
+			dark_oak_planks_mosaic = true
+			dark_oak_planks_pattern = true
+			dark_oak_planks_rotated_bricks = true
+			dark_oak_planks_small_bricks = true
+			dark_oak_planks_small_tiles = true
+			dark_oak_planks_squares = true
+			dark_oak_planks_tiles = true
+			dark_oak_planks_wavy = true
+			dark_oak_planks_woven = true
+			dark_prismarine_beams = true
+			dark_prismarine_brick_paving = true
+			dark_prismarine_bricks = true
+			dark_prismarine_dotted = true
+			dark_prismarine_fabric = true
+			dark_prismarine_large_tiles = true
+			dark_prismarine_rotated_bricks = true
+			dark_prismarine_rows = true
+			dark_prismarine_squares = true
+			dark_prismarine_tiles = true
+			dark_prismarine_wavy = true
+			dark_prismarine_woven = true
+			diamond_block_chiseled = true
+			diamond_block_chiseled_cubes = true
+			diamond_block_diagonal_tiles = true
+			diamond_block_grid = true
+			diamond_block_jewel_block = true
+			diamond_block_polished = true
+			diamond_block_rhombuses = true
+			diamond_block_shiny = true
+			diamond_block_shiny_bordered = true
+			diamond_block_small_tiles = true
+			diamond_block_smooth = true
+			diorite_brick_pattern = true
+			diorite_brick_paving = true
+			diorite_bricks = true
+			diorite_diagonal_bricks = true
+			diorite_dotted = true
+			diorite_paving = true
+			diorite_rotated_bricks = true
+			diorite_squares = true
+			diorite_tiles = true
+			diorite_wavy = true
+			dirt_blobs = true
+			dirt_bricks = true
+			dirt_chunks = true
+			dirt_clumps = true
+			dirt_cobbled = true
+			dirt_grooves = true
+			dirt_large_tiles = true
+			dirt_muddy = true
+			dirt_small_bricks = true
+			dirt_small_tiles = true
+			dirt_smooth_clumps = true
+			dirt_soil = true
+			dirt_squares = true
+			dirt_tiles = true
+			dirt_tilled = true
+			emerald_block_bordered_crosses = true
+			emerald_block_bordered_plating = true
+			emerald_block_chiseled = true
+			emerald_block_clovers = true
+			emerald_block_crosses = true
+			emerald_block_crystal = true
+			emerald_block_patterned = true
+			emerald_block_patterned_squares = true
+			emerald_block_pillar = true
+			emerald_block_plating = true
+			emerald_block_polished = true
+			emerald_block_smooth = true
+			emerald_block_striped = true
+			emerald_block_waxed = true
+			end_stone_blobs = true
+			end_stone_brick_pattern = true
+			end_stone_brick_paving = true
+			end_stone_chiseled = true
+			end_stone_crushed = true
+			end_stone_diagonal_bricks = true
+			end_stone_mesh = true
+			end_stone_paving = true
+			end_stone_polished = true
+			end_stone_rotated_bricks = true
+			end_stone_scales = true
+			end_stone_small_tiles = true
+			end_stone_spiral_pattern = true
+			end_stone_squares = true
+			end_stone_tiles = true
+			glowstone_brick_pattern = true
+			glowstone_brick_paving = true
+			glowstone_bricks = true
+			glowstone_crushed = true
+			glowstone_large_tiles = true
+			glowstone_rotated_bricks = true
+			glowstone_small_tiles = true
+			glowstone_smooth = true
+			glowstone_tiles = true
+			gold_block_beams = true
+			gold_block_bordered = true
+			gold_block_lines = true
+			gold_block_pattern = true
+			gold_block_polished = true
+			gold_block_scales = true
+			gold_block_small_bricks = true
+			gold_block_small_tiles = true
+			gold_block_striped = true
+			gold_block_smooth = true
+			gold_block_tiles = true
+			granite_brick_pattern = true
+			granite_brick_paving = true
+			granite_bricks = true
+			granite_diagonal_bricks = true
+			granite_dotted = true
+			granite_paving = true
+			granite_rotated_bricks = true
+			granite_squares = true
+			granite_tiles = true
+			granite_wavy = true
+			iron_block_bordered = true
+			iron_block_chiseled = true
+			iron_block_framed = true
+			iron_block_gears = true
+			iron_block_lines = true
+			iron_block_patterned = true
+			iron_block_pipes = true
+			iron_block_plated = true
+			iron_block_polished = true
+			iron_block_processed = true
+			iron_block_pulverized = true
+			iron_block_reinforced = true
+			iron_block_sheets = true
+			iron_block_small_bricks = true
+			iron_block_smooth = true
+			jungle_planks_beams = true
+			jungle_planks_brick_pattern = true
+			jungle_planks_brick_paving = true
+			jungle_planks_bricks = true
+			jungle_planks_crate = true
+			jungle_planks_diagonal_stripes = true
+			jungle_planks_diagonal_tiles = true
+			jungle_planks_dotted = true
+			jungle_planks_flooring = true
+			jungle_planks_large_tiles = true
+			jungle_planks_mosaic = true
+			jungle_planks_pattern = true
+			jungle_planks_rotated_bricks = true
+			jungle_planks_small_bricks = true
+			jungle_planks_small_tiles = true
+			jungle_planks_squares = true
+			jungle_planks_tiles = true
+			jungle_planks_wavy = true
+			jungle_planks_woven = true
+			lapis_block_bordered = true
+			lapis_block_chiseled = true
+			lapis_block_cobbled = true
+			lapis_block_crushed = true
+			lapis_block_decorated = true
+			lapis_block_glossy = true
+			lapis_block_inverted_tiles = true
+			lapis_block_mosaic = true
+			lapis_block_pattern = true
+			lapis_block_pillar = true
+			lapis_block_polished = true
+			lapis_block_scales = true
+			lapis_block_small_tiles = true
+			lapis_block_smooth = true
+			lapis_block_stripes = true
+			lapis_block_swirling = true
+			lapis_block_tiles = true
+			mangrove_planks_beams = true
+			mangrove_planks_brick_pattern = true
+			mangrove_planks_brick_paving = true
+			mangrove_planks_bricks = true
+			mangrove_planks_crate = true
+			mangrove_planks_diagonal_stripes = true
+			mangrove_planks_diagonal_tiles = true
+			mangrove_planks_dotted = true
+			mangrove_planks_flooring = true
+			mangrove_planks_large_tiles = true
+			mangrove_planks_mosaic = true
+			mangrove_planks_pattern = true
+			mangrove_planks_rotated_bricks = true
+			mangrove_planks_small_bricks = true
+			mangrove_planks_small_tiles = true
+			mangrove_planks_squares = true
+			mangrove_planks_tiles = true
+			mangrove_planks_wavy = true
+			mangrove_planks_woven = true
+			mossy_cobblestone_beams = true
+			mossy_cobblestone_dented = true
+			mossy_cobblestone_inverted_dented = true
+			mossy_cobblestone_paving = true
+			mossy_cobblestone_small_tiles = true
+			mossy_cobblestone_squares = true
+			mossy_cobblestone_stripes = true
+			mossy_cobblestone_worn_stripes = true
+			netherrack_beams = true
+			netherrack_brick_pattern = true
+			netherrack_brick_paving = true
+			netherrack_bricks = true
+			netherrack_dented = true
+			netherrack_rotated_bricks = true
+			netherrack_small_tiles = true
+			netherrack_stripes = true
+			netherrack_tiles = true
+			nether_bricks_beams = true
+			nether_bricks_brick_pattern = true
+			nether_bricks_brick_paving = true
+			nether_bricks_chiseled_squares = true
+			nether_bricks_diagonal_bricks = true
+			nether_bricks_large_bricks = true
+			nether_bricks_large_tiles = true
+			nether_bricks_rotated_bricks = true
+			nether_bricks_small_tiles = true
+			nether_bricks_smooth = true
+			nether_bricks_squares = true
+			nether_bricks_tiles = true
+			netherite_block_beams = true
+			netherite_block_bricks = true
+			netherite_block_chiseled = true
+			netherite_block_compacted = true
+			netherite_block_decorated = true
+			netherite_block_diagonal_tiles = true
+			netherite_block_indented = true
+			netherite_block_meteoric = true
+			netherite_block_patterned = true
+			netherite_block_pillar = true
+			netherite_block_small_tiles = true
+			netherite_block_smooth = true
+			oak_planks_beams = true
+			oak_planks_brick_pattern = true
+			oak_planks_brick_paving = true
+			oak_planks_bricks = true
+			oak_planks_crate = true
+			oak_planks_diagonal_stripes = true
+			oak_planks_diagonal_tiles = true
+			oak_planks_dotted = true
+			oak_planks_flooring = true
+			oak_planks_large_tiles = true
+			oak_planks_mosaic = true
+			oak_planks_pattern = true
+			oak_planks_rotated_bricks = true
+			oak_planks_small_bricks = true
+			oak_planks_small_tiles = true
+			oak_planks_squares = true
+			oak_planks_tiles = true
+			oak_planks_wavy = true
+			oak_planks_woven = true
+			obsidian_bordered = true
+			obsidian_brick_pattern = true
+			obsidian_brick_paving = true
+			obsidian_bricks = true
+			obsidian_chiseled = true
+			obsidian_chiseled_circles = true
+			obsidian_chiseled_creeper = true
+			obsidian_chiseled_skeleton = true
+			obsidian_dark = true
+			obsidian_large_tiles = true
+			obsidian_pillars = true
+			obsidian_rotated_bricks = true
+			obsidian_spots = true
+			obsidian_squares = true
+			obsidian_stripes = true
+			obsidian_tiles = true
+			prismarine_bricks_beams = true
+			prismarine_bricks_brick_pattern = true
+			prismarine_bricks_brick_paving = true
+			prismarine_bricks_bricks = true
+			prismarine_bricks_chiseled_circles = true
+			prismarine_bricks_chiseled_squares = true
+			prismarine_bricks_diagonal_bricks = true
+			prismarine_bricks_diagonal_tiles = true
+			prismarine_bricks_dotted = true
+			prismarine_bricks_pillars = true
+			prismarine_bricks_polished = true
+			prismarine_bricks_rotated_bricks = true
+			prismarine_bricks_rows = true
+			prismarine_bricks_small_tiles = true
+			prismarine_bricks_squares = true
+			prismarine_bricks_tiles = true
+			prismarine_bricks_wavy = true
+			prismarine_bricks_woven = true
+			purpur_brick_pattern = true
+			purpur_brick_paving = true
+			purpur_bricks = true
+			purpur_diagonal_bricks = true
+			purpur_diagonal_tiles = true
+			purpur_dotted = true
+			purpur_fabric = true
+			purpur_jagged_pattern = true
+			purpur_large_tiles = true
+			purpur_organic_pattern = true
+			purpur_pillar = true
+			purpur_rotated_bricks = true
+			purpur_slanted_tiles = true
+			purpur_small_tiles = true
+			purpur_spiral_pattern = true
+			purpur_squares = true
+			purpur_woven = true
+			quartz_block_bordered = true
+			quartz_block_brick_paving = true
+			quartz_block_chiseled_pillar = true
+			quartz_block_chiseled_squares = true
+			quartz_block_crosses = true
+			quartz_block_diagonal_tiles = true
+			quartz_block_pattern = true
+			quartz_block_rotated_bricks = true
+			quartz_block_rows = true
+			quartz_block_scales = true
+			quartz_block_small_tiles = true
+			quartz_block_squares = true
+			quartz_block_stripes = true
+			quartz_block_tiles = true
+			red_nether_bricks_beams = true
+			red_nether_bricks_brick_pattern = true
+			red_nether_bricks_brick_paving = true
+			red_nether_bricks_chiseled_squares = true
+			red_nether_bricks_diagonal_bricks = true
+			red_nether_bricks_large_bricks = true
+			red_nether_bricks_large_tiles = true
+			red_nether_bricks_rotated_bricks = true
+			red_nether_bricks_small_tiles = true
+			red_nether_bricks_smooth = true
+			red_nether_bricks_squares = true
+			red_nether_bricks_tiles = true
+			red_sandstone_brick_pattern = true
+			red_sandstone_brick_paving = true
+			red_sandstone_bricks = true
+			red_sandstone_diagonal_bricks = true
+			red_sandstone_large_tiles = true
+			red_sandstone_polished = true
+			red_sandstone_rotated_bricks = true
+			red_sandstone_tiles = true
+			redstone_block_bordered = true
+			redstone_block_bricks = true
+			redstone_block_brick_bordered = true
+			redstone_block_chiseled_clovers = true
+			redstone_block_circles = true
+			redstone_block_compressed = true
+			redstone_block_crushed = true
+			redstone_block_diagonal_tiles = true
+			redstone_block_patterned = true
+			redstone_block_paving = true
+			redstone_block_pillar = true
+			redstone_block_polished = true
+			redstone_block_scales = true
+			redstone_block_small_tiles = true
+			redstone_block_smooth = true
+			sandstone_brick_pattern = true
+			sandstone_brick_paving = true
+			sandstone_bricks = true
+			sandstone_diagonal_bricks = true
+			sandstone_large_tiles = true
+			sandstone_polished = true
+			sandstone_rotated_bricks = true
+			sandstone_tiles = true
+			spruce_planks_beams = true
+			spruce_planks_brick_pattern = true
+			spruce_planks_brick_paving = true
+			spruce_planks_bricks = true
+			spruce_planks_crate = true
+			spruce_planks_diagonal_stripes = true
+			spruce_planks_diagonal_tiles = true
+			spruce_planks_dotted = true
+			spruce_planks_flooring = true
+			spruce_planks_large_tiles = true
+			spruce_planks_mosaic = true
+			spruce_planks_pattern = true
+			spruce_planks_rotated_bricks = true
+			spruce_planks_small_bricks = true
+			spruce_planks_small_tiles = true
+			spruce_planks_squares = true
+			spruce_planks_tiles = true
+			spruce_planks_wavy = true
+			spruce_planks_woven = true
+			stone_big_tiles = true
+			stone_bordered = true
+			stone_brick_pattern = true
+			stone_brick_paving = true
+			stone_cobbled = true
+			stone_crushed = true
+			stone_diagonal_bricks = true
+			stone_path = true
+			stone_rotated_bricks = true
+			stone_slated = true
+			stone_small_bricks = true
+			stone_small_tiles = true
+			stone_smooth_brick_paving = true
+			stone_smooth_large_tiles = true
+			stone_smooth_rotated_bricks = true
+			stone_smooth_tiles = true
+			stone_squares = true
+			stone_tiles = true
+			stone_waves = true
+			warped_planks_beams = true
+			warped_planks_brick_pattern = true
+			warped_planks_brick_paving = true
+			warped_planks_bricks = true
+			warped_planks_crate = true
+			warped_planks_diagonal_stripes = true
+			warped_planks_diagonal_tiles = true
+			warped_planks_dotted = true
+			warped_planks_flooring = true
+			warped_planks_large_tiles = true
+			warped_planks_mosaic = true
+			warped_planks_pattern = true
+			warped_planks_rotated_bricks = true
+			warped_planks_small_bricks = true
+			warped_planks_small_tiles = true
+			warped_planks_squares = true
+			warped_planks_tiles = true
+			warped_planks_wavy = true
+			warped_planks_woven = true
+
+		[types.cut_block_type.hexerei]
+			mahogany = true
+			polished_mahogany = true
+			willow = true
+			polished_willow = true
+			witch_hazel = true
+			polished_witch_hazel = true
+
+		[types.cut_block_type.vs_clockwork]
+			smooth_wanderlite = true
+
+		[types.cut_block_type.deep_aether]
+			roseroot = true
+			yagroot = true
+			cruderoot = true
+			conberry = true
+			sunroot = true
+			cobbled_aseterite = true
+			aseterite = true
+			polished_aseterite = true
+			aseterite_bricks = true
+			raw_clorite = true
+			clorite = true
+			polished_clorite = true
+			holystone_tile = true
+			mossy_holystone_brick = true
+			mossy_holystone_tile = true
+			big_holystone_bricks = true
+			aether_mud_bricks = true
+			gilded_holystone_brick = true
+			blightmoss_holystone_brick = true
+			gilded_holystone_tile = true
+			blightmoss_holystone_tile = true
+
+		[types.cut_block_type.the_bumblezone]
+			ancient_wax_bricks = true
+			ancient_wax_diamond = true
+			ancient_wax_compound_eyes = true
+
+		[types.cut_block_type.vinery]
+			dark_cherry = true
+			loam = true
+			coarse_dirt = true
+			dirt = true
+			grass = true
+			dirt_path = true
+
+		[types.cut_block_type.meadow]
+			limestone = true
+			cobbled_limestone = true
+			limestone_brick = true
+			mossy_cobbled_limestone = true
+			mossy_limestone_brick = true
+			pine = true
+
+	[types.cake]
+
+		[types.cake.twilightdelight]
+			aurora_cake = true
+			torchberry_cake = true
+			phytochemical_cake = true
+			glacier_cake = true
+
+		[types.cake.neapolitan]
+			vanilla_cake = true
+			chocolate_cake = true
+			strawberry_cake = true
+			banana_cake = true
+			mint_cake = true
+			adzuki_cake = true
+
+		[types.cake.createaddition]
+			chocolate_cake = true
+			honey_cake = true
+
+	[types.wood_type]
+
+		[types.wood_type.botania]
+			livingwood = true
+			dreamwood = true
+
+		[types.wood_type.upgrade_aquatic]
+			driftwood = true
+			river = true
+
+		[types.wood_type.atmospheric]
+			grimwood = true
+			rosewood = true
+			morado = true
+			yucca = true
+			aspen = true
+			laurel = true
+			kousa = true
+
+		[types.wood_type.deeperdarker]
+			bloom = true
+			echo = true
+
+		[types.wood_type.integrateddynamics]
+			menril = true
+
+		[types.wood_type.domum_ornamentum]
+			cactus = true
+			cactus_extra = true
+
+		[types.wood_type.ars_nouveau]
+			archwood = true
+
+		[types.wood_type.gardens_of_the_dead]
+			soulblight = true
+			whistlecane = true
+
+		[types.wood_type.ecologics]
+			flowering_azalea = true
+			azalea = true
+			coconut = true
+			walnut = true
+
+		[types.wood_type.quark]
+			azalea = true
+			ancient = true
+			blossom = true
+
+		[types.wood_type.biomesoplenty]
+			fir = true
+			pine = true
+			maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.wood_type.ad_astra]
+			aeronos = true
+			strophar = true
+			glacian = true
+
+		[types.wood_type.aether]
+			skyroot = true
+
+		[types.wood_type.twilightforest]
+			twilight_oak = true
+			canopy = true
+			mangrove = true
+			dark = true
+			time = true
+			transformation = true
+			mining = true
+			sorting = true
+
+		[types.wood_type.valhelsia_structures]
+			lapidified_jungle = true
+
+		[types.wood_type.undergarden]
+			smogstem = true
+			wigglewood = true
+			grongle = true
+
+		[types.wood_type.sullysmod]
+			petrified = true
+
+		[types.wood_type.enlightened_end]
+			indigo = true
+			cerulean = true
+
+		[types.wood_type.endergetic]
+			poise = true
+
+		[types.wood_type.autumnity]
+			maple = true
+
+		[types.wood_type.alexscaves]
+			pewen = true
+			thornwood = true
+
+		[types.wood_type.forbidden_arcanus]
+			fungyss = true
+			aurum = true
+			edelwood = true
+
+		[types.wood_type.malum]
+			runewood = true
+			soulwood = true
+
+		[types.wood_type.hexerei]
+			mahogany = true
+			willow = true
+			witch_hazel = true
+
+		[types.wood_type.deep_aether]
+			roseroot = true
+			yagroot = true
+			cruderoot = true
+			conberry = true
+			sunroot = true
+
+		[types.wood_type.vinery]
+			dark_cherry = true
+
+		[types.wood_type.meadow]
+			pine = true
+
+	[types.leaves_type]
+
+		[types.leaves_type.ecologics]
+			coconut = true
+			walnut = true
+
+		[types.leaves_type.ars_nouveau]
+			blue_archwood = true
+			green_archwood = true
+			purple_archwood = true
+			red_archwood = true
+
+		[types.leaves_type.ars_elemental]
+			yellow_archwood = true
+
+		[types.leaves_type.biomesoplenty]
+			origin = true
+			flowering_oak = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			rainbow_birch = true
+			snowblossom = true
+			null = true
+			cypress = true
+			fir = true
+			pine = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
+
+		[types.leaves_type.twilightforest]
+			beanstalk = true
+			thorn = true
+			twilight_oak = true
+			canopy = true
+			mangrove = true
+			dark = true
+			rainbow_oak = true
+			time = true
+			transformation = true
+			mining = true
+			sorting = true
+
+		[types.leaves_type.aether]
+			golden_oak = true
+			holiday = true
+			decorated_holiday = true
+			crystal = true
+			crystal_fruit = true
+			skyroot = true
+
+		[types.leaves_type.autumnity]
+			yellow_maple = true
+			orange_maple = true
+			red_maple = true
+			maple = true
+
+		[types.leaves_type.alexscaves]
+			ancient = true
+
+		[types.leaves_type.integrateddynamics]
+			menril = true
+
+		[types.leaves_type.ad_astra]
+			glacian = true
+
+		[types.leaves_type.twilightdelight]
+			ironwood = true
+
+		[types.leaves_type.deeperdarker]
+			echo = true
+
+		[types.leaves_type.undergarden]
+			smogstem = true
+			wigglewood = true
+			grongle = true
+
+		[types.leaves_type.upgrade_aquatic]
+			river = true
+
+		[types.leaves_type.forbidden_arcanus]
+			aurum = true
+			nuggety_aurum = true
+
+		[types.leaves_type.atmospheric]
+			rosewood = true
+			morado = true
+			flowering_morado = true
+			yucca = true
+			aspen = true
+			green_aspen = true
+			laurel = true
+			dry_laurel = true
+			kousa = true
+			currant = true
+			grimwood = true
+
+		[types.leaves_type.quark]
+			ancient = true
+			blue_blossom = true
+			lavender_blossom = true
+			orange_blossom = true
+			yellow_blossom = true
+			red_blossom = true
+
+		[types.leaves_type.malum]
+			runewood = true
+			azure_runewood = true
+			soulwood = true
+			budding_soulwood = true
+
+		[types.leaves_type.hexerei]
+			mahogany = true
+			willow = true
+			witch_hazel = true
+
+		[types.leaves_type.deep_aether]
+			roseroot = true
+			flowering_roseroot = true
+			blue_roseroot = true
+			flowering_blue_roseroot = true
+			yagroot = true
+			cruderoot = true
+			conberry = true
+			sunroot = true
+
+		[types.leaves_type.vinery]
+			grapevine = true
+			dark_cherry = true
+			apple = true
+
+		[types.leaves_type.meadow]
+			pine = true
+
+#Disables specific entries
+[entries]
+
+	[entries.wood_type]
+
+		[entries.wood_type.boatload]
+			large_boat = true
+			furnace_boat = true
+
+		[entries.wood_type.valhelsia_structures]
+			bundled_posts = true
+			post = true
+			bundled_stripped_posts = true
+			stripped_post = true
+			cut_post = true
+			cut_stripped_post = true
+
+		[entries.wood_type.mcwtrpdoors]
+			ranch_trapdoor = true
+			classic_trapdoor = true
+			bamboo_trapdoor = true
+			beach_trapdoor = true
+			swamp_trapdoor = true
+			barn_trapdoor = true
+			four_panel_trapdoor = true
+			glass_trapdoor = true
+			barred_trapdoor = true
+			blossom_trapdoor = true
+			tropical_trapdoor = true
+			cottage_trapdoor = true
+			paper_trapdoor = true
+			bark_trapdoor = true
+			mystic_trapdoor = true
+			barrel_trapdoor = true
+			whispering_trapdoor = true
+
+		[entries.wood_type.valhelsia_furniture]
+			stool = true
+			hay_chair = true
+			chair = true
+			table = true
+			desk_drawer = true
+			desk = true
+
+		[entries.wood_type.mcwbridges]
+			bridge_pier = true
+			rope_bridge_stair = true
+			log_bridge_stair = true
+			rail_bridge = true
+			rope_bridge = true
+			log_bridge_middle = true
+
+		[entries.wood_type.create]
+			window_pane = true
+			window = true
+
+		[entries.wood_type.woodworks]
+			chest = true
+			beehive = true
+			ladder = true
+			trapped_chest = true
+			boards = true
+			bookshelf = true
+			chiseled_bookshelf = true
+
+		[entries.wood_type.quark]
+			vertical_planks = true
+			chest = true
+			ladder = true
+			hollow_log = true
+			post = true
+			trapped_chest = true
+			bookshelf = true
+			stripped_post = true
+			vertical_slab = true
+
+		[entries.wood_type.twilightforest]
+			banister = true
+			hollow_log_climbable = true
+			hollow_log_horizontal = true
+			hollow_log_vertical = true
+
+		[entries.wood_type.hearth_and_home]
+			sanded_wood = true
+			lattice = true
+			parquet = true
+			vertical_trim = true
+			trim = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.twigs]
+			table = true
+
+		[entries.wood_type.storagedrawers]
+			half_drawers_1 = true
+			half_drawers_4 = true
+			half_drawers_2 = true
+			trim = true
+			full_drawers_2 = true
+			full_drawers_4 = true
+			full_drawers_1 = true
+
+		[entries.wood_type.refurbished_furniture]
+			storage_cabinet = true
+			storage_jar = true
+			kitchen_cabinetry = true
+			crate = true
+			desk = true
+			chair = true
+			light_ceiling_fan = true
+			cutting_board = true
+			drawer = true
+			table = true
+			mail_box = true
+			dark_ceiling_fan = true
+			kitchen_sink = true
+			toilet = true
+			lattice_fence = true
+			basin = true
+			kitchen_drawer = true
+			lattice_fence_gate = true
+			bath = true
+			kitchen_storage_cabinet = true
+
+	[entries.leaves_type]
+
+		[entries.leaves_type.quark]
+			hedge = true
+			leaf_carpet = true
+
+		[entries.leaves_type.woodworks]
+			leaf_pile = true
+
+		[entries.leaves_type.refurbished_furniture]
+			hedge = true
+

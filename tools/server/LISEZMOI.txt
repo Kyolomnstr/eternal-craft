@@ -1,0 +1,37 @@
+ETERNAL CRAFT {{VERSION}} - SERVEUR
+===================================
+
+Minecraft {{MC}}, Forge {{FORGE}}. Il faut Java 17 (par exemple Eclipse Temurin 17).
+
+1. Decompresse ce dossier ou tu veux heberger le serveur.
+2. Ouvre user_jvm_args.txt et regle la memoire (-Xmx8G par defaut).
+3. Lance start.bat (Windows) ou start.sh (Linux / macOS) une premiere fois.
+   Le script :
+     - telecharge et installe Forge {{FORGE}} depuis le site officiel de Forge,
+     - telecharge tous les mods et les configs du pack depuis GitHub
+       (seulement les mods utiles au serveur),
+     - s'arrete en te demandant d'accepter l'EULA.
+4. Ouvre eula.txt et remplace eula=false par eula=true
+   (c'est accepter le CLUF de Minecraft : https://aka.ms/MinecraftEULA).
+5. Relance start.bat / start.sh. Le serveur demarre.
+6. Dans la console du serveur, ajoute tes amis a la liste blanche :
+     whitelist add <pseudo>
+   et donne-toi les droits d'admin :
+     op <ton pseudo>
+
+MISES A JOUR
+A chaque demarrage, start.bat / start.sh remet le serveur a jour avec la
+derniere version du pack publiee sur GitHub. Il suffit donc de redemarrer.
+
+REMETTRE TON MONDE
+Pour jouer sur un monde solo existant, copie son dossier ici et renomme-le
+"world" (ou change level-name dans server.properties). Fais toujours une
+sauvegarde avant.
+
+PORT
+Le serveur ecoute sur le port 25565. Pour que des amis hors de chez toi se
+connectent, il faut ouvrir ce port sur la box, ou utiliser un VPN type
+Tailscale / ZeroTier.
+
+Valkyrien Skies : allow-flight=true est deja regle pour que les vaisseaux
+n'expulsent pas les joueurs pour "vol".

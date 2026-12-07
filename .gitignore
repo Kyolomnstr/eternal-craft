@@ -8,6 +8,8 @@
 !/mmc-pack.json
 !/tools/
 !/notes/
+!/pack/
+!/.gitattributes
 
 !/minecraft/
 /minecraft/*
@@ -23,3 +25,13 @@
 
 __pycache__/
 *.log
+
+# Donnees personnelles et caches : jamais publies (voir PACK_EXCLUDE dans tools/eternal.py).
+/minecraft/config/craftedcore/cache/
+/minecraft/config/voicechat/username-cache.json
+/minecraft/config/voicechat/player-volumes.properties
+/minecraft/config/resourceful-config-web.json
+/minecraft/config/cyclopscore-common.toml
+/minecraft/config/spark/activity.json
+/minecraft/config/toughasnails/
+/minecraft/config/colonyweb-common.toml
