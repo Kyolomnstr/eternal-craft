@@ -393,6 +393,27 @@ def modrinth_lookup(jar: Path) -> dict:
     return {"mod-id": v["project_id"], "version": v["id"], "url": f["url"], "sha512": f["hashes"]["sha512"]}
 
 
+def modrinth_bulk(sha1s: list[str]) -> dict[str, dict]:
+    """sha1 -> fichier Modrinth identique (requete en lecture seule)."""
+    import urllib.request
+
+    if not sha1s:
+        return {}
+    req = urllib.request.Request(
+        "https://api.modrinth.com/v2/version_files",
+        data=json.dumps({"hashes": sha1s, "algorithm": "sha1"}).encode(),
+        headers={"Content-Type": "application/json", "User-Agent": "eternal-craft-pack-tool"},
+    )
+    with urllib.request.urlopen(req, timeout=60) as r:
+        res = json.load(r)
+    out = {}
+    for h, v in res.items():
+        f = next((x for x in v["files"] if x["hashes"]["sha1"] == h), None)
+        if f:
+            out[h] = {"mod-id": v["project_id"], "version": v["id"], "url": f["url"], "sha512": f["hashes"]["sha512"]}
+    return out
+
+
 def pw_toml(name: str, filename: str, side: str, download: dict, update: dict) -> str:
     lines = [f"name = {toml_str(name)}", f"filename = {toml_str(filename)}", f"side = {toml_str(side)}", "", "[download]"]
     for k in ("url", "hash-format", "hash", "mode"):
@@ -419,7 +440,12 @@ def cmd_pack(version: str):
         data = tomllib.loads(f.read_text(encoding="utf-8"))
         by_file[data["filename"]] = (f.name.removesuffix(".pw.toml"), data)
 
-    missing, n_client = [], 0
+    # Fichiers CurseForge aussi publies sur Modrinth (meme sha1) : telecharges depuis
+    # Modrinth, ce qui evite les mods dont CurseForge bloque le telechargement automatique.
+    cf_hashes = [d.get("download", {}).get("hash") for _, d in by_file.values() if "curseforge" in d.get("update", {})]
+    on_modrinth = modrinth_bulk([h for h in cf_hashes if h])
+
+    missing, n_client, n_mr = [], 0, 0
     for jar in sorted(MODS.glob("*.jar"), key=lambda p: p.name.lower()):
         if jar.name in by_file:
             slug, data = by_file[jar.name]
@@ -427,8 +453,14 @@ def cmd_pack(version: str):
             upd = data.get("update", {})
             name = data.get("name", jar.stem)
             if "curseforge" in upd:
-                download = {"hash-format": dl["hash-format"], "hash": dl["hash"], "mode": "metadata:curseforge"}
                 update = {"curseforge": {"file-id": int(upd["curseforge"]["file-id"]), "project-id": int(upd["curseforge"]["project-id"])}}
+                mr = on_modrinth.get(dl["hash"])
+                if mr:
+                    download = {"url": mr["url"], "hash-format": "sha512", "hash": mr["sha512"]}
+                    update["modrinth"] = {"mod-id": mr["mod-id"], "version": mr["version"]}
+                    n_mr += 1
+                else:
+                    download = {"hash-format": dl["hash-format"], "hash": dl["hash"], "mode": "metadata:curseforge"}
             elif "modrinth" in upd:
                 download = {"url": dl["url"], "hash-format": dl["hash-format"], "hash": dl["hash"]}
                 update = {"modrinth": {"mod-id": upd["modrinth"]["mod-id"], "version": upd["modrinth"]["version"]}}
@@ -489,7 +521,7 @@ def cmd_pack(version: str):
     )
     (PACK / "pack.toml").write_text(pack, encoding="utf-8", newline="\n")
     n_mods = len(list((PACK / "mods").glob("*.pw.toml")))
-    print(f"pack/  : {n_mods} mods ({n_client} client), {len(files) - n_mods} fichiers de config")
+    print(f"pack/  : {n_mods} mods ({n_client} client, {n_mr} CurseForge servis par Modrinth), {len(files) - n_mods} fichiers de config")
     if missing:
         print("NON AJOUTES (sur aucune plateforme) :", ", ".join(missing))
     return missing

@@ -3,10 +3,14 @@ filename = "tacz-tweaks-2.14.2-all.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f7393848203a31a3b9ab592c51e1a2e59dce7a2a"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/H8peNuJG/versions/PVCsSn4e/tacz-tweaks-2.14.2-all.jar"
+hash-format = "sha512"
+hash = "ce097cd71029dfc26652e232d0a3b9f8eb7c72eb98140d8685e1d651136f2989cd94953f4b7fe0d67f145e63ffbe4d190ef722394bc0cc06ca6e8529295153d6"
 
 [update.curseforge]
 file-id = 8345813
 project-id = 1193263
+
+[update.modrinth]
+mod-id = "H8peNuJG"
+version = "PVCsSn4e"
