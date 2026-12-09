@@ -1,0 +1,641 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ferme_cuisine"
+	group: "142961ACC79B33C5"
+	icon: "farmersdelight:cooking_pot"
+	id: "1860097AFD5265F4"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oToute bonne cuisine commence par un bon couteau. Même en silex."
+				""
+				"Le couteau récolte la paille sur les herbes hautes et découpe les aliments."
+			]
+			id: "1ABD0C45C0320A65"
+			rewards: [
+				{
+					id: "1D2FFD305AA4151E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "122FF10710C28231"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BDE21F2CB539D7F"
+					item: "farmersdelight:flint_knife"
+					type: "item"
+				}
+			]
+			title: "Un couteau de cuisine"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1ABD0C45C0320A65"
+			]
+			description: [
+				"&7&oLes graines sauvages poussent dans l'herbe des plaines et près de l'eau. Il suffit de regarder par terre."
+			]
+			id: "1798E717B83DD2A9"
+			rewards: [
+				{
+					id: "4FE7FF5C3595BB64"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "167662071A015262"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "10438BC2FD906824"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "79AEEE1370FD03FB"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "169BA2FC04E4FD19"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1CD9A9D369CB54A1"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+			]
+			title: "Le potager"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1ABD0C45C0320A65"
+			]
+			description: [
+				"&7&oPose un aliment dessus, frappe avec le couteau. Simple, efficace."
+			]
+			id: "19B304A63CE2DBE6"
+			rewards: [
+				{
+					id: "161A993A4CE00E80"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D1A3DAFE3BFE13E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11ACBBD9954AE8A8"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+			]
+			title: "La planche à découper"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1ABD0C45C0320A65"
+			]
+			description: [
+				"&7&oUn feu dessous, des ingrédients dedans, et la magie opère."
+				""
+				"Place la marmite sur un feu de camp ou une cuisinière."
+			]
+			id: "1A5FF9CF687A6104"
+			rewards: [
+				{
+					id: "17266A817AF016CF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C82594ED0B655FF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17F7607AC86CCA03"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			title: "La marmite"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1A5FF9CF687A6104"
+			]
+			description: [
+				"&7&oUne cuisinière ne s'éteint jamais. Pratique pour les grandes tablées."
+			]
+			id: "14FE23BCF5789E1E"
+			rewards: [
+				{
+					id: "5977D91CBFBEDB87"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D03227BF6543F23"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C5EE57268F389BD"
+					item: "farmersdelight:skillet"
+					type: "item"
+				}
+				{
+					id: "4D50C13EECBE24B5"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+			]
+			title: "Poêle et cuisinière"
+			x: 4.0d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"&7&oLe compost se transforme tout seul en terre riche. Les cultures y poussent plus vite, les champignons y deviennent géants."
+			]
+			id: "22D46D3809E9500A"
+			rewards: [
+				{
+					id: "47C84A2B0A003DBE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16E946863ECEFCB1"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1478D6949BCF2614"
+					item: "farmersdelight:organic_compost"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "72C143188D9AC771"
+					item: "farmersdelight:rich_soil"
+					type: "item"
+				}
+			]
+			title: "Une terre riche"
+			x: 4.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1A5FF9CF687A6104"
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"&7&oRien de tel après une longue nuit à miner."
+			]
+			id: "12A63CEEA33D48A7"
+			rewards: [
+				{
+					id: "50444D5A207E1F9A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FAC8F517D8DF6B8"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "62473417C39E6F42"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+			]
+			title: "Un ragoût réconfortant"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"&7&oLes raisins sauvages se cachent dans les plaines et les jungles. La patience fait le reste."
+			]
+			id: "1DAF50E4E08B8CCF"
+			rewards: [
+				{
+					id: "79F067B4D4DFF20C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11A6B74F695D3DCF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "135777BEBB4D499B"
+					item: "vinery:red_grape"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1DAB35D68A220448"
+					item: "vinery:white_grape"
+					type: "item"
+				}
+			]
+			title: "La vigne"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1DAF50E4E08B8CCF"
+			]
+			description: [
+				"&7&oÉcraser des raisins, c'est un art. Ou un sport."
+			]
+			id: "1044F00F5B66E54E"
+			rewards: [
+				{
+					id: "1133A14EDCCDFD63"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17C6913C756B7D14"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FFE80CC40006502"
+					item: "vinery:apple_press"
+					type: "item"
+				}
+			]
+			title: "Le pressoir"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1044F00F5B66E54E"
+			]
+			description: [
+				"&7&oLe temps fait son œuvre dans le noir et le silence."
+			]
+			id: "11605B763A5100EF"
+			rewards: [
+				{
+					id: "2F242369486B43FE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "104FAEEB2E6A02A5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A9FBA447E0C1D86"
+					item: "vinery:fermentation_barrel"
+					type: "item"
+				}
+			]
+			title: "Le tonneau de fermentation"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"11605B763A5100EF"
+			]
+			description: [
+				"&7&oÀ boire avec modération, même pour un aventurier."
+			]
+			id: "3472B30C29CD6E5D"
+			rewards: [
+				{
+					id: "13D62139F77D81B9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1DD9470F700FCB57"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "131AD357636BED08"
+					item: "vinery:red_wine"
+					type: "item"
+				}
+			]
+			title: "Un grand cru"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19B304A63CE2DBE6"
+			]
+			description: [
+				"&7&oFarine, eau, et un peu d'amour."
+			]
+			id: "13EA4B6C4ED01780"
+			rewards: [
+				{
+					id: "1EBCE9D914FF9935"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1430C91574F24D06"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19172525AD1C3A87"
+					item: "bakery:baker_station"
+					type: "item"
+				}
+			]
+			title: "Le plan du boulanger"
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"13EA4B6C4ED01780"
+			]
+			description: [
+				"&7&oIndispensable."
+			]
+			id: "1DCBD6E1CD4CE617"
+			rewards: [
+				{
+					id: "5653D73A3D566DDB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D4BA69145EBF68E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "165186B8A453F34D"
+					item: "bakery:baguette"
+					type: "item"
+				}
+			]
+			title: "Une baguette bien croustillante"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"&7&oUne plante grimpante au parfum amer."
+			]
+			id: "6DBD788E5DB3565A"
+			rewards: [
+				{
+					id: "5A40C9203B838C06"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "48CF46837AF2A6F9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "19D9713913D6136B"
+					item: "brewery:hops"
+					type: "item"
+				}
+			]
+			title: "Le houblon"
+			x: 4.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"6DBD788E5DB3565A"
+			]
+			description: [
+				"&7&oUne chope bien fraîche après une journée de construction."
+			]
+			id: "56D8667FB208B163"
+			rewards: [
+				{
+					id: "1C760D8E0B74274E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13A747DBACD12731"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1164F5F7D2221F9B"
+					item: "brewery:wooden_brewingstation"
+					type: "item"
+				}
+				{
+					id: "14FDDC5B4061DE32"
+					item: "brewery:beer_mug"
+					type: "item"
+				}
+			]
+			title: "La brasserie"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"22D46D3809E9500A"
+			]
+			description: [
+				"&7&oLes corbeaux n'ont qu'à bien se tenir."
+			]
+			id: "5EE8BCADFFEBC7CD"
+			rewards: [
+				{
+					id: "1FFDB908FAAA2CA6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "20FBC0B6E03179CA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "535FD0E1464E4818"
+					item: "farm_and_charm:scarecrow"
+					type: "item"
+				}
+				{
+					id: "1B48CC8C412B3D44"
+					item: "farm_and_charm:water_sprinkler"
+					type: "item"
+				}
+			]
+			title: "Épouvantail et arroseur"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5EE8BCADFFEBC7CD"
+			]
+			description: [
+				"&7&oDes animaux bien nourris se reproduisent tout seuls."
+			]
+			id: "1271CA968AC11424"
+			rewards: [
+				{
+					id: "15DE96474753B659"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "38F2B210A1665E33"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6B9CD08B5367C882"
+					item: "farm_and_charm:feeding_trough"
+					type: "item"
+				}
+			]
+			title: "La mangeoire"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"12A63CEEA33D48A7"
+				"14FE23BCF5789E1E"
+			]
+			description: [
+				"&7&oLe jour et la nuit sont égaux, et la table est pleine. C'est ça, l'équinoxe."
+				""
+				"Ces plats se posent au sol et se partagent à plusieurs."
+			]
+			id: "10086CC3C437FDB1"
+			rewards: [
+				{
+					id: "16C0DA67DD0BF5EB"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "191FAE33372CA8D0"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "121704C37E0D7243"
+					item: "farmersdelight:roast_chicken_block"
+					type: "item"
+				}
+				{
+					id: "12BFD9C5A4A0B74A"
+					item: "farmersdelight:shepherds_pie_block"
+					type: "item"
+				}
+				{
+					id: "64425F8528838F8D"
+					item: "farmersdelight:honey_glazed_ham_block"
+					type: "item"
+				}
+			]
+			title: "Un festin pour l'équipe"
+			x: 6.0d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"Cultiver, cuisiner, bien manger : Farmer's Delight et les mods Let's Do. &7(optionnel)"
+	]
+	title: "&eFerme et cuisine"
+}

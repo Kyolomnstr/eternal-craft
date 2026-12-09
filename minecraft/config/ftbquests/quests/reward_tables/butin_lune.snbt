@@ -1,0 +1,63 @@
+{
+	icon: "minecraft:amethyst_shard"
+	id: "17F129FD2AD14BA2"
+	loot_crate: {
+		color: 3895256
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_lune"
+	}
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 16
+			item: "minecraft:amethyst_shard"
+			weight: 10.0f
+		}
+		{
+			count: 16
+			item: "minecraft:lapis_lazuli"
+			weight: 10.0f
+		}
+		{
+			count: 16
+			item: "minecraft:glowstone_dust"
+			weight: 8.0f
+		}
+		{
+			count: 4
+			item: "minecraft:ender_pearl"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "minecraft:experience_bottle"
+			weight: 6.0f
+		}
+		{
+			count: 4
+			item: "minecraft:blaze_powder"
+			weight: 5.0f
+		}
+		{
+			count: 2
+			item: "minecraft:ghast_tear"
+			weight: 2.0f
+		}
+		{
+			count: 2
+			item: "minecraft:diamond"
+			weight: 1.5f
+		}
+		{
+			count: 8
+			item: "minecraft:nether_wart"
+			weight: 6.0f
+		}
+	]
+	title: "&9Butin de la Lune"
+}

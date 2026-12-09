@@ -1,0 +1,551 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botania"
+	group: "620FFB7AAF03AF9B"
+	icon: "botania:lexicon"
+	id: "2EE3D32B8FC983B7"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oLe livre qui explique tout Botania. Lis-le, vraiment."
+			]
+			id: "109DC2FDBCEC7A3B"
+			rewards: [
+				{
+					id: "1828F92E97EF8CE4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FAA9F589F957A0A"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AD18E75E34011C8"
+					item: "botania:lexicon"
+					type: "item"
+				}
+			]
+			title: "Le Lexica Botania"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oLes fleurs mystiques poussent partout. Avec de la poudre d'os, elles donnent des pétales."
+			]
+			id: "148F35E2444AE71C"
+			rewards: [
+				{
+					id: "1BD2BCEA9400E1A0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C81BB52AB44238C"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					icon: "botania:white_petal"
+					id: "1F489A04F82F5D06"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "botania:petals"
+						}
+					}
+					title: "16 pétales mystiques"
+					type: "item"
+				}
+			]
+			title: "Des pétales"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"148F35E2444AE71C"
+			]
+			description: [
+				"&7&oRempli d'eau, il transforme les pétales en fleurs fonctionnelles."
+			]
+			id: "17263DC09845487E"
+			rewards: [
+				{
+					id: "15428B40708029AB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "494180CFF8A08943"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2D615D2F3AEE6859"
+					item: "botania:apothecary_default"
+					type: "item"
+				}
+			]
+			title: "L'apothicaire à pétales"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17263DC09845487E"
+			]
+			description: [
+				"&7&oPose de la pierre et du bois autour : ils deviennent de la roche et du bois vivants."
+			]
+			id: "50D724903C6C54AF"
+			rewards: [
+				{
+					id: "27EE0D933AECCA5B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12C17B6346E41D90"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7C80331C962C2BB6"
+					item: "botania:pure_daisy"
+					type: "item"
+				}
+			]
+			title: "La marguerite pure"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"50D724903C6C54AF"
+			]
+			description: [
+				"&7&oLes matériaux de base de Botania."
+			]
+			id: "4E8E0BCF05F240BB"
+			rewards: [
+				{
+					id: "7341DE1100972C06"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "493DBD5248C9721A"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "626863B233333BE8"
+					item: "botania:livingrock"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "53E4164894CC0739"
+					item: "botania:livingwood_log"
+					type: "item"
+				}
+			]
+			title: "Roche et bois vivants"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E8E0BCF05F240BB"
+			]
+			description: [
+				"&7&oIl envoie le mana en rayons."
+			]
+			id: "1233BBBB57FD2842"
+			rewards: [
+				{
+					id: "1C5F30CCF09C1DE5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "156F8655CD817DE6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "69A0547018A7C969"
+					item: "botania:mana_spreader"
+					type: "item"
+				}
+			]
+			title: "Le diffuseur de mana"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"4E8E0BCF05F240BB"
+			]
+			description: [
+				"&7&oLe cœur de toute installation de Botania."
+			]
+			id: "5A5F7ACFE9289AB9"
+			rewards: [
+				{
+					id: "1C1EC37220105380"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FB4A5B5D81DA183"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DB972FDA762EC14"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+			]
+			title: "Le bassin de mana"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"17263DC09845487E"
+			]
+			description: [
+				"&7&oL'endoflamme brûle du combustible pour faire du mana."
+			]
+			id: "4880010C8A9EB30F"
+			rewards: [
+				{
+					id: "19D846B9E3DE5E26"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F9A4D5FF83F03C5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "58AD9C87C343EBF9"
+					item: "botania:endoflame"
+					type: "item"
+				}
+			]
+			title: "Une fleur qui produit du mana"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"5A5F7ACFE9289AB9"
+			]
+			description: [
+				"&7&oDu fer trempé dans le mana."
+			]
+			id: "107636A027680589"
+			rewards: [
+				{
+					id: "18405DB422537F4E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15A4A7327A90D757"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4B25A333851E2AF5"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "L'acier de mana"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"107636A027680589"
+			]
+			description: [
+				"&7&oDes pierres chargées de magie."
+			]
+			id: "1AD72360EA97B5D4"
+			rewards: [
+				{
+					id: "41FA7BA6AD42FA0D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "760AFDA19B6EEB44"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7131B37EBD6ED2DE"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
+				{
+					id: "102BCCE8404DDA5A"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+			]
+			title: "Perle et diamant de mana"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1AD72360EA97B5D4"
+			]
+			description: [
+				"&7&oPour graver les runes des éléments."
+			]
+			id: "7143FE44C4CDA9F5"
+			rewards: [
+				{
+					id: "5E0544246135CC6C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "135BC77E6EBA14AB"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "129B1856AC6AF2C6"
+					item: "botania:runic_altar"
+					type: "item"
+				}
+			]
+			title: "L'autel runique"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7143FE44C4CDA9F5"
+			]
+			description: [
+				"&7&oEau, feu, terre, air. La base de toute la magie runique."
+			]
+			id: "135CAC2684C9797B"
+			rewards: [
+				{
+					id: "15B458B5763C2131"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3E6919BD8D95234B"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "191337188E180433"
+					item: "botania:rune_water"
+					type: "item"
+				}
+				{
+					id: "275F32617E2BE3F3"
+					item: "botania:rune_fire"
+					type: "item"
+				}
+				{
+					id: "176AA3E542C79B76"
+					item: "botania:rune_earth"
+					type: "item"
+				}
+				{
+					id: "1C80091EB45EBC00"
+					item: "botania:rune_air"
+					type: "item"
+				}
+			]
+			title: "Les quatre éléments"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"135CAC2684C9797B"
+			]
+			description: [
+				"&7&oSur la plaque d'agglomération terrestre, trois matériaux fusionnent sous un torrent de mana."
+			]
+			id: "110A8EB462D0A252"
+			rewards: [
+				{
+					id: "1ED446B169ED0156"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1584A4CE6F8D5212"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1452D526284E6C97"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "&9L'acier de terre"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"110A8EB462D0A252"
+			]
+			description: [
+				"&7&oLes elfes acceptent les échanges... à leurs conditions."
+			]
+			id: "13D3706BC295A3A9"
+			rewards: [
+				{
+					id: "1DC6A6619094F1DF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "71E4AE0CBFFFBED1"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11A6F0E9DD0098B0"
+					item: "botania:alfheim_portal"
+					type: "item"
+				}
+			]
+			title: "Le portail d'Alfheim"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"13D3706BC295A3A9"
+			]
+			description: [
+				"&7&oLe métal des elfes."
+			]
+			id: "17CBDE6C93AC69CC"
+			rewards: [
+				{
+					id: "5C19D38E82D89027"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4B6F335479617738"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "18BE216486B4D4B8"
+					item: "botania:elementium_ingot"
+					type: "item"
+				}
+			]
+			title: "L'elementium"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17CBDE6C93AC69CC"
+			]
+			description: [
+				"&7&oL'épreuve ultime de Botania : affronter ton propre reflet. Viens bien préparé."
+			]
+			id: "1892B4779E7E121D"
+			rewards: [
+				{
+					id: "1860E4C75A83CC08"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1A47B5A36ACDB926"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "botania:doppleganger"
+					icon: "botania:gaia_ingot"
+					id: "1CB88CD91A2E80D9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&9Le gardien de Gaïa"
+			x: 24.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"La magie des fleurs : le mana, les fleurs fonctionnelles et le chemin vers Alfheim."
+	]
+	title: "&9Botania"
+}

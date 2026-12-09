@@ -1,0 +1,237 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "forbidden"
+	group: "620FFB7AAF03AF9B"
+	icon: "forbidden_arcanus:hephaestus_forge"
+	id: "6428CE3A4F971EB7"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oUn cristal qui pulse doucement, caché dans la roche."
+			]
+			id: "15AB722D28474B1A"
+			rewards: [
+				{
+					id: "16E5A70D6ADA306C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ADD86B271226AE8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1DF648FB48E46A13"
+					item: "forbidden_arcanus:arcane_crystal"
+					type: "item"
+				}
+			]
+			title: "Le cristal arcanique"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"15AB722D28474B1A"
+			]
+			description: [
+				"&7&oBroyé, le cristal devient poudre de magie."
+			]
+			id: "1F249F601D6F32B8"
+			rewards: [
+				{
+					id: "1CE8BBFF7E61FC21"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6B89007B13D4B85D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7B6280F2A3E58665"
+					item: "forbidden_arcanus:arcane_crystal_dust"
+					type: "item"
+				}
+			]
+			title: "La poussière arcanique"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&7&oDes pierres gravées qui se trouvent dans les profondeurs."
+			]
+			id: "1AF5FB4A62C9BA03"
+			rewards: [
+				{
+					id: "166569F82F0FC874"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "157D56131ED3F633"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1FBF2CDBDF760FFE"
+					item: "forbidden_arcanus:rune"
+					type: "item"
+				}
+			]
+			title: "Les runes"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1F249F601D6F32B8"
+				"1AF5FB4A62C9BA03"
+			]
+			description: [
+				"&7&oUne forge où les dieux eux-mêmes auraient travaillé."
+				""
+				"Elle sert aux rituels de transformation."
+			]
+			id: "1D3C7EFF2AFE5440"
+			rewards: [
+				{
+					id: "14E025C4B3A2DFDB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14F305851A54AA2F"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "136A0B2C94DCF9E5"
+					item: "forbidden_arcanus:hephaestus_forge"
+					type: "item"
+				}
+			]
+			title: "La forge d'Héphaïstos"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D3C7EFF2AFE5440"
+			]
+			description: [
+				"&7&oUn or divin, forgé dans les rituels."
+			]
+			id: "5274777CAA5F5E1B"
+			rewards: [
+				{
+					id: "14A009E6F843E781"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15FD9ECA5920D068"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "12CA5999438EEB53"
+					item: "forbidden_arcanus:deorum_ingot"
+					type: "item"
+				}
+			]
+			title: "Le deorum"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"5274777CAA5F5E1B"
+			]
+			description: [
+				"&7&oUn four alimenté aux âmes."
+			]
+			id: "1D95EDCD1F68B3A0"
+			rewards: [
+				{
+					id: "1EF3C6BDE95E81B2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "182FA2AE7BF43FB6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "728924D87628AED4"
+					item: "forbidden_arcanus:clibano_core"
+					type: "item"
+				}
+			]
+			title: "Le four de Clibano"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D3C7EFF2AFE5440"
+			]
+			description: [
+				"&7&oUn éclat d'étoile, tombé il y a très longtemps."
+			]
+			id: "19F6A08A139CE110"
+			rewards: [
+				{
+					id: "1FE65B12D7A6407E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7EC5CABC2E1ED7EE"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "12B379A563868C1B"
+					item: "forbidden_arcanus:stellarite_piece"
+					type: "item"
+				}
+			]
+			title: "&9La stellarite"
+			x: 6.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"Forges anciennes, reliques et métaux interdits. &7(optionnel)"
+	]
+	title: "&9Forbidden & Arcanus"
+}

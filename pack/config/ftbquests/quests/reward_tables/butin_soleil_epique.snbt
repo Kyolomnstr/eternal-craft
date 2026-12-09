@@ -1,0 +1,62 @@
+{
+	icon: "mekanism:elite_control_circuit"
+	id: "1BF8E0499751886E"
+	loot_crate: {
+		color: 15895592
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_soleil_epique"
+	}
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 4
+			item: "mekanism:advanced_control_circuit"
+			weight: 8.0f
+		}
+		{
+			count: 2
+			item: "mekanism:elite_control_circuit"
+			weight: 5.0f
+		}
+		{
+			item: "mekanism:basic_energy_cube"
+			weight: 6.0f
+		}
+		{
+			count: 2
+			item: "ae2:cell_component_16k"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "ae2:engineering_processor"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "create:mechanical_crafter"
+			weight: 6.0f
+		}
+		{
+			count: 4
+			item: "pneumaticcraft:printed_circuit_board"
+			weight: 6.0f
+		}
+		{
+			count: 4
+			item: "mekanism:ingot_refined_obsidian"
+			weight: 4.0f
+		}
+		{
+			count: 8
+			item: "ad_astra:desh_ingot"
+			weight: 4.0f
+		}
+	]
+	title: "&6Trésor épique du Soleil"
+}

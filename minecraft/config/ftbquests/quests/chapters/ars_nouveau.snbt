@@ -1,0 +1,433 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: "620FFB7AAF03AF9B"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "156D4C94B07E4CBE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oTon premier livre de sorts. Les pages sont encore presque vides."
+				""
+				"Le livre « Worn Notebook » explique tout le mod."
+			]
+			id: "1CB3D68D909C14FE"
+			rewards: [
+				{
+					id: "146312A9587588E4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "163921D4A18A2E41"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "570D2A11A79EBE77"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+			]
+			title: "Le grimoire du novice"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oDe l'améthyste imprégnée de magie."
+				""
+				"L'imprégnation se fait dans la chambre d'imprégnation."
+			]
+			id: "321884826C6F6EDF"
+			rewards: [
+				{
+					id: "237DCDA3B80CA731"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F14A0E7DBE24E25"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1CEA65C74F4832A7"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			title: "Les gemmes de source"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"321884826C6F6EDF"
+			]
+			description: [
+				"&7&oElle charge les objets de source."
+			]
+			id: "11943D30ED8E52B6"
+			rewards: [
+				{
+					id: "10355A2DF72F1E9F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11FF9BD5CB7AA56B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11D23DCCAD737F5E"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+			]
+			title: "La chambre d'imprégnation"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1CB3D68D909C14FE"
+			]
+			description: [
+				"&7&oPour fabriquer de nouveaux glyphes et enrichir tes sorts."
+			]
+			id: "27BAEA722026E1C7"
+			rewards: [
+				{
+					id: "15D33E5DF27F4323"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18714B24FCAEC861"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "29CE7C3F8A175D54"
+					item: "ars_nouveau:scribes_table"
+					type: "item"
+				}
+			]
+			title: "La table du scribe"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"321884826C6F6EDF"
+			]
+			description: [
+				"&7&oLa source se stocke ici, prête à servir."
+			]
+			id: "4A27AD4BE73D6D25"
+			rewards: [
+				{
+					id: "19DF17CCF9AE92CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ECAEDF0DE644406"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BBB206D4E3B0CCF"
+					item: "ars_nouveau:source_jar"
+					type: "item"
+				}
+			]
+			title: "La jarre de source"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4A27AD4BE73D6D25"
+			]
+			description: [
+				"&7&oLes plantes qui poussent autour produisent de la source."
+			]
+			id: "5B375A13116141AA"
+			rewards: [
+				{
+					id: "16EA76E89A9ECE5D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5459B99697A5105A"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4A22775D7E1E3C0F"
+					item: "ars_nouveau:agronomic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Un lien de source"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"11943D30ED8E52B6"
+				"4A27AD4BE73D6D25"
+			]
+			description: [
+				"&7&oDes socles autour, un objet au centre : la grande magie commence."
+			]
+			id: "1F78E9B61024A232"
+			rewards: [
+				{
+					id: "120AE30BBD162D19"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "73C11134EB08FDC1"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1280F3340843671D"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6DE569FFC23FC6F2"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+			]
+			title: "L'appareil d'enchantement"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"&7&oDes sorts plus longs, plus puissants."
+			]
+			id: "51D24AC4BD3BD939"
+			rewards: [
+				{
+					id: "1C12169C1B5C31C4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15D169C409A41D51"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "331191C9C18D3B90"
+					item: "ars_nouveau:apprentice_spell_book"
+					type: "item"
+				}
+			]
+			title: "Le grimoire de l'apprenti"
+			x: 6.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"&7&oPlus de source, plus vite rechargée. Et c'est élégant."
+			]
+			id: "1BD663D8850EAB47"
+			rewards: [
+				{
+					id: "1366BC56E68A62C5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B8B29BAC2D59FEC"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7732CC68FCA54F4C"
+					item: "ars_nouveau:sorcerer_hood"
+					type: "item"
+				}
+				{
+					id: "19F5105F0EEDC437"
+					item: "ars_nouveau:sorcerer_robes"
+					type: "item"
+				}
+			]
+			title: "La tenue du sorcier"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"&7&oUn petit être tout doux qui transporte les objets d'un coffre à l'autre."
+			]
+			id: "139E258D6B600148"
+			rewards: [
+				{
+					id: "1AB066104D408C27"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "111F84B57388BF68"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17208762351831CA"
+					item: "ars_nouveau:starbuncle_charm"
+					type: "item"
+				}
+			]
+			title: "Un compagnon : le Starbuncle"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"139E258D6B600148"
+			]
+			description: [
+				"&7&oElle fabrique des objets et des potions toute seule."
+			]
+			id: "1970EE61195CA2B4"
+			rewards: [
+				{
+					id: "106BE57D6307608E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6EABCB038DD854D8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FEB3B8DA0570542"
+					item: "ars_nouveau:wixie_charm"
+					type: "item"
+				}
+			]
+			title: "Un compagnon : la Wixie"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"&7&oLes rituels changent le temps, la nuit, les saisons."
+			]
+			id: "45DC1D91929A8290"
+			rewards: [
+				{
+					id: "1B27B5ABF0AF76F8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E81997E4D366CB4"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1680B45CD1227EB8"
+					item: "ars_nouveau:ritual_brazier"
+					type: "item"
+				}
+			]
+			title: "Le brasero rituel"
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"51D24AC4BD3BD939"
+			]
+			description: [
+				"&7&oLe livre des plus grands mages. La lune elle-même t'écoute."
+			]
+			id: "13B99A5F29C080A3"
+			rewards: [
+				{
+					id: "60D88A4C9DF94091"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "193A5ADDC1316ABE"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5F315C99E607AF1D"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+			]
+			title: "&9Le grimoire de l'archimage"
+			x: 8.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"Sorts, glyphes, familiers : la magie qu'on écrit soi-même."
+	]
+	title: "&9Ars Nouveau"
+}

@@ -1,0 +1,54 @@
+{
+	icon: "minecraft:nether_star"
+	id: "164406A9C567E803"
+	loot_crate: {
+		color: 13073919
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "tresor_eternite"
+	}
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			count: 2
+			item: "minecraft:nether_star"
+			weight: 6.0f
+		}
+		{
+			item: "minecraft:netherite_block"
+			weight: 4.0f
+		}
+		{
+			count: 3
+			item: "minecraft:enchanted_golden_apple"
+			weight: 6.0f
+		}
+		{
+			count: 2
+			item: "minecraft:totem_of_undying"
+			weight: 6.0f
+		}
+		{
+			item: "minecraft:elytra"
+			weight: 3.0f
+		}
+		{
+			item: "minecraft:dragon_head"
+			weight: 4.0f
+		}
+		{
+			item: "minecraft:beacon"
+			weight: 4.0f
+		}
+		{
+			count: 8
+			item: "minecraft:diamond_block"
+			weight: 6.0f
+		}
+	]
+	title: "&dTrésor de l'Éternité"
+}

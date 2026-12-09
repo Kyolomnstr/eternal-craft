@@ -1,0 +1,539 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:dragon_head"
+	id: "4278FBDBE9CC0114"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oAu fond des monuments marins, un vieux poisson très grognon."
+			]
+			id: "1CB4A729DCF0B584"
+			rewards: [
+				{
+					id: "1D6E1534EB3FBB5B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1241137B44E4E226"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:elder_guardian"
+					icon: "minecraft:prismarine_shard"
+					id: "17DC1134620A5E89"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le grand gardien"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"&7&oTrois crânes, du sable des âmes, et une très mauvaise idée."
+				""
+				"Combats-le loin de ta base. Très loin."
+			]
+			id: "35696B1C6A2318FF"
+			rewards: [
+				{
+					id: "10D79948BF93721C"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1EAAAFACF38F58D6"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					icon: "minecraft:wither_skeleton_skull"
+					id: "4ADB485D85CE371D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Wither"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			description: [
+				"&7&oElle règne sur l'End depuis toujours. Plus pour longtemps."
+			]
+			id: "42C24E57C7D7CDBF"
+			rewards: [
+				{
+					id: "1E03F2E2F31AAF01"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3FD8EF7CC2E4C8B2"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					icon: "minecraft:dragon_egg"
+					id: "1988A22C0B4EE9C1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le dragon de l'End"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&7&oIl ne voit rien. Il entend tout. Marche doucement."
+			]
+			id: "2BB10D77758682B1"
+			optional: true
+			rewards: [
+				{
+					id: "1E9C6562AFF5A643"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "15D6F290FE3D11CF"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:warden"
+					icon: "minecraft:echo_shard"
+					id: "10BE9C30F255F496"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Warden"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"&7&oLa gardienne de la cour de la Forêt du Crépuscule. Elle ouvre la voie aux autres."
+			]
+			id: "1282410B87B3DE2E"
+			rewards: [
+				{
+					id: "6B4B5B59CD5325E7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "60702990022A1396"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "twilightforest:naga"
+					icon: "twilightforest:naga_scale"
+					id: "3430B95420768DF4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La Naga"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1282410B87B3DE2E"
+			]
+			description: [
+				"&7&oAu sommet de sa tour, elle se cache derrière ses copies."
+			]
+			id: "1AEAA46844898B5D"
+			rewards: [
+				{
+					id: "16C37BE921C92A0D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1030B292F789F50C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "twilightforest:lich"
+					icon: "twilightforest:lich_tower_miniature_structure"
+					id: "1EEE357EE42E9F1B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La Liche"
+			x: 2.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1AEAA46844898B5D"
+			]
+			description: [
+				"&7&oAu cœur du labyrinthe, une vache très, très en colère."
+			]
+			id: "11DB4853B7EC7E21"
+			rewards: [
+				{
+					id: "1AE55B1C782EC0CD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1741810B57223CDD"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "twilightforest:minoshroom"
+					icon: "twilightforest:mazebreaker_pickaxe"
+					id: "1BB10B673E2C8FBC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Minoshroom"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1AEAA46844898B5D"
+			]
+			description: [
+				"&7&oTrois têtes, un marais de feu, et zéro patience."
+			]
+			id: "26969F1A663E955F"
+			rewards: [
+				{
+					id: "1EF042B2AAF36E3B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1544D70F9137A8C4"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:hydra"
+					icon: "twilightforest:fiery_blood"
+					id: "15E54BBB902FC156"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "L'Hydre"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"26969F1A663E955F"
+			]
+			description: [
+				"&7&oAu sommet de la tour noire, ses larmes brûlent."
+			]
+			id: "5464D0F16C734FE3"
+			rewards: [
+				{
+					id: "700B5474C794436A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1D711A32A14EF74E"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:ur_ghast"
+					icon: "twilightforest:fiery_tears"
+					id: "3C862B706EA9207F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "L'Ur-Ghast"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"26969F1A663E955F"
+			]
+			description: [
+				"&7&oLe palais de glace a une maîtresse, et elle n'aime pas les visiteurs."
+			]
+			id: "11C1D0A95372B408"
+			rewards: [
+				{
+					id: "19BCA0D733D0ABFC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7442E62347ABCF5D"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:snow_queen"
+					icon: "twilightforest:ice_bomb"
+					id: "1DB502FAFDCACDD4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La Reine des neiges"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			description: [
+				"&7&oDans le temple d'argent de l'Aether, elle attend un adversaire digne d'elle."
+			]
+			id: "456CB2262A2FD948"
+			rewards: [
+				{
+					id: "4F83CCCD8639C425"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "12E96BFEF19139C2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "aether:valkyrie_queen"
+					icon: "aether:silver_dungeon_key"
+					id: "17AFE3125D0BE56F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La Reine des Valkyries"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"456CB2262A2FD948"
+			]
+			description: [
+				"&7&oLe maître de l'Aether, plus près du soleil que quiconque. Le symbole même de la Voie du Soleil."
+			]
+			id: "1661862517EE7B46"
+			rewards: [
+				{
+					id: "15133D1C96060121"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "73F0FD82AA7ED576"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aether:sun_spirit"
+					icon: "aether:gold_dungeon_key"
+					id: "461AEE138F5121F4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "L'Esprit du Soleil"
+			x: 2.0d
+			y: 0.75d
+		}
+		{
+			description: [
+				"&7&oUne armure vide qui garde son donjon souterrain. Frappe-le dans le dos."
+			]
+			id: "176473710D78159A"
+			rewards: [
+				{
+					id: "34A7F627471315EB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5AAC57C200B6A9AB"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "mowziesmobs:ferrous_wroughtnaut"
+					icon: "mowziesmobs:wrought_axe"
+					id: "1F9E1C934985E8F0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Wroughtnaut ferreux"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&7&oIl dort dans la neige. Mieux vaut ne pas le réveiller... sauf si on veut son cristal."
+			]
+			id: "4DA2241B6E2A2316"
+			rewards: [
+				{
+					id: "175FF3F83F76F5E1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15D63FF3EE1E623F"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "mowziesmobs:frostmaw"
+					icon: "mowziesmobs:ice_crystal"
+					id: "7A3C679718E4C7BA"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Frostmaw"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&7&oSur son navire fantôme des mers glacées, elle cherche encore son équipage."
+			]
+			id: "3AF5A271CB8C75AF"
+			rewards: [
+				{
+					id: "13ECB4C26A8B6E27"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "527F4764CAB46AD2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "aquamirae:captain_cornelia"
+					icon: "aquamirae:ship_graveyard_echo"
+					id: "368E7E8685C58072"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La capitaine Cornelia"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"35696B1C6A2318FF"
+				"42C24E57C7D7CDBF"
+				"5464D0F16C734FE3"
+				"11C1D0A95372B408"
+				"1661862517EE7B46"
+			]
+			description: [
+				"&7&oOn racontera tes combats au coin du feu, dans chaque colonie du monde."
+			]
+			id: "1D289DFC31091F92"
+			rewards: [
+				{
+					id: "1D73B70341843B51"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1046EC92FB482C7E"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1212A05BC2A37235"
+					title: "Je suis une légende"
+					type: "checkmark"
+				}
+			]
+			title: "Une légende vivante"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Les boss du monde, à affronter de préférence en équipe. &7(optionnel)"
+	]
+	title: "&eLes grands ennemis"
+}

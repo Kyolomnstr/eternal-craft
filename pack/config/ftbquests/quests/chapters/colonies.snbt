@@ -1,0 +1,406 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "colonies"
+	group: "142961ACC79B33C5"
+	icon: "minecolonies:supplycampdeployer"
+	id: "11A91F42ACAD414E"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oToute colonie commence par une tente et un peu de courage."
+				""
+				"Pose-le, il construit un petit camp avec un coffre de départ."
+			]
+			id: "19C849E2C4AAE0FF"
+			rewards: [
+				{
+					id: "38C5C5EDD503807B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11A246ED26F14516"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AC68748CBC09037"
+					item: "minecolonies:supplycampdeployer"
+					type: "item"
+				}
+			]
+			title: "Le camp de ravitaillement"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19C849E2C4AAE0FF"
+			]
+			description: [
+				"&7&oLe cœur de ta colonie. Choisis bien l'endroit : tout se construira autour."
+			]
+			id: "1114254184D4F182"
+			rewards: [
+				{
+					id: "79218B23A1A1BF8D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "44912C238A2D686F"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4CFFED0EBE733365"
+					item: "minecolonies:blockhuttownhall"
+					type: "item"
+				}
+			]
+			title: "L'hôtel de ville"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1114254184D4F182"
+			]
+			description: [
+				"&7&oIl montre où chaque bâtiment va se poser, avant même la première pierre."
+			]
+			id: "1938C885EF22778A"
+			rewards: [
+				{
+					id: "1804354E73821375"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ABAB4B8F7F565A2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "67DB4A034FA304D6"
+					item: "structurize:sceptergold"
+					type: "item"
+				}
+			]
+			title: "L'outil de construction"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1114254184D4F182"
+			]
+			description: [
+				"&7&oIl construit tout le reste. Donne-lui des matériaux, il fera des merveilles."
+			]
+			id: "29E176E87AAA8A93"
+			rewards: [
+				{
+					id: "1EFB01E9B1AFAE0D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14D1499363783641"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1EF08B24C0CEC0A2"
+					item: "minecolonies:blockhutbuilder"
+					type: "item"
+				}
+			]
+			title: "Le bâtisseur"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"29E176E87AAA8A93"
+			]
+			description: [
+				"&7&oPlus de maisons, plus de colons."
+			]
+			id: "700867890CDB8773"
+			rewards: [
+				{
+					id: "6306DE6F31A1FC3D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1014FCB818104DE9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14E6137EB2E91E82"
+					item: "minecolonies:blockhutcitizen"
+					type: "item"
+				}
+			]
+			title: "Une maison pour les colons"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"29E176E87AAA8A93"
+			]
+			description: [
+				"&7&oDes colons qui mangent bien travaillent bien."
+			]
+			id: "1CDABAEBE7AD063D"
+			rewards: [
+				{
+					id: "18F10A05EE77A98A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "647E0839F2A3C905"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "105A02D83745EDB4"
+					item: "minecolonies:blockhutcook"
+					type: "item"
+				}
+			]
+			title: "Le restaurant"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29E176E87AAA8A93"
+			]
+			description: [
+				"&7&oLe bois et la pierre ne viendront pas tout seuls."
+			]
+			id: "17D68B32E46EC8C0"
+			rewards: [
+				{
+					id: "18D43927B2E168FA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10E76923D680FB77"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "16822B3D6EEB4D1C"
+					item: "minecolonies:blockhutlumberjack"
+					type: "item"
+				}
+				{
+					id: "2BDE1B21F8C9F444"
+					item: "minecolonies:blockhutminer"
+					type: "item"
+				}
+			]
+			title: "Bûcheron et mineur"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1CDABAEBE7AD063D"
+			]
+			description: [
+				"&7&oDe quoi remplir les assiettes du restaurant."
+			]
+			id: "34CECFD61D27E92D"
+			rewards: [
+				{
+					id: "10A7F6E71DD671B0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4FB320CE6B1C967B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "708E8A27E9C70F74"
+					item: "minecolonies:blockhutfarmer"
+					type: "item"
+				}
+				{
+					id: "7C4A3567267B4BA8"
+					item: "minecolonies:blockhutfisherman"
+					type: "item"
+				}
+			]
+			title: "Fermier et pêcheur"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"700867890CDB8773"
+			]
+			description: [
+				"&7&oLes nuits sont longues, et les zombies curieux."
+			]
+			id: "1E50A78EAF45D22A"
+			rewards: [
+				{
+					id: "209A59E10BBDD75E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "600BD62E2E32B950"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C5B0192423ECD86"
+					item: "minecolonies:blockhutguardtower"
+					type: "item"
+				}
+			]
+			title: "La tour de garde"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17D68B32E46EC8C0"
+			]
+			description: [
+				"&7&oLes objets circulent tout seuls entre les bâtiments."
+			]
+			id: "124E3064887D4332"
+			rewards: [
+				{
+					id: "1EBC07E703051C51"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5DC442E534B50E4B"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B2A2C5B300D4FAB"
+					item: "minecolonies:blockhutwarehouse"
+					type: "item"
+				}
+				{
+					id: "17208155DA469CAB"
+					item: "minecolonies:blockhutdeliveryman"
+					type: "item"
+				}
+			]
+			title: "Entrepôt et coursier"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1E50A78EAF45D22A"
+			]
+			description: [
+				"&7&oElle empêche les monstres d'apparaître dans un grand rayon. Les gnomes de Terramity aussi."
+			]
+			id: "1A7091FF7C921CAA"
+			rewards: [
+				{
+					id: "1A88EBA41E6A8FB7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "102C40504C096193"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3B0A6F6E2D79634A"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+			]
+			title: "La Méga Torche"
+			x: 10.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"124E3064887D4332"
+				"34CECFD61D27E92D"
+			]
+			description: [
+				"&7&oLe savoir rend la colonie plus forte, recherche après recherche."
+			]
+			id: "132087E1AAD2C5B8"
+			rewards: [
+				{
+					id: "4FB4B07CC1DEEC5B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "18D063375F9D29F3"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "19095EB500006267"
+					item: "minecolonies:blockhutuniversity"
+					type: "item"
+				}
+			]
+			title: "L'université"
+			x: 10.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"MineColonies : fonde un village de colons et regarde-le grandir. &7(optionnel)"
+	]
+	title: "&eColonies"
+}

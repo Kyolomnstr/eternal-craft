@@ -1,0 +1,662 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "engrenages"
+	group: "2F7BA8F7F01B5866"
+	icon: "create:cogwheel"
+	id: "6AC9F2BB176D18C5"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oDe l'andésite, un peu de fer, et le premier rouage du Soleil se met a tourner."
+				""
+				"L'alliage d'andésite est la base de presque toutes les machines de Create. Garde-en toujours sous la main."
+			]
+			id: "14BD1B54AAABC8E4"
+			rewards: [
+				{
+					count: 8
+					id: "2B805DFB069BB088"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "1B0632E68BF9AEC5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 8L
+					id: "10DD35E08B7D2152"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			title: "&6L'alliage d'andésite"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14BD1B54AAABC8E4"
+			]
+			description: [
+				"&7&oUn simple bâton de pierre... qui transporte la force d'un bout à l'autre de ta base."
+			]
+			id: "1D57C17188F12B4C"
+			rewards: [
+				{
+					count: 8
+					id: "44CD4EE603964720"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1CA667D27820D8D9"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
+			title: "Arbres de transmission"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"14BD1B54AAABC8E4"
+			]
+			description: [
+				"&7&oUn grand rouage fait tourner un petit plus vite. Un petit fait tourner un grand plus fort."
+			]
+			id: "1DA09725D171353F"
+			rewards: [
+				{
+					count: 4
+					id: "11B036947FC86E65"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "1370CD16D0A62357"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1C39367ACBDD7F75"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "11B3958F132FD76A"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			title: "Rouages"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"14BD1B54AAABC8E4"
+			]
+			description: [
+				"&7&oTourne, démonte, ajuste. Le meilleur ami de l'ingénieur."
+			]
+			id: "1C1F5E12DE5FC826"
+			rewards: [
+				{
+					count: 4
+					id: "42B81C1250AF3995"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11B857EE6E77169B"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "La clé de Create"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"14BD1B54AAABC8E4"
+			]
+			description: [
+				"&7&oAvec elles, tu vois la vitesse et la contrainte de chaque machine. Indispensables."
+			]
+			id: "1088837466876B38"
+			rewards: [
+				{
+					id: "48511E6DAA0F3812"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3956454C9AE77F04"
+					item: "create:goggles"
+					type: "item"
+				}
+			]
+			title: "Lunettes d'ingénieur"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"1D57C17188F12B4C"
+			]
+			description: [
+				"&7&oLa rivière travaille pour toi, jour et nuit, sans jamais se plaindre."
+			]
+			id: "5DCEC046C681B5A1"
+			rewards: [
+				{
+					count: 8
+					id: "3F4B459F69E8B16D"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "3DE87D9E22E1702F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3ACE1C25E613EFA7"
+					item: "create:water_wheel"
+					type: "item"
+				}
+			]
+			title: "La roue à eau"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5DCEC046C681B5A1"
+			]
+			description: [
+				"&7&oLe vent, souffle du soleil. Plus il y a de voiles, plus ca tourne fort."
+			]
+			id: "7DCD427C93A8FCAA"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "137BF00C6652592F"
+					item: "create:white_sail"
+					type: "item"
+				}
+				{
+					id: "1E868E6DA731EDB3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1CADE18FB5B389F7"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "33C82CF9115E43E3"
+					item: "create:white_sail"
+					type: "item"
+				}
+			]
+			title: "Le moulin à vent"
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"1D57C17188F12B4C"
+				"1DA09725D171353F"
+			]
+			description: [
+				"&7&oDes planches, un alliage, et tes machines ont enfin un habit."
+			]
+			id: "13750B9A174EDACD"
+			rewards: [
+				{
+					count: 8
+					id: "18A95314F53680D6"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "139263A21122605D"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			title: "Boîtier en andésite"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"13750B9A174EDACD"
+			]
+			description: [
+				"&7&oPose un lingot dessous, elle en fait une plaque. Tchac."
+			]
+			id: "28ECF1631E23135C"
+			rewards: [
+				{
+					count: 8
+					id: "1EF413F7E88FAC02"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "1AC8DEF542923329"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "10D8BF2A54CEA794"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+			]
+			title: "La presse mécanique"
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"13750B9A174EDACD"
+			]
+			description: [
+				"&7&oUn bassin, un fouet géant, et la cuisine devient de l'industrie."
+			]
+			id: "15556AFDB083889A"
+			rewards: [
+				{
+					count: 8
+					id: "13E117C09EF65934"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "6AC93B6DBE0272EF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "65526111026A5494"
+					item: "create:basin"
+					type: "item"
+				}
+				{
+					id: "4BF2102A184F9E61"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+			]
+			title: "Bassin et mélangeur"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1DA09725D171353F"
+			]
+			description: [
+				"&7&oElle réduit le gravier, les minerais et les fleurs en poudre. Patiente et infatigable."
+			]
+			id: "1958B0750813F5C9"
+			rewards: [
+				{
+					count: 16
+					id: "1655D3E52954EC37"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "46C9A7F775D219BC"
+					item: "create:millstone"
+					type: "item"
+				}
+			]
+			title: "La meule"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"28ECF1631E23135C"
+			]
+			description: [
+				"&7&oDerriere un feu, il cuit. Derrière de l'eau, il lave. Derrière de la lave, il fond."
+			]
+			id: "17344146B5CD3144"
+			rewards: [
+				{
+					count: 16
+					id: "183365618CCEBE0E"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "1F4DEE9481917228"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1EC09296AAC3E50B"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "Le ventilateur"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"28ECF1631E23135C"
+			]
+			description: [
+				"&7&oLes objets voyagent tout seuls. Toi, tu peux enfin t'asseoir."
+			]
+			id: "12139A6A3F4647E9"
+			rewards: [
+				{
+					count: 4
+					id: "74B00C44BAFFF922"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					id: "1BBE316AAB9042FA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "35C13F76B7E7357A"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					id: "1C92A88701024AA6"
+					item: "create:depot"
+					type: "item"
+				}
+			]
+			title: "Tapis roulants"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15556AFDB083889A"
+			]
+			description: [
+				"&7&oPour creuser et couper sans lever le petit doigt."
+			]
+			id: "10A52BE96913433C"
+			rewards: [
+				{
+					count: 8
+					id: "37F2C4D62C2DB073"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "60BC5BD99E973B40"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "131128BEE1838C5C"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "24B004DFBBFFA78E"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+			]
+			title: "Perceuse et scie"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"10A52BE96913433C"
+			]
+			description: [
+				"&7&oL'eau, la lave, le miel... tout ce qui coule peut maintenant voyager."
+			]
+			id: "510DEA386D55F125"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "137833AEB3E2C5E4"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+				{
+					id: "175443A30BBE8910"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1D24EFA9C1073C78"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+				{
+					id: "126A0F3F7E51C02C"
+					item: "create:mechanical_pump"
+					type: "item"
+				}
+				{
+					id: "10E13D44BDA029B6"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+			]
+			title: "Tuyaux et pompes"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"15556AFDB083889A"
+				"12139A6A3F4647E9"
+			]
+			description: [
+				"&7&oCuivre et zinc fondus ensemble : la couleur du soleil couchant."
+				""
+				"Mélange du cuivre et du zinc dans un bassin chauffé (un brûleur à blaze sous le bassin)."
+			]
+			id: "19E40AF370B6D507"
+			rewards: [
+				{
+					id: "5D645AA07AE75EA5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "4804E9F581096C54"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "19D1270D6CD6914E"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			title: "&6Le laiton"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19E40AF370B6D507"
+			]
+			description: [
+				"&7&oUne petite lueur rouge : la première étincelle d'intelligence de tes machines."
+			]
+			id: "1DD23FB7AB8931DF"
+			rewards: [
+				{
+					count: 2
+					id: "1B17A530BBC40975"
+					item: "create:electron_tube"
+					type: "item"
+				}
+				{
+					id: "7FEE5D06504D7A30"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "69727A86D0C2B562"
+					item: "create:electron_tube"
+					type: "item"
+				}
+			]
+			title: "Tubes électroniques"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"19E40AF370B6D507"
+			]
+			description: [
+				"&7&oDes machines plus fines, plus précises, plus... dorées."
+			]
+			id: "1DEFECF1B3B4FB64"
+			rewards: [
+				{
+					count: 4
+					id: "1F9895997F5329FE"
+					item: "create:brass_casing"
+					type: "item"
+				}
+				{
+					id: "6DA74F712C0DACF5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4A6BE926FDE0B3A7"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			title: "Boîtier en laiton"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1DD23FB7AB8931DF"
+				"1DEFECF1B3B4FB64"
+			]
+			description: [
+				"&7&oUne horloge du soleil, rouage après rouage, plaque après plaque."
+				""
+				"C'est la clé des machines avancées de Create. La suite de la Voie du Soleil t'attend."
+			]
+			id: "6006C06CB6F7E8C8"
+			rewards: [
+				{
+					id: "74D842F07A9429E4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "180326DCE57DFB6F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "1935D1DD2890B7C1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "139AFDE06B9D4361"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			title: "&6Le mécanisme de précision"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Create : la rotation, les machines et l'automatisation."
+	]
+	title: "&6Les engrenages"
+}

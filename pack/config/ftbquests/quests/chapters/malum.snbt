@@ -1,0 +1,307 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "malum"
+	group: "620FFB7AAF03AF9B"
+	icon: "malum:encyclopedia_arcana"
+	id: "7C0EABBBC134CBB9"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oUne faux qui libère l'esprit des créatures."
+				""
+				"Les monstres tués à la faux laissent des esprits."
+			]
+			id: "70D1049745766A6F"
+			rewards: [
+				{
+					id: "7AECECC93B23E419"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11C795A92D57FBB1"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13180764FF68CD68"
+					item: "malum:crude_scythe"
+					type: "item"
+				}
+			]
+			title: "La faux grossière"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"70D1049745766A6F"
+			]
+			description: [
+				"&7&oSacrés, sinistres, aériens, terrestres... Chaque créature a le sien."
+			]
+			id: "1CF4F7DA9356B788"
+			rewards: [
+				{
+					id: "1C0595799DA62CC6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F163A6BF0A9865F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					icon: "malum:sacred_spirit"
+					id: "17CAA7D7AC6A9C30"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "malum:aspected_spirits"
+						}
+					}
+					title: "16 esprits"
+					type: "item"
+				}
+			]
+			title: "Des esprits"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1CF4F7DA9356B788"
+			]
+			description: [
+				"&7&oIl infuse les esprits dans la matière."
+			]
+			id: "57759AB83D707D62"
+			rewards: [
+				{
+					id: "150FFAA854A9111E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "47887032C30EDD4B"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "59AB573CF83514C9"
+					item: "malum:spirit_altar"
+					type: "item"
+				}
+			]
+			title: "L'autel des esprits"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&7&oUn arbre qui pousse près des esprits."
+			]
+			id: "3A804E69CD01EB72"
+			rewards: [
+				{
+					id: "1F3DB8B39BB6BA8A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "150390621A348DBE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "14654253381DEAC1"
+					item: "malum:runewood_log"
+					type: "item"
+				}
+			]
+			title: "Le bois runique"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"57759AB83D707D62"
+			]
+			description: [
+				"&7&oUn métal qui garde un peu de chaque âme."
+			]
+			id: "19BA97E2F0F8875E"
+			rewards: [
+				{
+					id: "184F461EBF79D191"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4D4DC211036A40D8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4D2EEFC13BA4B851"
+					item: "malum:soul_stained_steel_ingot"
+					type: "item"
+				}
+			]
+			title: "L'acier imprégné d'âme"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"57759AB83D707D62"
+			]
+			description: [
+				"&7&oUn or béni par les esprits."
+			]
+			id: "16EF346F78756DA9"
+			rewards: [
+				{
+					id: "1404C4876CC1ADF3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B97CC165976BF8D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1E1BAF8FE0658829"
+					item: "malum:hallowed_gold_ingot"
+					type: "item"
+				}
+			]
+			title: "L'or sacré"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"16EF346F78756DA9"
+			]
+			description: [
+				"&7&oPour garder les esprits sous la main."
+			]
+			id: "76F9C3CAE52E672F"
+			rewards: [
+				{
+					id: "3008CCD4A8561242"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AC19A79E6B1BB82"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "745BCFE14F40B847"
+					item: "malum:spirit_jar"
+					type: "item"
+				}
+			]
+			title: "La jarre à esprits"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"19BA97E2F0F8875E"
+				"16EF346F78756DA9"
+			]
+			description: [
+				"&7&oIl améliore les objets avec les esprits."
+			]
+			id: "2B7EB84B9F3D31A5"
+			rewards: [
+				{
+					id: "1F7307C892C27769"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "42B28815CBF7BE62"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15B797C513B8525A"
+					item: "malum:spirit_crucible"
+					type: "item"
+				}
+			]
+			title: "Le creuset des esprits"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"2B7EB84B9F3D31A5"
+			]
+			description: [
+				"&7&oNeuf lingots chargés d'âmes. Tu maîtrises la magie des esprits."
+			]
+			id: "14BA9CD66AF684FF"
+			rewards: [
+				{
+					id: "108601B0A924F7BE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2208556265C15637"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2EB588709F6411CA"
+					item: "malum:block_of_soul_stained_steel"
+					type: "item"
+				}
+			]
+			title: "&9Le bloc d'acier d'âme"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Âmes et esprits : la magie sombre qui se récolte sur les créatures. &7(optionnel)"
+	]
+	title: "&9Malum"
+}

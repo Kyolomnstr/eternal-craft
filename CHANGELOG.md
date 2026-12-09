@@ -1,5 +1,35 @@
 # Changelog Eternal Craft
 
+## 0.4.0 (2026-12-09)
+
+### Le livre de quêtes
+
+Eternal Craft a maintenant son livre de quêtes (FTB Quests) : **23 chapitres, 288 quêtes**, tous en français.
+Il s'ouvre avec le bouton en forme de livre, en haut à gauche de l'inventaire.
+
+- **L'Équinoxe** (pour tout le monde) : Premiers pas (JEI, carte, claims, chat vocal, équipes), Ferme et cuisine,
+  Rangement, Colonies, Exploration, Les grands ennemis et le chapitre final L'Éternité.
+- **Voie du Soleil** (technologie) : Create (bases, usines, trains, navires volants), Mekanism, Applied Energistics 2,
+  Immersive Engineering, PneumaticCraft, Powah et Extreme Reactors, Ad Astra.
+- **Voie de la Lune** (magie) : Ars Nouveau, Botania, Malum, Forbidden & Arcanus, Embers, Hexerei.
+- Rien n'est obligatoire : la progression est libre, les objets demandés ne sont jamais consommés.
+- Récompenses : de l'XP et un tirage dans le coffre de la voie (Soleil, Lune ou Équinoxe), du commun à l'épique
+  selon l'importance de la quête ; les grands accomplissements donnent le Trésor de l'Éternité.
+- **Jouer à plusieurs** : pour partager la progression des quêtes avec tes amis, crée une équipe avec
+  `/ftbteams party create <nom>` puis invite-les avec `/ftbteams party invite <joueur>`.
+
+Testé sur une copie du monde du serveur (serveur dédié) et en client.
+
+### Mods ajoutes
+
+- FTB Library (Forge) (ftb-library-forge-2001.2.13)
+- FTB Quests (Forge) (ftb-quests-forge-2001.4.22)
+- FTB Teams (Forge) (ftb-teams-forge-2001.3.2)
+- FTB XMod Compat (ftb-xmod-compat-forge-2.1.3)
+- Item Filters (item-filters-forge-2001.1.0-build.59)
+
+367 mods actifs.
+
 ## 0.3.1 (2026-12-07)
 
 ### Mises a jour de mods (lot B)

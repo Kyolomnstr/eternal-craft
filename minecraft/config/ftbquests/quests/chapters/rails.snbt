@@ -1,0 +1,300 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rails"
+	group: "2F7BA8F7F01B5866"
+	icon: "create:track_station"
+	id: "2D33D70950889CD9"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oDes traverses, des rails, et l'horizon."
+				""
+				"La voie se pose en ligne droite ou en courbe : vise un point au loin avec la voie en main."
+			]
+			id: "18D2A9E17ABC8614"
+			rewards: [
+				{
+					id: "44E7E4A45ADDC4E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18A672B9EE38BF38"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "1F6886FA358D8B9A"
+					item: "create:track"
+					type: "item"
+				}
+			]
+			title: "Une voie ferrée"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oLa base de toute locomotive."
+			]
+			id: "126926850329CD63"
+			rewards: [
+				{
+					id: "170AFE9E59CEB194"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "77BDD4F2F068499E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "578E913044F9CB3E"
+					item: "create:railway_casing"
+					type: "item"
+				}
+			]
+			title: "Le boîtier ferroviaire"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"18D2A9E17ABC8614"
+			]
+			description: [
+				"&7&oLe point de départ de chaque voyage."
+			]
+			id: "1103DBAC818C1772"
+			rewards: [
+				{
+					id: "1269BED64C883702"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2487836F23524066"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1323F887CD89F060"
+					item: "create:track_station"
+					type: "item"
+				}
+			]
+			title: "La gare"
+			x: 2.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"126926850329CD63"
+			]
+			description: [
+				"&7&oAssis aux commandes, tu tiens le monde au bout des rails."
+			]
+			id: "7179C5C9E102A2FD"
+			rewards: [
+				{
+					id: "34F351AA01A9D91F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1854AD498FD2D841"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10A7E80717442170"
+					item: "create:controls"
+					type: "item"
+				}
+			]
+			title: "Le poste de conduite"
+			x: 2.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1103DBAC818C1772"
+				"7179C5C9E102A2FD"
+			]
+			description: [
+				"&7&oAssemble-le à la gare : un poste de conduite, des roues (bogies), et tout ce que tu veux dessus."
+			]
+			id: "1302F1C9DD27E015"
+			rewards: [
+				{
+					id: "6E794754E356E6E4"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "34A77A642A4E7965"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F1DC2877E531D69"
+					title: "Tchou tchou !"
+					type: "checkmark"
+				}
+			]
+			title: "&6Ton premier train"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1302F1C9DD27E015"
+			]
+			description: [
+				"&7&oDeux trains, une seule voie : les signaux évitent la catastrophe."
+			]
+			id: "34D916DA535F97BA"
+			rewards: [
+				{
+					id: "134CCF3C21197766"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "115C38B21EA3B1CD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4133B0ABB703A91E"
+					item: "create:track_signal"
+					type: "item"
+				}
+			]
+			title: "Les signaux"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1302F1C9DD27E015"
+			]
+			description: [
+				"&7&oTon train part et revient tout seul, à l'heure dite."
+			]
+			id: "1523A246523F97C1"
+			rewards: [
+				{
+					id: "1CF9EA3B2157482E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1ADD9B610BB63C08"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1608184F53F4449A"
+					item: "create:schedule"
+					type: "item"
+				}
+			]
+			title: "L'horaire"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"34D916DA535F97BA"
+			]
+			description: [
+				"&7&oLe charme des vieux chemins de fer."
+			]
+			id: "14785039368E452E"
+			optional: true
+			rewards: [
+				{
+					id: "1EE598F3F442545B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "60E0DFE8BD7CD352"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1405E012D20F4466"
+					item: "railways:semaphore"
+					type: "item"
+				}
+			]
+			title: "Le sémaphore"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1523A246523F97C1"
+			]
+			description: [
+				"&7&oPose-la sur un animal : il conduira le train pour toi."
+			]
+			id: "11D63806678111DC"
+			optional: true
+			rewards: [
+				{
+					id: "4BFACAB23F950B79"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16DD1020FB4B2F41"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C48D024A9C8262F"
+					item: "railways:white_conductor_cap"
+					type: "item"
+				}
+			]
+			title: "La casquette du conducteur"
+			x: 8.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"Les trains de Create et Steam 'n' Rails : relier les bases, les colonies et les mines."
+	]
+	title: "&6Les rails"
+}

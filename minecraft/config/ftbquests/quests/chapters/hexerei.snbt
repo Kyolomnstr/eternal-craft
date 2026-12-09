@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hexerei"
+	group: "620FFB7AAF03AF9B"
+	icon: "hexerei:mixing_cauldron"
+	id: "2D557E138EE8E5B4"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oUne sorcière sans chaudron, ça n'existe pas."
+			]
+			id: "110418021B1A1910"
+			rewards: [
+				{
+					id: "606B2833B2FF8CD1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FE4B98F26654C5D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DF7211B15B1AB9D"
+					item: "hexerei:mixing_cauldron"
+					type: "item"
+				}
+			]
+			title: "Le chaudron de mélange"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oMandragore et belladone poussent dans les marais et les forêts sombres."
+			]
+			id: "102F7512E528E506"
+			rewards: [
+				{
+					id: "1C74C2151B7367C2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6B8732FBEB510809"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4BF9A061732C6E97"
+					item: "hexerei:mandrake_root"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4360944B759C8766"
+					item: "hexerei:belladonna_flowers"
+					type: "item"
+				}
+			]
+			title: "Les herbes de sorcière"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"110418021B1A1910"
+			]
+			description: [
+				"&7&oTout le savoir de la sorcellerie."
+			]
+			id: "18EEE863F8CB77CF"
+			rewards: [
+				{
+					id: "174828B2D9770F84"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7E3F55863C7D5974"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6FABACF5C70B9BD1"
+					item: "hexerei:book_of_shadows"
+					type: "item"
+				}
+			]
+			title: "Le livre des ombres"
+			x: 2.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"110418021B1A1910"
+				"102F7512E528E506"
+			]
+			description: [
+				"&7&oSous la pleine lune, un balai qui vole. Que demander de plus ?"
+			]
+			id: "185432169AC4FE79"
+			rewards: [
+				{
+					id: "1BC3D287558C2442"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1FD9F45644E458D4"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1FB28E47309751AA"
+					item: "hexerei:mahogany_broom"
+					type: "item"
+				}
+			]
+			title: "&9Le balai volant"
+			x: 2.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"Sorcellerie des bois : chaudrons, herbes et balais volants. &7(optionnel)"
+	]
+	title: "&9Hexerei"
+}

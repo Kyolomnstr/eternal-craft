@@ -1,0 +1,343 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumaticcraft"
+	group: "2F7BA8F7F01B5866"
+	icon: "pneumaticcraft:pressure_tube"
+	id: "156BF6F681F7E14E"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oFais exploser du fer avec de la TNT. Oui, vraiment."
+				""
+				"Jette des lingots au sol et fais exploser de la TNT à côté."
+			]
+			id: "5FBBC087D685DA56"
+			rewards: [
+				{
+					id: "1F072403D6BEE358"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "632FD9FCDDFA3364"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1B65C3FCF97BBA4C"
+					item: "pneumaticcraft:ingot_iron_compressed"
+					type: "item"
+				}
+			]
+			title: "Le fer comprimé"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5FBBC087D685DA56"
+			]
+			description: [
+				"&7&oIl brûle du combustible et comprime l'air."
+			]
+			id: "1356FDE6118F8BB6"
+			rewards: [
+				{
+					id: "1884D824885E595D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "122215850C5EBFA5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19CE3EA9372D06A9"
+					item: "pneumaticcraft:air_compressor"
+					type: "item"
+				}
+			]
+			title: "Le compresseur à air"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1356FDE6118F8BB6"
+			]
+			description: [
+				"&7&oL'air circule, la pression monte."
+			]
+			id: "57D21E63B26E57C8"
+			rewards: [
+				{
+					id: "349BB7973E5366AE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11768E199EC68A65"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2BE554201E18A5D7"
+					item: "pneumaticcraft:pressure_tube"
+					type: "item"
+				}
+			]
+			title: "Les tubes de pression"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"57D21E63B26E57C8"
+			]
+			description: [
+				"&7&oPour ne jamais dépasser la pression de rupture."
+			]
+			id: "1329D68ABAA0D11F"
+			rewards: [
+				{
+					id: "18BCAACFAD44DC22"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "350B085BBC11217D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12A128E8D51EFE38"
+					item: "pneumaticcraft:manometer"
+					type: "item"
+				}
+			]
+			title: "Le manomètre"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"57D21E63B26E57C8"
+			]
+			description: [
+				"&7&oSous pression, les objets se transforment."
+			]
+			id: "15E7E61DECEA3021"
+			rewards: [
+				{
+					id: "19AE26F196ABA592"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7D3814935D1C394D"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 20L
+					id: "129BF0806FC3C12F"
+					item: "pneumaticcraft:pressure_chamber_wall"
+					type: "item"
+				}
+				{
+					id: "6DFD8DC3CBBF9C5F"
+					item: "pneumaticcraft:pressure_chamber_valve"
+					type: "item"
+				}
+			]
+			title: "La chambre de pression"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"15E7E61DECEA3021"
+			]
+			description: [
+				"&7&oLe matériau de toute l'électronique."
+			]
+			id: "5DA5E3E6A641BDCB"
+			rewards: [
+				{
+					id: "20668AB511A8B3DF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6929B1456342181F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1CDE25978B354328"
+					item: "pneumaticcraft:plastic"
+					type: "item"
+				}
+			]
+			title: "Le plastique"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"5DA5E3E6A641BDCB"
+			]
+			description: [
+				"&7&oGravé à l'acide, assemblé avec soin. La base des drones."
+			]
+			id: "17BA65D123967C65"
+			rewards: [
+				{
+					id: "143B14462AD48D2B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B016B5760C02FB5"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1396E106D3790C94"
+					item: "pneumaticcraft:printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Le circuit imprimé"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15E7E61DECEA3021"
+			]
+			description: [
+				"&7&oLe pétrole devient diesel, kérosène, essence."
+			]
+			id: "119858F55EEFAEDC"
+			rewards: [
+				{
+					id: "189D5874E4B82F00"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "531B60A3C88E56C1"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12F9F457D7FEEE0D"
+					item: "pneumaticcraft:refinery"
+					type: "item"
+				}
+			]
+			title: "La raffinerie"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"17BA65D123967C65"
+			]
+			description: [
+				"&7&oUn petit robot volant que tu programmes toi-même. Il travaille pendant que tu dors."
+			]
+			id: "105820D1D071D831"
+			rewards: [
+				{
+					id: "13F9FFBA196B5A36"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "54F6F8159F25C540"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15F8939C46F24504"
+					item: "pneumaticcraft:drone"
+					type: "item"
+				}
+				{
+					id: "19EB67F5B856275C"
+					item: "pneumaticcraft:programmer"
+					type: "item"
+				}
+			]
+			title: "&6Le drone"
+			x: 12.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"17BA65D123967C65"
+			]
+			description: [
+				"&7&oIl voit les minerais, les monstres et les objets à travers les murs."
+			]
+			id: "1B74EF7FF403A992"
+			optional: true
+			rewards: [
+				{
+					id: "1B01F328192BD8DF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "12717D4C2F6F55F6"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "69834A1D318E2F86"
+					item: "pneumaticcraft:pneumatic_helmet"
+					type: "item"
+				}
+			]
+			title: "Le casque pneumatique"
+			x: 12.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"La puissance de l'air comprimé : tubes, chambres de pression et drones. &7(optionnel)"
+	]
+	title: "&6PneumaticCraft"
+}

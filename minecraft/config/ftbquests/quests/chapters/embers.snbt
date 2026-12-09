@@ -1,0 +1,266 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "embers"
+	group: "620FFB7AAF03AF9B"
+	icon: "embers:ember_crystal"
+	id: "104E84B2CD013B65"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oDe petits cristaux chauds, trouvés dans les ruines et dans le minerai de braise."
+			]
+			id: "1B1E0D05ABC95721"
+			rewards: [
+				{
+					id: "3EF3CC2A5189CFCA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "332EFAFED9B43863"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1587138096C1F54E"
+					item: "embers:ember_shard"
+					type: "item"
+				}
+			]
+			title: "Les éclats de braise"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oL'argile qui résiste à la chaleur des braises."
+			]
+			id: "4A56AF7370CB5370"
+			rewards: [
+				{
+					id: "163D99AAEA61294F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10CD450ADF7BCDAD"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "14D962A6F7B91D11"
+					item: "embers:caminite_brick"
+					type: "item"
+				}
+			]
+			title: "La caminite"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1B1E0D05ABC95721"
+				"4A56AF7370CB5370"
+			]
+			description: [
+				"&7&oIl libère l'énergie des cristaux."
+			]
+			id: "1960A7E0201C7225"
+			rewards: [
+				{
+					id: "2390194D5D8CB7A1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16FB2A708DFE912F"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A9448E6DE66949E"
+					item: "embers:ember_activator"
+					type: "item"
+				}
+			]
+			title: "L'activateur de braises"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1960A7E0201C7225"
+			]
+			description: [
+				"&7&oLes minerais deviennent du métal liquide."
+			]
+			id: "1A7926762B950098"
+			rewards: [
+				{
+					id: "14EE32D2EB1A768F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "203E5AC72E5A6453"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11C9E1FCEEE0611D"
+					item: "embers:melter"
+					type: "item"
+				}
+			]
+			title: "Le fondoir"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A7926762B950098"
+			]
+			description: [
+				"&7&oLe métal liquide prend forme."
+			]
+			id: "486061EF846BDCAE"
+			rewards: [
+				{
+					id: "1D9DE498EA140EE8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D19501DF277C107"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "147410633CAC98CD"
+					item: "embers:stamper"
+					type: "item"
+				}
+			]
+			title: "L'emboutisseuse"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"486061EF846BDCAE"
+			]
+			description: [
+				"&7&oUn alliage couleur de lever du jour. Même la Lune a besoin d'un peu d'aube."
+			]
+			id: "1D766899E5FF89D0"
+			rewards: [
+				{
+					id: "1F5A8277D79E735F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A79C8E83E10EABE"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1161FD7D20B290A2"
+					item: "embers:dawnstone_ingot"
+					type: "item"
+				}
+			]
+			title: "La pierre d'aube"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"486061EF846BDCAE"
+			]
+			description: [
+				"&7&oPour améliorer les outils avec des braises."
+			]
+			id: "353A9879D20432C7"
+			rewards: [
+				{
+					id: "17C06FAF61FE0FF3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5CF23825F7A034FE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "71E3E0F1FFC3505A"
+					item: "embers:tinker_hammer"
+					type: "item"
+				}
+			]
+			title: "Le marteau du bricoleur"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1D766899E5FF89D0"
+			]
+			description: [
+				"&7&oUn cristal plein de chaleur ancienne."
+			]
+			id: "1E48ECB3876A095A"
+			rewards: [
+				{
+					id: "24A08396BB10B7C5"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7F35877F52006B7F"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "1BD11CCE81EA8418"
+					item: "embers:ember_crystal"
+					type: "item"
+				}
+			]
+			title: "&9Le cristal de braise"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"L'énergie des braises anciennes, héritée d'une civilisation disparue. &7(optionnel)"
+	]
+	title: "&9Embers"
+}

@@ -1,0 +1,710 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "2F7BA8F7F01B5866"
+	icon: "mekanism:metallurgic_infuser"
+	id: "10138904D2605D92"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oUn métal bleuté, la base de tout Mekanism."
+				""
+				"On le trouve sous terre, comme le fer."
+			]
+			id: "2FFB22C0A92AC872"
+			rewards: [
+				{
+					id: "1BCF668FB9CABEF4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17F64B1396A6A0D3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "66AA7580E7A61DA5"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+			]
+			title: "L'osmium"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2FFB22C0A92AC872"
+			]
+			description: [
+				"&7&oLa machine qui fabrique les alliages de Mekanism. Tout commence ici."
+			]
+			id: "14C553E1A7DC697A"
+			rewards: [
+				{
+					id: "347072969D99947D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B15CB2E9957E42F"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "656C4EAE2CB0E738"
+					item: "mekanism:metallurgic_infuser"
+					type: "item"
+				}
+			]
+			title: "L'infuseur métallurgique"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14C553E1A7DC697A"
+			]
+			description: [
+				"&7&oDu fer et du charbon infusés ensemble."
+			]
+			id: "6CA6685241A29091"
+			rewards: [
+				{
+					id: "10E4D4C3B333847E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12DCBEA6107EA147"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5AF0C2AAF1A6B216"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+			]
+			title: "L'acier"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"6CA6685241A29091"
+			]
+			description: [
+				"&7&oLe cœur de chaque machine de Mekanism."
+			]
+			id: "1C9332BF5C54D493"
+			rewards: [
+				{
+					id: "1657DB6E2E4DCC2F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1076E99A6B016609"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1177F119FC814E5A"
+					item: "mekanism:steel_casing"
+					type: "item"
+				}
+			]
+			title: "Le boîtier en acier"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"14C553E1A7DC697A"
+			]
+			description: [
+				"&7&oUn peu d'osmium, un peu de redstone."
+			]
+			id: "12F23FA6A14D5FAE"
+			rewards: [
+				{
+					id: "1F0FB6962C0EBEB7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "45905D13FBEB1B8B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2C61183F080ED765"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Le circuit de base"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+			]
+			description: [
+				"&7&oDe la lave ou du bois, et voilà de l'énergie."
+			]
+			id: "157A02FCA5BF35B6"
+			rewards: [
+				{
+					id: "631B03A5347863E4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "148029E5052E4524"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6CBE66EFD7F53D62"
+					item: "mekanismgenerators:heat_generator"
+					type: "item"
+				}
+			]
+			title: "Le générateur de chaleur"
+			x: 8.0d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"157A02FCA5BF35B6"
+			]
+			description: [
+				"&7&oL'énergie voyage de machine en machine."
+			]
+			id: "169AB3A52F20C8F9"
+			rewards: [
+				{
+					id: "17574CBC87B49DB1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6072C373702173E5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "18B5C4EEB9951B7A"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+			]
+			title: "Les câbles universels"
+			x: 10.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"169AB3A52F20C8F9"
+			]
+			description: [
+				"&7&oPour stocker l'énergie de la journée."
+			]
+			id: "1363AC97CBD75F09"
+			rewards: [
+				{
+					id: "369247B038337135"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A259AFF228C90EB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4F1A73EE12B65F11"
+					item: "mekanism:basic_energy_cube"
+					type: "item"
+				}
+			]
+			title: "Le cube d'énergie"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+				"12F23FA6A14D5FAE"
+			]
+			description: [
+				"&7&oUn minerai, deux lingots. Le premier pas vers la multiplication."
+			]
+			id: "2623370BD2BBBC59"
+			rewards: [
+				{
+					id: "5FFC657C6492929C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1397B50148464031"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7C1BF00F46586B3A"
+					item: "mekanism:enrichment_chamber"
+					type: "item"
+				}
+			]
+			title: "La chambre d'enrichissement"
+			x: 8.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+			]
+			description: [
+				"&7&oPour broyer, réduire, recycler."
+			]
+			id: "1CAA3184AC387190"
+			rewards: [
+				{
+					id: "1162BBB94227881F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E2629BA0717CC5D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "108698620DAD70C3"
+					item: "mekanism:crusher"
+					type: "item"
+				}
+			]
+			title: "Le concasseur"
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"157A02FCA5BF35B6"
+			]
+			description: [
+				"&7&oL'énergie du Soleil, littéralement."
+			]
+			id: "1BEB45F42AD3C71F"
+			rewards: [
+				{
+					id: "1A253B0C0AF7F5B3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DDC5B86D85661FD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C72FC0BCE0F9DA2"
+					item: "mekanismgenerators:solar_generator"
+					type: "item"
+				}
+			]
+			title: "Le panneau solaire"
+			x: 10.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"2623370BD2BBBC59"
+			]
+			description: [
+				"&7&oAvec de l'oxygène, un minerai donne trois lingots."
+			]
+			id: "2161E4BA59946777"
+			rewards: [
+				{
+					id: "15D3A9FE73F7D64E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C29E37B0C859C89"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DE115C0D8817A71"
+					item: "mekanism:purification_chamber"
+					type: "item"
+				}
+			]
+			title: "La chambre de purification"
+			x: 10.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"12F23FA6A14D5FAE"
+			]
+			description: [
+				"&7&oLe palier suivant."
+			]
+			id: "168F7BFD7047EF6B"
+			rewards: [
+				{
+					id: "21101DB34F613CAC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3A995157AF5ECA1D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1723FFAAD6BA0153"
+					item: "mekanism:advanced_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Le circuit avancé"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"2161E4BA59946777"
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"&7&oQuatre lingots par minerai. Les mineurs pleurent de joie."
+			]
+			id: "1A1D7E04A792CF08"
+			rewards: [
+				{
+					id: "174FB059C5B59EA9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5898728E817EF373"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2EB14BDE93EC0BF0"
+					item: "mekanism:chemical_injection_chamber"
+					type: "item"
+				}
+			]
+			title: "La chambre d'injection chimique"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A1D7E04A792CF08"
+			]
+			description: [
+				"&7&oCinq lingots par minerai. Le sommet du traitement des minerais."
+			]
+			id: "1C282829E52262A0"
+			rewards: [
+				{
+					id: "1DB93E0491899444"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "51AF26C689C3070E"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15EFF0B9F1F317AA"
+					item: "mekanism:chemical_dissolution_chamber"
+					type: "item"
+				}
+				{
+					id: "10371ED7EDA09B43"
+					item: "mekanism:chemical_washer"
+					type: "item"
+				}
+				{
+					id: "78079E02219FC9DC"
+					item: "mekanism:chemical_crystallizer"
+					type: "item"
+				}
+			]
+			title: "La chaîne complète"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"&7&oUne pioche, une hache, une pelle et une épée en un seul outil électrique."
+			]
+			id: "266A44C6852C24AB"
+			rewards: [
+				{
+					id: "7B5B0CBFCE1C21BD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A034D3026D62A2E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1831D8CC7856EBB6"
+					item: "mekanism:atomic_disassembler"
+					type: "item"
+				}
+			]
+			title: "Le désassembleur atomique"
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"&7&oRempli d'hydrogène, il t'emmène dans les airs."
+			]
+			id: "1834D7EFBA5EBAD1"
+			rewards: [
+				{
+					id: "1B1B543BA3EFA342"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2EFC964D709F91A2"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E39AF867EF78357"
+					item: "mekanism:jetpack"
+					type: "item"
+				}
+			]
+			title: "Le jetpack"
+			x: 8.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1C282829E52262A0"
+				"1363AC97CBD75F09"
+			]
+			description: [
+				"&7&oIl creuse un immense trou à ta place, et ne garde que ce que tu veux."
+			]
+			id: "1CA9C3D347C80AEB"
+			rewards: [
+				{
+					id: "1F8011BCDBB1836A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5B505E5BDCFDBE78"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F17AE71EC4EAD21"
+					item: "mekanism:digital_miner"
+					type: "item"
+				}
+			]
+			title: "Le mineur numérique"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"&7&oToujours plus haut."
+			]
+			id: "29C4542BC1BC9B74"
+			rewards: [
+				{
+					id: "1182716033C235D2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7F272FDA88601790"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "64612C66065C30DF"
+					item: "mekanism:elite_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Le circuit d'élite"
+			x: 8.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"29C4542BC1BC9B74"
+			]
+			description: [
+				"&7&oLe cerveau des machines les plus puissantes."
+			]
+			id: "20C173F19070C14C"
+			rewards: [
+				{
+					id: "1F5F4CDC7B1114FE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "432BF31F97BAE52C"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15CC8AE907649413"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+			]
+			title: "&6Le circuit ultime"
+			x: 10.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"20C173F19070C14C"
+				"1834D7EFBA5EBAD1"
+			]
+			description: [
+				"&7&oL'armure la plus avancée de Mekanism. Avec elle, plus rien ne t'arrête."
+			]
+			id: "1D3FCF5342B7F7D8"
+			rewards: [
+				{
+					id: "1EB21F0CF5147C90"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "13047CA49EF0FB57"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3C116DDD6A71DFEC"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "6473430797C92D7C"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "4B07AA9E5193659A"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "1CECB6F40E3371C6"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+			]
+			title: "&6La MekaSuit"
+			x: 12.0d
+			y: 1.5d
+		}
+	]
+	subtitle: [
+		"Minerais multipliés, énergie, et machines de plus en plus folles."
+	]
+	title: "&6Mekanism"
+}

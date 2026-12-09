@@ -1,0 +1,576 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "etoiles"
+	group: "2F7BA8F7F01B5866"
+	icon: "ad_astra:tier_1_rocket"
+	id: "13B0544BBDA0E84A"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oDu fer chauffé avec du charbon, dans un four... ou ailleurs."
+			]
+			id: "69E6D74FCFB82292"
+			rewards: [
+				{
+					id: "1D00A93991DF2BCE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B1411D76800002B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "12DFC704767C1D4C"
+					item: "ad_astra:steel_ingot"
+					type: "item"
+				}
+			]
+			title: "L'acier d'Ad Astra"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"69E6D74FCFB82292"
+			]
+			description: [
+				"&7&oIl fabrique les plaques des fusées."
+			]
+			id: "1233275B401C1EC8"
+			rewards: [
+				{
+					id: "1504DF503C228375"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "120048BD9658D462"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1601DD25FC57C376"
+					item: "ad_astra:compressor"
+					type: "item"
+				}
+			]
+			title: "Le compresseur"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1233275B401C1EC8"
+			]
+			description: [
+				"&7&oToutes les fusées naissent ici."
+			]
+			id: "43C64F72FC146910"
+			rewards: [
+				{
+					id: "184BF12D7F978D85"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E0ABE245C3AEBDC"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13CA76DD96616339"
+					item: "ad_astra:nasa_workbench"
+					type: "item"
+				}
+			]
+			title: "L'établi de la NASA"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1233275B401C1EC8"
+			]
+			description: [
+				"&7&oDu pétrole, et le voilà prêt à brûler."
+			]
+			id: "1B726A336428655E"
+			rewards: [
+				{
+					id: "151B244246E2284C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FEC7DDA2E79B25E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3CA1F542B31DFEE7"
+					item: "ad_astra:fuel_refinery"
+					type: "item"
+				}
+			]
+			title: "La raffinerie de carburant"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1233275B401C1EC8"
+			]
+			description: [
+				"&7&oDans l'espace, pas d'air. Il faut en emporter."
+			]
+			id: "17CD96D83E02BE2D"
+			rewards: [
+				{
+					id: "40E38F31C20DED17"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EA0D836F5ED6C75"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E1A0DF03FC1070B"
+					item: "ad_astra:oxygen_loader"
+					type: "item"
+				}
+			]
+			title: "Le chargeur d'oxygène"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"17CD96D83E02BE2D"
+			]
+			description: [
+				"&7&oRemplie d'oxygène, elle te garde en vie."
+			]
+			id: "50BD69CA12525382"
+			rewards: [
+				{
+					id: "13285EF082AA6FFA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "78E9FBD6A0DB33AD"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "248D907D337DC4C8"
+					item: "ad_astra:space_helmet"
+					type: "item"
+				}
+				{
+					id: "163E29C91F9779CA"
+					item: "ad_astra:space_suit"
+					type: "item"
+				}
+				{
+					id: "248C926D0529573B"
+					item: "ad_astra:space_pants"
+					type: "item"
+				}
+				{
+					id: "1D06DB2A0E4860CA"
+					item: "ad_astra:space_boots"
+					type: "item"
+				}
+			]
+			title: "La combinaison spatiale"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"43C64F72FC146910"
+				"1B726A336428655E"
+			]
+			description: [
+				"&7&oLe compte à rebours commence. 3... 2... 1..."
+			]
+			id: "10D549F87B2ED998"
+			rewards: [
+				{
+					id: "6BAFD017035F2F4B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "27DB10DB85583D37"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "21BE71BC0E3AECF3"
+					item: "ad_astra:tier_1_rocket"
+					type: "item"
+				}
+			]
+			title: "&6La fusée de palier 1"
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"10D549F87B2ED998"
+				"50BD69CA12525382"
+			]
+			description: [
+				"&7&oTu marches là où la lune brille la nuit. La Voie de la Lune prend un autre sens."
+			]
+			id: "1F9D0B212FF9C1B7"
+			rewards: [
+				{
+					id: "1EEBC97B9589CD55"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1B1127C9B7A91FDF"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "ad_astra:moon"
+					icon: "ad_astra:moon_globe"
+					id: "1B0D060FDDAE4728"
+					type: "dimension"
+				}
+			]
+			title: "La Lune"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1F9D0B212FF9C1B7"
+			]
+			description: [
+				"&7&oLe métal de la Lune."
+			]
+			id: "7E31D6D5E584C286"
+			rewards: [
+				{
+					id: "1341E1EAD7937CC4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "139AF841F77CF3BF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1C2E39570594280D"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+			]
+			title: "Le desh"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E31D6D5E584C286"
+			]
+			description: [
+				"&7&oPlus loin, plus fort."
+			]
+			id: "1A5A5A5C7616B892"
+			rewards: [
+				{
+					id: "13FEB74F53D4A917"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B9A6D245A168812"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18CBE34754E56147"
+					item: "ad_astra:tier_2_rocket"
+					type: "item"
+				}
+			]
+			title: "La fusée de palier 2"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1A5A5A5C7616B892"
+			]
+			description: [
+				"&7&oLa planète rouge. Poussiéreuse, mais si belle."
+			]
+			id: "1084AE1B1EB4CDFF"
+			rewards: [
+				{
+					id: "17A1970369C00EFD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "14EC6AC514610233"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "ad_astra:mars"
+					icon: "ad_astra:mars_globe"
+					id: "16009D0E7F5F9CFE"
+					type: "dimension"
+				}
+			]
+			title: "Mars"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1084AE1B1EB4CDFF"
+			]
+			description: [
+				"&7&oLe métal de Mars."
+			]
+			id: "183ACAE6CB001288"
+			rewards: [
+				{
+					id: "1195BA5FC179D6D6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6A18B32D023D04AA"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1D56FD4CA1B79997"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+			]
+			title: "L'ostrum"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"183ACAE6CB001288"
+			]
+			description: [
+				"&7&oVers les planètes brûlantes."
+			]
+			id: "5F63297515F03392"
+			rewards: [
+				{
+					id: "443BF60D7684849E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13E3F676CDD0A4DF"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "148CC5A45B4741A5"
+					item: "ad_astra:tier_3_rocket"
+					type: "item"
+				}
+			]
+			title: "La fusée de palier 3"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F63297515F03392"
+			]
+			description: [
+				"&7&oUne planète de feu, sous des pluies acides."
+			]
+			id: "69B0F9252F4C2181"
+			rewards: [
+				{
+					id: "30237367239BC357"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1A108B237D336202"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "ad_astra:venus"
+					icon: "ad_astra:venus_globe"
+					id: "21AE9057E0D10183"
+					type: "dimension"
+				}
+			]
+			title: "Vénus"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"69B0F9252F4C2181"
+			]
+			description: [
+				"&7&oLe métal de Vénus. Il brûle encore."
+			]
+			id: "189043B36EE36D45"
+			rewards: [
+				{
+					id: "187706F59316A443"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4F3A9E473347E8BD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "127936CE147A8548"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+			]
+			title: "La calorite"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"189043B36EE36D45"
+			]
+			description: [
+				"&7&oLa plus grande de toutes."
+			]
+			id: "197A3B457AAF808D"
+			rewards: [
+				{
+					id: "1767E1FA565121C7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "65388F6D8BE026D1"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "41AEFA39A322AEA3"
+					item: "ad_astra:tier_4_rocket"
+					type: "item"
+				}
+			]
+			title: "La fusée de palier 4"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"197A3B457AAF808D"
+			]
+			description: [
+				"&7&oUne planète gelée, autour d'une autre étoile. Tu es allé plus loin que le Soleil lui-même."
+			]
+			id: "12777836D5B77CFF"
+			rewards: [
+				{
+					id: "5B5C00FA3B08BDB1"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "70553A33AE9DE091"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					dimension: "ad_astra:glacio"
+					icon: "ad_astra:glacio_globe"
+					id: "1909AF23B67CF31B"
+					type: "dimension"
+				}
+			]
+			title: "&6Glacio"
+			x: 26.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [
+		"Ad Astra : fusées, combinaisons spatiales, la Lune et les planètes."
+	]
+	title: "&6Vers les étoiles"
+}

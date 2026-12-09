@@ -1,0 +1,433 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "usines"
+	group: "2F7BA8F7F01B5866"
+	icon: "create:mechanical_crafter"
+	id: "60F966B747FB135A"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oUn blaze en cage, nourri au charbon. Il chauffe tes bassins pour le laiton et plus encore."
+				""
+				"Capture un blaze avec une cage vide (clic droit)."
+			]
+			id: "1B923F8706CD01DB"
+			rewards: [
+				{
+					id: "17445B79B9297516"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "192725D27C91359D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15D1D213A5FBBA2E"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "Le brûleur à blaze"
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			description: [
+				"&7&oRemplir et vider des récipients sans les mains."
+			]
+			id: "49EC5847C1B5D719"
+			rewards: [
+				{
+					id: "101A8FD22C22D43D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "599CFEF1447FBCDD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "25EE5C0BB92A9140"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					id: "1F29420246912E78"
+					item: "create:item_drain"
+					type: "item"
+				}
+			]
+			title: "Bec verseur et vidangeur"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			description: [
+				"&7&oDeux roues qui tournent face à face : un minerai entre, deux en sortent (ou presque)."
+			]
+			id: "1B33CEB8080D1C7C"
+			rewards: [
+				{
+					id: "7CE9CB9B574F975F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1EF9814C36880D92"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1A0900FD0A3FC96A"
+					item: "create:crushing_wheel"
+					type: "item"
+				}
+			]
+			title: "Les roues de broyage"
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			description: [
+				"&7&oUne main mécanique qui fait tout ce que tu ferais : poser, frapper, utiliser."
+			]
+			id: "7662B41594B4A1A8"
+			rewards: [
+				{
+					id: "1E487245421BCBA4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B551D8B6D0D3F9A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3FB1256F6E8FB676"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			title: "Le déployeur"
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"7662B41594B4A1A8"
+			]
+			description: [
+				"&7&oIl prend ici, il pose là. Infatigable."
+			]
+			id: "1D83AE9190AE3D72"
+			rewards: [
+				{
+					id: "4494739E87906B08"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1877E68FC28A5FC4"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C54CE9489EA8974"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+			]
+			title: "Le bras mécanique"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7662B41594B4A1A8"
+			]
+			description: [
+				"&7&oPour les recettes trop grandes pour un établi."
+			]
+			id: "1613CCF4FDD07B75"
+			rewards: [
+				{
+					id: "5B7E0A7C0B5150B4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "47DC10C89D07F2BB"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "13A0079B3C359A24"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			title: "L'assembleur mécanique"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7662B41594B4A1A8"
+				"49EC5847C1B5D719"
+			]
+			description: [
+				"&7&oPlusieurs étapes, dans l'ordre, sur un tapis. C'est ainsi que naît la précision."
+			]
+			id: "58BAF184302D0ED1"
+			rewards: [
+				{
+					id: "399F727D0D7E2323"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "567D8C5BAEDC1B46"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1013A9933CE5EF37"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			title: "Assemblage séquencé"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"58BAF184302D0ED1"
+			]
+			description: [
+				"&7&oCreate Crafts & Additions transforme la rotation en électricité, et inversement."
+			]
+			id: "179568E2FF6D1007"
+			rewards: [
+				{
+					id: "63037D81972A038F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C64B2DF8A06DB43"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3345AB9D13ED1BAB"
+					item: "createaddition:electric_motor"
+					type: "item"
+				}
+				{
+					id: "61C712FFC65652AD"
+					item: "createaddition:alternator"
+					type: "item"
+				}
+			]
+			title: "Le moteur électrique"
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"179568E2FF6D1007"
+			]
+			description: [
+				"&7&oDes plaques, des tiges, des fils."
+			]
+			id: "6DDD0CA7FB98AE59"
+			rewards: [
+				{
+					id: "1F61111771C3FD60"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14B201B10C00DCD6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18816E26377DFCCC"
+					item: "createaddition:rolling_mill"
+					type: "item"
+				}
+			]
+			title: "Le laminoir"
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"7662B41594B4A1A8"
+			]
+			description: [
+				"&7&oPour automatiser la cuisine de Farmer's Delight."
+			]
+			id: "42AA110E3B8FB240"
+			rewards: [
+				{
+					id: "195FC1A9BCF10861"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "569BFFA41029B14C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E30255D6CC75D42"
+					item: "sliceanddice:slicer"
+					type: "item"
+				}
+			]
+			title: "Le trancheur"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"49EC5847C1B5D719"
+			]
+			description: [
+				"&7&oL'expérience devient un liquide. Elle se stocke, se transporte, se verse."
+			]
+			id: "1669956164156C7F"
+			rewards: [
+				{
+					id: "4FD32A3EB70D7AF5"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1230BB7E64B4F89B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1427E28B649834CD"
+					item: "create_enchantment_industry:blaze_enchanter"
+					type: "item"
+				}
+			]
+			title: "Enchanter à la chaîne"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1613CCF4FDD07B75"
+			]
+			description: [
+				"&7&oCreate Big Cannons : pour défendre la base... ou faire de très gros trous."
+			]
+			id: "1094F266AD66A6E1"
+			optional: true
+			rewards: [
+				{
+					id: "4CBF4BDB0ADDBCD9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "168BB3176A99899C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "460DCD5AEDE2319C"
+					item: "createbigcannons:cannon_mount"
+					type: "item"
+				}
+				{
+					id: "2D0505A0728C68B3"
+					item: "createbigcannons:cast_iron_cannon_barrel"
+					type: "item"
+				}
+			]
+			title: "Le canon"
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1D83AE9190AE3D72"
+				"1613CCF4FDD07B75"
+				"179568E2FF6D1007"
+			]
+			description: [
+				"&7&oLe bruit des engrenages, le cliquetis des tapis : la musique du Soleil."
+			]
+			id: "1C1F7D7C8310DFB9"
+			rewards: [
+				{
+					id: "187297761C0457DD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "131575A5291D058F"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F8A6367F0FA5046"
+					title: "Mon usine tourne toute seule"
+					type: "checkmark"
+				}
+			]
+			title: "&6Une vraie usine"
+			x: 6.0d
+			y: 0.75d
+		}
+	]
+	subtitle: [
+		"Après les bases : automatiser, assembler, électrifier. À faire après « Les engrenages »."
+	]
+	title: "&6Create : usines"
+}

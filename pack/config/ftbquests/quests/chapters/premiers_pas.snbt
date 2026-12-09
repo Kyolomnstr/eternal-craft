@@ -1,0 +1,708 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "premiers_pas"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:oak_sapling"
+	id: "107A02E3B4A934C6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7&oLe soleil se lève, la lune n'est jamais loin."
+				""
+				"Eternal Craft est un monde fait pour durer des années. Ce livre de quêtes te guide sans te presser :"
+				""
+				"&eL'Équinoxe&r : les bases, l'exploration, la vie de tous les jours."
+				"&6Voie du Soleil&r : machines, engrenages et technologie."
+				"&9Voie de la Lune&r : magie, rituels et mystères."
+				""
+				"Rien n'est obligatoire : suis l'ordre qui te plaît. En équipe, la progression est partagée."
+			]
+			icon: "minecraft:clock"
+			id: "19805AB8077BFC53"
+			rewards: [
+				{
+					count: 8
+					id: "18618C5C279F707E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "146F90B3CA64EC46"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Lis-moi d'abord"
+			tasks: [
+				{
+					id: "32AE4C34518AB2B6"
+					title: "C'est parti !"
+					type: "checkmark"
+				}
+			]
+			title: "&eBienvenue dans Eternal Craft"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oPersonne ne connaît par cœur les recettes de 360 mods. Même pas les plus vieux sages."
+				""
+				"À droite de ton inventaire, la liste JEI montre tous les objets. Survole un objet et appuie sur &eR&r pour sa recette, sur &eU&r pour voir à quoi il sert. Tape un nom dans la barre en bas pour chercher."
+			]
+			icon: "minecraft:knowledge_book"
+			id: "1F1A1407A704C1FA"
+			rewards: [
+				{
+					id: "12F497FFA58A85D5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "JEI"
+			tasks: [
+				{
+					id: "25D0250E2C5801A5"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Le grand livre des recettes"
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oLe monde est grand. Ta mémoire, un peu moins."
+				""
+				"La mini-carte est en haut de l'écran. &eM&r ouvre la grande carte, &eB&r crée un point de passage (maison, mine, base d'un ami). Tes morts y sont marquées aussi."
+			]
+			icon: "minecraft:filled_map"
+			id: "4BCEC238B163E336"
+			rewards: [
+				{
+					id: "1D2607C3413D36F8"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					id: "155FF97698CED7A1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Carte Xaero"
+			tasks: [
+				{
+					id: "1741C5FC0DA60E46"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Ne jamais se perdre"
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oUn coin de monde rien qu'à toi, que personne ne viendra creuser."
+				""
+				"Sur la grande carte (&eM&r), clic droit sur les chunks pour les protéger. Les membres de ton groupe peuvent y construire, les autres non."
+			]
+			icon: "minecraft:white_banner"
+			id: "1BF5463A64ED3EB5"
+			rewards: [
+				{
+					count: 4
+					id: "25C1D5D086E5D11A"
+					item: "minecraft:oak_sign"
+					type: "item"
+				}
+				{
+					id: "15C22770802D19EB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Open Parties and Claims"
+			tasks: [
+				{
+					id: "1E4C15D5EEA1E0B5"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Tes terres"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oParler à quelqu'un au fond d'une mine, c'est quand même plus chaleureux."
+				""
+				"Le chat vocal marche par proximité : plus on est près, mieux on s'entend. &eV&r ouvre les réglages (micro, volume, groupes, et le mode : appuyer pour parler ou détection de la voix)."
+			]
+			icon: "minecraft:note_block"
+			id: "16F6162AC6151494"
+			rewards: [
+				{
+					id: "1918B91BB196C448"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Simple Voice Chat"
+			tasks: [
+				{
+					id: "1C61C8AD19DA993C"
+					title: "Compris"
+					type: "checkmark"
+				}
+			]
+			title: "Une voix dans la nuit"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oUne aventure qui dure des années se vit mieux à plusieurs."
+				""
+				"Tape &e/ftbteams party create&r pour créer ton équipe, puis &e/ftbteams party invite <pseudo>&r. Dans une équipe, les quêtes faites par l'un comptent pour tous."
+			]
+			icon: "minecraft:cake"
+			id: "18DC49E7794CE4C5"
+			rewards: [
+				{
+					id: "1904A125469FD32B"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					id: "12F75DE473E84209"
+					type: "xp"
+					xp: 20
+				}
+			]
+			subtitle: "FTB Teams"
+			tasks: [
+				{
+					id: "4101BE8DAAFA0F70"
+					title: "C'est fait"
+					type: "checkmark"
+				}
+			]
+			title: "Jouer ensemble"
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"19805AB8077BFC53"
+			]
+			description: [
+				"&7&oToute grande aventure commence par un arbre un peu moins grand."
+			]
+			id: "1C7201893F014755"
+			rewards: [
+				{
+					count: 4
+					id: "15EEBF1E263520FD"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "1F9B3C68664031BE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					icon: "minecraft:oak_log"
+					id: "478ED20542A7A9EE"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "16 bûches (n'importe lesquelles)"
+					type: "item"
+				}
+			]
+			title: "Coupe du bois"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C7201893F014755"
+			]
+			description: [
+				"&7&oQuatre planches, une infinité de possibilités."
+			]
+			id: "193AB01E8D16FFAD"
+			rewards: [
+				{
+					count: 16
+					id: "1DF3858555A7B81E"
+					item: "minecraft:stick"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "19870C208219382C"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+			]
+			title: "Un établi"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1C7201893F014755"
+			]
+			description: [
+				"&7&oLe bois, c'est bien. La pierre, c'est mieux. Le diamant... patience."
+			]
+			id: "6EC2C373806D1ACB"
+			rewards: [
+				{
+					count: 8
+					id: "692B4E040736867A"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "53B20E6CD17C4CED"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "178B9CE713B7ED91"
+					item: "minecraft:stone_pickaxe"
+					type: "item"
+				}
+				{
+					count: 32L
+					icon: "minecraft:cobblestone"
+					id: "1F619B1904FAC53D"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:cobblestone"
+						}
+					}
+					title: "32 pierres taillées"
+					type: "item"
+				}
+			]
+			title: "L'âge de pierre"
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6EC2C373806D1ACB"
+			]
+			description: [
+				"&7&oFais cuire ta viande : les zombies n'apprécient pas les gens bien nourris."
+			]
+			id: "1270DFB19411452E"
+			rewards: [
+				{
+					count: 8
+					id: "14AF76FD01E3AC17"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "194F6FDA31916446"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "Un four"
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"193AB01E8D16FFAD"
+			]
+			description: [
+				"&7&oLa nuit appartient à la lune. Toi, tu as le droit de dormir."
+			]
+			id: "13F7594FAE6900CD"
+			rewards: [
+				{
+					count: 8
+					id: "53B340676AEECB54"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "10BD96CF281689D0"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					icon: "minecraft:red_bed"
+					id: "1C1EA12398FA936B"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:beds"
+						}
+					}
+					title: "Un lit"
+					type: "item"
+				}
+			]
+			title: "Une bonne nuit"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"13F7594FAE6900CD"
+			]
+			description: [
+				"&7&oIl grognait, il est tombé. Tu n'es plus tout à fait un débutant."
+			]
+			id: "1AAB2FB72AECEF27"
+			optional: true
+			rewards: [
+				{
+					id: "1047871C46D57DC7"
+					item: "minecraft:shield"
+					type: "item"
+				}
+				{
+					id: "5D970BE7FD9F9E1A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					icon: "minecraft:zombie_head"
+					id: "5DC5FC0C5598D29A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Première nuit"
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1270DFB19411452E"
+			]
+			description: [
+				"&7&oLe métal qui fait tourner le monde. Et bientot, les engrenages."
+			]
+			id: "3980ABB560B2F377"
+			rewards: [
+				{
+					id: "1044446CB7E06513"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					id: "1DD041AAB21E4749"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "15CC7F403C14A7DA"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			title: "Le fer"
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3980ABB560B2F377"
+			]
+			description: [
+				"&7&oUne pioche qui ne casse pas au premier caillou."
+			]
+			id: "128454611BFBC5A2"
+			rewards: [
+				{
+					count: 32
+					id: "162F1E40D0B7C2D6"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6CFBCCA3BAD9F143"
+					item: "minecraft:iron_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1FD7DCBB3595BFDD"
+					item: "minecraft:iron_axe"
+					type: "item"
+				}
+			]
+			title: "Outils de fer"
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3980ABB560B2F377"
+			]
+			description: [
+				"&7&oLe monde est vaste et pas toujours aimable. Habille-toi chaudement."
+			]
+			id: "1879E5314386A67A"
+			rewards: [
+				{
+					id: "1335C0ECA84274A6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "4D6F3CA4F5E6725C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1CC7EC868F2E0A3A"
+					item: "minecraft:iron_chestplate"
+					type: "item"
+				}
+			]
+			title: "Armure de fer"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3980ABB560B2F377"
+			]
+			description: [
+				"&7&oParce qu'on ramasse toujours plus qu'on ne pensait."
+			]
+			id: "626DFB047269A2F2"
+			rewards: [
+				{
+					count: 8
+					id: "1406A76325731E97"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "788FAA9B485F3F1B"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+			]
+			title: "Un sac à dos"
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"626DFB047269A2F2"
+			]
+			description: [
+				"&7&oCes vieilles pierres relient les lieux que tu as déjà visités. Pratique pour rentrer dîner."
+			]
+			id: "204287F384E98B18"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F97C58089815F5A"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "10464592D4A6C214"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1517E4D827BFF7D0"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			title: "Les pierres de passage"
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"128454611BFBC5A2"
+				"1879E5314386A67A"
+			]
+			description: [
+				"&7&oIls brillent dans le noir des cavernes, comme de petites étoiles tombées."
+			]
+			id: "1F17B378FA946409"
+			rewards: [
+				{
+					id: "1129E5FE79657185"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "1D452601AE01B91A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					count: 3L
+					id: "167661BB10F9DDCA"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			title: "Des diamants !"
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1F17B378FA946409"
+			]
+			description: [
+				"&7&oUn peu de lapis, un peu d'expérience, et tes outils murmurent des mots anciens."
+			]
+			id: "1B0BEC82CDBD62FD"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "21B4E9E5379FD732"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "118E2DFE91C8820E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6542881E673B73E0"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+			]
+			title: "La table d'enchantement"
+			x: 14.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1F17B378FA946409"
+			]
+			description: [
+				"&7&oA l'équinoxe, le jour et la nuit sont égaux. À toi de pencher d'un côté... ou des deux."
+				""
+				"&6Voie du Soleil&r : commence par le chapitre &6Les engrenages&r (Create)."
+				"&9Voie de la Lune&r : ses chapitres arrivent bientot."
+				""
+				"Rien ne t'empêche de suivre les deux. Les meilleures bases mélangent souvent magie et machines."
+			]
+			icon: "minecraft:compass"
+			id: "150D21E306F37AD1"
+			rewards: [
+				{
+					id: "14FA46581F0B65B3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "1B33A506AC5BD4F7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "1D624FEFC6B8F242"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1B05ADB0D496DA6E"
+					title: "Je suis prêt"
+					type: "checkmark"
+				}
+			]
+			title: "&eChoisis ta voie"
+			x: 14.5d
+			y: -0.5d
+		}
+	]
+	subtitle: [
+		"Le début de tout. Deux voies s'ouvriront ensuite."
+	]
+	title: "&ePremiers pas"
+}
