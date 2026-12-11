@@ -1,0 +1,61 @@
+{
+	icon: "minecraft:netherite_ingot"
+	id: "2CE16705373C42CA"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "forge_3"
+	}
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{
+			count: 2
+			item: "minecraft:diamond"
+			weight: 10.0f
+		}
+		{
+			item: "minecraft:netherite_scrap"
+			weight: 8.0f
+		}
+		{
+			count: 2
+			item: "mekanism:ingot_refined_obsidian"
+			weight: 6.0f
+		}
+		{
+			count: 3
+			item: "mekanism:ingot_refined_glowstone"
+			weight: 6.0f
+		}
+		{
+			count: 3
+			item: "malum:soul_stained_steel_ingot"
+			weight: 6.0f
+		}
+		{
+			count: 2
+			item: "botania:elementium_ingot"
+			weight: 6.0f
+		}
+		{
+			count: 6
+			item: "apotheosis:gem_dust"
+			weight: 6.0f
+		}
+		{
+			count: 12
+			item: "minecraft:experience_bottle"
+			weight: 8.0f
+		}
+		{
+			item: "minecraft:golden_apple"
+			weight: 5.0f
+		}
+	]
+	title: "{eternalcraft.table.forge_3}"
+}

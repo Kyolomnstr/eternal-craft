@@ -1,0 +1,48 @@
+{
+	icon: "botania:mana_pearl"
+	id: "18025452153E1215"
+	loot_crate: {
+		color: 9606911
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "choix_lune"
+	}
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{
+			count: 32
+			item: "ars_nouveau:source_gem"
+			weight: 1.0f
+		}
+		{
+			count: 16
+			item: "botania:manasteel_ingot"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "botania:mana_diamond"
+			weight: 1.0f
+		}
+		{
+			count: 12
+			item: "malum:soul_stained_steel_ingot"
+			weight: 1.0f
+		}
+		{
+			count: 12
+			item: "forbidden_arcanus:arcane_crystal"
+			weight: 1.0f
+		}
+		{
+			count: 32
+			item: "minecraft:experience_bottle"
+			weight: 1.0f
+		}
+	]
+	title: "{eternalcraft.table.choix_lune}"
+}

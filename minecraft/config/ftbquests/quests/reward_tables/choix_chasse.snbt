@@ -1,0 +1,48 @@
+{
+	icon: "minecraft:crossbow"
+	id: "11F7DAFA0506CB17"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "choix_chasse"
+	}
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{
+			count: 4
+			item: "minecraft:golden_apple"
+			weight: 1.0f
+		}
+		{
+			count: 4
+			item: "minecraft:diamond"
+			weight: 1.0f
+		}
+		{
+			count: 6
+			item: "apotheosis:rare_material"
+			weight: 1.0f
+		}
+		{
+			count: 24
+			item: "minecraft:experience_bottle"
+			weight: 1.0f
+		}
+		{
+			count: 64
+			item: "minecraft:spectral_arrow"
+			weight: 1.0f
+		}
+		{
+			count: 24
+			item: "minecraft:emerald"
+			weight: 1.0f
+		}
+	]
+	title: "{eternalcraft.table.choix_chasse}"
+}

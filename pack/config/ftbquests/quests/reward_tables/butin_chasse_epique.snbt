@@ -1,0 +1,59 @@
+{
+	icon: "minecraft:totem_of_undying"
+	id: "6D28F4A27E294D5D"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_chasse_epique"
+	}
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{
+			count: 5
+			item: "minecraft:diamond"
+			weight: 8.0f
+		}
+		{
+			count: 2
+			item: "minecraft:netherite_scrap"
+			weight: 8.0f
+		}
+		{
+			item: "minecraft:totem_of_undying"
+			weight: 6.0f
+		}
+		{
+			count: 3
+			item: "apotheosis:epic_material"
+			weight: 6.0f
+		}
+		{
+			count: 2
+			item: "apotheosis:sigil_of_socketing"
+			weight: 5.0f
+		}
+		{
+			item: "minecraft:enchanted_golden_apple"
+			weight: 4.0f
+		}
+		{
+			count: 32
+			item: "minecraft:experience_bottle"
+			weight: 8.0f
+		}
+		{
+			item: "artifacts:crystal_heart"
+			weight: 1.0f
+		}
+		{
+			item: "apotheosis:boss_summoner"
+			weight: 2.0f
+		}
+	]
+	title: "{eternalcraft.table.butin_chasse_epique}"
+}

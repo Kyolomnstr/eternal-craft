@@ -1,0 +1,1966 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "best_pillards"
+	group: "7A0BC9C1C5106AA8"
+	icon: "minecraft:crossbow"
+	id: "14BBB1294ABCCF2A"
+	images: [
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_pillards.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 4.15d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_pillards.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 12.075d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_pillards.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 15.925d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.best_pillards.minecraft.pillager.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+			]
+			icon: "minecraft:pillager_spawn_egg"
+			id: "57203EAD30F5CF00"
+			optional: true
+			rewards: [
+				{
+					id: "169F4B0A1006F7C0"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "494949212D37BDC2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:pillager"
+					icon: "minecraft:pillager_spawn_egg"
+					id: "11C9E4A75433B5A4"
+					type: "kill"
+					value: 10L
+				}
+			]
+			title: "{entity.minecraft.pillager}"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"57203EAD30F5CF00"
+			]
+			icon: "minecraft:pillager_spawn_egg"
+			id: "3BC183FE4F72A645"
+			optional: true
+			rewards: [
+				{
+					id: "1D7691AE6A262B03"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1DB9BF0131C669E9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:pillager"
+					icon: "minecraft:pillager_spawn_egg"
+					id: "24BFBE9A98EBF08C"
+					type: "kill"
+					value: 50L
+				}
+			]
+			title: "{entity.minecraft.pillager} II"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3BC183FE4F72A645"
+			]
+			icon: "minecraft:pillager_spawn_egg"
+			id: "11B8C59D3E7EE2EA"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18B00A4F2750E42F"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "17A923985A01B337"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D2BCACFB4AF8D43"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "minecraft:pillager"
+					icon: "minecraft:pillager_spawn_egg"
+					id: "1A255D1F3E12630B"
+					type: "kill"
+					value: 150L
+				}
+			]
+			title: "{entity.minecraft.pillager} III"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}"
+			]
+			icon: "minecraft:vindicator_spawn_egg"
+			id: "5C8997A1E7FBE7F9"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1E8199503F5AD334"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1A0C33889180F73B"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "40798BF5D2ED05C6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:vindicator"
+					icon: "minecraft:vindicator_spawn_egg"
+					id: "13FA4267AD163682"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecraft.vindicator}"
+			x: 0.0d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_pillards.minecraft.evoker.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.totem_of_undying}, {item.minecraft.emerald}"
+			]
+			icon: "minecraft:evoker_spawn_egg"
+			id: "12A35C1C0ED0D447"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "15162D8E2F3D24B6"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "464A1FBFD65CC0B2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1558FB96E4D3DC77"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:evoker"
+					icon: "minecraft:evoker_spawn_egg"
+					id: "112C1728961D7508"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecraft.evoker}"
+			x: 1.5d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 7 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+			]
+			icon: "minecraft:vex_spawn_egg"
+			id: "1D31D40D2FFC0D46"
+			optional: true
+			rewards: [
+				{
+					id: "1F5C9FCE11983D66"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1DB8AC4085BD6569"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:vex"
+					icon: "minecraft:vex_spawn_egg"
+					id: "1BEA5EA191497E15"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecraft.vex}"
+			x: 3.0d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 50 ❤   {eternalcraft.txt.a8584f387b} 6 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.saddle}"
+			]
+			icon: "minecraft:ravager_spawn_egg"
+			id: "772123639618CB9E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D311192903DF9FF"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+				{
+					id: "1405869672E31907"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1D798CEB69B8AD2F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:ravager"
+					icon: "minecraft:ravager_spawn_egg"
+					id: "1941E03CE9858E61"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecraft.ravager}"
+			x: 4.5d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12.5 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.savage_and_ravage.creeper_spores}, {item.minecraft.gunpowder}"
+			]
+			icon: "savage_and_ravage:griefer_spawn_egg"
+			id: "1A6C08F088D7CF9D"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "12C3D5CAD884BE75"
+					item: "savage_and_ravage:creeper_spores"
+					type: "item"
+				}
+				{
+					id: "15EC33B3FF593A06"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "16FC28856DBA0218"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "savage_and_ravage:griefer"
+					icon: "savage_and_ravage:griefer_spawn_egg"
+					id: "10DC79BF566B497D"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.savage_and_ravage.griefer}"
+			x: 6.0d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 17.5 ❤   {eternalcraft.txt.a8584f387b} 0.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}"
+			]
+			icon: "savage_and_ravage:executioner_spawn_egg"
+			id: "2E2CDE772076A837"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35C1FEB6F59564FD"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1CDA6B74880CBF5F"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1A866B2E681B85EE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "savage_and_ravage:executioner"
+					icon: "savage_and_ravage:executioner_spawn_egg"
+					id: "24A3B790461A31D8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.savage_and_ravage.executioner}"
+			x: 7.5d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.savage_and_ravage.wand_of_freezing}"
+			]
+			icon: "savage_and_ravage:iceologer_spawn_egg"
+			id: "40EC499C259607FA"
+			optional: true
+			rewards: [
+				{
+					id: "1DE092CF9510DE4B"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "38DD27753D360082"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "savage_and_ravage:iceologer"
+					icon: "savage_and_ravage:iceologer_spawn_egg"
+					id: "6BBAF2901B972364"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.savage_and_ravage.iceologer}"
+			x: 9.0d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.savage_and_ravage.mask_of_dishonesty}, {item.minecraft.totem_of_undying}, {item.minecraft.emerald}"
+			]
+			icon: "savage_and_ravage:trickster_spawn_egg"
+			id: "3164F8563CE94285"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "154390E9E732A1F0"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "7FDB1A9BD693FBEC"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "170956CC040AB7ED"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "savage_and_ravage:trickster"
+					icon: "savage_and_ravage:trickster_spawn_egg"
+					id: "76D871E99352C912"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.savage_and_ravage.trickster}"
+			x: 10.5d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.arrow}, {item.minecraft.bone}"
+			]
+			icon: "savage_and_ravage:skeleton_villager_spawn_egg"
+			id: "116A065A40524161"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "727B46368A643C4C"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "16AF987CD409A4CA"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1CA080455BDD15DE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "savage_and_ravage:skeleton_villager"
+					icon: "savage_and_ravage:skeleton_villager_spawn_egg"
+					id: "1065B23D7E8EF593"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.savage_and_ravage.skeleton_villager}"
+			x: 12.0d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 60 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}, {item.conjurer_illager.conjurer_hat}"
+			]
+			icon: "conjurer_illager:conjurer_spawn_egg"
+			id: "1A029642BE670462"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "67D4D55E844B7CA6"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "5567BC9EAC8B725F"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F1B083603512CEA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "conjurer_illager:conjurer"
+					icon: "conjurer_illager:conjurer_spawn_egg"
+					id: "146AEA1BC64EBE32"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.conjurer_illager.conjurer}"
+			x: 0.25d
+			y: 8.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 13 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}, {item.minecraft.arrow}"
+			]
+			icon: "hunters_return:spawnegg_hunter"
+			id: "532B3565509DFC67"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "498EB09257FB82FF"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "15325E0E64D943F0"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1EB381DFBE5BC8DB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "hunters_return:hunter"
+					icon: "hunters_return:spawnegg_hunter"
+					id: "37DFC5E3CBEF076F"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.hunters_return.hunter}"
+			x: 13.5d
+			y: 4.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}, {item.immersiveengineering.stick_steel}"
+			]
+			icon: "immersiveengineering:fusilier_spawn_egg"
+			id: "6BABAD87C08992E8"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "14A430E4F0D6ABC3"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1F7149B41685A7A1"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1EDCD401AB3CF2AD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "immersiveengineering:fusilier"
+					icon: "immersiveengineering:fusilier_spawn_egg"
+					id: "2578205FD41FDDB7"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.immersiveengineering.fusilier}"
+			x: 0.0d
+			y: 6.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}, {item.immersiveengineering.gunpart_barrel}, {item.immersiveengineering.gunpart_drum}, {item.immersiveengineering.gunpart_hammer}"
+			]
+			icon: "immersiveengineering:commando_spawn_egg"
+			id: "1EE848230A110CF0"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1684DD00844C9802"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "1ACEAC331C0085FE"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "74AB064535FE0250"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "immersiveengineering:commando"
+					icon: "immersiveengineering:commando_spawn_egg"
+					id: "1A90E57EF3FDE398"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.immersiveengineering.commando}"
+			x: 1.5d
+			y: 6.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.emerald}, {item.immersiveengineering.shader_bag_ie_masterwork}"
+			]
+			icon: "immersiveengineering:bulwark_spawn_egg"
+			id: "4D3D9792009EF17F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1CEBBA6BD4C1B4D0"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "10C9973252EC3412"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "170554F86B76B6EC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "immersiveengineering:bulwark"
+					icon: "immersiveengineering:bulwark_spawn_egg"
+					id: "1B89817D1E50560E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.immersiveengineering.bulwark}"
+			x: 3.0d
+			y: 6.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 2.5 ❤"
+			]
+			icon: "minecraft:skeleton_skull"
+			id: "12C1A92E7D5F4D3C"
+			optional: true
+			rewards: [
+				{
+					id: "1B017B26BD908118"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "27F969C2FB5C72B7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "savage_and_ravage:creepie"
+					icon: "minecraft:skeleton_skull"
+					id: "5752FFFAD0F5F3B1"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.savage_and_ravage.creepie}"
+			x: 4.5d
+			y: 6.15d
+		}
+		{
+			dependencies: [
+				"57203EAD30F5CF00"
+				"5C8997A1E7FBE7F9"
+				"12A35C1C0ED0D447"
+				"1D31D40D2FFC0D46"
+				"772123639618CB9E"
+				"1A6C08F088D7CF9D"
+				"2E2CDE772076A837"
+				"40EC499C259607FA"
+				"3164F8563CE94285"
+				"116A065A40524161"
+				"1A029642BE670462"
+				"532B3565509DFC67"
+				"6BABAD87C08992E8"
+				"1EE848230A110CF0"
+				"4D3D9792009EF17F"
+				"12C1A92E7D5F4D3C"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.5de365c4c9}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "5958C904451E99BF"
+			min_required_dependencies: 10
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16F51FE26AE1C13B"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "120F9AC43E0DFC94"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B8BC3787A7BCAFA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1C70EED207E2B7AF"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.4ad17bd60c}"
+			x: 17.0d
+			y: 4.15d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_pillards.minecolonies.barbarian.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.diamond_axe}, {item.minecraft.golden_axe}, {item.minecraft.iron_axe}, {item.minecraft.stone_axe}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "11597E766641AC7C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2158ABAA43E39822"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "1BEE1084D15A2E3D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "182ED74D29EF276D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:barbarian"
+					icon: "minecolonies:ancienttome"
+					id: "1D7CDC2DD77FF8B9"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.barbarian}"
+			x: 0.0d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "1902FC45603FCB90"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "13ACCF56EE7E11B7"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "22FF472004981BE8"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "114E7F05A70E04CF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:archerbarbarian"
+					icon: "minecolonies:ancienttome"
+					id: "29CD24CB507D051F"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.archerbarbarian}"
+			x: 1.5d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.chiefsword}, {item.minecraft.diamond_sword}, {item.minecraft.golden_sword}, {item.minecraft.iron_sword}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "1FB5FE8779243CA9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "15ABB73DB3F965E5"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "1180AC9110A9AB38"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "18CA369F1FDA35B9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:chiefbarbarian"
+					icon: "minecolonies:ancienttome"
+					id: "79FFE39B2D244326"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecolonies.chiefbarbarian}"
+			x: 3.0d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.iron_scimitar}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "1BB4B4032E40134A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "316E242F3216FBAA"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "5804F19607BAE16A"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "193B07FDB6FCAAC9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:pirate"
+					icon: "minecolonies:ancienttome"
+					id: "5AF6DC54803D018E"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.pirate}"
+			x: 4.5d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "1606DD9C2F928A39"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1263A01D8E274DC6"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "1682EF37B399CF26"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1EB60B227587BC1E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:archerpirate"
+					icon: "minecolonies:ancienttome"
+					id: "68AB12511661708A"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.archerpirate}"
+			x: 6.0d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.pirate_hat}, {item.minecolonies.pirate_leggins}, {item.minecolonies.pirate_boots}, {item.minecolonies.pirate_top}"
+			]
+			icon: "minecolonies:pirate_leggins"
+			id: "1C245A0F0086E891"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4254D06C1D5A987B"
+					item: "minecolonies:pirate_leggins"
+					type: "item"
+				}
+				{
+					id: "5C6163ADB4A8DCE2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "349114CFB32F3CFF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:chiefpirate"
+					icon: "minecolonies:pirate_leggins"
+					id: "722372211F48912E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecolonies.chiefpirate}"
+			x: 7.5d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.iron_scimitar}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "1B41FE77095C86C7"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "18D9C12B75FBEB9F"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "1A3CAABF819F039C"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1495905F3CB47A68"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:drownedpirate"
+					icon: "minecolonies:ancienttome"
+					id: "46C695E57E79DD4B"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.drownedpirate}"
+			x: 9.0d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "121363AB84240AA1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "397D8D243209748F"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "1C1C637CAAF85645"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "7C1E7B0E3D7F1420"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:drownedarcherpirate"
+					icon: "minecolonies:ancienttome"
+					id: "1018CD663DA50407"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.drownedarcherpirate}"
+			x: 10.5d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.pirate_hat}, {item.minecolonies.pirate_leggins}, {item.minecolonies.pirate_boots}, {item.minecolonies.pirate_top}"
+			]
+			icon: "minecolonies:pirate_leggins"
+			id: "35B4BA0FA0F8A67F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "127CEAE078CCC35A"
+					item: "minecolonies:pirate_leggins"
+					type: "item"
+				}
+				{
+					id: "3691A32237DC5E25"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1C0AF568D6CCCC04"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:drownedchiefpirate"
+					icon: "minecolonies:pirate_leggins"
+					id: "73FE8D4A4BECB51B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecolonies.drownedchiefpirate}"
+			x: 12.0d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "140A9AF0E32EDE83"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2EC7EE1D130CE537"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "7B556A52C526E90E"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "26FAC675FDC5A9BA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:amazon"
+					icon: "minecolonies:ancienttome"
+					id: "6E5F9B296F902F3B"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.amazon}"
+			x: 13.5d
+			y: 11.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.spear}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "169A5BDCC27F6EE2"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "79269872BDA9E969"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "5A332C7B283E146B"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1279C2009644CA49"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:amazonspearman"
+					icon: "minecolonies:ancienttome"
+					id: "4B3A2F1641391E70"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.amazonspearman}"
+			x: 0.0d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "24FD52FF0986A297"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4E39D7B336289430"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "16BE160076CEB0E2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "3A189E4BBDE1C2A0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:amazonchief"
+					icon: "minecolonies:ancienttome"
+					id: "1320176EF71392D2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecolonies.amazonchief}"
+			x: 1.5d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "440A614683A61558"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "177BECC68E1DBB55"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "13BCFA11C1057E1F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1B4DD1C3D1395A34"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:mummy"
+					icon: "minecolonies:ancienttome"
+					id: "189E03C7DA7638B8"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.mummy}"
+			x: 3.0d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "173E809ACD61806E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1C71B4E6BE674B9F"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "29BCA62CE48C9664"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1D057A5FA6018EE8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:archermummy"
+					icon: "minecolonies:ancienttome"
+					id: "1065322000F64E33"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.archermummy}"
+			x: 4.5d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecolonies.pharaoscepter}, {item.minecraft.arrow}, {item.minecolonies.firearrow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecraft:arrow"
+			id: "1FBA5BA71C4B625A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "159C4D70FCDA6BD9"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "4A067B99B4C8688A"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "179D240E043B4A8D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:pharao"
+					icon: "minecraft:arrow"
+					id: "11BC71125FAA094F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecolonies.pharao}"
+			x: 6.0d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.shield}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "435EE33F65BBCA77"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "18E2EB30BC51F668"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "1D201A2B77EFB482"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "18D18FC9816F1687"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:shieldmaiden"
+					icon: "minecolonies:ancienttome"
+					id: "6DC0073124A537EB"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.shieldmaiden}"
+			x: 7.5d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bow}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecolonies:ancienttome"
+			id: "12203F7FF214362A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "70DFCCA4C02A61C6"
+					item: "minecolonies:ancienttome"
+					type: "item"
+				}
+				{
+					id: "419B05131B440D0E"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "128AB163C8ACEF5D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:norsemenarcher"
+					icon: "minecolonies:ancienttome"
+					id: "679A70670F8AD0FF"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.minecolonies.norsemenarcher}"
+			x: 9.0d
+			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.leather}, {item.minecraft.diamond_axe}, {item.minecolonies.ancienttome}"
+			]
+			icon: "minecraft:leather"
+			id: "38CC31ABF8E3D1B9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "37FA402FEDE4B20E"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "16A868E9D821516D"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "31671BC4EAAB11A9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecolonies:norsemenchief"
+					icon: "minecraft:leather"
+					id: "321BCDB742226908"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecolonies.norsemenchief}"
+			x: 10.5d
+			y: 12.7d
+		}
+		{
+			dependencies: [
+				"11597E766641AC7C"
+				"1902FC45603FCB90"
+				"1FB5FE8779243CA9"
+				"1BB4B4032E40134A"
+				"1606DD9C2F928A39"
+				"1C245A0F0086E891"
+				"1B41FE77095C86C7"
+				"121363AB84240AA1"
+				"35B4BA0FA0F8A67F"
+				"140A9AF0E32EDE83"
+				"169A5BDCC27F6EE2"
+				"24FD52FF0986A297"
+				"440A614683A61558"
+				"173E809ACD61806E"
+				"1FBA5BA71C4B625A"
+				"435EE33F65BBCA77"
+				"12203F7FF214362A"
+				"38CC31ABF8E3D1B9"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.3395cd7784}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "11601FDD433AECD3"
+			min_required_dependencies: 11
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "13DFAD8B50D54B90"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "15C1FFD48C9232B8"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3EE7B3A2AE2685A7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "14D38DCD64427A05"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.2cadc1a481}"
+			x: 17.0d
+			y: 12.075d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_pillards.goblintraders.goblin_trader.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.apple}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "goblintraders:goblin_trader_spawn_egg"
+			id: "1B006FB62094A170"
+			optional: true
+			rewards: [
+				{
+					id: "3FBEC0DBB6001717"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "392F8C33E7553D5A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "goblintraders:goblin_trader_spawn_egg"
+					id: "19F9B22F111F0570"
+					observe_type: 5
+					timer: 0L
+					to_observe: "goblintraders:goblin_trader"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.goblintraders.goblin_trader}"
+			x: 0.0d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.carrot}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "goblintraders:vein_goblin_trader_spawn_egg"
+			id: "1A1F4D94C62EA51D"
+			optional: true
+			rewards: [
+				{
+					id: "74405715DE07313B"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1FFBFB67BB3C9B92"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "goblintraders:vein_goblin_trader_spawn_egg"
+					id: "18D133971E550A41"
+					observe_type: 5
+					timer: 0L
+					to_observe: "goblintraders:vein_goblin_trader"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.goblintraders.vein_goblin_trader}"
+			x: 1.5d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "guardvillagers:guard_spawn_egg"
+			id: "1C56EBDB31CA7109"
+			optional: true
+			rewards: [
+				{
+					id: "7487B93A5F8F2677"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1008C5F2CB95467F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "guardvillagers:guard_spawn_egg"
+					id: "1FCA0C0E92666A04"
+					observe_type: 5
+					timer: 0L
+					to_observe: "guardvillagers:guard"
+					type: "observation"
+				}
+			]
+			title: "{entity.guardvillagers.guard}"
+			x: 3.0d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.create.andesite_alloy}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "create:andesite_alloy"
+			id: "1FBFF1FAB6C38C25"
+			optional: true
+			rewards: [
+				{
+					id: "1AFA614C3F70A4B5"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "108D920BDCAE8B52"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "create:andesite_alloy"
+					id: "138874F9A93FCC1E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "railways:conductor"
+					type: "observation"
+				}
+			]
+			title: "{entity.railways.conductor}"
+			x: 4.5d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:spyglass"
+			id: "1A1DB67F5C528B6B"
+			optional: true
+			rewards: [
+				{
+					id: "1C447A26BF9238D7"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "11600D5AA41018AE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:spyglass"
+					id: "1C45004ADEB2A1E1"
+					observe_type: 5
+					timer: 0L
+					to_observe: "supplementaries:red_merchant"
+					type: "observation"
+				}
+			]
+			title: "{entity.supplementaries.red_merchant}"
+			x: 6.0d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_pillards.minecolonies.citizen.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:spyglass"
+			id: "2B420375A75CE3AF"
+			optional: true
+			rewards: [
+				{
+					id: "1FF5F107EDBFF77F"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "151C16EB020638B8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:spyglass"
+					id: "70135722BAE8B783"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecolonies:citizen"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.minecolonies.citizen}"
+			x: 7.5d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_pillards.ribbits.ribbit.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 7.5 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "ribbits:ribbit_nitwit_spawn_egg"
+			id: "1817A7E2BBA41FD6"
+			optional: true
+			rewards: [
+				{
+					id: "194AE72C0A78E2C6"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "554F97417905D6A6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "ribbits:ribbit_nitwit_spawn_egg"
+					id: "1673B43001BA6545"
+					observe_type: 5
+					timer: 0L
+					to_observe: "ribbits:ribbit"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.ribbits.ribbit}"
+			x: 9.0d
+			y: 15.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 26.5 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "vinery:mule_spawn_egg"
+			id: "1F5E3AAF4159721E"
+			optional: true
+			rewards: [
+				{
+					id: "5CFEAF21C05DE5A1"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1DA0A1BBD95FEDD4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "vinery:mule_spawn_egg"
+					id: "45B2BE4BA8CEBBB9"
+					observe_type: 5
+					timer: 0L
+					to_observe: "vinery:mule"
+					type: "observation"
+				}
+			]
+			title: "{entity.vinery.mule}"
+			x: 10.5d
+			y: 15.85d
+		}
+		{
+			dependencies: [
+				"1B006FB62094A170"
+				"1A1F4D94C62EA51D"
+				"1C56EBDB31CA7109"
+				"1FBFF1FAB6C38C25"
+				"1A1DB67F5C528B6B"
+				"2B420375A75CE3AF"
+				"1817A7E2BBA41FD6"
+				"1F5E3AAF4159721E"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.5cd3f3898d}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1544360C63FC871F"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12A6C86D2887A0A7"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "18B1810990E171F1"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5458118CC23D01D2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "26971A122C30EFEF"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.89c859e09a}"
+			x: 17.0d
+			y: 15.925d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.best_pillards.sub}"
+	]
+	title: "{eternalcraft.ch.best_pillards.title}"
+}

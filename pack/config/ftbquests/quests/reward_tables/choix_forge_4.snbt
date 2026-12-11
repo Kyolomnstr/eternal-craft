@@ -1,0 +1,42 @@
+{
+	icon: "terramity:iridium"
+	id: "3536EDCF8EED5161"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "choix_forge_4"
+	}
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			item: "minecraft:netherite_block"
+			weight: 1.0f
+		}
+		{
+			count: 6
+			item: "terramity:iridium"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "minecraft:nether_star"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "apotheosis:mythic_material"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "minecraft:enchanted_golden_apple"
+			weight: 1.0f
+		}
+	]
+	title: "{eternalcraft.table.choix_forge_4}"
+}

@@ -28,9 +28,19 @@ import shutil
 import sys
 from pathlib import Path
 
-SOL, LUNE, EQ = "&6", "&9", "&e"  # orange = soleil, bleu = lune, or pale = equinoxe
-COLOR = {"equinoxe": EQ, "soleil": SOL, "lune": LUNE}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import couleurs as C  # noqa: E402
+
+SOL, LUNE = "&" + C.SOL_HEX, "&" + C.LUNE_HEX  # orange jaunatre = soleil, bleu violace leger = lune
+
+
+def peint(voie: str, texte: str) -> str:
+    """Texte aux couleurs d'une voie ; l'Equinoxe et l'Eternite fusionnent les deux, en degrade."""
+    return {"soleil": SOL + texte, "lune": LUNE + texte}.get(voie) or C.degrade(texte)
+
+
 USED_ITEMS: set[str] = set()
+CONNUS: set[str] = set()  # registre des objets (ids.txt)
 ENTITIES: set[str] = set()
 DIMS: set[str] = set()
 TAGS: set[str] = set()
@@ -187,6 +197,28 @@ def r_item(i: str, n: int = 1) -> dict:
     return d
 
 
+def observe(entity: str, icon: str | None = None) -> dict:
+    """Regarder une creature de pres (tache « observation » : viser l'entite, a trois blocs au plus)."""
+    ENTITIES.add(entity)
+    d = {"type": "observation", "observe_type": 5, "timer": L(0), "to_observe": entity}
+    if icon:
+        d["icon"] = item(icon)
+    return d
+
+
+def r_choix(name: str) -> dict:
+    """Recompense au choix : le joueur prend un lot de la table."""
+    return {"type": "choice", "table_id": Raw(as_long(TABLES[name]["id"])), "exclude_from_claim_all": True}
+
+
+def r_sac(name: str, n: int = 1) -> dict:
+    """Sac de butin (objet a ouvrir d'un clic droit, a garder ou a offrir)."""
+    d = {"type": "item", "item": {"Count": Raw("1b"), "id": item("ftbquests:lootcrate"), "tag": {"type": name}}}
+    if n > 1:
+        d["count"] = n
+    return d
+
+
 def r_xp(n: int) -> dict:
     return {"type": "xp", "xp": n}
 
@@ -217,62 +249,175 @@ def table(key: str, fr: str, en: str, icon: str, color: int, entries: list[tuple
     }
 
 
-table("butin_equinoxe", f"{EQ}Butin de l'Équinoxe", f"{EQ}Equinox Loot", "minecraft:chest", 0xE8C872, [
+table("butin_equinoxe", peint("", "Butin de l'Équinoxe"), peint("", "Equinox Loot"), "minecraft:chest", 0xE08CC8, [
     ("minecraft:bread", 16, 10.0), ("minecraft:torch", 32, 10.0), ("minecraft:iron_ingot", 8, 8.0),
     ("minecraft:gold_ingot", 6, 6.0), ("minecraft:copper_ingot", 16, 8.0), ("minecraft:coal", 24, 8.0),
     ("minecraft:lapis_lazuli", 12, 5.0), ("minecraft:redstone", 16, 5.0), ("minecraft:ender_pearl", 2, 3.0),
     ("minecraft:diamond", 2, 1.5), ("minecraft:name_tag", 1, 2.0), ("minecraft:saddle", 1, 2.0),
 ])
-table("butin_soleil", f"{SOL}Butin du Soleil", f"{SOL}Sun Loot", "create:cogwheel", 0xF28C28, [
+table("butin_soleil", f"{SOL}Butin du Soleil", f"{SOL}Sun Loot", "create:cogwheel", 0xFFB02E, [
     ("create:andesite_alloy", 16, 10.0), ("create:cogwheel", 8, 8.0), ("create:shaft", 16, 8.0),
     ("create:zinc_ingot", 8, 8.0), ("minecraft:copper_ingot", 16, 8.0), ("minecraft:iron_ingot", 12, 8.0),
     ("create:brass_ingot", 6, 5.0), ("create:belt_connector", 8, 5.0), ("create:andesite_casing", 8, 5.0),
     ("create:precision_mechanism", 1, 1.5), ("create:electron_tube", 4, 2.0),
 ])
-table("butin_lune", f"{LUNE}Butin de la Lune", f"{LUNE}Moon Loot", "minecraft:amethyst_shard", 0x3B6FD8, [
+table("butin_lune", f"{LUNE}Butin de la Lune", f"{LUNE}Moon Loot", "minecraft:amethyst_shard", 0x9296FF, [
     ("minecraft:amethyst_shard", 16, 10.0), ("minecraft:lapis_lazuli", 16, 10.0), ("minecraft:glowstone_dust", 16, 8.0),
     ("minecraft:ender_pearl", 4, 6.0), ("minecraft:experience_bottle", 8, 6.0), ("minecraft:blaze_powder", 4, 5.0),
     ("minecraft:ghast_tear", 2, 2.0), ("minecraft:diamond", 2, 1.5), ("minecraft:nether_wart", 8, 6.0),
 ])
 # Paliers de rarete (comme les tables commun -> mythique d'ATM, avec nos propres listes) :
 # commun (ci-dessus) -> rare -> epique, une serie par voie, puis le Tresor de l'Eternite, commun aux trois.
-table("butin_equinoxe_rare", f"{EQ}Butin rare de l'Équinoxe", f"{EQ}Rare Equinox Loot", "minecraft:barrel", 0xE8C872, [
+table("butin_equinoxe_rare", peint("", "Butin rare de l'Équinoxe"), peint("", "Rare Equinox Loot"), "minecraft:barrel", 0xE08CC8, [
     ("minecraft:diamond", 3, 8.0), ("minecraft:emerald", 8, 8.0), ("minecraft:golden_apple", 2, 8.0),
     ("minecraft:ender_pearl", 8, 8.0), ("minecraft:experience_bottle", 16, 8.0), ("minecraft:name_tag", 2, 6.0),
     ("minecraft:saddle", 1, 5.0), ("waystones:warp_stone", 1, 4.0),
     ("minecraft:obsidian", 16, 6.0), ("minecraft:blaze_rod", 6, 6.0),
 ])
-table("butin_equinoxe_epique", f"{EQ}Trésor épique de l'Équinoxe", f"{EQ}Epic Equinox Treasure", "minecraft:ender_chest", 0xE8C872, [
+table("butin_equinoxe_epique", peint("", "Trésor épique de l'Équinoxe"), peint("", "Epic Equinox Treasure"), "minecraft:ender_chest", 0xE08CC8, [
     ("minecraft:netherite_scrap", 2, 8.0), ("minecraft:totem_of_undying", 1, 6.0), ("minecraft:enchanted_golden_apple", 1, 4.0),
     ("minecraft:diamond_block", 1, 6.0), ("minecraft:music_disc_pigstep", 1, 4.0), ("minecraft:heart_of_the_sea", 1, 4.0),
     ("minecraft:shulker_shell", 4, 6.0), ("minecraft:trident", 1, 3.0), ("minecraft:emerald_block", 2, 6.0),
 ])
-table("butin_soleil_rare", f"{SOL}Butin rare du Soleil", f"{SOL}Rare Sun Loot", "create:precision_mechanism", 0xF28C28, [
+table("butin_soleil_rare", f"{SOL}Butin rare du Soleil", f"{SOL}Rare Sun Loot", "create:precision_mechanism", 0xFFB02E, [
     ("create:precision_mechanism", 2, 8.0), ("create:blaze_burner", 1, 6.0), ("create:brass_casing", 16, 8.0),
     ("mekanism:basic_control_circuit", 4, 8.0), ("mekanism:steel_casing", 1, 6.0), ("mekanism:ingot_osmium", 16, 8.0),
     ("ae2:fluix_crystal", 16, 8.0), ("ae2:certus_quartz_crystal", 16, 8.0), ("immersiveengineering:ingot_steel", 12, 8.0),
     ("pneumaticcraft:ingot_iron_compressed", 12, 8.0), ("ad_astra:steel_ingot", 8, 6.0),
 ])
-table("butin_soleil_epique", f"{SOL}Trésor épique du Soleil", f"{SOL}Epic Sun Treasure", "mekanism:elite_control_circuit", 0xF28C28, [
+table("butin_soleil_epique", f"{SOL}Trésor épique du Soleil", f"{SOL}Epic Sun Treasure", "mekanism:elite_control_circuit", 0xFFB02E, [
     ("mekanism:advanced_control_circuit", 4, 8.0), ("mekanism:elite_control_circuit", 2, 5.0), ("mekanism:basic_energy_cube", 1, 6.0),
     ("ae2:cell_component_16k", 2, 6.0), ("ae2:engineering_processor", 8, 6.0), ("create:mechanical_crafter", 8, 6.0),
     ("pneumaticcraft:printed_circuit_board", 4, 6.0), ("mekanism:ingot_refined_obsidian", 4, 4.0), ("ad_astra:desh_ingot", 8, 4.0),
 ])
-table("butin_lune_rare", f"{LUNE}Butin rare de la Lune", f"{LUNE}Rare Moon Loot", "ars_nouveau:source_gem", 0x3B6FD8, [
+table("butin_lune_rare", f"{LUNE}Butin rare de la Lune", f"{LUNE}Rare Moon Loot", "ars_nouveau:source_gem", 0x9296FF, [
     ("ars_nouveau:source_gem", 16, 8.0), ("botania:manasteel_ingot", 8, 8.0), ("botania:mana_pearl", 4, 6.0),
     ("malum:soul_stained_steel_ingot", 6, 6.0), ("malum:hallowed_gold_ingot", 6, 6.0), ("forbidden_arcanus:arcane_crystal", 6, 6.0),
     ("embers:ember_crystal", 6, 6.0), ("embers:dawnstone_ingot", 6, 6.0), ("minecraft:amethyst_block", 8, 8.0),
     ("minecraft:ghast_tear", 4, 6.0),
 ])
-table("butin_lune_epique", f"{LUNE}Trésor épique de la Lune", f"{LUNE}Epic Moon Treasure", "botania:mana_diamond", 0x3B6FD8, [
+table("butin_lune_epique", f"{LUNE}Trésor épique de la Lune", f"{LUNE}Epic Moon Treasure", "botania:mana_diamond", 0x9296FF, [
     ("botania:mana_diamond", 2, 6.0), ("botania:terrasteel_ingot", 1, 4.0), ("botania:elementium_ingot", 4, 6.0),
     ("ars_nouveau:source_gem_block", 4, 6.0), ("forbidden_arcanus:stellarite_piece", 2, 5.0), ("forbidden_arcanus:deorum_ingot", 6, 6.0),
     ("malum:block_of_soul_stained_steel", 1, 5.0), ("minecraft:nether_star", 1, 2.0), ("embers:ember_crystal_cluster", 2, 5.0),
 ])
-table("tresor_eternite", "&dTrésor de l'Éternité", "&dTreasure of Eternity", "minecraft:nether_star", 0xC77DFF, [
+table("tresor_eternite", peint("", "Trésor de l'Éternité"), peint("", "Treasure of Eternity"), "minecraft:nether_star", 0xF080B0, [
     ("minecraft:nether_star", 2, 6.0), ("minecraft:netherite_block", 1, 4.0), ("minecraft:enchanted_golden_apple", 3, 6.0),
     ("minecraft:totem_of_undying", 2, 6.0), ("minecraft:elytra", 1, 3.0), ("minecraft:dragon_head", 1, 4.0),
     ("minecraft:beacon", 1, 4.0), ("minecraft:diamond_block", 8, 6.0),
+])
+
+
+# Voies : recompense au choix des quetes cles (de quoi attaquer le palier suivant).
+table("choix_equinoxe", peint("", "Choix de l'Équinoxe"), peint("", "Equinox Choice"), "minecraft:ender_chest", 0xE08CC8, [
+    ("minecraft:diamond", 6, 1.0), ("minecraft:emerald", 24, 1.0), ("minecraft:golden_apple", 4, 1.0),
+    ("minecraft:experience_bottle", 32, 1.0), ("waystones:warp_stone", 1, 1.0), ("minecraft:shulker_shell", 2, 1.0),
+])
+table("choix_soleil", f"{SOL}Choix du Soleil", f"{SOL}Sun Choice", "create:precision_mechanism", 0xFFB02E, [
+    ("create:precision_mechanism", 3, 1.0), ("create:brass_ingot", 24, 1.0), ("mekanism:advanced_control_circuit", 3, 1.0),
+    ("mekanism:ingot_osmium", 32, 1.0), ("ae2:engineering_processor", 6, 1.0), ("immersiveengineering:ingot_steel", 24, 1.0),
+])
+table("choix_lune", f"{LUNE}Choix de la Lune", f"{LUNE}Moon Choice", "botania:mana_pearl", 0x9296FF, [
+    ("ars_nouveau:source_gem", 32, 1.0), ("botania:manasteel_ingot", 16, 1.0), ("botania:mana_diamond", 2, 1.0),
+    ("malum:soul_stained_steel_ingot", 12, 1.0), ("forbidden_arcanus:arcane_crystal", 12, 1.0), ("minecraft:experience_bottle", 32, 1.0),
+])
+# Armes, armures et outils : de quoi fabriquer la panoplie suivante.
+table("forge_1", peint("", "Caisse du forgeron"), peint("", "Smith's Crate"), "minecraft:anvil", 0xE08CC8, [
+    ("minecraft:iron_ingot", 5, 10.0), ("minecraft:leather", 6, 8.0), ("minecraft:gold_ingot", 4, 8.0), ("minecraft:coal", 12, 8.0),
+    ("minecraft:copper_ingot", 10, 6.0), ("minecraft:lapis_lazuli", 8, 6.0), ("minecraft:flint", 8, 4.0), ("minecraft:diamond", 1, 3.0),
+])
+table("forge_2", peint("", "Caisse du maître forgeron"), peint("", "Master Smith's Crate"), "minecraft:smithing_table", 0xE08CC8, [
+    ("minecraft:diamond", 1, 10.0), ("immersiveengineering:ingot_steel", 4, 8.0), ("mekanism:ingot_osmium", 6, 8.0),
+    ("minecraft:obsidian", 6, 8.0), ("minecraft:experience_bottle", 6, 8.0), ("botania:manasteel_ingot", 3, 6.0),
+    ("twilightforest:ironwood_ingot", 4, 6.0), ("minecraft:gold_ingot", 8, 6.0), ("minecraft:netherite_scrap", 1, 2.0),
+])
+table("forge_3", peint("", "Coffre de la forge légendaire"), peint("", "Legendary Forge Chest"), "minecraft:netherite_ingot", 0xE08CC8, [
+    ("minecraft:diamond", 2, 10.0), ("minecraft:netherite_scrap", 1, 8.0), ("mekanism:ingot_refined_obsidian", 2, 6.0),
+    ("mekanism:ingot_refined_glowstone", 3, 6.0), ("malum:soul_stained_steel_ingot", 3, 6.0), ("botania:elementium_ingot", 2, 6.0),
+    ("apotheosis:gem_dust", 6, 6.0), ("minecraft:experience_bottle", 12, 8.0), ("minecraft:golden_apple", 1, 5.0),
+])
+table("forge_4", peint("", "Coffre des gemmes"), peint("", "Gem Chest"), "terramity:ruby", 0xE08CC8, [
+    ("terramity:ruby", 2, 8.0), ("terramity:sapphire", 2, 8.0), ("terramity:topaz", 2, 8.0), ("terramity:iridium", 1, 5.0),
+    ("minecraft:netherite_scrap", 2, 6.0), ("minecraft:diamond", 3, 8.0), ("apotheosis:epic_material", 1, 4.0), ("minecraft:nether_star", 1, 1.0),
+])
+table("choix_forge_1", peint("", "Choix du forgeron"), peint("", "Smith's Choice"), "minecraft:iron_ingot", 0xE08CC8, [
+    ("minecraft:diamond", 4, 1.0), ("minecraft:iron_block", 4, 1.0), ("minecraft:anvil", 1, 1.0), ("minecraft:enchanting_table", 1, 1.0),
+    ("minecraft:golden_apple", 2, 1.0),
+])
+table("choix_forge_2", peint("", "Choix du maître forgeron"), peint("", "Master Smith's Choice"), "minecraft:diamond", 0xE08CC8, [
+    ("minecraft:netherite_upgrade_smithing_template", 1, 1.0), ("minecraft:diamond", 10, 1.0), ("immersiveengineering:ingot_steel", 24, 1.0),
+    ("botania:manasteel_ingot", 16, 1.0), ("apotheosis:rare_material", 4, 1.0), ("minecraft:experience_bottle", 32, 1.0),
+])
+table("choix_forge_3", peint("", "Choix de la forge légendaire"), peint("", "Legendary Forge Choice"), "minecraft:netherite_scrap", 0xE08CC8, [
+    ("minecraft:netherite_ingot", 2, 1.0), ("mekanism:ingot_refined_obsidian", 8, 1.0), ("botania:terrasteel_ingot", 1, 1.0),
+    ("malum:soul_stained_steel_ingot", 16, 1.0), ("apotheosis:epic_material", 4, 1.0), ("minecraft:totem_of_undying", 1, 1.0),
+])
+table("choix_forge_4", peint("", "Choix des gemmes"), peint("", "Gem Choice"), "terramity:iridium", 0xE08CC8, [
+    ("minecraft:netherite_block", 1, 1.0), ("terramity:iridium", 6, 1.0), ("minecraft:nether_star", 2, 1.0),
+    ("apotheosis:mythic_material", 2, 1.0), ("minecraft:enchanted_golden_apple", 2, 1.0),
+])
+# Collections de la terre, de la table et de la mer.
+table("butin_jardin", peint("", "Panier du jardinier"), peint("", "Gardener's Basket"), "minecraft:flowering_azalea", 0xE08CC8, [
+    ("minecraft:bone_meal", 16, 10.0), ("farm_and_charm:fertilizer", 4, 6.0), ("minecraft:moss_block", 8, 6.0), ("minecraft:flower_pot", 4, 5.0),
+    ("minecraft:honey_bottle", 2, 5.0), ("minecraft:melon_seeds", 4, 5.0), ("minecraft:pumpkin_seeds", 4, 5.0),
+    ("minecraft:glow_berries", 6, 5.0), ("minecraft:golden_carrot", 4, 4.0), ("create:tree_fertilizer", 2, 4.0), ("minecraft:emerald", 2, 3.0),
+])
+table("butin_peche", peint("", "Filet du pêcheur"), peint("", "Fisher's Net"), "minecraft:fishing_rod", 0xE08CC8, [
+    ("aquaculture:worm", 8, 10.0), ("aquaculture:fishing_line", 2, 6.0), ("minecraft:prismarine_crystals", 6, 8.0), ("minecraft:ink_sac", 8, 6.0),
+    ("minecraft:nautilus_shell", 1, 4.0), ("minecraft:kelp", 16, 6.0), ("minecraft:lily_pad", 6, 5.0), ("minecraft:gold_ingot", 4, 4.0),
+    ("minecraft:heart_of_the_sea", 1, 0.5),
+])
+table("butin_cuisine", peint("", "Garde-manger"), peint("", "Larder"), "minecraft:cake", 0xE08CC8, [
+    ("minecraft:sugar", 12, 8.0), ("minecraft:egg", 8, 8.0), ("farmersdelight:tomato", 8, 8.0), ("farmersdelight:onion", 8, 8.0),
+    ("farmersdelight:rice", 12, 8.0), ("minecraft:cocoa_beans", 8, 6.0), ("minecraft:honey_bottle", 3, 6.0), ("minecraft:golden_carrot", 6, 5.0),
+    ("farmersdelight:canvas", 4, 4.0), ("minecraft:golden_apple", 1, 2.0),
+])
+table("butin_ruche", peint("", "Caisse de l'apiculteur"), peint("", "Beekeeper's Crate"), "minecraft:beehive", 0xE08CC8, [
+    ("productivebees:honey_treat", 4, 10.0), ("minecraft:honey_bottle", 4, 8.0), ("minecraft:honeycomb", 12, 8.0),
+    ("productivebees:sturdy_bee_cage", 2, 6.0), ("productivebees:upgrade_base", 1, 4.0), ("minecraft:glass_bottle", 12, 5.0),
+    ("minecraft:gold_ingot", 4, 5.0), ("minecraft:diamond", 1, 2.0),
+])
+table("butin_musique", peint("", "Coffre à musique"), peint("", "Music Box"), "minecraft:jukebox", 0xE08CC8, [
+    ("minecraft:note_block", 4, 8.0), ("minecraft:emerald", 6, 8.0), ("minecraft:amethyst_shard", 12, 8.0), ("minecraft:diamond", 1, 5.0),
+    ("minecraft:echo_shard", 1, 3.0), ("minecraft:goat_horn", 1, 2.0),
+])
+table("choix_recueil", peint("", "Choix du collectionneur"), peint("", "Collector's Choice"), "minecraft:bookshelf", 0xE08CC8, [
+    ("minecraft:emerald_block", 4, 1.0), ("minecraft:diamond", 6, 1.0), ("minecraft:golden_carrot", 48, 1.0),
+    ("sophisticatedstorage:stack_upgrade_tier_1", 1, 1.0), ("minecraft:experience_bottle", 32, 1.0), ("minecraft:heart_of_the_sea", 1, 1.0),
+])
+table("butin_arcanes", f"{LUNE}Besace de l'apprenti", f"{LUNE}Apprentice's Satchel", "ars_nouveau:blank_parchment", 0x9296FF, [
+    ("ars_nouveau:source_gem", 6, 10.0), ("ars_nouveau:magebloom", 4, 8.0), ("ars_nouveau:blank_parchment", 2, 6.0),
+    ("botania:mana_powder", 8, 8.0), ("botania:livingrock", 16, 6.0), ("minecraft:amethyst_shard", 8, 8.0), ("malum:hex_ash", 4, 6.0),
+    ("minecraft:experience_bottle", 6, 8.0), ("minecraft:lapis_lazuli", 12, 8.0), ("botania:pixie_dust", 1, 2.0),
+])
+# Bestiaire : chasse, animaux, et prix au choix.
+table("butin_faune", peint("", "Musette du naturaliste"), peint("", "Naturalist's Pouch"), "minecraft:lead", 0xE08CC8, [
+    ("minecraft:lead", 2, 8.0), ("minecraft:hay_block", 4, 8.0), ("minecraft:golden_carrot", 6, 8.0), ("minecraft:apple", 8, 8.0),
+    ("minecraft:bone", 8, 6.0), ("minecraft:honey_bottle", 2, 5.0), ("minecraft:name_tag", 1, 4.0), ("minecraft:saddle", 1, 3.0),
+    ("minecraft:emerald", 3, 5.0), ("animal_pen:animal_cage", 1, 1.5),
+])
+table("butin_chasse", peint("", "Sacoche du chasseur"), peint("", "Hunter's Satchel"), "minecraft:arrow", 0xE08CC8, [
+    ("minecraft:arrow", 24, 10.0), ("minecraft:iron_ingot", 6, 8.0), ("minecraft:cooked_beef", 8, 8.0), ("minecraft:torch", 24, 6.0),
+    ("minecraft:gold_ingot", 5, 6.0), ("minecraft:experience_bottle", 4, 6.0), ("minecraft:ender_pearl", 2, 4.0),
+    ("minecraft:emerald", 4, 5.0), ("apotheosis:common_material", 4, 5.0), ("minecraft:diamond", 1, 2.0),
+])
+table("butin_chasse_rare", peint("", "Prise rare du chasseur"), peint("", "Hunter's Rare Catch"), "minecraft:spectral_arrow", 0xE08CC8, [
+    ("minecraft:diamond", 2, 8.0), ("minecraft:golden_apple", 2, 8.0), ("minecraft:experience_bottle", 12, 8.0), ("minecraft:emerald", 10, 8.0),
+    ("apotheosis:rare_material", 3, 6.0), ("apotheosis:gem_dust", 8, 6.0), ("minecraft:blaze_rod", 4, 6.0), ("minecraft:spectral_arrow", 24, 6.0),
+    ("minecraft:ender_pearl", 8, 6.0), ("apotheosis:lucky_foot", 1, 1.5),
+])
+table("butin_chasse_epique", peint("", "Trophée épique du chasseur"), peint("", "Hunter's Epic Trophy"), "minecraft:totem_of_undying", 0xE08CC8, [
+    ("minecraft:diamond", 5, 8.0), ("minecraft:netherite_scrap", 2, 8.0), ("minecraft:totem_of_undying", 1, 6.0),
+    ("apotheosis:epic_material", 3, 6.0), ("apotheosis:sigil_of_socketing", 2, 5.0), ("minecraft:enchanted_golden_apple", 1, 4.0),
+    ("minecraft:experience_bottle", 32, 8.0), ("artifacts:crystal_heart", 1, 1.0), ("apotheosis:boss_summoner", 1, 2.0),
+])
+table("choix_chasse", peint("", "Le choix du chasseur"), peint("", "The Hunter's Choice"), "minecraft:crossbow", 0xE08CC8, [
+    ("minecraft:golden_apple", 4, 1.0), ("minecraft:diamond", 4, 1.0), ("apotheosis:rare_material", 6, 1.0),
+    ("minecraft:experience_bottle", 24, 1.0), ("minecraft:spectral_arrow", 64, 1.0), ("minecraft:emerald", 24, 1.0),
+])
+table("choix_bestiaire", peint("", "Le prix du bestiaire"), peint("", "The Bestiary Prize"), "alexsmobs:animal_dictionary", 0xE08CC8, [
+    ("minecraft:netherite_ingot", 1, 1.0), ("minecraft:totem_of_undying", 2, 1.0), ("minecraft:enchanted_golden_apple", 1, 1.0),
+    ("animal_pen:animal_cage", 4, 1.0), ("apotheosis:boss_summoner", 2, 1.0), ("minecraft:diamond_block", 2, 1.0),
 ])
 
 
@@ -283,6 +428,7 @@ GROUPS = [
     ("equinoxe_terre", "equinoxe", "L'Équinoxe : terre et table", "The Equinox: Land and Table"),
     ("equinoxe_mondes", "equinoxe", "L'Équinoxe : les autres mondes", "The Equinox: Other Worlds"),
     ("equinoxe_aventure", "equinoxe", "L'Équinoxe : aventure et combat", "The Equinox: Adventure and Combat"),
+    ("equinoxe_bestiaire", "equinoxe", "L'Équinoxe : le grand bestiaire", "The Equinox: The Great Bestiary"),
     ("equinoxe_recueil", "equinoxe", "L'Équinoxe : le grand recueil", "The Equinox: The Great Collection"),
     ("soleil", "soleil", "Voie du Soleil : Create", "Path of the Sun: Create"),
     ("soleil_industrie", "soleil", "Voie du Soleil : industrie", "Path of the Sun: Industry"),
@@ -313,13 +459,14 @@ class Chapter:
         self.images: list[dict] = []
         self.grids: dict[str, list[str]] = {}
         self.grid_cols: dict[str, int] = {}
+        self.butin = self.choix = None  # recompenses par defaut des grilles du chapitre
         self.manual = False  # positions et images posees a la main (chapitre d'accueil)
         self.free = False  # chapitre de quetes independantes (boss, bestiaire) : pas de rattachement  # quete centrale -> quetes de collection (petits carres)
 
     def sec(self, fr: str, en: str):
         """Commence une section du chapitre : une bande horizontale, avec un embleme numerote a gauche."""
         n = len(self.sections)
-        self.sections.append(tr(f"ch.{self.key}.sec{n}", COLOR[self.voie] + fr, COLOR[self.voie] + en))
+        self.sections.append(tr(f"ch.{self.key}.sec{n}", peint(self.voie, fr), peint(self.voie, en)))
 
     def a(self, key: str, fr: str, en: str, tasks, deps=(), tier: int = 1, dfr: str = "", den: str = "",
           extra=(), opt: bool = False, icon: str | None = None, rewards=None, shape: str | None = None,
@@ -336,12 +483,14 @@ class Chapter:
             raise SystemExit(f"quete en double : {self.key}/{key}")
         if rewards is None:
             if tier == 0:
-                rewards = list(extra) + [r_xp(10)]
+                rewards = list(extra) + [r_xp(10), r_table(f"butin_{self.voie}")]
             else:
                 table_key = "tresor_eternite" if tier >= 4 else f"butin_{self.voie}" + {1: "", 2: "_rare", 3: "_epique"}[tier]
                 rewards = list(extra) + [r_xp({1: 25, 2: 60, 3: 120, 4: 300}[tier]), r_table(table_key)]
+                if tier >= 3:
+                    rewards.append(r_choix(f"choix_{self.voie}"))
         if tier >= 3 and not fr.startswith("&"):
-            fr, en = COLOR[self.voie] + fr, COLOR[self.voie] + en
+            fr, en = peint(self.voie, fr), peint(self.voie, en)
         base = f"q.{self.key}.{key}"
         desc: list[str] = []
         if lines:
@@ -372,7 +521,12 @@ class Chapter:
             d["dependencies"] = [qid(self.key, k) for k in deps]
         if desc:
             d["description"] = desc
-        if icon:
+        if isinstance(icon, tuple):  # (objet, nbt) : objets de TaCZ, sans image tant que leur NBT n'est pas la
+            d["icon"] = {"Count": Raw("1b"), "id": item(icon[0]), "tag": icon[1]}
+            for t in d["tasks"]:
+                if t["type"] == "item":
+                    t["icon"] = d["icon"]
+        elif icon:
             d["icon"] = item(icon)
         auto_shape, auto_size = {0: ("square", None), 2: (TIER2_SHAPE[self.voie], 1.25), 3: ("hexagon", 1.5),
                                  4: ("hexagon", 2.0)}.get(tier, (None, None))
@@ -388,13 +542,22 @@ class Chapter:
         self.section_of[quest_id] = len(self.sections) - 1
         return key
 
-    def grid(self, hub: str, key: str, items: list[str], xp: int = 5, cols: int | None = None):
+    def grid(self, hub: str, key: str, items: list[str], xp: int = 5, cols: int | None = None,
+             butin: str | None = None, choix: str | None = None, don=None):
         """Collection facon ATM : un petit carre par objet, sans titre (le jeu affiche le nom de l'objet
-        dans la langue du joueur), optionnel, lie a la quete hub sans trait (pour garder le dessin lisible)."""
+        dans la langue du joueur), optionnel, lie a la quete hub sans trait (pour garder le dessin lisible).
+        butin : table tiree a chaque carre ; don : fonction objet -> (objet, nombre) offert en plus ;
+        choix : recompense au choix ajoutee a la quete centrale."""
         hub_id = qid(self.key, hub)
         if hub_id not in self.section_of:
             raise SystemExit(f"grille {self.key}/{key} : quete centrale inconnue {hub}")
         lst = self.grids.setdefault(hub_id, [])
+        butin = butin or self.butin or {"lune": "butin_arcanes"}.get(self.voie, f"butin_{self.voie}")
+        choix = choix or self.choix
+        if choix:
+            hub_q = next(q for q in self.quests if q["id"] == hub_id)
+            rid = qid(self.key, hub, "r", "choix")
+            hub_q["rewards"] = [r for r in hub_q["rewards"] if r["type"] != "choice"] + [dict(r_choix(choix), id=rid)]
         if cols:
             self.grid_cols[hub_id] = cols
         for it in items:
@@ -409,16 +572,52 @@ class Chapter:
             quest_id = qid(self.key, k)
             if quest_id in self.section_of:
                 raise SystemExit(f"quete en double : {self.key}/{k}")
+            rewards = [dict(r_xp(xp), id=qid(self.key, k, "r", "0"))]
+            cadeau = don(it if isinstance(it, str) else it[0]) if don else None
+            if cadeau:
+                rewards.append(dict(r_item(*cadeau), id=qid(self.key, k, "r", "don")))
+            elif butin:
+                rewards.append(dict(r_table(butin), id=qid(self.key, k, "r", "butin")))
             self.quests.append({
                 "id": quest_id, "x": 0.0, "y": 0.0,
                 "tasks": [dict(task, id=qid(self.key, k, "t", "0"))],
-                "rewards": [dict(r_xp(xp), id=qid(self.key, k, "r", "0"))],
+                "rewards": rewards,
                 "dependencies": [hub_id], "hide_dependency_lines": True,
                 "optional": True, "shape": "rsquare", "size": 0.9,
                 "hide_details_until_startable": False, "hide_lock_icon": True,
             })
             self.section_of[quest_id] = self.section_of[hub_id]
             lst.append(quest_id)
+
+    def mob(self, key: str, titre: str, task: dict, deps, desc: list[str], icon: str, rewards: list[dict],
+            shape: str | None, size: float, assez: int = 0) -> str:
+        """Fiche du bestiaire : titre deja pret (texte FTB), position donnee ensuite par poser()."""
+        quest_id = qid(self.key, key)
+        if quest_id in self.section_of:
+            raise SystemExit(f"fiche en double : {self.key}/{key}")
+        d = {"id": quest_id, "title": titre, "x": 0.0, "y": 0.0, "icon": item(icon), "size": float(size), "optional": True,
+             "tasks": [dict(task, id=qid(self.key, key, "t", "0"))],
+             "rewards": [dict(r, id=qid(self.key, key, "r", str(n))) for n, r in enumerate(rewards)]}
+        if shape:
+            d["shape"] = shape
+        if desc:
+            d["description"] = desc
+        if deps:
+            d["dependencies"] = [qid(self.key, k) for k in deps]
+        if assez:
+            d["min_required_dependencies"] = assez
+            d["hide_dependency_lines"] = True
+        self.quests.append(d)
+        self.section_of[quest_id] = len(self.sections) - 1
+        return key
+
+    def poser(self, key: str, x: float, y: float):
+        q = next(q for q in self.quests if q["id"] == qid(self.key, key))
+        q["x"], q["y"] = round(float(x), 3), round(float(y), 3)
+
+    def embleme(self, n: int, x: float, y: float):
+        self.images.append({"x": round(x, 3), "y": round(y, 3), "width": 1.6, "height": 1.6, "rotation": 0.0,
+                            "image": f"{NS}:textures/quests/{self.voie}_{min(n + 1, len(ROMAN))}.png", "hover": [self.sections[n]]})
 
     def attach(self):
         """Une seule entree par section (facon ATM). Dans chaque section, la premiere quete sans prerequis
@@ -638,7 +837,6 @@ def chap(key, group, fr, en, icon, sub_fr="", sub_en="", optional=False) -> Chap
 
 def chapters() -> list[Chapter]:
     """Ordre des chapitres dans le livre (l'ordre des groupes est celui de GROUPS)."""
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
     import quetes_equinoxe as E
     import quetes_lune as Lu
     import quetes_soleil as S
@@ -671,17 +869,19 @@ def emblems(dest: Path):
                     a = k * math.pi / 6
                     dr.polygon([(64 + 63 * math.cos(a), 64 + 63 * math.sin(a)),
                                 (64 + 42 * math.cos(a + 0.24), 64 + 42 * math.sin(a + 0.24)),
-                                (64 + 42 * math.cos(a - 0.24), 64 + 42 * math.sin(a - 0.24))], fill=(242, 140, 40))
-                dr.ellipse((20, 20, 108, 108), fill=(224, 112, 20), outline=(255, 214, 120), width=5)
+                                (64 + 42 * math.cos(a - 0.24), 64 + 42 * math.sin(a - 0.24))], fill=C.SOLEIL[1])
+                dr.ellipse((20, 20, 108, 108), fill=C.SOLEIL[2], outline=C.SOLEIL[0], width=5)
             elif voie == "lune":
-                dr.ellipse((8, 8, 120, 120), fill=(40, 78, 170), outline=(190, 210, 255), width=5)
-                dr.ellipse((62, 18, 104, 60), fill=(70, 110, 205))
-                dr.ellipse((30, 70, 52, 92), fill=(70, 110, 205))
-            else:
-                dr.pieslice((8, 8, 120, 120), 90, 270, fill=(59, 111, 216))
-                dr.pieslice((8, 8, 120, 120), 270, 90, fill=(242, 140, 40))
-                dr.ellipse((8, 8, 120, 120), outline=(250, 232, 170), width=5)
-                dr.ellipse((28, 28, 100, 100), fill=(200, 160, 70))
+                dr.ellipse((8, 8, 120, 120), fill=C.LUNE[2], outline=C.LUNE[0], width=5)
+                dr.ellipse((62, 18, 104, 60), fill=C.LUNE[1])
+                dr.ellipse((30, 70, 52, 92), fill=C.LUNE[1])
+            else:  # equinoxe : les deux astres fondus l'un dans l'autre
+                px = im.load()
+                for y in range(s):
+                    for x in range(s):
+                        if (x - 64) ** 2 + (y - 64) ** 2 <= 55 ** 2:
+                            px[x, y] = C.fusion((x * 0.8 + y * 0.2 - 12) / 104, C.SOLEIL[2], C.LUNE[2]) + (255,)
+                dr.ellipse((8, 8, 120, 120), outline=C.LISERE, width=5)
             try:
                 font = ImageFont.truetype("C:/Windows/Fonts/georgiab.ttf", 48 if len(num) < 3 else 36)
             except OSError:
@@ -707,11 +907,10 @@ def banner(dest: Path, logo: Path):
         t = x / (W - 1)
         for y in range(H):
             v = y / (H - 1)
-            day = (int(250 - 40 * v), int(160 - 50 * v), int(60 - 20 * v))
-            night = (int(22 + 10 * v), int(36 + 14 * v), int(92 + 30 * v))
-            k = min(1.0, max(0.0, (t - 0.32) / 0.36))
-            k = k * k * (3 - 2 * k)
-            px[x, y] = tuple(int(day[i] * (1 - k) + night[i] * k) for i in range(3)) + (255,)
+            k = min(1.0, max(0.0, (t - 0.12) / 0.76))
+            c = C.fusion(k, (250, 168, 50), (74, 70, 168))
+            f = 1.0 - 0.45 * v - 0.25 * k * (1 - v)  # plus sombre vers le sol et cote nuit
+            px[x, y] = tuple(int(i * f) for i in c) + (255,)
     dr = ImageDraw.Draw(im)
     rnd = random.Random(8)
     for _ in range(140):  # etoiles cote nuit
@@ -724,10 +923,10 @@ def banner(dest: Path, logo: Path):
     for k in range(16):
         a = k * math.pi / 8
         gd.polygon([(sx + 105 * math.cos(a), sy + 105 * math.sin(a)), (sx + 62 * math.cos(a + 0.17), sy + 62 * math.sin(a + 0.17)),
-                    (sx + 62 * math.cos(a - 0.17), sy + 62 * math.sin(a - 0.17))], fill=(255, 214, 120, 200))
-    gd.ellipse((sx - 58, sy - 58, sx + 58, sy + 58), fill=(255, 180, 60, 255))
+                    (sx + 62 * math.cos(a - 0.17), sy + 62 * math.sin(a - 0.17))], fill=C.SOLEIL[0] + (200,))
+    gd.ellipse((sx - 58, sy - 58, sx + 58, sy + 58), fill=C.SOLEIL[1] + (255,))
     mx, my = 880, 110  # lune
-    gd.ellipse((mx - 52, my - 52, mx + 52, my + 52), fill=(214, 226, 255, 255))
+    gd.ellipse((mx - 52, my - 52, mx + 52, my + 52), fill=C.LUNE[0] + (255,))
     gd.ellipse((mx - 26, my - 66, mx + 70, my + 30), fill=(0, 0, 0, 0))
     halo = glow.filter(ImageFilter.GaussianBlur(14))
     im = Image.alpha_composite(im, halo)
@@ -755,7 +954,7 @@ def banner(dest: Path, logo: Path):
         im = Image.alpha_composite(im, shadow.filter(ImageFilter.GaussianBlur(4)))
         im.alpha_composite(lg, ((W - lw) // 2, 120))
     frame = ImageDraw.Draw(im)
-    frame.rounded_rectangle((2, 2, W - 3, H - 3), radius=18, outline=(250, 232, 170, 255), width=4)
+    frame.rounded_rectangle((2, 2, W - 3, H - 3), radius=18, outline=C.LISERE + (255,), width=4)
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, W - 1, H - 1), radius=20, fill=255)
     im.putalpha(mask)
@@ -771,11 +970,13 @@ def main(argv: list[str]):
     out = Path(argv[0])
     assets = out.resolve().parents[2] / "kubejs" / "assets" / NS
     for k, voie, fr, en in GROUPS:
-        tr(f"group.{k}", COLOR[voie] + fr, COLOR[voie] + en)
-    tr("book.title", f"{SOL}Eternal &9Craft", f"{SOL}Eternal &9Craft")
+        tr(f"group.{k}", peint(voie, fr), peint(voie, en))
+    tr("book.title", peint("", "Eternal Craft"), peint("", "Eternal Craft"))
+    if len(argv) > 1:
+        CONNUS.update(Path(argv[1]).read_text(encoding="utf-8").split())
     chaps = chapters()
     if len(argv) > 1:
-        known = set(Path(argv[1]).read_text(encoding="utf-8").split())
+        known = CONNUS
         missing = sorted(i for i in USED_ITEMS if i not in known)
         missing += sorted(f"[tag] #{t}" for t in TAGS if "#" + t not in known)
         if len(argv) > 2:  # fichier des entites et dimensions du pack

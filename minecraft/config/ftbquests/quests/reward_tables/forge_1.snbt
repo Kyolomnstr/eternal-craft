@@ -1,0 +1,57 @@
+{
+	icon: "minecraft:anvil"
+	id: "59A412A8B8769124"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "forge_1"
+	}
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			count: 5
+			item: "minecraft:iron_ingot"
+			weight: 10.0f
+		}
+		{
+			count: 6
+			item: "minecraft:leather"
+			weight: 8.0f
+		}
+		{
+			count: 4
+			item: "minecraft:gold_ingot"
+			weight: 8.0f
+		}
+		{
+			count: 12
+			item: "minecraft:coal"
+			weight: 8.0f
+		}
+		{
+			count: 10
+			item: "minecraft:copper_ingot"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "minecraft:lapis_lazuli"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "minecraft:flint"
+			weight: 4.0f
+		}
+		{
+			item: "minecraft:diamond"
+			weight: 3.0f
+		}
+	]
+	title: "{eternalcraft.table.forge_1}"
+}

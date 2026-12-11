@@ -1,0 +1,1786 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "best_eaux"
+	group: "7A0BC9C1C5106AA8"
+	icon: "minecraft:nautilus_shell"
+	id: "1E326633026FAAFF"
+	images: [
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_eaux.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 1.475d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_eaux.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 7.025d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_eaux.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 12.175d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.cod}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:cod_spawn_egg"
+			id: "1171279FA2620C11"
+			optional: true
+			rewards: [
+				{
+					id: "455324F317FCD902"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1CE6C189B27DD268"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:cod_spawn_egg"
+					id: "12509308B88764D2"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:cod"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.cod}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.salmon}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:salmon_spawn_egg"
+			id: "14BF903612ECBCBC"
+			optional: true
+			rewards: [
+				{
+					id: "13D0595F06568BD1"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1ABFF59FC56E6445"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:salmon_spawn_egg"
+					id: "32E3A60B2AE964B6"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:salmon"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.salmon}"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.tropical_fish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:tropical_fish_spawn_egg"
+			id: "788721F9184126C1"
+			optional: true
+			rewards: [
+				{
+					id: "495F193E5661FAC9"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "178F00FFE2AEFA9A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:tropical_fish_spawn_egg"
+					id: "4264CD07F8A4E6A7"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:tropical_fish"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.tropical_fish}"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.pufferfish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:pufferfish_spawn_egg"
+			id: "1C42F85DCD1E98AE"
+			optional: true
+			rewards: [
+				{
+					id: "3E0159B37CD36C2E"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "55F74AC070DB6A68"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:pufferfish_spawn_egg"
+					id: "17E93C76589687ED"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:pufferfish"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.pufferfish}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.ink_sac}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:squid_spawn_egg"
+			id: "292AF684F3FAC92F"
+			optional: true
+			rewards: [
+				{
+					id: "30E63C9D2451DAC4"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "702A140AB25F467F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:squid_spawn_egg"
+					id: "1648044AFAB9AE97"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:squid"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.squid}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.glow_ink_sac}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:glow_squid_spawn_egg"
+			id: "1EB44A8FCEFCC82A"
+			optional: true
+			rewards: [
+				{
+					id: "1509EDC5BD345E24"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "4364394083C436E5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:glow_squid_spawn_egg"
+					id: "69BDDD3B90CB1125"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:glow_squid"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.glow_squid}"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_eaux.minecraft.dolphin.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.cod}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:dolphin_spawn_egg"
+			id: "1ABFCE502588B9CA"
+			optional: true
+			rewards: [
+				{
+					id: "1AD4B614C76FDA67"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "18F3BEB352015D36"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:dolphin_spawn_egg"
+					id: "15E88157A06A1A5E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:dolphin"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.dolphin}"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 3 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:tadpole_spawn_egg"
+			id: "5D3CFB34A13D687C"
+			optional: true
+			rewards: [
+				{
+					id: "5C8DFDC9C7B0931D"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "18FF587F82FD34F2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:tadpole_spawn_egg"
+					id: "2E35F25325098F58"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:tadpole"
+					type: "observation"
+				}
+			]
+			title: "{entity.minecraft.tadpole}"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.crittersandcompanions.koi_fish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "crittersandcompanions:koi_fish_spawn_egg"
+			id: "18FA50E0376D60EF"
+			optional: true
+			rewards: [
+				{
+					id: "30DD8C8CD3256424"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1B77CB70832B22B9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "crittersandcompanions:koi_fish_spawn_egg"
+					id: "6C1514AA8D075804"
+					observe_type: 5
+					timer: 0L
+					to_observe: "crittersandcompanions:koi_fish"
+					type: "observation"
+				}
+			]
+			title: "{entity.crittersandcompanions.koi_fish}"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 7 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "crittersandcompanions:dumbo_octopus_spawn_egg"
+			id: "1BE4CB127B74B732"
+			optional: true
+			rewards: [
+				{
+					id: "613E45BA5BB4A006"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "13FFE27D6DA161D0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "crittersandcompanions:dumbo_octopus_spawn_egg"
+					id: "7B870D6989C24C92"
+					observe_type: 5
+					timer: 0L
+					to_observe: "crittersandcompanions:dumbo_octopus"
+					type: "observation"
+				}
+			]
+			title: "{entity.crittersandcompanions.dumbo_octopus}"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "crittersandcompanions:sea_bunny_spawn_egg"
+			id: "1918AD2BBCA074C0"
+			optional: true
+			rewards: [
+				{
+					id: "1E5C0D9A0E7D752E"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1AF349563F278E89"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "crittersandcompanions:sea_bunny_spawn_egg"
+					id: "21B628DD07FC6E98"
+					observe_type: 5
+					timer: 0L
+					to_observe: "crittersandcompanions:sea_bunny"
+					type: "observation"
+				}
+			]
+			title: "{entity.crittersandcompanions.sea_bunny}"
+			x: 0.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquaculture.box_turtle}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aquaculture:box_turtle_spawn_egg"
+			id: "7BC28882964D2908"
+			optional: true
+			rewards: [
+				{
+					id: "169E3AF6EB550F1C"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "3A6B99F99C171F6A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aquaculture:box_turtle_spawn_egg"
+					id: "67AED97EBA9BFA9D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aquaculture:box_turtle"
+					type: "observation"
+				}
+			]
+			title: "{entity.aquaculture.box_turtle}"
+			x: 1.5d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquaculture.arrau_turtle}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aquaculture:arrau_turtle_spawn_egg"
+			id: "1DCA95EEF5232CAE"
+			optional: true
+			rewards: [
+				{
+					id: "10790CCF7C419199"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1378AF6E258EF12E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aquaculture:arrau_turtle_spawn_egg"
+					id: "1971AE3492E227D5"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aquaculture:arrau_turtle"
+					type: "observation"
+				}
+			]
+			title: "{entity.aquaculture.arrau_turtle}"
+			x: 3.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquaculture.starshell_turtle}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aquaculture:starshell_turtle_spawn_egg"
+			id: "1A9306FB44BE5A30"
+			optional: true
+			rewards: [
+				{
+					id: "13EC1B6DC24092B6"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "14CEFDD236B1C17D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aquaculture:starshell_turtle_spawn_egg"
+					id: "10CD4FC3CFE24745"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aquaculture:starshell_turtle"
+					type: "observation"
+				}
+			]
+			title: "{entity.aquaculture.starshell_turtle}"
+			x: 4.5d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 9 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.nautilus_shell}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "upgrade_aquatic:nautilus_spawn_egg"
+			id: "165F04464D745006"
+			optional: true
+			rewards: [
+				{
+					id: "1CB6FBEFBA4C8B87"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "7A304BD5FAE04E9D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "upgrade_aquatic:nautilus_spawn_egg"
+					id: "4B59EFFFD98B5F88"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:nautilus"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.nautilus}"
+			x: 6.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.upgrade_aquatic.lionfish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "upgrade_aquatic:lionfish_spawn_egg"
+			id: "1A445E3F2911BF2A"
+			optional: true
+			rewards: [
+				{
+					id: "19CD482BFC8F39D3"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "19F06E4D5A83130C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "upgrade_aquatic:lionfish_spawn_egg"
+					id: "10F3FA4C1E5982C7"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:lionfish"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.lionfish}"
+			x: 7.5d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.upgrade_aquatic.perch}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "upgrade_aquatic:perch_spawn_egg"
+			id: "68582D6819824FE2"
+			optional: true
+			rewards: [
+				{
+					id: "6491BC283087EB86"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "14D0175143E036C3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "upgrade_aquatic:perch_spawn_egg"
+					id: "1668EAFA66A661A4"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:perch"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.perch}"
+			x: 9.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 6 ❤"
+				"{eternalcraft.txt.62b6495490} {item.upgrade_aquatic.pike}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "upgrade_aquatic:pike_spawn_egg"
+			id: "403BB0546383D6F5"
+			optional: true
+			rewards: [
+				{
+					id: "14D6E49CE399ADCC"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "60BD4EFC8754CBFC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "upgrade_aquatic:pike_spawn_egg"
+					id: "48D6FBA8BFBDD771"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:pike"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.pike}"
+			x: 10.5d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 3 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "upgrade_aquatic:goose_spawn_egg"
+			id: "141F8358CCDDFDD6"
+			optional: true
+			rewards: [
+				{
+					id: "184E606743210B9C"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "199114AB3072406F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "upgrade_aquatic:goose_spawn_egg"
+					id: "5A790B77CF11A53C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:goose"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.goose}"
+			x: 12.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.ecologics.crab_claw}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "ecologics:coconut_crab_spawn_egg"
+			id: "5D0D76527C8680B4"
+			optional: true
+			rewards: [
+				{
+					id: "793758F33E73C4FA"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "7068A1DC51A019DD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "ecologics:coconut_crab_spawn_egg"
+					id: "1699E1699D8BC1C9"
+					observe_type: 5
+					timer: 0L
+					to_observe: "ecologics:coconut_crab"
+					type: "observation"
+				}
+			]
+			title: "{entity.ecologics.coconut_crab}"
+			x: 13.5d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.sullysmod.lanternfish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "sullysmod:lanternfish_spawn_egg"
+			id: "78BB7E0FC737A42E"
+			optional: true
+			rewards: [
+				{
+					id: "6560C4FEF4238F9C"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "7534CD8A14BD243E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "sullysmod:lanternfish_spawn_egg"
+					id: "169AD4C8C3D42ED0"
+					observe_type: 5
+					timer: 0L
+					to_observe: "sullysmod:lanternfish"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.sullysmod.lanternfish}"
+			x: 0.0d
+			y: 2.8d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.tropical_fish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "atmospheric:tetra_spawn_egg"
+			id: "554019808F65D280"
+			optional: true
+			rewards: [
+				{
+					id: "1B01AAEE3CD50D12"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1E6A5366D5D73FC4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "atmospheric:tetra_spawn_egg"
+					id: "4BCA7B2DC19CC9E8"
+					observe_type: 5
+					timer: 0L
+					to_observe: "atmospheric:tetra"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.atmospheric.tetra}"
+			x: 1.5d
+			y: 2.8d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_eaux.upgrade_aquatic.box_jellyfish.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "upgrade_aquatic:jellyfish_spawn_egg"
+			id: "19D2C352CFE2E407"
+			optional: true
+			rewards: [
+				{
+					id: "418D48D6F5B1E2FA"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "16A241DB0FDA7E82"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "upgrade_aquatic:jellyfish_spawn_egg"
+					id: "1789A4CFE7B0B6C9"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:box_jellyfish"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.box_jellyfish}"
+			x: 3.0d
+			y: 2.8d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:spyglass"
+			id: "5EBAD64D12DD949E"
+			optional: true
+			rewards: [
+				{
+					id: "79E9EE2310055862"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "25CC64D9499CF599"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:spyglass"
+					id: "4F3E739CAD30C575"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:cassiopea_jellyfish"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.cassiopea_jellyfish}"
+			x: 4.5d
+			y: 2.8d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 3.5 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:spyglass"
+			id: "749B5223F95916F0"
+			optional: true
+			rewards: [
+				{
+					id: "105D5D3C0FD028AC"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "684A90C77AACC37D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:spyglass"
+					id: "6999513BD434FC7D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "upgrade_aquatic:immortal_jellyfish"
+					type: "observation"
+				}
+			]
+			title: "{entity.upgrade_aquatic.immortal_jellyfish}"
+			x: 6.0d
+			y: 2.8d
+		}
+		{
+			dependencies: [
+				"1171279FA2620C11"
+				"14BF903612ECBCBC"
+				"788721F9184126C1"
+				"1C42F85DCD1E98AE"
+				"292AF684F3FAC92F"
+				"1EB44A8FCEFCC82A"
+				"1ABFCE502588B9CA"
+				"5D3CFB34A13D687C"
+				"18FA50E0376D60EF"
+				"1BE4CB127B74B732"
+				"1918AD2BBCA074C0"
+				"7BC28882964D2908"
+				"1DCA95EEF5232CAE"
+				"1A9306FB44BE5A30"
+				"165F04464D745006"
+				"1A445E3F2911BF2A"
+				"68582D6819824FE2"
+				"403BB0546383D6F5"
+				"141F8358CCDDFDD6"
+				"5D0D76527C8680B4"
+				"78BB7E0FC737A42E"
+				"554019808F65D280"
+				"19D2C352CFE2E407"
+				"5EBAD64D12DD949E"
+				"749B5223F95916F0"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.43ab6f3ffc}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "273118E0369A825F"
+			min_required_dependencies: 15
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E8BD837009AD5D0"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "1CC425A72C44FF08"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B3F488D072D77A6"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2F9662F1C84FC9B4"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.7d01b60442}"
+			x: 17.0d
+			y: 1.475d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_eaux.minecraft.guardian.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 3 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.prismarine_shard}, {item.minecraft.cod}, {item.minecraft.prismarine_crystals}"
+			]
+			icon: "minecraft:guardian_spawn_egg"
+			id: "1052990B097C2E2C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5DE01F5533A2FC45"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "56C9E7E5594DE0E1"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "2A90E3A036D8CBA1"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "minecraft:guardian"
+					icon: "minecraft:guardian_spawn_egg"
+					id: "1848C24FD66F69B1"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "{entity.minecraft.guardian}"
+			x: 0.0d
+			y: 5.95d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_eaux.minecraft.elder_guardian.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 40 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.prismarine_shard}, {item.minecraft.cod}, {item.minecraft.prismarine_crystals}, {block.minecraft.wet_sponge}"
+			]
+			icon: "minecraft:elder_guardian_spawn_egg"
+			id: "75D959590C84963F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "17D7E499EC6B2F7F"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1334C4912E8FBCDE"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "15D2F45B3FAA8378"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "minecraft:elder_guardian"
+					icon: "minecraft:elder_guardian_spawn_egg"
+					id: "145C6CA76E30D71B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.minecraft.elder_guardian}"
+			x: 0.25d
+			y: 7.8d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 25 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.upgrade_aquatic.thrasher_tooth}"
+			]
+			icon: "upgrade_aquatic:thrasher_spawn_egg"
+			id: "1E9F7DB467AE4B6A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1AFFAA0B209FC9FB"
+					item: "upgrade_aquatic:thrasher_tooth"
+					type: "item"
+				}
+				{
+					id: "18D5761661C0E04F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "42ED76CF1A224EDD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "upgrade_aquatic:thrasher"
+					icon: "upgrade_aquatic:thrasher_spawn_egg"
+					id: "136C1CA69C95A83F"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.upgrade_aquatic.thrasher}"
+			x: 1.5d
+			y: 5.95d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 62.5 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.upgrade_aquatic.thrasher_tooth}, {item.upgrade_aquatic.disc_fragment_atlantis}"
+			]
+			icon: "upgrade_aquatic:great_thrasher_spawn_egg"
+			id: "17C116C657127110"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "11201027E7035727"
+					item: "upgrade_aquatic:thrasher_tooth"
+					type: "item"
+				}
+				{
+					id: "4E031C0DADA2408F"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "7D9C036C96467A8B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "upgrade_aquatic:great_thrasher"
+					icon: "upgrade_aquatic:great_thrasher_spawn_egg"
+					id: "146AB8279452B1B6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.upgrade_aquatic.great_thrasher}"
+			x: 3.0d
+			y: 5.95d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.phantom_membrane}"
+			]
+			icon: "upgrade_aquatic:flare_spawn_egg"
+			id: "1E87AA57FCF14994"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7F2DB4C91ACAB196"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					id: "1E62AEDFCD8BF6C2"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "129F556134DDA032"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "upgrade_aquatic:flare"
+					icon: "upgrade_aquatic:flare_spawn_egg"
+					id: "5D0E23EACE99466A"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.upgrade_aquatic.flare}"
+			x: 4.5d
+			y: 5.95d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.sullysmod.piranha}, {item.minecraft.bone_meal}, {item.sullysmod.piranha_tooth}"
+			]
+			icon: "sullysmod:piranha_spawn_egg"
+			id: "19BC20174C9341B1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "180C090D361B97AA"
+					item: "sullysmod:piranha"
+					type: "item"
+				}
+				{
+					id: "60942B536D1E53F8"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1C231BCE380E0B14"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "sullysmod:piranha"
+					icon: "sullysmod:piranha_spawn_egg"
+					id: "173C302715EDDC7D"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "{eternalcraft.mob.sullysmod.piranha}"
+			x: 6.0d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"1052990B097C2E2C"
+				"75D959590C84963F"
+				"1E9F7DB467AE4B6A"
+				"17C116C657127110"
+				"1E87AA57FCF14994"
+				"19BC20174C9341B1"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.fdb2fd7932}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1EE5B3055888DA6D"
+			min_required_dependencies: 4
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "780B7B39B3B59627"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "12C1910B2853361B"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53D07C32AA9F2B5A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "11C4BDB8B330247C"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.bdda92dbc4}"
+			x: 17.0d
+			y: 7.025d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.fin}, {item.aquamirae.anglers_fang}, {item.aquamirae.ship_graveyard_echo}, {item.aquamirae.esca}"
+			]
+			icon: "aquamirae:anglerfish_spawn_egg"
+			id: "13E3C979FA11795F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "65D6A980EBD1D2BB"
+					item: "aquamirae:fin"
+					type: "item"
+				}
+				{
+					id: "3A6D31FE2892B0A4"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "6CD163B8DD712539"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aquamirae:anglerfish"
+					icon: "aquamirae:anglerfish_spawn_egg"
+					id: "14FBEDE713517800"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.anglerfish}"
+			x: 0.0d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 90 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.fin}, {item.aquamirae.sharp_bones}, {item.aquamirae.spinefish}, {item.aquamirae.dead_sea_scroll}"
+			]
+			icon: "aquamirae:eel_spawn_egg"
+			id: "13F5D95B825DBD1E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1630F7684E9FEF26"
+					item: "aquamirae:fin"
+					type: "item"
+				}
+				{
+					id: "1B56FDD7936AD7D6"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1908934E5CEDB1CD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aquamirae:eel"
+					icon: "aquamirae:eel_spawn_egg"
+					id: "3D3F3007205DFD1A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.eel}"
+			x: 1.5d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.fin}, {item.aquamirae.sharp_bones}, {item.minecraft.slime_ball}, {item.aquamirae.ship_graveyard_echo}"
+			]
+			icon: "aquamirae:maw_spawn_egg"
+			id: "166CAB99BECFAB6C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1CE35BBB000F0716"
+					item: "aquamirae:fin"
+					type: "item"
+				}
+				{
+					id: "4144497B39F401AE"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "158641CC46D4B05A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aquamirae:maw"
+					icon: "aquamirae:maw_spawn_egg"
+					id: "18931B8097E2652D"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.maw}"
+			x: 3.0d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 3.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.rotten_flesh}, {item.minecraft.bread}, {item.minecraft.bone}, {item.aquamirae.ship_graveyard_echo}"
+			]
+			icon: "aquamirae:tortured_soul_spawn_egg"
+			id: "124BBB066BFAE61C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "4C2A1B8A411720B7"
+					item: "minecraft:rotten_flesh"
+					type: "item"
+				}
+				{
+					id: "16CBA6E748D2871D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "79A1670CEF11A63B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aquamirae:tortured_soul"
+					icon: "aquamirae:tortured_soul_spawn_egg"
+					id: "17F1D0CCA6CB7305"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.tortured_soul}"
+			x: 4.5d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.spinefish}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aquamirae:spinefish_spawn_egg"
+			id: "1547C2F3F8DF498D"
+			optional: true
+			rewards: [
+				{
+					id: "1DDF03308A1E6694"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "18780450001E738B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aquamirae:spinefish_spawn_egg"
+					id: "109DCB25E45CDC10"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aquamirae:spinefish"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.spinefish}"
+			x: 6.0d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.gold_ingot}, {item.minecraft.gold_nugget}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aquamirae:golden_moth_spawn_egg"
+			id: "1CEBF9559F1B91C1"
+			optional: true
+			rewards: [
+				{
+					id: "111FE79E0BC72915"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1837369EA6817765"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aquamirae:golden_moth_spawn_egg"
+					id: "1FC71FB5F13D5C9F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aquamirae:golden_moth"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.golden_moth}"
+			x: 7.5d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.ship_graveyard_echo}, {item.aquamirae.jellyfish_jelly}"
+			]
+			icon: "aquamirae:abyssal_scyphoid_spawn_egg"
+			id: "134015EA9D8396B1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4C1AC6E6F2342F4C"
+					item: "aquamirae:ship_graveyard_echo"
+					type: "item"
+				}
+				{
+					id: "1D27F4AF1EB658F5"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "4E367BFFB33864A6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aquamirae:abyssal_scyphoid"
+					icon: "aquamirae:abyssal_scyphoid_spawn_egg"
+					id: "1ACA0F1B69889FED"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.abyssal_scyphoid}"
+			x: 9.0d
+			y: 11.1d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_eaux.aquamirae.maze_mother.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 50 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.abyssal_amethyst}, {item.aquamirae.sharp_bones}, {item.minecraft.prismarine_crystals}, {item.aquamirae.ship_graveyard_echo}"
+			]
+			icon: "aquamirae:maze_mother_spawn_egg"
+			id: "1FA537E860A89D15"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1F2AF8FCA23B3CA5"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "2E0561D8FB728709"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11EB29B84539529D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aquamirae:maze_mother"
+					icon: "aquamirae:maze_mother_spawn_egg"
+					id: "114C2607E0B34580"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.maze_mother}"
+			x: 0.25d
+			y: 12.95d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_eaux.aquamirae.captain_cornelia.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 100 ❤   {eternalcraft.txt.a8584f387b} 0.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aquamirae.frozen_key}, {item.aquamirae.oxygen_tank}, {item.aquamirae.treasure_pouch}, {item.aquamirae.ship_graveyard_echo}"
+			]
+			icon: "aquamirae:captain_cornelia_spawn_egg"
+			id: "171D43F4ACCC6A03"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "40F6C853401A1B78"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1617D200B74CB17C"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "14A3EB2A33DD176E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aquamirae:captain_cornelia"
+					icon: "aquamirae:captain_cornelia_spawn_egg"
+					id: "1498F9629A646E34"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aquamirae.captain_cornelia}"
+			x: 2.25d
+			y: 12.95d
+		}
+		{
+			dependencies: [
+				"13E3C979FA11795F"
+				"13F5D95B825DBD1E"
+				"166CAB99BECFAB6C"
+				"124BBB066BFAE61C"
+				"1547C2F3F8DF498D"
+				"1CEBF9559F1B91C1"
+				"134015EA9D8396B1"
+				"1FA537E860A89D15"
+				"171D43F4ACCC6A03"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.2b02105eb1}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1B8D71CB2A32745C"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6F9743B3F2076F2A"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "1A678AA46ABAAD8A"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "338813B75DFE8A4C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "143E6BE7C9FBF017"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.4bdea4457c}"
+			x: 17.0d
+			y: 12.175d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.best_eaux.sub}"
+	]
+	title: "{eternalcraft.ch.best_eaux.title}"
+}

@@ -1,0 +1,45 @@
+{
+	icon: "minecraft:jukebox"
+	id: "1B0073AF6EB3C28D"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_musique"
+	}
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			count: 4
+			item: "minecraft:note_block"
+			weight: 8.0f
+		}
+		{
+			count: 6
+			item: "minecraft:emerald"
+			weight: 8.0f
+		}
+		{
+			count: 12
+			item: "minecraft:amethyst_shard"
+			weight: 8.0f
+		}
+		{
+			item: "minecraft:diamond"
+			weight: 5.0f
+		}
+		{
+			item: "minecraft:echo_shard"
+			weight: 3.0f
+		}
+		{
+			item: "minecraft:goat_horn"
+			weight: 2.0f
+		}
+	]
+	title: "{eternalcraft.table.butin_musique}"
+}

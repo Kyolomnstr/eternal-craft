@@ -1,0 +1,46 @@
+{
+	icon: "alexsmobs:animal_dictionary"
+	id: "462776CD4E5FB526"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "choix_bestiaire"
+	}
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{
+			item: "minecraft:netherite_ingot"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "minecraft:totem_of_undying"
+			weight: 1.0f
+		}
+		{
+			item: "minecraft:enchanted_golden_apple"
+			weight: 1.0f
+		}
+		{
+			count: 4
+			item: "animal_pen:animal_cage"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "apotheosis:boss_summoner"
+			weight: 1.0f
+		}
+		{
+			count: 2
+			item: "minecraft:diamond_block"
+			weight: 1.0f
+		}
+	]
+	title: "{eternalcraft.table.choix_bestiaire}"
+}

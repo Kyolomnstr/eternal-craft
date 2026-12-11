@@ -1,5 +1,76 @@
 # Changelog Eternal Craft
 
+## 0.9.0 (2026-12-11)
+
+### Un vrai grand bestiaire
+
+- **Nouveau groupe « L'Équinoxe : le grand bestiaire »** : 11 chapitres, 579 créatures et plus de 600 fiches,
+  des monstres de la nuit aux créatures de légende, en passant par les eaux, les cavernes perdues, la Forêt du
+  crépuscule, l'Aether, les planètes, l'Undergarden et les abeilles sauvages.
+- Les monstres courants ont trois rangs (10, 50 puis 150 victoires), les autres une chasse plus courte.
+  **Les animaux paisibles s'observent** : approche-toi et regarde-les, pas besoin de leur faire du mal.
+- Chaque fiche indique la vie, l'attaque et ce que la créature laisse.
+- À la fin de chaque section, un grand prix **au choix** t'attend quand 60 % des fiches sont terminées.
+- L'ancien chapitre « Bestiaire » devient « Trésors de créatures », avec la même progression.
+
+### Des récompenses qui servent vraiment
+
+- **Plus aucune quête ne donne seulement de l'expérience.** Avant, c'était le cas d'environ 1 500 quêtes.
+- Armes, armures et outils : caisses de forge par palier, avec de quoi fabriquer la panoplie suivante.
+- Arbres : 16 rondins de l'arbre trouvé. Jardin, pêche, cuisine, ruches et musique : une caisse à leur thème.
+- **Récompenses au choix** sur les grandes quêtes, et **sacs de butin** épiques pour les boss.
+- Les quêtes déjà terminées gardent leur progression : leurs nouvelles récompenses peuvent être réclamées.
+
+### Chapitres trop courts, complétés
+
+- Biomes, Nether, Undergarden, Bumblezone, Otherside, End, Rails, Dans les airs, Ordinateurs, Péchés et jardins
+  des morts, Armes à feu (tout le catalogue) et L'Éternité.
+- Le livre passe de 57 chapitres et 2 814 quêtes à **68 chapitres et 3 865 quêtes**, en français et en anglais.
+
+### Vos deux couleurs
+
+- Le Soleil est maintenant **orangé doré** et la Lune **bleu violacé clair**. L'Équinoxe et l'Éternité passent de
+  l'une à l'autre, lettre par lettre. Bannière, emblèmes, logo et boutons suivent les mêmes couleurs.
+- **La peinture d'origine est de retour** : la boule bleue et orange (« green_bigger », et sa petite version
+  « green »), telle qu'elle était dans le pack de départ.
+
+### Démarrage et connexion
+
+- **Le jeu démarre environ deux fois plus vite** : 4 min 15 dans les deux tests, contre 7 min 56 avant, sur le même
+  PC. JEI se prépare en 1 min 25 à 1 min 30 au lieu de 2 min 11 à l'entrée dans un monde. Ces temps viennent d'une
+  copie de test : sur une partie normale, le gain peut varier.
+- Every Compat ne fabrique plus les variantes Rechiseled : elles n'avaient pas de modèle et écrivaient plus de
+  250 000 lignes d'erreur à chaque lancement. Les blocs de Rechiseled eux-mêmes ne changent pas.
+- JEI ne prépare plus les pages de recettes par « tag ». La recherche dans les info-bulles se fait maintenant
+  avec le préfixe `#`.
+- Sawmill ne trie plus ses recettes à la connexion du premier joueur (environ 4,5 secondes de blocage en moins).
+- Le serveur attend 180 secondes au lieu de couper la connexion d'un joueur dont le PC charge lentement.
+
+### Corrections
+
+- Les boutons et la barre d'objets aux couleurs du pack s'affichent maintenant chez tout le monde, sans pack à cocher.
+- Armes à feu : les carrés violets et noirs du chapitre sont remplacés par les vraies images.
+- Better Days passe de 3.1.1.1 à 3.3.4.5.
+- Dix fichiers de mods cassés sont réparés (succès, recettes, butin) : Aether Villages, Alex's Delight, Create
+  Interactive, Enlightened End, Forbidden Arcanus, Nether's Delight, Nourished Nether, Terramity et les tags.
+
+### English
+
+- **A real Great Bestiary**: 11 new chapters, 579 creatures. Common monsters have three ranks, peaceful animals
+  only need to be observed, and every section ends with a prize of your choice.
+- **No quest gives only XP any more**: smith's crates, themed loot, choice rewards and loot bags. Quests you have
+  already completed keep their progress, and their new rewards can be claimed.
+- Short chapters were extended. The book now has 68 chapters and 3,865 quests.
+- New colours: golden orange Sun, light purplish blue Moon, and a gradient of both for the Equinox and Eternity.
+  The original blue and orange ball painting is back.
+- About twice as fast to start in our tests (4 min 15 instead of 7 min 56), faster login, longer login timeout, Better Days updated, ten broken mod data files fixed.
+
+### Mods mis a jour
+
+- Better Days : betterdays-1.20.1-3.1.1.1-FORGE.jar -> 1.20.1-3.3.4.5-FORGE
+
+374 mods actifs.
+
 ## 0.8.1 (2026-12-11)
 
 ### Livre de quêtes

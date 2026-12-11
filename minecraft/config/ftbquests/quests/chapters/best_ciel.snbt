@@ -1,0 +1,1645 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "best_ciel"
+	group: "7A0BC9C1C5106AA8"
+	icon: "minecraft:feather"
+	id: "40B25B062F25EC26"
+	images: [
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_ciel.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 0.775d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_ciel.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 5.625d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_ciel.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 9.775d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_ciel.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 13.625d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.porkchop}, {item.minecraft.feather}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:phyg_spawn_egg"
+			id: "1CCE804E0D2BA00E"
+			optional: true
+			rewards: [
+				{
+					id: "1200BBFEBCC36F48"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "11BD4FEA136AE5CB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:phyg_spawn_egg"
+					id: "7917EB7F33A8BD0F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:phyg"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.phyg}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.leather}, {item.minecraft.beef}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:flying_cow_spawn_egg"
+			id: "160648002C6F0D7C"
+			optional: true
+			rewards: [
+				{
+					id: "34E3020B500417E8"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "2486859D054BF58C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:flying_cow_spawn_egg"
+					id: "18883C9408F4578C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:flying_cow"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.flying_cow}"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.mutton}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:sheepuff_spawn_egg"
+			id: "111A52B27A164573"
+			optional: true
+			rewards: [
+				{
+					id: "646ECDAF769F05A4"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "50FE8A0535197BE5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:sheepuff_spawn_egg"
+					id: "731467459CF6C98B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:sheepuff"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.sheepuff}"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_ciel.aether.moa.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 17.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.feather}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:moa_spawn_egg"
+			id: "4DD9E0DAB341C01F"
+			optional: true
+			rewards: [
+				{
+					id: "55B66EB1472646D5"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1C3B64BC360E4452"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:moa_spawn_egg"
+					id: "6EEFDA8625AFE2EB"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:moa"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.moa}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_ciel.aether.aerbunny.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 3 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.string}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:aerbunny_spawn_egg"
+			id: "1575999F2B4BD91B"
+			optional: true
+			rewards: [
+				{
+					id: "78EFD548E36B17AB"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1CD6824BCF846574"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:aerbunny_spawn_egg"
+					id: "115BDDD62C7DC6D4"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:aerbunny"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.aerbunny}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:aerwhale_spawn_egg"
+			id: "1CB3A149ACDAFD5C"
+			optional: true
+			rewards: [
+				{
+					id: "1A8AE2142CAD0755"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1A8713F8D681973F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:aerwhale_spawn_egg"
+					id: "1862AB96A3956916"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:aerwhale"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.aerwhale}"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 6 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aether.swet_ball}, {block.aether.blue_aercloud}"
+			]
+			icon: "aether:blue_swet_spawn_egg"
+			id: "61EC876846D36602"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "162F56D8F8418CDC"
+					item: "aether:swet_ball"
+					type: "item"
+				}
+				{
+					id: "3D34AADA00F7B14C"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "14DBE7CEFDBA37C9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:blue_swet"
+					icon: "aether:blue_swet_spawn_egg"
+					id: "1320B4A1AE382B1F"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aether.blue_swet}"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 6 ❤"
+				"{eternalcraft.txt.62b6495490} {block.minecraft.glowstone}"
+			]
+			icon: "aether:golden_swet_spawn_egg"
+			id: "44D07B0BFAC97F91"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7FF3BCD84BDE2333"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "102068193C285315"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1AD2A1CB93524EA3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:golden_swet"
+					icon: "aether:golden_swet_spawn_egg"
+					id: "15355287E1CB8BF6"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aether.golden_swet}"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 7.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aether.aechor_petal}"
+			]
+			icon: "aether:aechor_plant_spawn_egg"
+			id: "106A8A1CD4790CA1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1B74AE750887E24E"
+					item: "aether:aechor_petal"
+					type: "item"
+				}
+				{
+					id: "50A8897A696BA2E6"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1C4A8D4321196DA5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:aechor_plant"
+					icon: "aether:aechor_plant_spawn_egg"
+					id: "1D1B4D7E75340113"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.aether.aechor_plant}"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.feather}"
+			]
+			icon: "aether:cockatrice_spawn_egg"
+			id: "6179F49E3E6E820A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2709DD973DDA2021"
+					item: "minecraft:feather"
+					type: "item"
+				}
+				{
+					id: "6DC616B5D9055F25"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1317510AA74930FB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:cockatrice"
+					icon: "aether:cockatrice_spawn_egg"
+					id: "19FC8D9D96347375"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aether.cockatrice}"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_ciel.aether.zephyr.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {block.aether.cold_aercloud}"
+			]
+			icon: "aether:zephyr_spawn_egg"
+			id: "19020E108755C5A6"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "10908207E9EF3A95"
+					item: "aether:cold_aercloud"
+					type: "item"
+				}
+				{
+					id: "1307FCB7B36815EC"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1A0015568AEC2110"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:zephyr"
+					icon: "aether:zephyr_spawn_egg"
+					id: "52716DAE8E321574"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aether.zephyr}"
+			x: 0.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "aether:whirlwind_spawn_egg"
+			id: "35C2DAA77375ABD8"
+			optional: true
+			rewards: [
+				{
+					id: "5A37810CDB16DF13"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "3EA836458C9800E5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "aether:whirlwind_spawn_egg"
+					id: "149C481C0E28182B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "aether:whirlwind"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.aether.whirlwind}"
+			x: 1.5d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+			]
+			icon: "aether:evil_whirlwind_spawn_egg"
+			id: "17160D512025888A"
+			optional: true
+			rewards: [
+				{
+					id: "1C2B108467CC3509"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "69E6C8CCF09EFE64"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:evil_whirlwind"
+					icon: "aether:evil_whirlwind_spawn_egg"
+					id: "1BF52F0DAF051748"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.aether.evil_whirlwind}"
+			x: 3.0d
+			y: 1.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 3 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "minecraft:spyglass"
+			id: "1B2D2494CF3404D0"
+			optional: true
+			rewards: [
+				{
+					id: "1CECF387003D7B05"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "222AFE40D90EF1AB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "minecraft:spyglass"
+					id: "10B7B9072654F6C7"
+					observe_type: 5
+					timer: 0L
+					to_observe: "deep_aether:windfly"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.deep_aether.windfly}"
+			x: 4.5d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"1CCE804E0D2BA00E"
+				"160648002C6F0D7C"
+				"111A52B27A164573"
+				"4DD9E0DAB341C01F"
+				"1575999F2B4BD91B"
+				"1CB3A149ACDAFD5C"
+				"61EC876846D36602"
+				"44D07B0BFAC97F91"
+				"106A8A1CD4790CA1"
+				"6179F49E3E6E820A"
+				"19020E108755C5A6"
+				"35C2DAA77375ABD8"
+				"17160D512025888A"
+				"1B2D2494CF3404D0"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.90fe7ec719}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "107BB758E262353B"
+			min_required_dependencies: 8
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5503379EFF75C966"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "12814AE2EA1816F6"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2F0FD6A66501244A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "11B94189837CEAC9"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.1d77ef9bc0}"
+			x: 17.0d
+			y: 0.775d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {block.minecraft.chest}, {item.aether.golden_dart}, {item.aether.enchanted_dart}, {item.aether.poison_dart}"
+			]
+			icon: "aether:mimic_spawn_egg"
+			id: "148D94D142A48EDA"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "12BEC33E31A68BE3"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					id: "4EE18FCA19B1AF00"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "11BB3971E12B8BEB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:mimic"
+					icon: "aether:mimic_spawn_egg"
+					id: "1776E449F60315FA"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.aether.mimic}"
+			x: 0.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {block.aether.carved_stone}, {block.aether.sentry_stone}"
+			]
+			icon: "aether:sentry_spawn_egg"
+			id: "108B49619AB2006D"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "388FCE190069E74C"
+					item: "aether:carved_stone"
+					type: "item"
+				}
+				{
+					id: "17680E9D0A233E5A"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "136638523D38B4F9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:sentry"
+					icon: "aether:sentry_spawn_egg"
+					id: "61C4CABC70D50E67"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aether.sentry}"
+			x: 1.5d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_ciel.aether.valkyrie.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 25 ❤   {eternalcraft.txt.a8584f387b} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aether.victory_medal}"
+			]
+			icon: "aether:valkyrie_spawn_egg"
+			id: "1195B3C784366B64"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "177D7ABEC0DE3EFE"
+					item: "aether:victory_medal"
+					type: "item"
+				}
+				{
+					id: "115076FD774C164D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "3BDFC9CE1D82E519"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:valkyrie"
+					icon: "aether:valkyrie_spawn_egg"
+					id: "1DB18F4E7DAD717C"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "{eternalcraft.mob.aether.valkyrie}"
+			x: 3.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 7.5 ❤"
+			]
+			icon: "aether:fire_minion_spawn_egg"
+			id: "367FAA9901D45F75"
+			optional: true
+			rewards: [
+				{
+					id: "1FADFAA80EC19409"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1241FD7E07178940"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "aether:fire_minion"
+					icon: "aether:fire_minion_spawn_egg"
+					id: "183F9F4E2436F0A1"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.aether.fire_minion}"
+			x: 4.5d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_ciel.aether.slider.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 200 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aether.bronze_dungeon_key}, {block.aether.carved_stone}"
+			]
+			icon: "aether:slider_spawn_egg"
+			id: "7940927654175A52"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1DBE92DCFA8261F1"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "3B7F703BE98C009A"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19C6742B332ABE4C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aether:slider"
+					icon: "aether:slider_spawn_egg"
+					id: "420B74B608A4F8F4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aether.slider}"
+			x: 0.25d
+			y: 6.4d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 250 ❤   {eternalcraft.txt.a8584f387b} 6.75 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aether.silver_dungeon_key}, {item.minecraft.golden_sword}"
+			]
+			icon: "aether:valkyrie_queen_spawn_egg"
+			id: "7C8B3F23141E192B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1D7BFB8FD32875D7"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "162912D2FEDA116E"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2296D692A6AA2120"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aether:valkyrie_queen"
+					icon: "aether:valkyrie_queen_spawn_egg"
+					id: "31EF2A682F51CC8E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aether.valkyrie_queen}"
+			x: 2.25d
+			y: 6.4d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_ciel.aether.sun_spirit.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 250 ❤"
+				"{eternalcraft.txt.62b6495490} {item.aether.gold_dungeon_key}, {block.aether.sun_altar}"
+			]
+			icon: "aether:sun_spirit_spawn_egg"
+			id: "53579B27D8714B20"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "143D6DF2C6635221"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "14FC07FDA9124A4F"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "186B677572EFACFF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "aether:sun_spirit"
+					icon: "aether:sun_spirit_spawn_egg"
+					id: "156199D1EFF0ACA4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.aether.sun_spirit}"
+			x: 4.25d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"148D94D142A48EDA"
+				"108B49619AB2006D"
+				"1195B3C784366B64"
+				"367FAA9901D45F75"
+				"7940927654175A52"
+				"7C8B3F23141E192B"
+				"53579B27D8714B20"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.1e8c1104e9}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1F82B97ED5B83C42"
+			min_required_dependencies: 4
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1012AADE30D8064F"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "4390167304D7725B"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7CA3701D7318AC4B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1B6D94D601F1EC1F"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.2aa08d262a}"
+			x: 17.0d
+			y: 5.625d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 3 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.feather}, {item.deep_aether.raw_quail}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "deep_aether:quail_spawn_egg"
+			id: "12F02955EA507190"
+			optional: true
+			rewards: [
+				{
+					id: "2D9F271E24687651"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1817FC3DD354FED6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "deep_aether:quail_spawn_egg"
+					id: "1BB82469464AAF34"
+					observe_type: 5
+					timer: 0L
+					to_observe: "deep_aether:quail"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.deep_aether.quail}"
+			x: 0.0d
+			y: 9.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.deep_aether.raw_aerglow_fish}, {item.minecraft.bone_meal}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "deep_aether:aether_fish_spawn_egg"
+			id: "14B5545549CBB9DC"
+			optional: true
+			rewards: [
+				{
+					id: "14E0A233A8B6CFC3"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "140B075B5C709947"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "deep_aether:aether_fish_spawn_egg"
+					id: "576A1BC12789A1F8"
+					observe_type: 5
+					timer: 0L
+					to_observe: "deep_aether:aerglow_fish"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.deep_aether.aerglow_fish}"
+			x: 1.5d
+			y: 9.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "deep_aether:venomite_spawn_egg"
+			id: "1B5B3BA1E8243084"
+			optional: true
+			rewards: [
+				{
+					id: "5C6CB0E4F3ADF2A9"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "622D68B8EE538CFF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "deep_aether:venomite"
+					icon: "deep_aether:venomite_spawn_egg"
+					id: "1E5C350ACF40D590"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.deep_aether.venomite}"
+			x: 3.0d
+			y: 9.7d
+		}
+		{
+			dependencies: [
+				"12F02955EA507190"
+				"14B5545549CBB9DC"
+				"1B5B3BA1E8243084"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.8420c15033}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1C6EB14913E80983"
+			min_required_dependencies: 2
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6444388335146CDA"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "197381CFC77C2B71"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1DE5EEC489ECCF2A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "17F0F5CAC58C0DFE"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.3ac8256bc0}"
+			x: 17.0d
+			y: 9.775d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "ad_astra:lunarian_spawn_egg"
+			id: "1C3254C6C0648934"
+			optional: true
+			rewards: [
+				{
+					id: "6928D060C9DB8CE2"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "25E8681B42008264"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "ad_astra:lunarian_spawn_egg"
+					id: "7C82556C82D78616"
+					observe_type: 5
+					timer: 0L
+					to_observe: "ad_astra:lunarian"
+					type: "observation"
+				}
+			]
+			title: "{entity.ad_astra.lunarian}"
+			x: 0.0d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "ad_astra:lunarian_wandering_trader_spawn_egg"
+			id: "7B7BC91F0F3E1BBC"
+			optional: true
+			rewards: [
+				{
+					id: "1215AABED567447B"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "257EDB309338D38E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "ad_astra:lunarian_wandering_trader_spawn_egg"
+					id: "4E41FB741A1F661E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "ad_astra:lunarian_wandering_trader"
+					type: "observation"
+				}
+			]
+			title: "{entity.ad_astra.lunarian_wandering_trader}"
+			x: 1.5d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "ad_astra:corrupted_lunarian_spawn_egg"
+			id: "1C200BC322F6993E"
+			optional: true
+			rewards: [
+				{
+					id: "10E251CF29CACA5A"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "10D927B7B58E82A1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:corrupted_lunarian"
+					icon: "ad_astra:corrupted_lunarian_spawn_egg"
+					id: "11EFF1B48DBF8B0A"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.ad_astra.corrupted_lunarian}"
+			x: 3.0d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 4.5 ❤"
+			]
+			icon: "ad_astra:star_crawler_spawn_egg"
+			id: "1765D582DFF50C62"
+			optional: true
+			rewards: [
+				{
+					id: "17EC529E958090B8"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "7DCBE8460B336138"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:star_crawler"
+					icon: "ad_astra:star_crawler_spawn_egg"
+					id: "156F887857FA844D"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.ad_astra.star_crawler}"
+			x: 4.5d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 13 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+			]
+			icon: "ad_astra:martian_raptor_spawn_egg"
+			id: "28734E90941BD86E"
+			optional: true
+			rewards: [
+				{
+					id: "7C25E8607690108B"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "35309BE757E40EE8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:martian_raptor"
+					icon: "ad_astra:martian_raptor_spawn_egg"
+					id: "115FB4F9350D3E7A"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.ad_astra.martian_raptor}"
+			x: 6.0d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 25 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+			]
+			icon: "ad_astra:mogler_spawn_egg"
+			id: "1E0448611E1E2FB0"
+			optional: true
+			rewards: [
+				{
+					id: "3C5DCEB5015BFE1D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "109F4D2B735B5821"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:mogler"
+					icon: "ad_astra:mogler_spawn_egg"
+					id: "7811739CDA4B545D"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.ad_astra.mogler}"
+			x: 7.5d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 3 ❤"
+			]
+			icon: "ad_astra:zombified_mogler_spawn_egg"
+			id: "3EE31423BECA92CE"
+			optional: true
+			rewards: [
+				{
+					id: "14169B473A51106F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "54B43AD1E4825DE3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:zombified_mogler"
+					icon: "ad_astra:zombified_mogler_spawn_egg"
+					id: "78D5C0FD109080C4"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.ad_astra.zombified_mogler}"
+			x: 9.0d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "ad_astra:pygro_spawn_egg"
+			id: "17D20A351917D4D6"
+			optional: true
+			rewards: [
+				{
+					id: "1FB8AB697B018565"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "3C17FEFBC8320BC7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "ad_astra:pygro_spawn_egg"
+					id: "1251CFB9D6DF8909"
+					observe_type: 5
+					timer: 0L
+					to_observe: "ad_astra:pygro"
+					type: "observation"
+				}
+			]
+			title: "{entity.ad_astra.pygro}"
+			x: 10.5d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 30 ❤   {eternalcraft.txt.a8584f387b} 4.5 ❤"
+			]
+			icon: "ad_astra:pygro_brute_spawn_egg"
+			id: "19F6F38BB34FEB56"
+			optional: true
+			rewards: [
+				{
+					id: "56DD9DE1AC62ECAC"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "6A26C96DB6B7BDC0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:pygro_brute"
+					icon: "ad_astra:pygro_brute_spawn_egg"
+					id: "223CE3D02D829968"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.ad_astra.pygro_brute}"
+			x: 12.0d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 14 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+			]
+			icon: "ad_astra:zombified_pygro_spawn_egg"
+			id: "197B0BFB49D7EFA6"
+			optional: true
+			rewards: [
+				{
+					id: "14280F7734B5361D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1663C17232B1A4EA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:zombified_pygro"
+					icon: "ad_astra:zombified_pygro_spawn_egg"
+					id: "1CA91BD31B830471"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.ad_astra.zombified_pygro}"
+			x: 13.5d
+			y: 12.85d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "ad_astra:sulfur_creeper_spawn_egg"
+			id: "7C1F7B01E47F4656"
+			optional: true
+			rewards: [
+				{
+					id: "2C2EC932CE0ACBB3"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "25D3E8AC8D126F73"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "ad_astra:sulfur_creeper"
+					icon: "ad_astra:sulfur_creeper_spawn_egg"
+					id: "6DC35F4949A922E1"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.ad_astra.sulfur_creeper}"
+			x: 0.0d
+			y: 14.25d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 8 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "ad_astra:glacian_ram_spawn_egg"
+			id: "1B8DA1FD94143C37"
+			optional: true
+			rewards: [
+				{
+					id: "116AAA8581DBB310"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "16AF4F4CC018F050"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "ad_astra:glacian_ram_spawn_egg"
+					id: "13AA845C78724370"
+					observe_type: 5
+					timer: 0L
+					to_observe: "ad_astra:glacian_ram"
+					type: "observation"
+				}
+			]
+			title: "{entity.ad_astra.glacian_ram}"
+			x: 1.5d
+			y: 14.25d
+		}
+		{
+			dependencies: [
+				"1C3254C6C0648934"
+				"7B7BC91F0F3E1BBC"
+				"1C200BC322F6993E"
+				"1765D582DFF50C62"
+				"28734E90941BD86E"
+				"1E0448611E1E2FB0"
+				"3EE31423BECA92CE"
+				"17D20A351917D4D6"
+				"19F6F38BB34FEB56"
+				"197B0BFB49D7EFA6"
+				"7C1F7B01E47F4656"
+				"1B8DA1FD94143C37"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.8be305d4d3}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "180A9B7603B6E90C"
+			min_required_dependencies: 7
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12A142AC58750F85"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "118C8508E884F0F0"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "784A830F47639252"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "248FDD3D296EC3BD"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.0c54e1aea7}"
+			x: 17.0d
+			y: 13.625d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.best_ciel.sub}"
+	]
+	title: "{eternalcraft.ch.best_ciel.title}"
+}

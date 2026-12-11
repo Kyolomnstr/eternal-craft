@@ -1,0 +1,48 @@
+{
+	icon: "create:precision_mechanism"
+	id: "146E3AEB2EB6EED2"
+	loot_crate: {
+		color: 16756782
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "choix_soleil"
+	}
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			count: 3
+			item: "create:precision_mechanism"
+			weight: 1.0f
+		}
+		{
+			count: 24
+			item: "create:brass_ingot"
+			weight: 1.0f
+		}
+		{
+			count: 3
+			item: "mekanism:advanced_control_circuit"
+			weight: 1.0f
+		}
+		{
+			count: 32
+			item: "mekanism:ingot_osmium"
+			weight: 1.0f
+		}
+		{
+			count: 6
+			item: "ae2:engineering_processor"
+			weight: 1.0f
+		}
+		{
+			count: 24
+			item: "immersiveengineering:ingot_steel"
+			weight: 1.0f
+		}
+	]
+	title: "{eternalcraft.table.choix_soleil}"
+}

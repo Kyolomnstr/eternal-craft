@@ -2,7 +2,7 @@
 
 
 def bestiaire(M):
-    c = M.chap("bestiaire", "equinoxe_aventure", "Bestiaire", "Bestiary", "alexsmobs:animal_dictionary",
+    c = M.chap("bestiaire", "equinoxe_bestiaire", "Trésors de créatures", "Creature Treasures", "alexsmobs:animal_dictionary",
                "Alex's Mobs, Mowzie's Mobs, Aquamirae, Savage and Ravage, Sons of Sins : les créatures du monde et leurs trésors.",
                "Alex's Mobs, Mowzie's Mobs, Aquamirae, Savage and Ravage, Sons of Sins: the world's creatures and their treasures.", True)
     c.free = True
@@ -220,20 +220,26 @@ def armes(M):
         "Tout commence ici : armes, munitions et accessoires se fabriquent à cet établi.|Les recettes demandent du fer, du cuivre, de la poudre et de la redstone.",
         "Everything starts here: guns, ammo and attachments are crafted at this table.|Recipes need iron, copper, gunpowder and redstone.")
     c.a("etabli_a", "L'établi de munitions", "The Ammo Workbench", "tacz:workbench_a", "etabli", 1,
-        "Un établi pour produire des munitions en série.", "A workbench for mass-producing ammunition.")
+        "Un établi pour produire des munitions en série.", "A workbench for mass-producing ammunition.",
+        icon=("tacz:workbench_a", {"BlockId": "tacz:ammo_workbench"}))
     c.a("etabli_b", "L'établi d'accessoires", "The Attachment Workbench", "tacz:workbench_b", "etabli", 1,
-        "Viseurs, silencieux, poignées : tout ce qui améliore une arme.", "Scopes, suppressors, grips: everything that improves a gun.")
+        "Viseurs, silencieux, poignées : tout ce qui améliore une arme.", "Scopes, suppressors, grips: everything that improves a gun.",
+        icon=("tacz:workbench_b", {"BlockId": "tacz:attachment_workbench"}))
     c.a("etabli_c", "L'établi lourd", "The Heavy Workbench", "tacz:workbench_c", "etabli_a", 2,
-        "Pour les armes les plus lourdes.", "For the heaviest weapons.")
+        "Pour les armes les plus lourdes.", "For the heaviest weapons.",
+        icon=("tacz:modern_kinetic_gun", {"GunId": "tacz:m249"}))
     c.a("arme", "Ta première arme", "Your First Gun", "tacz:modern_kinetic_gun", "etabli", 2,
         "N'importe laquelle fera l'affaire pour commencer. &eR&r pour recharger, clic droit pour viser.",
-        "Any gun will do to start. &eR&r to reload, right-click to aim.")
+        "Any gun will do to start. &eR&r to reload, right-click to aim.",
+        icon=("tacz:modern_kinetic_gun", {"GunId": "tacz:glock_17"}))
     c.a("munitions", "Des munitions", "Ammunition", "tacz:ammo", "etabli_a", 1,
-        "Chaque arme a son calibre. L'info-bulle de l'arme l'indique.", "Each gun has its calibre. The gun's tooltip shows it.")
+        "Chaque arme a son calibre. L'info-bulle de l'arme l'indique.", "Each gun has its calibre. The gun's tooltip shows it.",
+        icon=("tacz:ammo", {"AmmoId": "tacz:9mm"}))
     c.a("boite_munitions", "La boîte de munitions", "The Ammo Box", "tacz:ammo_box", "munitions", 1,
         "Range toutes tes munitions au même endroit.", "Keeps all your ammo in one place.")
     c.a("accessoire", "Un accessoire", "An Attachment", "tacz:attachment", "etabli_b", 1,
-        "Clic droit sur l'arme avec la touche d'accessoires (&eZ&r) pour l'équiper.", "Use the attachment key (&eZ&r) on the gun to equip it.")
+        "Clic droit sur l'arme avec la touche d'accessoires (&eZ&r) pour l'équiper.", "Use the attachment key (&eZ&r) on the gun to equip it.",
+        icon=("tacz:attachment", {"AttachmentId": "tacz:scope_acog_ta31"}))
     c.a("grenade", "La cible d'entraînement", "The Practice Target", "tacz:target", "etabli_c", 1,
         "Pour régler sa visée sans gaspiller de munitions.", "To tune your aim without wasting ammo.")
     c.a("cible", "Le stand de tir", "The Shooting Range", "tacz:target", "arme", 1,
@@ -250,7 +256,7 @@ def armes(M):
 
 
 def eternite(M):
-    c = M.chap("eternite", "equinoxe_aventure", "L'Éternité", "Eternity", "minecraft:nether_star",
+    c = M.chap("eternite", "equinoxe_aventure", M.C.degrade("L'Éternité"), M.C.degrade("Eternity"), "minecraft:nether_star",
                "Le chapitre final : réunir le meilleur du Soleil, de la Lune et de l'Équinoxe.",
                "The final chapter: bring together the best of the Sun, the Moon and the Equinox.")
     c.a("part_soleil", M.SOL + "La part du Soleil", M.SOL + "The Sun's Share", [("create:precision_mechanism", 4), "mekanism:ultimate_control_circuit",
@@ -259,13 +265,13 @@ def eternite(M):
     c.a("part_lune", M.LUNE + "La part de la Lune", M.LUNE + "The Moon's Share", ["botania:terrasteel_ingot", "ars_nouveau:archmage_spell_book",
                                                                                  "malum:block_of_soul_stained_steel", "forbidden_arcanus:stellarite_piece"], (), 3,
         "Le savoir des mystères, du mana aux âmes.", "The knowledge of mysteries, from mana to souls.")
-    c.a("part_equinoxe", M.EQ + "La part de l'Équinoxe", M.EQ + "The Equinox's Share", ["minecraft:nether_star", "minecraft:dragon_egg",
+    c.a("part_equinoxe", M.C.degrade("La part de l'Équinoxe"), M.C.degrade("The Equinox's Share"), ["minecraft:nether_star", "minecraft:dragon_egg",
                                                                                        "twilightforest:fiery_ingot", "minecraft:totem_of_undying"], (), 3,
         "Les trophées de tes plus grands combats.", "The trophies of your greatest battles.")
-    c.a("part_mondes", M.EQ + "La part des mondes", M.EQ + "The Worlds' Share", ["aether:phoenix_chestplate", "deeperdarker:soul_elytra",
+    c.a("part_mondes", M.C.degrade("La part des mondes"), M.C.degrade("The Worlds' Share"), ["aether:phoenix_chestplate", "deeperdarker:soul_elytra",
                                                                                 "undergarden:forgotten_ingot", "the_bumblezone:essence_of_the_bees"], (), 3,
         "Un souvenir de chaque monde visité.", "A keepsake from every world you visited.", opt=True)
-    c.a("eternite", "&dL'Éternité", "&dEternity", M.t_check("Pour toujours", "Forever"), ["part_soleil", "part_lune", "part_equinoxe"], 4,
+    c.a("eternite", M.C.degrade("L'Éternité"), M.C.degrade("Eternity"), M.t_check("Pour toujours", "Forever"), ["part_soleil", "part_lune", "part_equinoxe"], 4,
         "Le soleil se lève, la lune se couche, et tout recommence. Ce monde est le tien, pour toujours.|Merci d'avoir joué à Eternal Craft.",
         "The sun rises, the moon sets, and it all begins again. This world is yours, forever.|Thank you for playing Eternal Craft.")
     return c

@@ -1,0 +1,67 @@
+{
+	icon: "ars_nouveau:blank_parchment"
+	id: "1F130C0151CB2992"
+	loot_crate: {
+		color: 9606911
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_arcanes"
+	}
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			count: 6
+			item: "ars_nouveau:source_gem"
+			weight: 10.0f
+		}
+		{
+			count: 4
+			item: "ars_nouveau:magebloom"
+			weight: 8.0f
+		}
+		{
+			count: 2
+			item: "ars_nouveau:blank_parchment"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "botania:mana_powder"
+			weight: 8.0f
+		}
+		{
+			count: 16
+			item: "botania:livingrock"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "minecraft:amethyst_shard"
+			weight: 8.0f
+		}
+		{
+			count: 4
+			item: "malum:hex_ash"
+			weight: 6.0f
+		}
+		{
+			count: 6
+			item: "minecraft:experience_bottle"
+			weight: 8.0f
+		}
+		{
+			count: 12
+			item: "minecraft:lapis_lazuli"
+			weight: 8.0f
+		}
+		{
+			item: "botania:pixie_dust"
+			weight: 2.0f
+		}
+	]
+	title: "{eternalcraft.table.butin_arcanes}"
+}

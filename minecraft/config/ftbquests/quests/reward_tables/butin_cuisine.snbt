@@ -1,0 +1,67 @@
+{
+	icon: "minecraft:cake"
+	id: "1A7118D2A0016F23"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_cuisine"
+	}
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			count: 12
+			item: "minecraft:sugar"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "minecraft:egg"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "farmersdelight:tomato"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "farmersdelight:onion"
+			weight: 8.0f
+		}
+		{
+			count: 12
+			item: "farmersdelight:rice"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "minecraft:cocoa_beans"
+			weight: 6.0f
+		}
+		{
+			count: 3
+			item: "minecraft:honey_bottle"
+			weight: 6.0f
+		}
+		{
+			count: 6
+			item: "minecraft:golden_carrot"
+			weight: 5.0f
+		}
+		{
+			count: 4
+			item: "farmersdelight:canvas"
+			weight: 4.0f
+		}
+		{
+			item: "minecraft:golden_apple"
+			weight: 2.0f
+		}
+	]
+	title: "{eternalcraft.table.butin_cuisine}"
+}

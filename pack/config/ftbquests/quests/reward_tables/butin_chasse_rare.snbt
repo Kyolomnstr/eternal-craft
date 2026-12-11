@@ -1,0 +1,67 @@
+{
+	icon: "minecraft:spectral_arrow"
+	id: "180CC5133358314C"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_chasse_rare"
+	}
+	loot_size: 1
+	order_index: 30
+	rewards: [
+		{
+			count: 2
+			item: "minecraft:diamond"
+			weight: 8.0f
+		}
+		{
+			count: 2
+			item: "minecraft:golden_apple"
+			weight: 8.0f
+		}
+		{
+			count: 12
+			item: "minecraft:experience_bottle"
+			weight: 8.0f
+		}
+		{
+			count: 10
+			item: "minecraft:emerald"
+			weight: 8.0f
+		}
+		{
+			count: 3
+			item: "apotheosis:rare_material"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "apotheosis:gem_dust"
+			weight: 6.0f
+		}
+		{
+			count: 4
+			item: "minecraft:blaze_rod"
+			weight: 6.0f
+		}
+		{
+			count: 24
+			item: "minecraft:spectral_arrow"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "minecraft:ender_pearl"
+			weight: 6.0f
+		}
+		{
+			item: "apotheosis:lucky_foot"
+			weight: 1.5f
+		}
+	]
+	title: "{eternalcraft.table.butin_chasse_rare}"
+}

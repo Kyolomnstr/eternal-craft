@@ -1,0 +1,61 @@
+{
+	icon: "minecraft:fishing_rod"
+	id: "1A7120DA44664AFE"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_peche"
+	}
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			count: 8
+			item: "aquaculture:worm"
+			weight: 10.0f
+		}
+		{
+			count: 2
+			item: "aquaculture:fishing_line"
+			weight: 6.0f
+		}
+		{
+			count: 6
+			item: "minecraft:prismarine_crystals"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "minecraft:ink_sac"
+			weight: 6.0f
+		}
+		{
+			item: "minecraft:nautilus_shell"
+			weight: 4.0f
+		}
+		{
+			count: 16
+			item: "minecraft:kelp"
+			weight: 6.0f
+		}
+		{
+			count: 6
+			item: "minecraft:lily_pad"
+			weight: 5.0f
+		}
+		{
+			count: 4
+			item: "minecraft:gold_ingot"
+			weight: 4.0f
+		}
+		{
+			item: "minecraft:heart_of_the_sea"
+			weight: 0.5f
+		}
+	]
+	title: "{eternalcraft.table.butin_peche}"
+}

@@ -1,0 +1,65 @@
+{
+	icon: "minecraft:lead"
+	id: "1EF11CB47B758C0C"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "butin_faune"
+	}
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{
+			count: 2
+			item: "minecraft:lead"
+			weight: 8.0f
+		}
+		{
+			count: 4
+			item: "minecraft:hay_block"
+			weight: 8.0f
+		}
+		{
+			count: 6
+			item: "minecraft:golden_carrot"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "minecraft:apple"
+			weight: 8.0f
+		}
+		{
+			count: 8
+			item: "minecraft:bone"
+			weight: 6.0f
+		}
+		{
+			count: 2
+			item: "minecraft:honey_bottle"
+			weight: 5.0f
+		}
+		{
+			item: "minecraft:name_tag"
+			weight: 4.0f
+		}
+		{
+			item: "minecraft:saddle"
+			weight: 3.0f
+		}
+		{
+			count: 3
+			item: "minecraft:emerald"
+			weight: 5.0f
+		}
+		{
+			item: "animal_pen:animal_cage"
+			weight: 1.5f
+		}
+	]
+	title: "{eternalcraft.table.butin_faune}"
+}

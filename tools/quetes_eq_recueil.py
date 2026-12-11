@@ -34,6 +34,7 @@ def armurerie(M):
                "Every armor in the world, tier by tier: one row per set.")
     c.M = M
     c.sec("Palier I : les premières protections", "Tier I: First Protection")
+    c.butin, c.choix = "forge_1", "choix_forge_1"
     intro(c, "intro", "Le mur des armures", "The Armor Wall", "minecraft:armor_stand",
           "Chaque panoplie a sa ligne. Coche-les toutes, une pièce après l'autre.|Les petits carrés sont optionnels : ils se valident dès que tu as la pièce dans ton inventaire.",
           "Every set has its row. Tick them all, one piece after another.|The small squares are optional: they complete as soon as the piece is in your inventory.")
@@ -46,6 +47,7 @@ def armurerie(M):
     c.grid("p1_drole", "a1d", panoplies("create:cardboard", "alexscaves:gingerbread"), cols=4)
 
     c.sec("Palier II : les métaux du monde", "Tier II: Metals of the World")
+    c.butin, c.choix = "forge_2", "choix_forge_2"
     c.a("p2_tech", "Diamant et métaux d'usine", "Diamond and Factory Metals", "minecraft:diamond_chestplate", "p1", 2,
         "Le diamant, l'acier, l'osmium : la protection de quelqu'un qui s'installe pour de bon.",
         "Diamond, steel, osmium: the protection of someone settling in for good.")
@@ -64,6 +66,7 @@ def armurerie(M):
     c.grid("p2_magie", "a2g", panoplies("botania:manasteel", "botania:manaweave") + ["hexerei:witch_helmet", "hexerei:witch_chestplate", "hexerei:witch_boots"], cols=4)
 
     c.sec("Palier III : les forges légendaires", "Tier III: Legendary Forges")
+    c.butin, c.choix = "forge_3", "choix_forge_3"
     c.a("p3_tech", "Netherite et alliages raffinés", "Netherite and Refined Alloys", "minecraft:netherite_chestplate", "p2_tech", 3,
         "Ce qu'il y a de plus solide sans quitter l'Overworld... ou presque.", "The toughest you can get without leaving the Overworld... almost.")
     c.grid("p3_tech", "a3t", panoplies("minecraft:netherite", "mekanismtools:refined_glowstone", "mekanismtools:refined_obsidian",
@@ -86,6 +89,7 @@ def armurerie(M):
         "malum:soul_hunter_cloak", "malum:soul_hunter_robe", "malum:soul_hunter_leggings", "malum:soul_hunter_boots"], cols=4)
 
     c.sec("Palier IV : Terramity", "Tier IV: Terramity")
+    c.butin, c.choix = "forge_4", "choix_forge_4"
     c.a("p4_gemmes", "Les armures de gemmes", "Gem Armor", "terramity:ruby_armor_chestplate", "p3_tech", 3,
         "Rubis, saphir, topaze, iridium : la première marche de Terramity.", "Ruby, sapphire, topaz, iridium: Terramity's first step.")
     c.grid("p4_gemmes", "a4g", panoplies("terramity:ruby_armor", "terramity:sapphire_armor", "terramity:topaz_armor",
@@ -110,6 +114,7 @@ def arsenal(M):
                "Tools and weapons of every material: one row per material, from sword to hoe.")
     c.M = M
     c.sec("Palier I : l'âge de pierre et de fer", "Tier I: Stone and Iron")
+    c.butin, c.choix = "forge_1", "choix_forge_1"
     intro(c, "intro", "Le râtelier", "The Tool Rack", "minecraft:crafting_table",
           "Épée, pioche, hache, pelle, houe : une ligne par matériau.|Les petits carrés sont optionnels et se valident dès que l'outil est dans ton inventaire.",
           "Sword, pickaxe, axe, shovel, hoe: one row per material.|The small squares are optional and complete as soon as the tool is in your inventory.")
@@ -120,6 +125,7 @@ def arsenal(M):
                               "mekanismtools:lapis_lazuli", "ae2:certus_quartz", "ae2:nether_quartz", "ae2:fluix",
                               "undergarden:cloggrum"), cols=5)
     c.sec("Palier II : les bons matériaux", "Tier II: Good Materials")
+    c.butin, c.choix = "forge_2", "choix_forge_2"
     c.a("p2", "Diamant et métaux rares", "Diamond and Rare Metals", "minecraft:diamond_pickaxe", "p1", 2,
         "Les outils qui durent : on commence à creuser sérieusement.", "Tools that last: time to dig for real.")
     c.grid("p2", "o2", outils("minecraft:diamond", "mekanismtools:osmium", "mekanismtools:steel", "twilightforest:ironwood",
@@ -128,6 +134,7 @@ def arsenal(M):
                               "sons_of_sins:flesh", "sons_of_sins:osseous",
                               manque={"botania:manasteel": {"pickaxe": "botania:manasteel_pick"}}), cols=5)
     c.sec("Palier III : les armes de légende", "Tier III: Legendary Weapons")
+    c.butin, c.choix = "forge_3", "choix_forge_3"
     c.a("p3", "Les outils de légende", "Legendary Tools", "minecraft:netherite_pickaxe", "p2", 3,
         "Netherite, gravitite, acier d'âme, outils du Warden : chacun a coûté une aventure.",
         "Netherite, gravitite, soul-stained steel, Warden tools: each one cost an adventure.")
@@ -140,6 +147,7 @@ def arsenal(M):
                               manque={"aether:valkyrie": {"sword": "aether:valkyrie_lance"},
                                       "botania:elementium": {"pickaxe": "botania:elementium_pickaxe"}}), cols=5)
     c.sec("Palier IV : Terramity", "Tier IV: Terramity")
+    c.butin, c.choix = "forge_4", "choix_forge_4"
     c.a("p4", "L'arsenal de Terramity", "Terramity's Arsenal", "terramity:ruby_pickaxe", "p3", 3,
         "Des gemmes aux alliages du vide : la collection la plus longue du recueil.",
         "From gems to void alloys: the longest collection in the book.")
@@ -158,6 +166,7 @@ def herbier(M):
                "Toutes les fleurs du monde, des prairies d'Overworld aux jardins mystiques.",
                "Every flower in the world, from Overworld meadows to mystical gardens.")
     c.M = M
+    c.butin, c.choix = "butin_jardin", "choix_recueil"
     c.sec("Les fleurs du monde", "Flowers of the World")
     intro(c, "intro", "Un herbier à remplir", "A Herbarium to Fill", "minecraft:book",
           "Une fleur par case. Certaines ne poussent que dans un seul biome.|La carte de Xaero et le livre de Biomes O' Plenty aident à trouver les biomes rares.",
@@ -268,6 +277,7 @@ def discotheque(M):
                "Tous les disques de musique, ceux de toujours et ceux des autres mondes.",
                "Every music disc, the classics and those from other worlds.")
     c.M = M
+    c.butin, c.choix = "butin_musique", "choix_recueil"
     c.sec("Les classiques", "The Classics")
     intro(c, "intro", "Le juke-box", "The Jukebox", "minecraft:jukebox",
           "Les disques se trouvent dans les coffres des structures, ou quand un squelette tue un creeper.|Les disques des mods se trouvent dans leurs donjons et leurs dimensions.",
@@ -304,6 +314,7 @@ def trophees(M):
                "Les trophées et les reliques des grands combats, à exposer.",
                "Trophies and relics of great fights, to put on display.")
     c.M = M
+    c.butin, c.choix = "butin_chasse_rare", "choix_recueil"
     c.sec("Les trophées du Crépuscule", "Twilight Trophies")
     intro(c, "intro", "Un mur à décorer", "A Wall to Decorate", "minecraft:item_frame",
           "Chaque boss de la Forêt du Crépuscule laisse un trophée.|On peut les poser au mur ou au sol, comme des têtes.",
@@ -333,6 +344,7 @@ def potager(M):
                "Toutes les cultures du monde, du blé de toujours aux fruits des autres mondes.",
                "Every crop in the world, from good old wheat to fruit from other worlds.")
     c.M = M
+    c.butin, c.choix = "butin_jardin", "choix_recueil"
     c.sec("Palier I : le potager de toujours", "Tier I: The Classic Garden")
     intro(c, "intro", "Un potager à remplir", "A Garden to Fill", "minecraft:wooden_hoe",
           "Une récolte par case. Beaucoup de graines se trouvent en cassant de l'herbe ou des plantes sauvages.|Les cultures sauvages (choux, tomates, oignons, orge...) poussent dans la nature : casse-les pour avoir leurs graines.",
@@ -421,6 +433,11 @@ def arboretum(M):
                "Les arbres de Productive Trees : fruitiers, noyers, bois précieux et arbres étranges.",
                "Productive Trees' trees: fruit trees, nut trees, precious woods and strange trees.")
     c.M = M
+    c.butin, c.choix = "butin_jardin", "choix_recueil"
+    def rondins(pousse):  # les rondins de l'arbre, comme dans ATM10 (sinon une seconde pousse)
+        rondin = pousse.replace("_sapling", "_log")
+        return (rondin, 16) if rondin in M.CONNUS else (pousse, 1)
+
     sap = lambda ts: [f"productivetrees:{t}_sapling" for t in ts]
     c.sec("Palier I : le verger", "Tier I: The Orchard")
     intro(c, "intro", "Un arbre à la fois", "One Tree at a Time", "productivetrees:pollen",
@@ -429,28 +446,28 @@ def arboretum(M):
     c.a("verger", "Les arbres fruitiers", "Fruit Trees", "productivetrees:orange_sapling", "intro", 2,
         "Pommiers, orangers, manguiers : un verger qui nourrit tout un village.",
         "Apple, orange and mango trees: an orchard that feeds a whole village.")
-    c.grid("verger", "s", sap(VERGER), cols=10)
+    c.grid("verger", "s", sap(VERGER), cols=10, don=rondins)
     c.a("fruits", "Les fruits du verger", "Orchard Fruits", "productivetrees:mango", "verger", 2,
         "Un panier qui déborde, de la pomme à la papaye.", "An overflowing basket, from apple to papaya.")
-    c.grid("fruits", "f", [f"productivetrees:{f}" for f in FRUITS], cols=10)
+    c.grid("fruits", "f", [f"productivetrees:{f}" for f in FRUITS], cols=10, don=lambda i: (i, 8))
     c.sec("Palier II : noix et épices", "Tier II: Nuts and Spices")
     c.a("noix", "Les noyers et les épices", "Nut and Spice Trees", "productivetrees:walnut_sapling", "verger", 2,
         "Noyers, caféiers, cannelliers : la réserve de la cuisine.", "Walnut, coffee and cinnamon trees: the kitchen's pantry.")
-    c.grid("noix", "s", sap(NOIX), cols=8)
+    c.grid("noix", "s", sap(NOIX), cols=8, don=rondins)
     c.a("noix_recolte", "Noix, graines et épices", "Nuts, Beans and Spices", "productivetrees:walnut", "noix", 2,
         "Amandes, noix de cajou, clous de girofle : ça sent bon dans le grenier.",
         "Almonds, cashews, cloves: the attic smells good.")
-    c.grid("noix_recolte", "f", [f"productivetrees:{f}" for f in NOIX_FRUITS], cols=7)
+    c.grid("noix_recolte", "f", [f"productivetrees:{f}" for f in NOIX_FRUITS], cols=7, don=lambda i: (i, 8))
     c.sec("Palier III : les bois du monde", "Tier III: Woods of the World")
     c.a("bois", "Les bois précieux", "Precious Woods", "productivetrees:teak_sapling", "noix", 3,
         "Teck, ébène, séquoia : chaque bois a sa couleur, pour des constructions uniques.",
         "Teak, ebony, sequoia: every wood has its colour, for unique builds.")
-    c.grid("bois", "s", sap(BOIS), cols=10)
+    c.grid("bois", "s", sap(BOIS), cols=10, don=rondins)
     c.sec("Palier IV : les arbres étranges", "Tier IV: Strange Trees")
     c.a("etranges", "Les arbres étranges", "Strange Trees", "productivetrees:time_traveller_sapling", "bois", 3,
         "Des arbres qui brillent, qui crépitent ou qui semblent venir d'ailleurs.",
         "Trees that glow, crackle or seem to come from elsewhere.")
-    c.grid("etranges", "s", sap(ETRANGES), cols=6)
+    c.grid("etranges", "s", sap(ETRANGES), cols=6, don=rondins)
     c.a("fin", "Le grand arboretum", "The Great Arboretum", M.t_check("Tous mes arbres sont plantés", "All my trees are planted"),
         ["fruits", "noix_recolte", "etranges"], 4,
         "Une forêt entière, plantée arbre par arbre. Les écureuils te remercient.",
@@ -467,6 +484,7 @@ def rucher(M):
                "Les rayons de toutes les abeilles de Productive Bees, des abeilles sauvages aux abeilles de métal.",
                "Combs from every Productive Bees bee, from wild bees to metal bees.")
     c.M = M
+    c.butin, c.choix = "butin_ruche", "choix_recueil"
     c.sec("Palier I : l'atelier de l'apiculteur", "Tier I: The Beekeeper's Workshop")
     intro(c, "intro", "Une abeille, un rayon", "One Bee, One Comb", "productivebees:bee_cage",
           "Chaque abeille produit son propre rayon de miel. On l'extrait à la centrifugeuse.|Les abeilles se croisent dans les ruches avancées (ou la chambre de reproduction) ; certaines naissent en nourrissant une abeille avec un bloc précis. JEI montre tous les croisements.",

@@ -1,0 +1,61 @@
+{
+	icon: "minecraft:smithing_table"
+	id: "182CE007CBA0BC94"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "forge_2"
+	}
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			item: "minecraft:diamond"
+			weight: 10.0f
+		}
+		{
+			count: 4
+			item: "immersiveengineering:ingot_steel"
+			weight: 8.0f
+		}
+		{
+			count: 6
+			item: "mekanism:ingot_osmium"
+			weight: 8.0f
+		}
+		{
+			count: 6
+			item: "minecraft:obsidian"
+			weight: 8.0f
+		}
+		{
+			count: 6
+			item: "minecraft:experience_bottle"
+			weight: 8.0f
+		}
+		{
+			count: 3
+			item: "botania:manasteel_ingot"
+			weight: 6.0f
+		}
+		{
+			count: 4
+			item: "twilightforest:ironwood_ingot"
+			weight: 6.0f
+		}
+		{
+			count: 8
+			item: "minecraft:gold_ingot"
+			weight: 6.0f
+		}
+		{
+			item: "minecraft:netherite_scrap"
+			weight: 2.0f
+		}
+	]
+	title: "{eternalcraft.table.forge_2}"
+}

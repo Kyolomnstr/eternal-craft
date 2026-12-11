@@ -1,3 +1,4 @@
+import couleurs as C
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 G = {
 'E': ["#######","#######","##.....","######.","######.","##.....","##.....","#######","#######"],
@@ -41,7 +42,7 @@ def render_word(word,top,bot,side,dark):
     return img.crop(img.getbbox())
 def orb(d):
     D=d*4; o=Image.new('RGBA',(D,D),(0,0,0,0)); dr=ImageDraw.Draw(o)
-    blue,orange=(40,140,255),(255,140,20)
+    blue,orange=C.LUNE[1],C.SOLEIL[1]
     dr.ellipse([0,0,D-1,D-1],fill=(20,10,8,255)); m=int(D*0.05)
     dr.pieslice([m,m,D-m,D-m],90,270,fill=orange); dr.pieslice([m,m,D-m,D-m],270,90,fill=blue)
     rr=(D-2*m)//4; cx=D//2
@@ -49,10 +50,10 @@ def orb(d):
     sh=Image.new('RGBA',(D,D),(0,0,0,0)); ImageDraw.Draw(sh).ellipse([int(D*.18),int(D*.1),int(D*.55),int(D*.4)],fill=(255,255,255,70))
     o=Image.alpha_composite(o,sh.filter(ImageFilter.GaussianBlur(D*.04))).resize((d,d),Image.LANCZOS)
     g=Image.new('RGBA',(int(d*1.6),int(d*1.6)),(0,0,0,0)); gd=ImageDraw.Draw(g); c=g.width//2
-    gd.pieslice([c-d*.7,c-d*.7,c+d*.7,c+d*.7],90,270,fill=(255,150,40,110)); gd.pieslice([c-d*.7,c-d*.7,c+d*.7,c+d*.7],270,90,fill=(60,150,255,110))
+    gd.pieslice([c-d*.7,c-d*.7,c+d*.7,c+d*.7],90,270,fill=C.SOLEIL[1]+(110,)); gd.pieslice([c-d*.7,c-d*.7,c+d*.7,c+d*.7],270,90,fill=C.LUNE[1]+(110,))
     g=g.filter(ImageFilter.GaussianBlur(d*.12)); g.alpha_composite(o,((g.width-d)//2,(g.height-d)//2)); return g
-eternal=render_word('ETERNAL',(255,236,90),(255,120,10),(200,70,10),(110,25,5))
-craft=render_word('CRAFT',(150,235,255),(30,110,255),(20,70,200),(10,25,100))
+eternal=render_word('ETERNAL',(255,240,140),(255,160,24),(196,104,10),(96,46,6))
+craft=render_word('CRAFT',(222,224,255),(128,130,250),(78,74,186),(30,26,92))
 ob=orb(int(eternal.height*1.2)); H=max(eternal.height,craft.height,ob.height)
 out=Image.new('RGBA',(eternal.width+craft.width+ob.width-40,H),(0,0,0,0)); x=0
 out.alpha_composite(eternal,(x,(H-eternal.height)//2)); x+=eternal.width-20

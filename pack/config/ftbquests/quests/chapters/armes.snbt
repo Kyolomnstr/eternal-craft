@@ -17,8 +17,19 @@
 			x: -1.45d
 			y: 3.013d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.armes.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 9.3d
+			y: 3.013d
+		}
 	]
-	order_index: 3
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -58,6 +69,13 @@
 			description: [
 				"{eternalcraft.q.armes.etabli_a.f}"
 			]
+			icon: {
+				Count: 1b
+				id: "tacz:workbench_a"
+				tag: {
+					BlockId: "tacz:ammo_workbench"
+				}
+			}
 			id: "1234AF49AB8B5731"
 			rewards: [
 				{
@@ -73,6 +91,13 @@
 			]
 			tasks: [
 				{
+					icon: {
+						Count: 1b
+						id: "tacz:workbench_a"
+						tag: {
+							BlockId: "tacz:ammo_workbench"
+						}
+					}
 					id: "1E4EF26013B34B19"
 					item: "tacz:workbench_a"
 					type: "item"
@@ -89,6 +114,13 @@
 			description: [
 				"{eternalcraft.q.armes.etabli_b.f}"
 			]
+			icon: {
+				Count: 1b
+				id: "tacz:workbench_b"
+				tag: {
+					BlockId: "tacz:attachment_workbench"
+				}
+			}
 			id: "1883AC9C16F30939"
 			rewards: [
 				{
@@ -104,6 +136,13 @@
 			]
 			tasks: [
 				{
+					icon: {
+						Count: 1b
+						id: "tacz:workbench_b"
+						tag: {
+							BlockId: "tacz:attachment_workbench"
+						}
+					}
 					id: "1DA85FA5823B7CB6"
 					item: "tacz:workbench_b"
 					type: "item"
@@ -120,6 +159,13 @@
 			description: [
 				"{eternalcraft.q.armes.etabli_c.f}"
 			]
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "tacz:m249"
+				}
+			}
 			id: "1D41B1282F36ED8C"
 			rewards: [
 				{
@@ -137,6 +183,13 @@
 			size: 1.25d
 			tasks: [
 				{
+					icon: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m249"
+						}
+					}
 					id: "6630B48BA2DBF3ED"
 					item: "tacz:workbench_c"
 					type: "item"
@@ -153,6 +206,13 @@
 			description: [
 				"{eternalcraft.q.armes.arme.f}"
 			]
+			icon: {
+				Count: 1b
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "tacz:glock_17"
+				}
+			}
 			id: "6F2E7292FF65320F"
 			rewards: [
 				{
@@ -170,6 +230,13 @@
 			size: 1.25d
 			tasks: [
 				{
+					icon: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:glock_17"
+						}
+					}
 					id: "199CA70216DBE74A"
 					item: "tacz:modern_kinetic_gun"
 					type: "item"
@@ -186,6 +253,13 @@
 			description: [
 				"{eternalcraft.q.armes.munitions.f}"
 			]
+			icon: {
+				Count: 1b
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:9mm"
+				}
+			}
 			id: "19244DA712B45E70"
 			rewards: [
 				{
@@ -201,6 +275,13 @@
 			]
 			tasks: [
 				{
+					icon: {
+						Count: 1b
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
 					id: "16031551B68F7F8D"
 					item: "tacz:ammo"
 					type: "item"
@@ -248,6 +329,13 @@
 			description: [
 				"{eternalcraft.q.armes.accessoire.f}"
 			]
+			icon: {
+				Count: 1b
+				id: "tacz:attachment"
+				tag: {
+					AttachmentId: "tacz:scope_acog_ta31"
+				}
+			}
 			id: "10F8AA3B007C62FF"
 			rewards: [
 				{
@@ -263,6 +351,13 @@
 			]
 			tasks: [
 				{
+					icon: {
+						Count: 1b
+						id: "tacz:attachment"
+						tag: {
+							AttachmentId: "tacz:scope_acog_ta31"
+						}
+					}
 					id: "13C46CBD698CB9F6"
 					item: "tacz:attachment"
 					type: "item"
@@ -453,6 +548,12 @@
 					table_id: 5990497685062925435L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "139E3A340CD06E20"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -466,6 +567,2332 @@
 			title: "{eternalcraft.q.armes.tireur.title}"
 			x: 8.0d
 			y: 1.6d
+		}
+		{
+			dependencies: [
+				"189FAD3A0E695DAD"
+			]
+			description: [
+				"{eternalcraft.q.armes.pistolets.f}"
+			]
+			hide_dependency_lines: true
+			id: "13A9934800908E80"
+			rewards: [
+				{
+					id: "113E7AAE01E54F6D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "263B7A32AAA2A2C1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1731C4F825F95885"
+					table_id: 1877102500702446968L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "52AB193779954EA7"
+					item: "tacz:gun_display_case"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.pistolets.title}"
+			x: 10.75d
+			y: 3.013d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "23E33659A5093636"
+			optional: true
+			rewards: [
+				{
+					id: "518265D6DB3DBF80"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11F70E1343F55A6B"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1123B5C8689E3595"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:glock_17"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 12.35d
+			y: 2.488d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19936A8D6F8E1988"
+			optional: true
+			rewards: [
+				{
+					id: "1E6BBEC842DDCDC7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "55B51492F0D9BAB1"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10B44CDB1C2B6CA7"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m1911"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 13.4d
+			y: 2.488d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "110EF70B28F863A7"
+			optional: true
+			rewards: [
+				{
+					id: "11E3F22C86876BA5"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "12A90677CBF75B23"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1046A3BA0F87039E"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m9a4"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 14.45d
+			y: 2.488d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2391BC133505CF77"
+			optional: true
+			rewards: [
+				{
+					id: "75C7062401615D72"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4F99AE90E2B0420C"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D97C260ACD93680"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:cz75"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 15.5d
+			y: 2.488d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1EBC68DC648E3069"
+			optional: true
+			rewards: [
+				{
+					id: "3CC4490F5A72FED7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "43BC791D9620AEED"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1139E19F791B7761"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:p320"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 16.55d
+			y: 2.488d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1573BD3FAB03EEB6"
+			optional: true
+			rewards: [
+				{
+					id: "1939E2F23F9C923A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14229E6E37147A93"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1422BE1AA99A3D17"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:hk_mk23"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.6d
+			y: 2.488d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3D214311BBAC1BB9"
+			optional: true
+			rewards: [
+				{
+					id: "10603EE7E729C51F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "114023225F5403CC"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7BCE1FD287A12D6B"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:b93r"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 12.35d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "21EA366519EAF1D1"
+			optional: true
+			rewards: [
+				{
+					id: "12AFECB153115C63"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E7275E63F03DB26"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17C0DCEF640D7F2F"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:taurus943"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 13.4d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "195D61AF004773F0"
+			optional: true
+			rewards: [
+				{
+					id: "10768FB648627F65"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11A298229918452A"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16AE825B5B9E11B9"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:taurus500"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 14.45d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1795B71D1700C2E1"
+			optional: true
+			rewards: [
+				{
+					id: "10D52EA46E70FD07"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "31BA4C17940A86FD"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17DF37F85D42A67A"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:rhino357"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 15.5d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1757D50B552D802A"
+			optional: true
+			rewards: [
+				{
+					id: "18B9FC3CDCC93624"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "51BC0F7894430797"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "32A1F385F92C3904"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:deagle"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 16.55d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7B6D9C8331C4AC18"
+			optional: true
+			rewards: [
+				{
+					id: "1E81AE8DD964B5E4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "12E61B4AC9313BFD"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "356F349DE5FA3F7A"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:timeless50"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.6d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"13A9934800908E80"
+			]
+			description: [
+				"{eternalcraft.q.armes.mitraillettes.f}"
+			]
+			id: "109551CCF0D1F800"
+			rewards: [
+				{
+					id: "10D4EB98BFC47CAC"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "79ED9F6678DFE40A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1DBFAED1D01AE9FD"
+					table_id: 1877102500702446968L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "131122296A529B3E"
+					item: "tacz:ammo_box"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.mitraillettes.title}"
+			x: 12.35d
+			y: 5.238d
+		}
+		{
+			dependencies: [
+				"109551CCF0D1F800"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "162CCC98376DF7EC"
+			optional: true
+			rewards: [
+				{
+					id: "1188A9B3E619BF58"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B78411A4DAAE7EA"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1979BBFC6A4C0F88"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:uzi"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 13.95d
+			y: 5.238d
+		}
+		{
+			dependencies: [
+				"109551CCF0D1F800"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "70979372D55F074A"
+			optional: true
+			rewards: [
+				{
+					id: "5029A40C9EFD188A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "58A873C425807DBF"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3E3C90223EB37EA0"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:ump45"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 15.0d
+			y: 5.238d
+		}
+		{
+			dependencies: [
+				"109551CCF0D1F800"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D4B3A8AE4E14396"
+			optional: true
+			rewards: [
+				{
+					id: "13B70E887B993D35"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "154D42F73B27C9AE"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15DAC79294502DF5"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:hk_mp5a5"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 16.05d
+			y: 5.238d
+		}
+		{
+			dependencies: [
+				"109551CCF0D1F800"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "131FD74E4F7ACABD"
+			optional: true
+			rewards: [
+				{
+					id: "2D1750E3CFF5D852"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5F85227A51A65924"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "777B855821363086"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:p90"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.1d
+			y: 5.238d
+		}
+		{
+			dependencies: [
+				"109551CCF0D1F800"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16DF1CC1F5FB5683"
+			optional: true
+			rewards: [
+				{
+					id: "134CFD9CF56DE189"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "62E4F6452886CCFB"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F67A16D0F789FA3"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:vector45"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 18.15d
+			y: 5.238d
+		}
+		{
+			dependencies: [
+				"109551CCF0D1F800"
+			]
+			description: [
+				"{eternalcraft.q.armes.fusils.f}"
+			]
+			id: "6B18B7C74F1D1B7C"
+			rewards: [
+				{
+					id: "1EA90C7FBB386B3C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14A92B2049BE0ED2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F933710BD36953F"
+					table_id: 8775059275471253894L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4453B1FD77F40420"
+					item: "tacz:gun_pegboard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.fusils.title}"
+			x: 13.95d
+			y: 7.463d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F5A2741759C5C3C"
+			optional: true
+			rewards: [
+				{
+					id: "19CA949FB5B5F85C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F8A50A33EEB69FE"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1502EE74F94C0304"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:ak47"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 15.55d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1ACA0B5A3190A74B"
+			optional: true
+			rewards: [
+				{
+					id: "1E5AA7E7ECFD257B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "198C50F699A51D4C"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "550F7D917A23551C"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:type_81"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 16.6d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FD01D74DD7F8F39"
+			optional: true
+			rewards: [
+				{
+					id: "1B7E76EB9486B040"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1404B721C89464C9"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "125484B94438DF76"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m16a1"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.65d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6CD20A0965DE409A"
+			optional: true
+			rewards: [
+				{
+					id: "1476372F1F6ED872"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15102B4508033398"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A1DB9A50C64D863"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m16a4"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 18.7d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "52DA515E8867CC33"
+			optional: true
+			rewards: [
+				{
+					id: "1AAF21C7D5882C5A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14B501B96D9AFE27"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "24AC61BFCB6E2620"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m4a1"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 19.75d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "768BAA559FCE240E"
+			optional: true
+			rewards: [
+				{
+					id: "10587D90E16EA2B2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "568A915FAAB2AEF5"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1266D3B970429C1C"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:hk416d"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 20.8d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6FF1D18DF3A1A10C"
+			optional: true
+			rewards: [
+				{
+					id: "1406A93B332BFB0B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F14FD4BB3C11577"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5D498ED76DFC6F52"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:scar_l"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 21.85d
+			y: 6.938d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3554C821BC4A9EC3"
+			optional: true
+			rewards: [
+				{
+					id: "1CAF39CC1E4B55FC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "16E31D188AF07C72"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11531FF342D2BB70"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:g36k"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 15.55d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C978D54B3EF2FC0"
+			optional: true
+			rewards: [
+				{
+					id: "128B4E6D34AEF090"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "22E62FC928014FC9"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DA3E5268EA66EFB"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:aug"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 16.6d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13541CEEAFCEC2C6"
+			optional: true
+			rewards: [
+				{
+					id: "13CD1129FC5F700E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17448FCE6C0E6CB8"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7B912B01D875CD36"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:qbz_95"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.65d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2C1CC25DB45B6641"
+			optional: true
+			rewards: [
+				{
+					id: "52E633FFFE58BB06"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4DE011581B482A6E"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15D94A233D653DC1"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:qbz_191"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 18.7d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F80A176E6C3D7F8"
+			optional: true
+			rewards: [
+				{
+					id: "19FB38D850D7CF7C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D1D8A8DF918720E"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "25C8D39EFFA0EDA0"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:scar_h"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 19.75d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "121445F4B3243274"
+			optional: true
+			rewards: [
+				{
+					id: "17C2E3ABE0BE2D9E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "734A393896C77B46"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B93D3D21AF1619D"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:fn_fal"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 20.8d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18CCF67E12A030BA"
+			optional: true
+			rewards: [
+				{
+					id: "10A0C03355E3D42F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "595775E6C66B44F5"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1617630A10599458"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:hk_g3"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 21.85d
+			y: 7.987d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			description: [
+				"{eternalcraft.q.armes.precision.f}"
+			]
+			id: "7508E6DBC66D88D9"
+			rewards: [
+				{
+					id: "1109B26A8B8C6AC3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1EB5FD75BD171B87"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B04295DBA69580F"
+					table_id: 8775059275471253894L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "79E99B93731642EC"
+					item: "tacz:target"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.precision.title}"
+			x: 15.55d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "120F34BDA45946E2"
+			optional: true
+			rewards: [
+				{
+					id: "19F9139E03190345"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1648825F1A777336"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D3AC238A41BC058"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:springfield1873"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.15d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D990D3C8CA3F954"
+			optional: true
+			rewards: [
+				{
+					id: "60401F5011E9B9E5"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "68DA16352C43D2D0"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4B7A79CEBBD08072"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:kar98"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 18.2d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1ADD3DC9242E53C7"
+			optional: true
+			rewards: [
+				{
+					id: "130D793978042A6B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2C3E2144448456DB"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D54814CDCD441F7"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:sks_tactical"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 19.25d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10E6E89BF94A10AB"
+			optional: true
+			rewards: [
+				{
+					id: "3C540528947AC9E4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18F8C4CD2995DB28"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16554AE5B42261A0"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m700"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 20.3d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D8C782886D872C9"
+			optional: true
+			rewards: [
+				{
+					id: "667AFBC4DDB28A9D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1582E57286B52A96"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A276535FB11851C"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:mk14"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 21.35d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2CDF60CAD16DEE41"
+			optional: true
+			rewards: [
+				{
+					id: "1F33798AAF70959D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7EE1632430AF4C50"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B6C9EA89A97CF66"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:spr15hb"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 22.4d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "32A61485C1BC74B0"
+			optional: true
+			rewards: [
+				{
+					id: "1230FF038B6607F7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14D290AEA80CF679"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "290E90B77FB0730A"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:ai_awp"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 23.45d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "567E07BB1C923C81"
+			optional: true
+			rewards: [
+				{
+					id: "159015394FFAD6E0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "114C6F6E7F4B3C8E"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13B3580A37842B97"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m95"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 24.5d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"7508E6DBC66D88D9"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "20ED88F79863B025"
+			optional: true
+			rewards: [
+				{
+					id: "147A34EDE4F6E4CB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7EFAE87633DE8C0F"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12F55E535E461340"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m107"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 25.55d
+			y: 9.688d
+		}
+		{
+			dependencies: [
+				"6B18B7C74F1D1B7C"
+			]
+			description: [
+				"{eternalcraft.q.armes.lourdes.f}"
+			]
+			id: "12CA29F9EE63ADB7"
+			rewards: [
+				{
+					id: "191FF0BAD9DE097E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4A716C8BA6CE75C7"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "309206775F0DA369"
+					table_id: 2282356547246292141L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1AF0587E52F325B9"
+					item: "tacz:ammo_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.lourdes.title}"
+			x: 15.55d
+			y: 11.913d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12AA6670F3BE3D3B"
+			optional: true
+			rewards: [
+				{
+					id: "1BD5AFE2E7FCB0D3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1356AD6D613A44E9"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C96A7D7A796E4DC"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:db_short"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.15d
+			y: 11.388d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D945700156C0FE0"
+			optional: true
+			rewards: [
+				{
+					id: "137C185ABE2D2CE0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13FA3E77E2FB9DF3"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C56BA961B959D79"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:db_long"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 18.2d
+			y: 11.388d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1082E13B2ECEC4C0"
+			optional: true
+			rewards: [
+				{
+					id: "151DF34A2F25D6A2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B112F81CC9F6573"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ADFAC496D06B40B"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m870"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 19.25d
+			y: 11.388d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "450815979E8255B8"
+			optional: true
+			rewards: [
+				{
+					id: "1BFC492012CCC8B2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4314886C3E792387"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4B478B4DC854A690"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m1014"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 20.3d
+			y: 11.388d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "55BA41AD443E3F53"
+			optional: true
+			rewards: [
+				{
+					id: "155E900194EA481D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6B12050DF962F737"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4CC09C881DD3EE67"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:spas_12"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 21.35d
+			y: 11.388d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16B582528C76F830"
+			optional: true
+			rewards: [
+				{
+					id: "1A6D381FC78ED978"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14551F1B7951107C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A5F0E985F4CF5A0"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:aa12"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 22.4d
+			y: 11.388d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "145BF07769265228"
+			optional: true
+			rewards: [
+				{
+					id: "129006C1A9087E15"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "109CD548C8F92EA0"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "113AD5A386050239"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:rpk"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.15d
+			y: 12.438d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18F05F53E1267A2C"
+			optional: true
+			rewards: [
+				{
+					id: "1CD9247ADE7A53E6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18F68E3F7B382072"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "645FA654D66CBDA7"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:fn_evolys"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 18.2d
+			y: 12.438d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14CBD97E0A9153D3"
+			optional: true
+			rewards: [
+				{
+					id: "150CFE11B5429813"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "142E5EF4F7173041"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10F16F720EF44F06"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m249"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 19.25d
+			y: 12.438d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1908100E6053CE28"
+			optional: true
+			rewards: [
+				{
+					id: "1336AE67EF4E83C7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17065A750A4BDA87"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A1C80571EC839AE"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:minigun"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 20.3d
+			y: 12.438d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "127A7EDDE5B53C35"
+			optional: true
+			rewards: [
+				{
+					id: "1CC23BFF1FB85D86"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "36B017C417ABD242"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C80FCA597F4C8D8"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:m320"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 21.35d
+			y: 12.438d
+		}
+		{
+			dependencies: [
+				"12CA29F9EE63ADB7"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A47F716F8B822D3"
+			optional: true
+			rewards: [
+				{
+					id: "7B5AE3A22327F262"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A5966BBA6E773D1"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "25A8143DE1E7C6DB"
+					item: {
+						Count: 1b
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:rpg7"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 22.4d
+			y: 12.438d
 		}
 	]
 	subtitle: [

@@ -28,6 +28,28 @@
 			x: 6.1d
 			y: 4.213d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.biomes.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 12.05d
+			y: 4.213d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.biomes.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 11.175d
+		}
 	]
 	order_index: 1
 	quest_links: [ ]
@@ -639,6 +661,12 @@
 					table_id: 5990497685062925435L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7AC3FE0B896F6225"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -652,6 +680,1318 @@
 			title: "{eternalcraft.q.biomes.voyageur.title}"
 			x: 10.75d
 			y: 4.55d
+		}
+		{
+			dependencies: [
+				"70AE8949467D2E76"
+			]
+			description: [
+				"{eternalcraft.q.biomes.pepiniere_bop.f}"
+			]
+			hide_dependency_lines: true
+			id: "4E6801AAD043799A"
+			rewards: [
+				{
+					id: "238E73A2FBABA58D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1482E13031B6F6AA"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1456F8D9D7477843"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1D78A1D38B825EE0"
+					item: "biomesoplenty:redwood_sapling"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.pepiniere_bop.title}"
+			x: 13.5d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DA230FDC1B0DBBD"
+			optional: true
+			rewards: [
+				{
+					id: "6FA686DDFE71A026"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EA7942D7A795196"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "110E8F623C42AA0A"
+					item: "biomesoplenty:origin_sapling"
+					type: "item"
+				}
+			]
+			x: 15.1d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B2B2FEE91196689"
+			optional: true
+			rewards: [
+				{
+					id: "75B43C63BD669E76"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C6027748391AF73"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "137A2813F863BEF9"
+					item: "biomesoplenty:flowering_oak_sapling"
+					type: "item"
+				}
+			]
+			x: 16.15d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "630D9E44B675B3DD"
+			optional: true
+			rewards: [
+				{
+					id: "1395591835B0AD10"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "30297E2D3D2779B2"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "578D114367021D55"
+					item: "biomesoplenty:cypress_sapling"
+					type: "item"
+				}
+			]
+			x: 17.2d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6A45B19AF051BA1D"
+			optional: true
+			rewards: [
+				{
+					id: "1D34F30F16579C25"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "176B8EB354ADD6E1"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E5A056B8839C9CD"
+					item: "biomesoplenty:snowblossom_sapling"
+					type: "item"
+				}
+			]
+			x: 18.25d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2E8FF07D705F54B8"
+			optional: true
+			rewards: [
+				{
+					id: "29A80E5EE42531C2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1604DD43B60A79D9"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11920D2AC829AC3C"
+					item: "biomesoplenty:rainbow_birch_sapling"
+					type: "item"
+				}
+			]
+			x: 19.3d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C2028AB5B44F7ED"
+			optional: true
+			rewards: [
+				{
+					id: "4770F7B2B6504FF4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E43F9CE3DBFC31E"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B21CE45738C9CD5"
+					item: "biomesoplenty:red_maple_sapling"
+					type: "item"
+				}
+			]
+			x: 20.35d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FD6B322736A70EC"
+			optional: true
+			rewards: [
+				{
+					id: "1EDF1432EB6379B9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1395399E534F55E1"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "61E659B72015ED24"
+					item: "biomesoplenty:orange_maple_sapling"
+					type: "item"
+				}
+			]
+			x: 21.4d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3BBD69289877E61D"
+			optional: true
+			rewards: [
+				{
+					id: "7A0FB94660CCB557"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D217A0E4F0FBB8B"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "159DF6CD7AB377EB"
+					item: "biomesoplenty:yellow_maple_sapling"
+					type: "item"
+				}
+			]
+			x: 15.1d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14C3CC5CF8BD1C2A"
+			optional: true
+			rewards: [
+				{
+					id: "1A146F82F322A8DA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B1420B4708578FB"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BD2F346C70EEB37"
+					item: "biomesoplenty:fir_sapling"
+					type: "item"
+				}
+			]
+			x: 16.15d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DC951BC5869CD96"
+			optional: true
+			rewards: [
+				{
+					id: "1A64371B528A52C9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "187E8034E6ECA2C4"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "603876EF8825D182"
+					item: "biomesoplenty:redwood_sapling"
+					type: "item"
+				}
+			]
+			x: 17.2d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13E20870A7FE8C98"
+			optional: true
+			rewards: [
+				{
+					id: "16A92ECDA4529A76"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A08302267D8A5C3"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "495B40D87E7F45DD"
+					item: "biomesoplenty:mahogany_sapling"
+					type: "item"
+				}
+			]
+			x: 18.25d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13657BBD9EAFB201"
+			optional: true
+			rewards: [
+				{
+					id: "1DC54072C4F38EF5"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13505A99CCE79704"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "748B10F1E0A22D18"
+					item: "biomesoplenty:jacaranda_sapling"
+					type: "item"
+				}
+			]
+			x: 19.3d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "164456A8601FCD16"
+			optional: true
+			rewards: [
+				{
+					id: "5E86D610CE78453C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1AC290E26FEBFBB6"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11707F5446A4685D"
+					item: "biomesoplenty:palm_sapling"
+					type: "item"
+				}
+			]
+			x: 20.35d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1684B8B3B8DD5225"
+			optional: true
+			rewards: [
+				{
+					id: "1408C09AD59AC013"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E14D4C501CAB3B4"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "122774D25D0183E4"
+					item: "biomesoplenty:willow_sapling"
+					type: "item"
+				}
+			]
+			x: 21.4d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4684D19E75DA41FD"
+			optional: true
+			rewards: [
+				{
+					id: "25DECD8B4F42FE6D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "103D154C17D6E437"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17ADA79874F49B07"
+					item: "biomesoplenty:dead_sapling"
+					type: "item"
+				}
+			]
+			x: 15.1d
+			y: 5.263d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1058C8F02CCA3A8C"
+			optional: true
+			rewards: [
+				{
+					id: "5BF05A06205E7A56"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1ED463F3E6A2E43D"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "162388E67C8EFBC6"
+					item: "biomesoplenty:magic_sapling"
+					type: "item"
+				}
+			]
+			x: 16.15d
+			y: 5.263d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "611C9FBF2F860B38"
+			optional: true
+			rewards: [
+				{
+					id: "1745FBD5A0BD342A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C9D4E85B8B5992F"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1601CDD077DEE98A"
+					item: "biomesoplenty:umbran_sapling"
+					type: "item"
+				}
+			]
+			x: 17.2d
+			y: 5.263d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "316F278720487B91"
+			optional: true
+			rewards: [
+				{
+					id: "1EDBA5C0B1502663"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "31FD41FD91C68D7D"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "59B3FA2397C4248C"
+					item: "biomesoplenty:hellbark_sapling"
+					type: "item"
+				}
+			]
+			x: 18.25d
+			y: 5.263d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2C582D147196CA0D"
+			optional: true
+			rewards: [
+				{
+					id: "19E74E10B00184F9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18113A00BD335E0C"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19F75ABDAAB464C0"
+					item: "biomesoplenty:empyreal_sapling"
+					type: "item"
+				}
+			]
+			x: 19.3d
+			y: 5.263d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15026F35CA1D6D75"
+			optional: true
+			rewards: [
+				{
+					id: "15CB02D7F0ECD7C4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "28327A7057F83B5B"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16D6DAE5D48BB026"
+					item: "biomesoplenty:pine_sapling"
+					type: "item"
+				}
+			]
+			x: 20.35d
+			y: 5.263d
+		}
+		{
+			dependencies: [
+				"4E6801AAD043799A"
+			]
+			description: [
+				"{eternalcraft.q.biomes.quark_bois.f}"
+			]
+			id: "1FDE0F7A6B05C3FC"
+			rewards: [
+				{
+					id: "13CE2E02194D671D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "73EACB7AC9A4C5E5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2BB96E6E372A1DC6"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "1C6CA689A35D05A6"
+					item: "quark:blue_blossom_sapling"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.quark_bois.title}"
+			x: 15.1d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1FDE0F7A6B05C3FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "147AC38A4EA03473"
+			optional: true
+			rewards: [
+				{
+					id: "1B4E393D7669B7E8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "28D28AA4A4D5A239"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A936C1A85912742"
+					item: "quark:blue_blossom_sapling"
+					type: "item"
+				}
+			]
+			x: 16.7d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1FDE0F7A6B05C3FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "28362E2979635AAA"
+			optional: true
+			rewards: [
+				{
+					id: "134D7805BC948523"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15EB8108404B2C3E"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AAE50018D800F46"
+					item: "quark:lavender_blossom_sapling"
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1FDE0F7A6B05C3FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5560BF73BFAB7460"
+			optional: true
+			rewards: [
+				{
+					id: "1465D3198A2BE8D3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E7BB235462C8DA3"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CF5FDAB5DB4BD24"
+					item: "quark:orange_blossom_sapling"
+					type: "item"
+				}
+			]
+			x: 18.8d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1FDE0F7A6B05C3FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CEDE43996CD6C63"
+			optional: true
+			rewards: [
+				{
+					id: "1261A3CA549995F2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14F4A1D101BF3084"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3A09F560D62684FD"
+					item: "quark:yellow_blossom_sapling"
+					type: "item"
+				}
+			]
+			x: 19.85d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1FDE0F7A6B05C3FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A8CE3833F6EF53F"
+			optional: true
+			rewards: [
+				{
+					id: "14593380630AB222"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1981CDCE235CE59F"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5958660B25D20E19"
+					item: "quark:red_blossom_sapling"
+					type: "item"
+				}
+			]
+			x: 20.9d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1FDE0F7A6B05C3FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12CC1A30632F7A83"
+			optional: true
+			rewards: [
+				{
+					id: "603DC2F4890187F3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FF489F9E2006718"
+					table_id: 2944348550866384402L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "42FD3ACE0FD8C1B0"
+					item: "quark:ancient_sapling"
+					type: "item"
+				}
+			]
+			x: 21.95d
+			y: 6.963d
+		}
+		{
+			dependencies: [
+				"1807712D6FC3CB33"
+			]
+			description: [
+				"{eternalcraft.q.biomes.corindons.f}"
+			]
+			hide_dependency_lines: true
+			id: "19241D265F6749FC"
+			rewards: [
+				{
+					id: "69AC5C06DBDBEC72"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "17589F17A3DA8495"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D7B16D118F48D3F"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "124C3C027C31C7A1"
+					item: "quark:red_corundum"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.corindons.title}"
+			x: 0.0d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "268EABBDBF1D1D5B"
+			optional: true
+			rewards: [
+				{
+					id: "2A016EC2F86F173D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A9564FA291AF79B"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "198B4931176A26D8"
+					item: "quark:red_corundum"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "659B5A7986EBB982"
+			optional: true
+			rewards: [
+				{
+					id: "12413F4D9DB8E367"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "25C57CC4AFC05FF1"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16060EBA414F4F64"
+					item: "quark:orange_corundum"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DA3DB6FDC9C8EA5"
+			optional: true
+			rewards: [
+				{
+					id: "1B0E99C946F57356"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "40C568D10CB46C70"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16636854D82F859E"
+					item: "quark:yellow_corundum"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5243BE779FC00D3C"
+			optional: true
+			rewards: [
+				{
+					id: "1886A7012CFDABED"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "127C07D5FBF93B48"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13AEBC60B7729694"
+					item: "quark:green_corundum"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C9DA72B5E996220"
+			optional: true
+			rewards: [
+				{
+					id: "6EC47DB289F17870"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "173D8607E4A79DC1"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2889596A7DA7EC95"
+					item: "quark:blue_corundum"
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "183D78E78DC72DFD"
+			optional: true
+			rewards: [
+				{
+					id: "1D0601922C5A1A9C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "540A7A10EDA831FD"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E4D843FCA8F0430"
+					item: "quark:indigo_corundum"
+					type: "item"
+				}
+			]
+			x: 6.85d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FA136AA8C0F8333"
+			optional: true
+			rewards: [
+				{
+					id: "5823E47AC7B08851"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2A1E63F566374329"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3DC1BB1C715B7A02"
+					item: "quark:violet_corundum"
+					type: "item"
+				}
+			]
+			x: 7.9d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AE2ABC655A2DC2F"
+			optional: true
+			rewards: [
+				{
+					id: "1982815CB0921CFC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7F6526421FF21424"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A353669158B609A"
+					item: "quark:white_corundum"
+					type: "item"
+				}
+			]
+			x: 8.95d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "166BC3EA8E0F7D51"
+			optional: true
+			rewards: [
+				{
+					id: "17C7DA616538B5CF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11A15A6A7556A180"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "151D509E0BA98E50"
+					item: "quark:black_corundum"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"19241D265F6749FC"
+				"1807712D6FC3CB33"
+			]
+			description: [
+				"{eternalcraft.q.biomes.pierres_quark.f}"
+			]
+			hide_dependency_lines: true
+			id: "74237149137FEBAA"
+			rewards: [
+				{
+					id: "2117AFB5A4A7CE54"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13E8176E53BD61D4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6193AC0DDA274413"
+					item: "quark:jasper"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1742108AD87FC4F5"
+					item: "quark:limestone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.pierres_quark.title}"
+			x: 1.6d
+			y: 12.875d
 		}
 	]
 	subtitle: [

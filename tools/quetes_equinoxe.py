@@ -15,8 +15,8 @@ def accueil(M):
                "Le pack en un coup d'œil : les voies, les touches, jouer ensemble.",
                "The pack at a glance: the paths, the keys, playing together.")
     c.manual = True
-    E, S, L = M.EQ, M.SOL, M.LUNE
-    c.a("pack", f"{E}Eternal Craft", f"{E}Eternal Craft", M.t_check("J'ai lu", "I've read it"), (), 0, icon="minecraft:clock",
+    D, S, L = M.C.degrade, M.SOL, M.LUNE
+    c.a("pack", D("Eternal Craft"), D("Eternal Craft"), M.t_check("J'ai lu", "I've read it"), (), 0, icon="minecraft:clock",
         shape="hexagon", size=2.0, lines=[
             ("&7&oUn monde fait pour durer des années, seul ou avec des amis.", "&7&oA world made to last for years, alone or with friends."), "",
             ("Plus de 370 mods autour d'une idée : l'équinoxe, l'équilibre entre le jour et la nuit. "
@@ -32,8 +32,8 @@ def accueil(M):
     c.a("voies", "Les voies du livre", "The Paths of the Book", M.t_check("J'ai lu", "I've read it"), (), 0,
         icon="minecraft:compass", lines=[
             ("&7&oTrois couleurs, trois façons de jouer.", "&7&oThree colours, three ways to play."), "",
-            (f"{E}L'Équinoxe&r : les bases, la ferme, les autres mondes, les boss, et le grand recueil des collections.",
-             f"{E}The Equinox&r: the basics, farming, other worlds, bosses, and the great collection book."),
+            (D("L'Équinoxe") + "&r : les bases, la ferme, les autres mondes, les boss, et le grand recueil des collections.",
+             D("The Equinox") + "&r: the basics, farming, other worlds, bosses, and the great collection book."),
             (f"{S}La voie du Soleil&r : Create, Mekanism, l'énergie, le stockage AE2, l'automatisation.",
              f"{S}The Path of the Sun&r: Create, Mekanism, power, AE2 storage, automation."),
             (f"{L}La voie de la Lune&r : Ars Nouveau, Botania, Malum, Hexerei, les enchantements.",
@@ -75,7 +75,7 @@ def accueil(M):
              "The pack updates itself when the game starts. Your progress is kept from one version to the next."),
             ("Les nouveautés de chaque version et les anciennes versions sont sur la page du projet :",
              "Each version's changes and older versions are on the project page:"),
-            ("&9github.com/Kyolomnstr/eternal-craft", "&9github.com/Kyolomnstr/eternal-craft"), "",
+            (f"{L}github.com/Kyolomnstr/eternal-craft", f"{L}github.com/Kyolomnstr/eternal-craft"), "",
             ("Change la langue depuis le menu principal plutôt qu'en pleine partie : le jeu recharge tout et peut manquer de mémoire.",
              "Change the language from the main menu rather than in-game: the game reloads everything and may run out of memory.")])
     pos = {"pack": (0.0, 2.75), "voies": (-4.5, 2.75), "touches": (4.5, 2.75), "ensemble": (-2.25, 5.5), "liens": (2.25, 5.5)}
@@ -91,23 +91,23 @@ def accueil(M):
 def premiers_pas(M):
     c = M.chap("premiers_pas", "equinoxe", "Premiers pas", "First Steps", "minecraft:oak_sapling",
                "Le début de tout. Deux voies s'ouvriront ensuite.", "Where it all begins. Two paths will open afterwards.")
-    E = M.EQ
+    D, S, L = M.C.degrade, M.SOL, M.LUNE
     c.sec("Bienvenue", "Welcome")
-    c.a("bienvenue", f"{E}Bienvenue dans Eternal Craft", f"{E}Welcome to Eternal Craft", M.t_check("C'est parti !", "Let's go!"),
+    c.a("bienvenue", D("Bienvenue dans Eternal Craft"), D("Welcome to Eternal Craft"), M.t_check("C'est parti !", "Let's go!"),
         rewards=[M.r_item("minecraft:bread", 8), M.r_item("minecraft:torch", 16)], icon="minecraft:clock", shape="hexagon", size=2.0,
         lines=[("&7&oLe soleil se lève, la lune n'est jamais loin.", "&7&oThe sun rises, and the moon is never far behind."), "",
                ("Eternal Craft est un monde fait pour durer des années. Ce livre de quêtes te guide sans te presser :",
                 "Eternal Craft is a world made to last for years. This quest book guides you without rushing you:"), "",
-               (f"{E}L'Équinoxe&r : les bases, les autres mondes, l'aventure, la vie de tous les jours.",
-                f"{E}The Equinox&r: the basics, other worlds, adventure and everyday life."),
-               ("&6Voie du Soleil&r : machines, engrenages et technologie.", "&6Path of the Sun&r: machines, gears and technology."),
-               ("&9Voie de la Lune&r : magie, rituels et mystères.", "&9Path of the Moon&r: magic, rituals and mysteries."), "",
+               (D("L'Équinoxe") + "&r : les bases, les autres mondes, l'aventure, la vie de tous les jours.",
+                D("The Equinox") + "&r: the basics, other worlds, adventure and everyday life."),
+               (f"{S}Voie du Soleil&r : machines, engrenages et technologie.", f"{S}Path of the Sun&r: machines, gears and technology."),
+               (f"{L}Voie de la Lune&r : magie, rituels et mystères.", f"{L}Path of the Moon&r: magic, rituals and mysteries."), "",
                ("Rien n'est obligatoire : suis l'ordre qui te plaît. En équipe, la progression est partagée.",
                 "Nothing is mandatory: follow whatever order you like. In a team, progress is shared."), "",
                ("Les quêtes s'affichent dans la langue de ton jeu (Options > Langue).",
                 "Quests are shown in your game's language (Options > Language).")])
     c.a("jei", "Le grand livre des recettes", "The Great Recipe Book", M.t_check("Compris", "Got it"), "bienvenue",
-        rewards=[M.r_xp(10)], icon="minecraft:knowledge_book",
+        rewards=[M.r_xp(10), M.r_item("minecraft:apple", 8)], icon="minecraft:knowledge_book",
         lines=[("&7&oPersonne ne connaît par cœur les recettes de 370 mods. Même pas les plus vieux sages.",
                 "&7&oNobody knows the recipes of 370 mods by heart. Not even the oldest sages."), "",
                ("À droite de ton inventaire, la liste JEI montre tous les objets. Survole un objet et appuie sur &eR&r pour sa recette, "
@@ -123,7 +123,7 @@ def premiers_pas(M):
         dfr="Un coin de monde rien qu'à toi, que personne ne viendra creuser.|Sur la grande carte (&eM&r), clic droit sur les chunks pour les protéger. Les membres de ton groupe peuvent y construire, les autres non.",
         den="A corner of the world all yours, that nobody will dig up.|On the world map (&eM&r), right-click chunks to protect them. Your party members can build there, others cannot.")
     c.a("vocal", "Une voix dans la nuit", "A Voice in the Night", M.t_check("Compris", "Got it"), "bienvenue",
-        rewards=[M.r_xp(10)], icon="minecraft:note_block",
+        rewards=[M.r_xp(10), M.r_item("minecraft:note_block", 2)], icon="minecraft:note_block",
         dfr="Parler à quelqu'un au fond d'une mine, c'est quand même plus chaleureux.|Le chat vocal marche par proximité : plus on est près, mieux on s'entend. &eV&r ouvre les réglages (micro, volume, groupes, mode appuyer pour parler ou détection de la voix).",
         den="Talking to someone at the bottom of a mine is much cosier.|Voice chat works by proximity: the closer you are, the better you hear each other. &eV&r opens the settings (microphone, volume, groups, push-to-talk or voice activation).")
     c.a("equipe", "Jouer ensemble", "Playing Together", M.t_check("C'est fait", "Done"), "bienvenue",
@@ -171,14 +171,14 @@ def premiers_pas(M):
         rewards=[M.r_item("minecraft:lapis_lazuli", 16), M.r_item("minecraft:experience_bottle", 8)],
         dfr="Un peu de lapis, un peu d'expérience, et tes outils murmurent des mots anciens.|Apotheosis rend les enchantements bien plus profonds : voir le chapitre Enchantements de la Voie de la Lune.",
         den="A little lapis, a little experience, and your tools whisper ancient words.|Apotheosis makes enchanting much deeper: see the Enchanting chapter on the Path of the Moon.")
-    c.a("choix", f"{E}Choisis ta voie", f"{E}Choose Your Path", M.t_check("Je suis prêt", "I'm ready"), "diamant",
+    c.a("choix", D("Choisis ta voie"), D("Choose Your Path"), M.t_check("Je suis prêt", "I'm ready"), "diamant",
         rewards=[M.r_table("butin_equinoxe"), M.r_table("butin_equinoxe"), M.r_xp(100)], icon="minecraft:compass", shape="hexagon", size=2.0,
         lines=[("&7&oÀ l'équinoxe, le jour et la nuit sont égaux. À toi de pencher d'un côté... ou des deux.",
                 "&7&oAt the equinox, day and night are equal. It's up to you to lean one way... or both."), "",
-               ("&6Voie du Soleil&r : commence par le chapitre &6Les engrenages&r (Create).",
-                "&6Path of the Sun&r: start with the &6Gears&r chapter (Create)."),
-               ("&9Voie de la Lune&r : commence par &9Ars Nouveau&r ou &9Botania&r.",
-                "&9Path of the Moon&r: start with &9Ars Nouveau&r or &9Botania&r."), "",
+               (f"{S}Voie du Soleil&r : commence par le chapitre {S}Les engrenages&r (Create).",
+                f"{S}Path of the Sun&r: start with the {S}Gears&r chapter (Create)."),
+               (f"{L}Voie de la Lune&r : commence par {L}Ars Nouveau&r ou {L}Botania&r.",
+                f"{L}Path of the Moon&r: start with {L}Ars Nouveau&r or {L}Botania&r."), "",
                ("Rien ne t'empêche de suivre les deux. Les meilleures bases mélangent souvent magie et machines.",
                 "Nothing stops you from following both. The best bases often mix magic and machines.")])
     c.a("saisons", "Les saisons", "The Seasons", "sereneseasons:calendar", "four", 1,
@@ -461,10 +461,14 @@ from quetes_eq_mondes import (aether, alexscaves, bumblezone, crepuscule, explor
                               profondeurs, undergarden)
 from quetes_eq_aventure import armes, bestiaire, boss, equipement, eternite  # noqa: E402
 
+from quetes_eq_mondes_plus import _biomes, _bumblezone, _eternite, _fin, _nether, _profondeurs, _undergarden  # noqa: E402
+from quetes_so_plus import _armes  # noqa: E402
 from quetes_eq_recueil import CHAPITRES as RECUEIL  # noqa: E402
+from quetes_bestiaire import CHAPITRES as BESTIAIRE  # noqa: E402
 from quetes_eq_complements import biomes, plus, _bestiaire, _deco, _ferme, _qualite  # noqa: E402
 
 CHAPITRES = [accueil, premiers_pas, stockage, plus(qualite_vie, _qualite), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
              abeilles, peche, elevage, colonies,
-             exploration, biomes, nether, crepuscule, aether, undergarden, bumblezone, alexscaves, profondeurs, fin,
-             plus(bestiaire, _bestiaire), boss, equipement, armes, eternite] + RECUEIL
+             exploration, plus(biomes, _biomes), plus(nether, _nether), crepuscule, aether, plus(undergarden, _undergarden),
+             plus(bumblezone, _bumblezone), alexscaves, plus(profondeurs, _profondeurs), plus(fin, _fin),
+             plus(bestiaire, _bestiaire), boss, equipement, plus(armes, _armes), plus(eternite, _eternite)] + BESTIAIRE + RECUEIL

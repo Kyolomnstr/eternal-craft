@@ -7,10 +7,11 @@ Ecrit :
                                                         (recoloration des zones de widgets.png du jeu)
   minecraft/resourcepacks/Eternal Craft Paintings.zip   peintures originales, memes noms et memes tailles que
                                                         celles de l'ancien pack (les tableaux poses restent valides)
+  (ces deux packs sont aussi copies dans minecraft/global_packs/required_resources, qui les active toujours)
   minecraft/global_packs/required_resources/Eternal Craft Assets.zip
                                                         noms d'aliments du jeu (meme role que l'ancien pack) + icone
-Les images des peintures sont dessinees ici, pixel par pixel, a partir de formes simples : aucun fichier
-d'un autre pack n'est repris.
+Les images des peintures sont dessinees ici, a partir de formes simples, sauf « green » et « green_bigger »
+(le soleil et la lune), remises telles quelles dans la 0.9.0 : voir tools/peintures/CREDITS.txt.
 """
 from __future__ import annotations
 
@@ -27,9 +28,8 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parent.parent
 MC = ROOT / "minecraft"
 
-SOLEIL = [(255, 214, 120), (242, 140, 40), (224, 112, 20), (150, 66, 14)]
-LUNE = [(190, 210, 255), (70, 110, 205), (40, 78, 170), (18, 28, 70)]
-NUIT = (12, 16, 38)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from couleurs import LISERE, LUNE, NUIT, SOLEIL  # noqa: E402
 
 PAINTINGS = [  # nom, largeur, hauteur (pixels, 16 par bloc) : identiques a l'ancien pack
     ("arch_illager", 16, 32), ("dog", 32, 32), ("panda", 32, 32), ("pig", 16, 16), ("portal", 32, 32),
@@ -121,7 +121,7 @@ def scene_equinox(im, rnd):
     cx, cy, r = w / 2, h / 2, min(w, h) * 0.3
     dr.pieslice((cx - r, cy - r, cx + r, cy + r), 90, 270, fill=SOLEIL[0])
     dr.pieslice((cx - r, cy - r, cx + r, cy + r), 270, 90, fill=LUNE[0])
-    dr.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(250, 232, 170))
+    dr.ellipse((cx - r, cy - r, cx + r, cy + r), outline=LISERE)
 
 
 def scene_sea(im, rnd):
@@ -205,7 +205,12 @@ SCENES = [scene_equinox, scene_sun, scene_moon, scene_sea, scene_forest, scene_m
           scene_flowers]
 
 
+ORIGINALES = ROOT / "tools" / "peintures"  # peintures de l'ancien pack remises telles quelles (voir CREDITS.txt)
+
+
 def painting(name: str, w: int, h: int, n: int) -> bytes:
+    if (ORIGINALES / f"{name}.png").exists():
+        return (ORIGINALES / f"{name}.png").read_bytes()
     rnd = random.Random(f"eternalcraft-{name}")
     im = Image.new("RGBA", (w, h))
     SCENES[n % len(SCENES)](im, rnd)
@@ -228,7 +233,7 @@ def pack_png() -> bytes:
     dr.pieslice((14, 14, 114, 114), 90, 270, fill=SOLEIL[2])
     dr.pieslice((14, 14, 114, 114), 270, 90, fill=LUNE[2])
     dr.ellipse((70, 34, 100, 64), fill=LUNE[1])
-    dr.ellipse((14, 14, 114, 114), outline=(250, 232, 170), width=4)
+    dr.ellipse((14, 14, 114, 114), outline=LISERE, width=4)
     b = io.BytesIO()
     im.save(b, "PNG")
     return b.getvalue()
@@ -273,6 +278,13 @@ def write_zip(path: Path, files: dict[str, bytes]):
     print(path.relative_to(ROOT))
 
 
+def write_packs(nom: str, files: dict[str, bytes]):
+    """Deux copies identiques : resourcepacks (liste des options) et global_packs, toujours active en jeu
+    meme si le joueur n'a aucun pack coche. Cette seconde copie l'emporte : ne jamais en oublier une."""
+    write_zip(MC / "resourcepacks" / nom, files)
+    write_zip(MC / "global_packs" / "required_resources" / nom, files)
+
+
 def mcmeta(desc: str) -> bytes:
     return json.dumps({"pack": {"pack_format": 15, "description": desc}}, ensure_ascii=False, indent=2).encode()
 
@@ -281,7 +293,7 @@ def main(argv):
     if len(argv) != 2:
         raise SystemExit(__doc__)
     icon = pack_png()
-    write_zip(MC / "resourcepacks" / "Eternal Craft UI.zip", {
+    write_packs("Eternal Craft UI.zip", {
         "pack.mcmeta": mcmeta("§6Eternal Craft§r : boutons de l'§6é§9quinoxe"),
         "pack.png": icon,
         "assets/minecraft/textures/gui/widgets.png": widgets(Path(argv[1])),
@@ -289,12 +301,13 @@ def main(argv):
     files = {
         "pack.mcmeta": mcmeta("§6Eternal Craft§r : peintures"),
         "pack.png": icon,
+        "CREDITS.txt": (ORIGINALES / "CREDITS.txt").read_bytes(),
         "paintings++.json": json.dumps({"paintings": [
             ({"name": n, "square": w} if w == h else {"name": n, "x": w, "y": h}) for n, w, h in PAINTINGS]}, indent=2).encode(),
     }
     for k, (n, w, h) in enumerate(PAINTINGS):
         files[f"assets/paintings/textures/painting/{n}.png"] = painting(n, w, h, k)
-    write_zip(MC / "resourcepacks" / "Eternal Craft Paintings.zip", files)
+    write_packs("Eternal Craft Paintings.zip", files)
     # noms d'aliments : ceux du jeu de base, pour annuler les renommages de certains mods (role de l'ancien pack)
     lang = json.loads((ROOT / "tools" / "theme_noms_aliments.json").read_text(encoding="utf-8"))
     write_zip(MC / "global_packs" / "required_resources" / "Eternal Craft Assets.zip", {

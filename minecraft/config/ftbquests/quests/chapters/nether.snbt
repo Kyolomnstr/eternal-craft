@@ -50,6 +50,28 @@
 			x: 14.8d
 			y: 2.675d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.nether.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 20.75d
+			y: 2.675d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.nether.sec5}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 9.825d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -434,6 +456,12 @@
 					table_id: 5990497685062925435L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1F68065B79945E41"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -666,6 +694,12 @@
 					table_id: 5990497685062925435L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "13815FC1EEAF56DA"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -679,6 +713,607 @@
 			title: "{eternalcraft.q.nether.maitre_nether.title}"
 			x: 19.45d
 			y: 1.6d
+		}
+		{
+			dependencies: [
+				"16A6FE83A406FDDB"
+			]
+			description: [
+				"{eternalcraft.q.nether.quartz_ame.f}"
+			]
+			hide_dependency_lines: true
+			id: "49E9E432C1BCDDA0"
+			rewards: [
+				{
+					id: "1835FC96EA4283B7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14A50E9F31DC85FD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1A7767C67132239E"
+					item: "nourished_nether:soul_quartz"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.quartz_ame.title}"
+			x: 22.2d
+			y: 2.675d
+		}
+		{
+			dependencies: [
+				"49E9E432C1BCDDA0"
+			]
+			description: [
+				"{eternalcraft.q.nether.charbon_ame.f}"
+			]
+			id: "2BA2C451641C92C7"
+			rewards: [
+				{
+					id: "2D9011BFB47EDB9C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6F6FE55DC83F8FF7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "23C43B662806AB4F"
+					item: "nourished_nether:soul_coal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.charbon_ame.title}"
+			x: 23.8d
+			y: 1.138d
+		}
+		{
+			dependencies: [
+				"2BA2C451641C92C7"
+			]
+			description: [
+				"{eternalcraft.q.nether.elixir.f}"
+			]
+			id: "2052F969DE9E4CC7"
+			rewards: [
+				{
+					id: "15A144F4F1CC1559"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "10C1738072D683E8"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B5A205FFB472568"
+					item: "nourished_nether:strange_elixir"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.elixir.title}"
+			x: 25.4d
+			y: 1.138d
+		}
+		{
+			dependencies: [
+				"2052F969DE9E4CC7"
+			]
+			description: [
+				"{eternalcraft.q.nether.totem_posthume.f}"
+			]
+			id: "125AAE979721500F"
+			rewards: [
+				{
+					id: "747B75061ABA892B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "106D1E561283DCF8"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1D0FAB28EC75E046"
+					item: "nourished_nether:totem_of_post_mortem"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.totem_posthume.title}"
+			x: 27.0d
+			y: 1.138d
+		}
+		{
+			dependencies: [
+				"49E9E432C1BCDDA0"
+			]
+			description: [
+				"{eternalcraft.q.nether.reacteur.f}"
+			]
+			id: "725B675F4F701289"
+			rewards: [
+				{
+					id: "4636AAF50C6D5EE0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5F53C3DAC6510D8E"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5840A69D0C95D778"
+					item: "nourished_nether:nether_reactor_core"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.reacteur.title}"
+			x: 23.8d
+			y: 2.738d
+		}
+		{
+			dependencies: [
+				"49E9E432C1BCDDA0"
+				"1A14B12996B60129"
+			]
+			description: [
+				"{eternalcraft.q.nether.necronium_outils.f}"
+			]
+			hide_dependency_lines: true
+			id: "187EEDB1BD06874A"
+			rewards: [
+				{
+					id: "1429AC381D21BE5E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13A53C7AE24FF208"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14C47BA8AB46409A"
+					table_id: 2282356547246292141L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "108A22FC27FE2A34"
+					item: "nourished_nether:necronium_pickaxe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.necronium_outils.title}"
+			x: 23.8d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"187EEDB1BD06874A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "590598A424C501FB"
+			optional: true
+			rewards: [
+				{
+					id: "29A4EE95DD702239"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CE33369593C8AB5"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "40983C6B31186492"
+					item: "nourished_nether:necronium_sword"
+					type: "item"
+				}
+			]
+			x: 25.4d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"187EEDB1BD06874A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18F5A8B2936C5D53"
+			optional: true
+			rewards: [
+				{
+					id: "157026EA3B2972EE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "155FD1E8EFA98E90"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "20A1DA4BA5E718EF"
+					item: "nourished_nether:necronium_pickaxe"
+					type: "item"
+				}
+			]
+			x: 26.45d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"187EEDB1BD06874A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1152DB6DA8958B8D"
+			optional: true
+			rewards: [
+				{
+					id: "69221D067A470021"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "104867860E5FC933"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13592B9786BF06E9"
+					item: "nourished_nether:necronium_axe"
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"187EEDB1BD06874A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D5B348FD0873A0D"
+			optional: true
+			rewards: [
+				{
+					id: "12464D5780237298"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15B6AB7FB3200A55"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17D4D400B055C5C6"
+					item: "nourished_nether:necronium_shovel"
+					type: "item"
+				}
+			]
+			x: 28.55d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"187EEDB1BD06874A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19F781FA37FB439E"
+			optional: true
+			rewards: [
+				{
+					id: "447BCD61AF7ED035"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1937F16F15AF4D70"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DB11120A80975D2"
+					item: "nourished_nether:necronium_hoe"
+					type: "item"
+				}
+			]
+			x: 29.6d
+			y: 4.213d
+		}
+		{
+			dependencies: [
+				"164972661E6A96E7"
+			]
+			description: [
+				"{eternalcraft.q.nether.fourneau_noir.f}"
+			]
+			hide_dependency_lines: true
+			id: "1B698DC1A8A47583"
+			rewards: [
+				{
+					id: "122DA9B2EFBAB360"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13DD469FF5127A8E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1877522DDA4128A5"
+					item: "nethersdelight:blackstone_stove"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.fourneau_noir.title}"
+			x: 0.0d
+			y: 9.825d
+		}
+		{
+			dependencies: [
+				"1B698DC1A8A47583"
+			]
+			description: [
+				"{eternalcraft.q.nether.machette.f}"
+			]
+			id: "1D90622D093D6325"
+			rewards: [
+				{
+					id: "141B997B63D65088"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DAD0C61CEDD0E9F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F2EF80CB3B1F754"
+					item: "nethersdelight:iron_machete"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.machette.title}"
+			x: 1.6d
+			y: 9.825d
+		}
+		{
+			dependencies: [
+				"1D90622D093D6325"
+			]
+			description: [
+				"{eternalcraft.q.nether.brochette.f}"
+			]
+			id: "1ABACDF9403829A1"
+			rewards: [
+				{
+					id: "13CD9A2751DA8E81"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FCC55620344BF58"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1CC94DC55789262A"
+					item: "nethersdelight:nether_skewer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.brochette.title}"
+			x: 3.2d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1ABACDF9403829A1"
+			]
+			description: [
+				"{eternalcraft.q.nether.ragout_arpenteur.f}"
+			]
+			id: "1F33BFCA654FF39D"
+			rewards: [
+				{
+					id: "135043C78F8B8C49"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F1068168DF2870B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "16CB16FF4EC044D2"
+					item: "nethersdelight:strider_moss_stew"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.ragout_arpenteur.title}"
+			x: 4.8d
+			y: 7.95d
+		}
+		{
+			dependencies: [
+				"1ABACDF9403829A1"
+			]
+			description: [
+				"{eternalcraft.q.nether.gelee_magma.f}"
+			]
+			id: "43E67807EEDC6D8F"
+			optional: true
+			rewards: [
+				{
+					id: "13F02AA0937ADE6D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2FDD83EE5DD1DEAE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "71D04F6FB9174614"
+					item: "nethersdelight:magma_gelatin"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.gelee_magma.title}"
+			x: 4.8d
+			y: 9.55d
+		}
+		{
+			dependencies: [
+				"1D90622D093D6325"
+			]
+			description: [
+				"{eternalcraft.q.nether.compost_ame.f}"
+			]
+			id: "179E70A62275A5F5"
+			rewards: [
+				{
+					id: "3DE5F89D690D042D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "65D32E28BFBA978F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10007D38FE95EBAC"
+					item: "nethersdelight:soul_compost"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.compost_ame.title}"
+			x: 3.2d
+			y: 10.9d
+		}
+		{
+			dependencies: [
+				"1F33BFCA654FF39D"
+				"173EB67EFAFFAE78"
+			]
+			description: [
+				"{eternalcraft.q.nether.hoglin_farci.f}"
+			]
+			hide_dependency_lines: true
+			id: "206DCD0476B7AFC9"
+			rewards: [
+				{
+					id: "125D72F180B3E75E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "14D77A37E25BB5A1"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B2FBE6CA039C236"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "16E6F7E0FE6CEF46"
+					item: "nethersdelight:stuffed_hoglin"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.nether.hoglin_farci.title}"
+			x: 6.4d
+			y: 7.95d
 		}
 	]
 	subtitle: [

@@ -1,0 +1,2323 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "best_crepuscule"
+	group: "7A0BC9C1C5106AA8"
+	icon: "twilightforest:naga_trophy"
+	id: "7C80A7BD85D23020"
+	images: [
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_crepuscule.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 0.075d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_crepuscule.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 3.925d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_crepuscule.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 8.475d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_crepuscule.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 13.325d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:bighorn_sheep_spawn_egg"
+			id: "18AED222988639E1"
+			optional: true
+			rewards: [
+				{
+					id: "35E637FB7C46A164"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "5538F999ECAF81E4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:bighorn_sheep_spawn_egg"
+					id: "655D50E84F746E2B"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:bighorn_sheep"
+					type: "observation"
+				}
+			]
+			title: "{entity.twilightforest.bighorn_sheep}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.porkchop}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:boar_spawn_egg"
+			id: "2E1481F556592360"
+			optional: true
+			rewards: [
+				{
+					id: "17B3400571748E23"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "11C24D9F78F558B5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:boar_spawn_egg"
+					id: "1B2FD80DB8C1DFE6"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:boar"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.boar}"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.leather}, {item.twilightforest.raw_venison}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:deer_spawn_egg"
+			id: "7B8CD225B113373C"
+			optional: true
+			rewards: [
+				{
+					id: "1BB5958E46767754"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "69EFC5BE343BBD72"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:deer_spawn_egg"
+					id: "1B87DEED4B472333"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:deer"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.deer}"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:dwarf_rabbit_spawn_egg"
+			id: "15DD652B3BA51983"
+			optional: true
+			rewards: [
+				{
+					id: "11EEE71A3055DB6C"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "19C33B9C6C3001C9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:dwarf_rabbit_spawn_egg"
+					id: "37EA3AB7763C2DF8"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:dwarf_rabbit"
+					type: "observation"
+				}
+			]
+			title: "{entity.twilightforest.dwarf_rabbit}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.feather}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:penguin_spawn_egg"
+			id: "7CF80441EEADDD31"
+			optional: true
+			rewards: [
+				{
+					id: "7A7A9AF6EC8E7652"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "4F324CD0FF9EB129"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:penguin_spawn_egg"
+					id: "1522230B6F65BAD7"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:penguin"
+					type: "observation"
+				}
+			]
+			title: "{entity.twilightforest.penguin}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.raven_feather}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:raven_spawn_egg"
+			id: "713EDDF631E87FBB"
+			optional: true
+			rewards: [
+				{
+					id: "15116D6AA01A89A1"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "191574FB76EDB7F9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:raven_spawn_egg"
+					id: "19F87C237FA91694"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:raven"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.raven}"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 0.5 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:squirrel_spawn_egg"
+			id: "7AA51275C137CBF6"
+			optional: true
+			rewards: [
+				{
+					id: "31431C5D89A93E09"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "2B1085F2D1D05C19"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:squirrel_spawn_egg"
+					id: "162FA0B98F593C1D"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:squirrel"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.squirrel}"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 0.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.feather}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:tiny_bird_spawn_egg"
+			id: "1E3E2B40BE2432E7"
+			optional: true
+			rewards: [
+				{
+					id: "17F302CE389A3E69"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "3F36AC4BD35BE270"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:tiny_bird_spawn_egg"
+					id: "1CFACB3658B62BCB"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:tiny_bird"
+					type: "observation"
+				}
+			]
+			title: "{entity.twilightforest.tiny_bird}"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.quest_ram.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 35 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "twilightforest:quest_ram_spawn_egg"
+			id: "1F025C8BF1F2898C"
+			optional: true
+			rewards: [
+				{
+					id: "146C426E55924702"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1782E50147B61E74"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "twilightforest:quest_ram_spawn_egg"
+					id: "6BE4626CC3EC409F"
+					observe_type: 5
+					timer: 0L
+					to_observe: "twilightforest:quest_ram"
+					type: "observation"
+				}
+			]
+			title: "{entity.twilightforest.quest_ram}"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18AED222988639E1"
+				"2E1481F556592360"
+				"7B8CD225B113373C"
+				"15DD652B3BA51983"
+				"7CF80441EEADDD31"
+				"713EDDF631E87FBB"
+				"7AA51275C137CBF6"
+				"1E3E2B40BE2432E7"
+				"1F025C8BF1F2898C"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.2b02105eb1}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1302E8667CA5F326"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7AE530FCD023811C"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "1284259BD19588ED"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1AB3CE5C4B214C9B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "754C1FCFF784412C"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.b5ff082b7e}"
+			x: 17.0d
+			y: 0.075d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 6.5 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.wheat}, {item.minecraft.gold_nugget}"
+			]
+			icon: "twilightforest:kobold_spawn_egg"
+			id: "12F8937A80153E77"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "339254D3F43A5300"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					id: "5D148DE723AD2D8D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1DB629BD98B03B4C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:kobold"
+					icon: "twilightforest:kobold_spawn_egg"
+					id: "52A404309388D654"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.kobold}"
+			x: 0.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.coal}"
+			]
+			icon: "twilightforest:redcap_spawn_egg"
+			id: "12321E3B225018DE"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "303C9B6401409FF6"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "1E92F37667A5A683"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "112E784B39A792AA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:redcap"
+					icon: "twilightforest:redcap_spawn_egg"
+					id: "13D966786CA7D714"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.redcap}"
+			x: 1.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "twilightforest:redcap_sapper_spawn_egg"
+			id: "1A13509FCDDE24DC"
+			optional: true
+			rewards: [
+				{
+					id: "219F6F7E8BC0A28E"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "558358B897E7A20F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:redcap_sapper"
+					icon: "twilightforest:redcap_sapper_spawn_egg"
+					id: "1CB7837898386E1B"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.redcap_sapper}"
+			x: 3.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "twilightforest:hostile_wolf_spawn_egg"
+			id: "1A7F78FF23AF75F7"
+			optional: true
+			rewards: [
+				{
+					id: "15D666DFEF1D2D95"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "7B3123315143FD6C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:hostile_wolf"
+					icon: "twilightforest:hostile_wolf_spawn_egg"
+					id: "1BD125DDFC4BF2B0"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.hostile_wolf}"
+			x: 4.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 3 ❤"
+			]
+			icon: "twilightforest:mist_wolf_spawn_egg"
+			id: "1A91FD30A0C9E16D"
+			optional: true
+			rewards: [
+				{
+					id: "193056771D95F928"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "196D63E6B9CCAC7E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:mist_wolf"
+					icon: "twilightforest:mist_wolf_spawn_egg"
+					id: "7BBECC44C14D398E"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.mist_wolf}"
+			x: 6.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 3 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.arctic_fur}"
+			]
+			icon: "twilightforest:winter_wolf_spawn_egg"
+			id: "167423533D804A03"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1BA4421322CBDA20"
+					item: "twilightforest:arctic_fur"
+					type: "item"
+				}
+				{
+					id: "17DB7465FFBEDEC7"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "4B0E2A8E440E2692"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:winter_wolf"
+					icon: "twilightforest:winter_wolf_spawn_egg"
+					id: "1983459E5D384C09"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.winter_wolf}"
+			x: 7.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 8 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "twilightforest:hedge_spider_spawn_egg"
+			id: "12FB4E633012BFB6"
+			optional: true
+			rewards: [
+				{
+					id: "1CD5DC0AE8BDEDAE"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1151A2DDF3878D6E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:hedge_spider"
+					icon: "twilightforest:hedge_spider_spawn_egg"
+					id: "1A9BF1E3DAA45AC5"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.hedge_spider}"
+			x: 9.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1.5 ❤   {eternalcraft.txt.a8584f387b} 0.5 ❤"
+			]
+			icon: "twilightforest:swarm_spider_spawn_egg"
+			id: "712ECDCED7449D8B"
+			optional: true
+			rewards: [
+				{
+					id: "46C09EE4E008138F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1857F71AF1F08A5E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:swarm_spider"
+					icon: "twilightforest:swarm_spider_spawn_egg"
+					id: "12E74A1496C44117"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "{entity.twilightforest.swarm_spider}"
+			x: 10.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 3 ❤"
+			]
+			icon: "twilightforest:king_spider_spawn_egg"
+			id: "3786FD01D79D33BA"
+			optional: true
+			rewards: [
+				{
+					id: "1F1510ECB81FD09D"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "15D57168E3C87B19"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:king_spider"
+					icon: "twilightforest:king_spider_spawn_egg"
+					id: "1AD2860DB7D3BB30"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.king_spider}"
+			x: 12.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bone}, {item.twilightforest.torchberries}"
+			]
+			icon: "twilightforest:skeleton_druid_spawn_egg"
+			id: "64F07D3D7F9AB45A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3101A10C07FAB700"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					id: "1CBB38D76053F82F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "13A782155044CCE3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:skeleton_druid"
+					icon: "twilightforest:skeleton_druid_spawn_egg"
+					id: "45A705361F910887"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.skeleton_druid}"
+			x: 13.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.glowstone_dust}"
+			]
+			icon: "twilightforest:wraith_spawn_egg"
+			id: "139070D7B9E4CBC8"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "76F39FCAE478CA93"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "2EE6F94D0DDDA284"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1F030513A20E2697"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:wraith"
+					icon: "twilightforest:wraith_spawn_egg"
+					id: "16D26ACFD54811EC"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.wraith}"
+			x: 0.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12.5 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+			]
+			icon: "twilightforest:fire_beetle_spawn_egg"
+			id: "12F1862AFA7A5A85"
+			optional: true
+			rewards: [
+				{
+					id: "1B3262B19667BA25"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1F6EE897CE723131"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:fire_beetle"
+					icon: "twilightforest:fire_beetle_spawn_egg"
+					id: "14971AB998E295BD"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.fire_beetle}"
+			x: 1.5d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12.5 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.slime_ball}"
+			]
+			icon: "twilightforest:slime_beetle_spawn_egg"
+			id: "11A0278719BF9FA4"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "54B06929989496F9"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "14FB485EBF492F52"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "145CB52A363E3A52"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:slime_beetle"
+					icon: "twilightforest:slime_beetle_spawn_egg"
+					id: "196BF185D4D8D8BB"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.slime_beetle}"
+			x: 3.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+			]
+			icon: "twilightforest:pinch_beetle_spawn_egg"
+			id: "3BA08AE9B46D0A36"
+			optional: true
+			rewards: [
+				{
+					id: "14E4B7E98AB8E587"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "169593B610DFA60E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:pinch_beetle"
+					icon: "twilightforest:pinch_beetle_spawn_egg"
+					id: "1026287F6B187A51"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.pinch_beetle}"
+			x: 4.5d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 6 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+			]
+			icon: "twilightforest:mosquito_swarm_spawn_egg"
+			id: "1EAB23AF5DA1CFFA"
+			optional: true
+			rewards: [
+				{
+					id: "24C958ADF8671C0A"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "12B1A80262F2A261"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:mosquito_swarm"
+					icon: "twilightforest:mosquito_swarm_spawn_egg"
+					id: "1D22BFEE8C158A22"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.mosquito_swarm}"
+			x: 6.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 6.5 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.armor_shard}, {item.minecraft.cod}"
+			]
+			icon: "twilightforest:helmet_crab_spawn_egg"
+			id: "1A28B2EADFE15B04"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2CCC735EA294E8E0"
+					item: "twilightforest:armor_shard"
+					type: "item"
+				}
+				{
+					id: "1A9792BA3DEF5D7B"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "5A4D359BECAA4BCE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:helmet_crab"
+					icon: "twilightforest:helmet_crab_spawn_egg"
+					id: "46CBEE244F0252B7"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.helmet_crab}"
+			x: 7.5d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.death_tome.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.paper}, {item.minecraft.writable_book}, {item.minecraft.book}, {item.twilightforest.magic_map_focus}"
+			]
+			icon: "twilightforest:death_tome_spawn_egg"
+			id: "1DD95CB2ECE6284F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1103B5A38DE0CA22"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "10D6EEADB32D00B4"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "13E8DE5D1E16492E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:death_tome"
+					icon: "twilightforest:death_tome_spawn_egg"
+					id: "1894D6E81CFB5CEA"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.death_tome}"
+			x: 9.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.slime_ball}, {item.twilightforest.charm_of_keeping_1}"
+			]
+			icon: "twilightforest:maze_slime_spawn_egg"
+			id: "3AEB04F3148E39E5"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1CBDF842FC517F1D"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					id: "7B82743DDB50D7DC"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "105A9E2D22C80063"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:maze_slime"
+					icon: "twilightforest:maze_slime_spawn_egg"
+					id: "1D51B6DD71D674C6"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.maze_slime}"
+			x: 10.5d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.raw_meef}, {item.twilightforest.maze_map_focus}"
+			]
+			icon: "twilightforest:minotaur_spawn_egg"
+			id: "7B7CBBB4B74E5FB4"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "143CB9E7CCF34CC6"
+					item: "twilightforest:raw_meef"
+					type: "item"
+				}
+				{
+					id: "49A2B40BF5C23CEA"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "10F5D8CC7FF2AA8E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:minotaur"
+					icon: "twilightforest:minotaur_spawn_egg"
+					id: "1C7D84D7602EA07D"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.minotaur}"
+			x: 12.0d
+			y: 4.55d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.armor_shard}"
+			]
+			icon: "twilightforest:armor_shard"
+			id: "15D50124B7A68FA1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "525E2A7A9A7E5C96"
+					item: "twilightforest:armor_shard"
+					type: "item"
+				}
+				{
+					id: "1FF10606541064FB"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "11766C35C3E5B3CF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:upper_goblin_knight"
+					icon: "twilightforest:armor_shard"
+					id: "12C572C8FF64040C"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.upper_goblin_knight}"
+			x: 13.5d
+			y: 4.55d
+		}
+		{
+			dependencies: [
+				"12F8937A80153E77"
+				"12321E3B225018DE"
+				"1A13509FCDDE24DC"
+				"1A7F78FF23AF75F7"
+				"1A91FD30A0C9E16D"
+				"167423533D804A03"
+				"12FB4E633012BFB6"
+				"712ECDCED7449D8B"
+				"3786FD01D79D33BA"
+				"64F07D3D7F9AB45A"
+				"139070D7B9E4CBC8"
+				"12F1862AFA7A5A85"
+				"11A0278719BF9FA4"
+				"3BA08AE9B46D0A36"
+				"1EAB23AF5DA1CFFA"
+				"1A28B2EADFE15B04"
+				"1DD95CB2ECE6284F"
+				"3AEB04F3148E39E5"
+				"7B7CBBB4B74E5FB4"
+				"15D50124B7A68FA1"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.f29aee5555}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "63F00B40355BB15B"
+			min_required_dependencies: 12
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6479C9E1981400FB"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "18F89328EAC52B76"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1353A83B72355C19"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "635EC3C80CADE0E6"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.1ce677c7a8}"
+			x: 17.0d
+			y: 3.925d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.armor_shard}"
+			]
+			icon: "twilightforest:lower_goblin_knight_spawn_egg"
+			id: "67D6B6E18D4639AB"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "195D823D50BC0073"
+					item: "twilightforest:armor_shard"
+					type: "item"
+				}
+				{
+					id: "1B8A3DB4A334246A"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1FE56CA77E1B94D9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:lower_goblin_knight"
+					icon: "twilightforest:lower_goblin_knight_spawn_egg"
+					id: "1FEC94E567E82297"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.lower_goblin_knight}"
+			x: 0.0d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.armor_shard}"
+			]
+			icon: "twilightforest:blockchain_goblin_spawn_egg"
+			id: "12DE33DB12B5D563"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "304A2D617019E774"
+					item: "twilightforest:armor_shard"
+					type: "item"
+				}
+				{
+					id: "5AE01F851B013189"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "112D268F01ABD2D9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:blockchain_goblin"
+					icon: "twilightforest:blockchain_goblin_spawn_egg"
+					id: "4CCCCE2B634D8F09"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.blockchain_goblin}"
+			x: 1.5d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 40 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.giant_sword}"
+			]
+			icon: "twilightforest:armored_giant_spawn_egg"
+			id: "65CADD776FEB04B5"
+			optional: true
+			rewards: [
+				{
+					id: "44A313560BDA0E09"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "17D897D96B9BF49E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:armored_giant"
+					icon: "twilightforest:armored_giant_spawn_egg"
+					id: "13D459C360E116A8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.armored_giant}"
+			x: 3.0d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 40 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.giant_pickaxe}"
+			]
+			icon: "twilightforest:giant_miner_spawn_egg"
+			id: "19C797A0CD9AED79"
+			optional: true
+			rewards: [
+				{
+					id: "36DE2B3C6C5B42EC"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "774B3883C64BD392"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:giant_miner"
+					icon: "twilightforest:giant_miner_spawn_egg"
+					id: "1577DF9795A19DA8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.giant_miner}"
+			x: 4.5d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 3.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.magic_beans}"
+			]
+			icon: "twilightforest:troll_spawn_egg"
+			id: "6B9B2ED00728CB17"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6668277F76CF23BD"
+					item: "twilightforest:magic_beans"
+					type: "item"
+				}
+				{
+					id: "162183B4F67D286F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1FBD4A1FD30C4AEB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:troll"
+					icon: "twilightforest:troll_spawn_egg"
+					id: "14FF7262A95D6A23"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.troll}"
+			x: 6.0d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 7.5 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.borer_essence}"
+			]
+			icon: "twilightforest:towerwood_borer_spawn_egg"
+			id: "119D4AA423D043AA"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "4871C1E4F2AAF1C9"
+					item: "twilightforest:borer_essence"
+					type: "item"
+				}
+				{
+					id: "7C49177D552EB9CE"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "7541F6F74080F20A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:towerwood_borer"
+					icon: "twilightforest:towerwood_borer_spawn_egg"
+					id: "12A368D974247815"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.towerwood_borer}"
+			x: 7.5d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 4.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.iron_ingot}, {block.twilightforest.towerwood}"
+			]
+			icon: "twilightforest:carminite_golem_spawn_egg"
+			id: "3C1584E12392A487"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5F78905938D7BF3F"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "186FFD9B4DFDA04E"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "3FCF6B465531A5DF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:carminite_golem"
+					icon: "twilightforest:carminite_golem_spawn_egg"
+					id: "7CC60D7001CB6FFD"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.carminite_golem}"
+			x: 9.0d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 3.5 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+			]
+			icon: "twilightforest:carminite_broodling_spawn_egg"
+			id: "2066C26AE4B7FB0F"
+			optional: true
+			rewards: [
+				{
+					id: "731271C6B0FCD4F7"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "10694563FB65E3D2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:carminite_broodling"
+					icon: "twilightforest:carminite_broodling_spawn_egg"
+					id: "1125A4A45B2100FE"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.carminite_broodling}"
+			x: 10.5d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+			]
+			icon: "twilightforest:carminite_ghastling_spawn_egg"
+			id: "12B36B23B62144A8"
+			optional: true
+			rewards: [
+				{
+					id: "139EA1F435B5EA20"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "721B2FDC89E1B8C3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:carminite_ghastling"
+					icon: "twilightforest:carminite_ghastling_spawn_egg"
+					id: "12D594AFB0E499B3"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.carminite_ghastling}"
+			x: 12.0d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤"
+			]
+			icon: "twilightforest:carminite_ghastguard_spawn_egg"
+			id: "139017C866C85DC5"
+			optional: true
+			rewards: [
+				{
+					id: "687C34B2AA704AF3"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "6215D204CD7D502D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:carminite_ghastguard"
+					icon: "twilightforest:carminite_ghastguard_spawn_egg"
+					id: "106A0B049BF276C8"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.carminite_ghastguard}"
+			x: 13.5d
+			y: 7.7d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.snowball}"
+			]
+			icon: "twilightforest:snow_guardian_spawn_egg"
+			id: "20CC27F6582F7DA5"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "281A01AA0DC67472"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+				{
+					id: "130C0C39BD4CE506"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1963E2A3268A4188"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:snow_guardian"
+					icon: "twilightforest:snow_guardian_spawn_egg"
+					id: "1D1116AC05338BEC"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.snow_guardian}"
+			x: 0.0d
+			y: 9.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.snowball}"
+			]
+			icon: "twilightforest:stable_ice_core_spawn_egg"
+			id: "7739446293A409F6"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1F2BE7F1EA87C1F7"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+				{
+					id: "144052801CB790CF"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1CB72776380B6946"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:stable_ice_core"
+					icon: "twilightforest:stable_ice_core_spawn_egg"
+					id: "1A4DA3845556B0EE"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.stable_ice_core}"
+			x: 1.5d
+			y: 9.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.snowball}"
+			]
+			icon: "twilightforest:unstable_ice_core_spawn_egg"
+			id: "19644155DCFB1122"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7643E1780952DF67"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+				{
+					id: "1EBB1DDAB0E9DA1D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "13C30ADE94E1FDF5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:unstable_ice_core"
+					icon: "twilightforest:unstable_ice_core_spawn_egg"
+					id: "1805E48340C97FF2"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.unstable_ice_core}"
+			x: 3.0d
+			y: 9.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.snowball}"
+			]
+			icon: "twilightforest:ice_crystal_spawn_egg"
+			id: "122523264431E5E4"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1C06A739C0565215"
+					item: "minecraft:snowball"
+					type: "item"
+				}
+				{
+					id: "168C661D3072923F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1D04066F73FB8A74"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:ice_crystal"
+					icon: "twilightforest:ice_crystal_spawn_egg"
+					id: "6F4A0F2B613486AF"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{entity.twilightforest.ice_crystal}"
+			x: 4.5d
+			y: 9.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.arctic_fur}"
+			]
+			icon: "twilightforest:yeti_spawn_egg"
+			id: "57BD46B96509B032"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1CB083C9592A5494"
+					item: "twilightforest:arctic_fur"
+					type: "item"
+				}
+				{
+					id: "12A95ADBA1ACFDCA"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1D811CFDC78C1BB6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:yeti"
+					icon: "twilightforest:yeti_spawn_egg"
+					id: "1D0BDC20CB77DD01"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{entity.twilightforest.yeti}"
+			x: 6.0d
+			y: 9.1d
+		}
+		{
+			dependencies: [
+				"67D6B6E18D4639AB"
+				"12DE33DB12B5D563"
+				"65CADD776FEB04B5"
+				"19C797A0CD9AED79"
+				"6B9B2ED00728CB17"
+				"119D4AA423D043AA"
+				"3C1584E12392A487"
+				"2066C26AE4B7FB0F"
+				"12B36B23B62144A8"
+				"139017C866C85DC5"
+				"20CC27F6582F7DA5"
+				"7739446293A409F6"
+				"19644155DCFB1122"
+				"122523264431E5E4"
+				"57BD46B96509B032"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.1de00aa1a5}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "168CE3671F021477"
+			min_required_dependencies: 9
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "43F7E5C4A0BD5C74"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "2770D6FCF31206FC"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1DD4C894AA4A90F4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7F2167196F55BF5D"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.8f1bdaedb5}"
+			x: 17.0d
+			y: 8.475d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.naga.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 60 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.naga_scale}, {block.twilightforest.naga_trophy}"
+			]
+			icon: "twilightforest:naga_spawn_egg"
+			id: "176D920D89E2308E"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "199A7C78316103CE"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1AD22C67321C4D3C"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1FC139DAA5848955"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:naga"
+					icon: "twilightforest:naga_spawn_egg"
+					id: "17354A4AA0CE1986"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.naga}"
+			x: 0.25d
+			y: 14.1d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.lich.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 50 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.twilight_scepter}, {item.twilightforest.lifedrain_scepter}, {item.twilightforest.zombie_scepter}, {item.twilightforest.fortification_scepter}"
+			]
+			icon: "twilightforest:lich_spawn_egg"
+			id: "4C5690AE2E3D9152"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12836983A5230B2A"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "11F438229A9F3D35"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19066E8C9F932B0E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:lich"
+					icon: "twilightforest:lich_spawn_egg"
+					id: "6A44A9F344DCC553"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.lich}"
+			x: 2.25d
+			y: 14.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 60 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.meef_stroganoff}, {block.twilightforest.minoshroom_trophy}, {item.twilightforest.diamond_minotaur_axe}"
+			]
+			icon: "twilightforest:minoshroom_spawn_egg"
+			id: "1EBDC39F43A95A78"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1B861C733792D83A"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "6D85587602FBBA05"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2FDA4646C67EF7B9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:minoshroom"
+					icon: "twilightforest:minoshroom_spawn_egg"
+					id: "3DD969782D60F296"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.minoshroom}"
+			x: 4.25d
+			y: 14.1d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.hydra.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 180 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.hydra_chop}, {item.twilightforest.fiery_blood}, {block.twilightforest.hydra_trophy}"
+			]
+			icon: "twilightforest:hydra_spawn_egg"
+			id: "7E51ACCCA9979F3B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "19931524A864E5C8"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1A799E1E2600BB67"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1D8DB90DDB86D5BC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:hydra"
+					icon: "twilightforest:hydra_spawn_egg"
+					id: "133999EFF6526F8B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.hydra}"
+			x: 6.25d
+			y: 14.1d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.knight_phantom.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 17.5 ❤   {eternalcraft.txt.a8584f387b} 0.5 ❤"
+			]
+			icon: "twilightforest:knight_phantom_spawn_egg"
+			id: "261347F1F0A63667"
+			optional: true
+			rewards: [
+				{
+					id: "3DFA80CB95C8548F"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "19C0F195FAA3D67D"
+					type: "xp"
+					xp: 45
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "twilightforest:knight_phantom"
+					icon: "twilightforest:knight_phantom_spawn_egg"
+					id: "177B5F0C469E3D6E"
+					type: "kill"
+					value: 6L
+				}
+			]
+			title: "{entity.twilightforest.knight_phantom}"
+			x: 0.0d
+			y: 12.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_crepuscule.twilightforest.ur_ghast.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 125 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.carminite}, {item.twilightforest.fiery_tears}, {block.twilightforest.ur_ghast_trophy}"
+			]
+			icon: "twilightforest:ur_ghast_spawn_egg"
+			id: "1F7928B129369763"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "15EE155B25DB74B9"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1908DDA58539DC6F"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "71208FBB9F01F6AD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:ur_ghast"
+					icon: "twilightforest:ur_ghast_spawn_egg"
+					id: "17213FE60A81B708"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.twilightforest.ur_ghast}"
+			x: 8.25d
+			y: 14.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 100 ❤   {eternalcraft.txt.a8584f387b} 0.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.alpha_yeti_fur}, {item.twilightforest.ice_bomb}, {block.twilightforest.alpha_yeti_trophy}"
+			]
+			icon: "twilightforest:alpha_yeti_spawn_egg"
+			id: "1C97E5D620774EFF"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4EE53633E2F2D9C9"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1F1289A895403BFE"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "13848081F54DC95B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:alpha_yeti"
+					icon: "twilightforest:alpha_yeti_spawn_egg"
+					id: "1AAB10F6A01FBEFA"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.alpha_yeti}"
+			x: 10.25d
+			y: 14.1d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 100 ❤   {eternalcraft.txt.a8584f387b} 3.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.twilightforest.triple_bow}, {item.twilightforest.seeker_bow}, {block.minecraft.packed_ice}, {item.minecraft.snowball}"
+			]
+			icon: "twilightforest:snow_queen_spawn_egg"
+			id: "5E1971ADC936EE5A"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A801C0E980BB146"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "5B5A7DBE7FCB82DA"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "160025E434898BC9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "twilightforest:snow_queen"
+					icon: "twilightforest:snow_queen_spawn_egg"
+					id: "1327BE6F19A9DC02"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{entity.twilightforest.snow_queen}"
+			x: 12.25d
+			y: 14.1d
+		}
+		{
+			dependencies: [
+				"176D920D89E2308E"
+				"4C5690AE2E3D9152"
+				"1EBDC39F43A95A78"
+				"7E51ACCCA9979F3B"
+				"261347F1F0A63667"
+				"1F7928B129369763"
+				"1C97E5D620774EFF"
+				"5E1971ADC936EE5A"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.5cd3f3898d}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "10AB743EFDDE8EDB"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "13E558CE5610260F"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "184E3B0431C5D9DA"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "46A7125A129F8D2E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3043A5C30C5B91B0"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.742e712a5c}"
+			x: 17.0d
+			y: 13.325d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.best_crepuscule.sub}"
+	]
+	title: "{eternalcraft.ch.best_crepuscule.title}"
+}

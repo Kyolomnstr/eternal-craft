@@ -29,7 +29,7 @@ def engrenages(M):
         rewards=[M.r_item("create:andesite_alloy", 4)])
     c.a("lunettes", "Lunettes d'ingénieur", "Engineer's Goggles", "create:goggles", "andesite", 1,
         "Avec elles, tu vois la vitesse et la contrainte de chaque machine. Indispensables.",
-        "With them you see the speed and stress of every machine. Essential.", rewards=[M.r_xp(20)])
+        "With them you see the speed and stress of every machine. Essential.", rewards=[M.r_xp(20), M.r_table("butin_soleil")])
     c.a("manivelle", "La manivelle", "The Hand Crank", "create:hand_crank", "arbre", 1,
         "La toute première source de rotation : ton bras.|Clic droit maintenu pour tourner. Fatigant, mais ça marche.",
         "The very first source of rotation: your arm.|Hold right-click to turn it. Tiring, but it works.")

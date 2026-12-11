@@ -1,0 +1,46 @@
+{
+	icon: "minecraft:bookshelf"
+	id: "1C215CF1A91E4E72"
+	loot_crate: {
+		color: 14716104
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "choix_recueil"
+	}
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			count: 4
+			item: "minecraft:emerald_block"
+			weight: 1.0f
+		}
+		{
+			count: 6
+			item: "minecraft:diamond"
+			weight: 1.0f
+		}
+		{
+			count: 48
+			item: "minecraft:golden_carrot"
+			weight: 1.0f
+		}
+		{
+			item: "sophisticatedstorage:stack_upgrade_tier_1"
+			weight: 1.0f
+		}
+		{
+			count: 32
+			item: "minecraft:experience_bottle"
+			weight: 1.0f
+		}
+		{
+			item: "minecraft:heart_of_the_sea"
+			weight: 1.0f
+		}
+	]
+	title: "{eternalcraft.table.choix_recueil}"
+}

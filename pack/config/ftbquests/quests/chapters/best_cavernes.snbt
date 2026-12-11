@@ -1,0 +1,2097 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "best_cavernes"
+	group: "7A0BC9C1C5106AA8"
+	icon: "alexscaves:cave_codex"
+	id: "10D9B8EEB557128D"
+	images: [
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 0.075d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 4.225d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 9.375d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 14.525d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 19.675d
+		}
+		{
+			height: 1.6d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sec5}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_6.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -2.2d
+			y: 23.825d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 9 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.raw_azure_neodymium}, {item.alexscaves.raw_scarlet_neodymium}, {item.alexscaves.telecore}"
+			]
+			icon: "alexscaves:spawn_egg_teletor"
+			id: "1B63A09A93384AE6"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "229D71C73F6D9188"
+					item: "alexscaves:raw_azure_neodymium"
+					type: "item"
+				}
+				{
+					id: "5A3FBA8F4959EC97"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "379D99A6BEC54A5F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:teletor"
+					icon: "alexscaves:spawn_egg_teletor"
+					id: "6C562D93F57546EF"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.teletor}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+			]
+			icon: "alexscaves:spawn_egg_magnetron"
+			id: "1C4F20A888F0E669"
+			optional: true
+			rewards: [
+				{
+					id: "178C546CC1A10C19"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "14F657B0544BE22E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:magnetron"
+					icon: "alexscaves:spawn_egg_magnetron"
+					id: "475966E85466595B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.magnetron}"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.heavyweight}, {block.minecraft.chain}"
+			]
+			icon: "alexscaves:spawn_egg_boundroid"
+			id: "150B9F9ED6193450"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "71D3E6EEAD239CDF"
+					item: "alexscaves:heavyweight"
+					type: "item"
+				}
+				{
+					id: "1875B907EF15F52E"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1853FBA7B465E943"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:boundroid"
+					icon: "alexscaves:spawn_egg_boundroid"
+					id: "43BD567103932F93"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.boundroid}"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.ferrouslime_ball}"
+			]
+			icon: "alexscaves:spawn_egg_ferrouslime"
+			id: "3D7F25DC34F96667"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1A5E6CCEAE9201F4"
+					item: "alexscaves:ferrouslime_ball"
+					type: "item"
+				}
+				{
+					id: "2D762DA2B58DEF4C"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "15D86B28F6B1F1F8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:ferrouslime"
+					icon: "alexscaves:spawn_egg_ferrouslime"
+					id: "1DF9829403F69B09"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.ferrouslime}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_cavernes.alexscaves.notor.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 3 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.notor_gizmo}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_notor"
+			id: "6F629F5D3B5EF63C"
+			optional: true
+			rewards: [
+				{
+					id: "1C3496D56CC355A6"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1D93D3296BAA8CB0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_notor"
+					id: "59F124B342772CF3"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:notor"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.notor}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1B63A09A93384AE6"
+				"1C4F20A888F0E669"
+				"150B9F9ED6193450"
+				"3D7F25DC34F96667"
+				"6F629F5D3B5EF63C"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.13ead4b905}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1FDC631066A1EE90"
+			min_required_dependencies: 3
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "685159BA4DBDB004"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "1D9F76379636BB0D"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7637B62BC865872B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3AEE12C293F57139"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.d7a482acc1}"
+			x: 17.0d
+			y: 0.075d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_subterranodon"
+			id: "15DBA101147A4CBF"
+			optional: true
+			rewards: [
+				{
+					id: "1A827692009BF1AF"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "17C66DBD17C35E16"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_subterranodon"
+					id: "3C71C4D69DAB4147"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:subterranodon"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.subterranodon}"
+			x: 0.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_cavernes.alexscaves.vallumraptor.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 14 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+			]
+			icon: "alexscaves:spawn_egg_vallumraptor"
+			id: "10BB592072F6A8BC"
+			optional: true
+			rewards: [
+				{
+					id: "33A73CE42517782C"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1F0EBECE6D22D1DC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:vallumraptor"
+					icon: "alexscaves:spawn_egg_vallumraptor"
+					id: "69613829F0895AEA"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.vallumraptor}"
+			x: 1.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 25 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.dinosaur_chop}, {item.alexscaves.tough_hide}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_grottoceratops"
+			id: "2B9CED88382A1748"
+			optional: true
+			rewards: [
+				{
+					id: "172949C26699CDEF"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "2D7FEB07C14D118C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_grottoceratops"
+					id: "22CADA1D1E60B462"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:grottoceratops"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.grottoceratops}"
+			x: 3.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.trilocaris_tail}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_trilocaris"
+			id: "310A1B8AF3D3F48C"
+			optional: true
+			rewards: [
+				{
+					id: "3B2028CD11438DB4"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "5CB7F2C592905652"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_trilocaris"
+					id: "60FB583F2CAFAA4C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:trilocaris"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.trilocaris}"
+			x: 4.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 75 ❤   {eternalcraft.txt.a8584f387b} 7 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.dinosaur_chop}, {item.alexscaves.heavy_bone}"
+			]
+			icon: "alexscaves:spawn_egg_tremorsaurus"
+			id: "32D92EF92B5B0A5B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "106C8F1FD0DF53C6"
+					item: "alexscaves:dinosaur_chop"
+					type: "item"
+				}
+				{
+					id: "2BEF454EE0A7CF44"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "2ACB0917B310CF34"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:tremorsaurus"
+					icon: "alexscaves:spawn_egg_tremorsaurus"
+					id: "1DF39A8BB4F07EEA"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.tremorsaurus}"
+			x: 6.0d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 60 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.dinosaur_chop}, {item.alexscaves.heavy_bone}, {item.minecraft.feather}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_relicheirus"
+			id: "1F6F64C93FABB7F8"
+			optional: true
+			rewards: [
+				{
+					id: "40F7D1F7FB5332B3"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1B0339AEDC97AC12"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_relicheirus"
+					id: "16BF0BE62E6F5CB4"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:relicheirus"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.relicheirus}"
+			x: 7.5d
+			y: 3.15d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_cavernes.alexscaves.luxtructosaurus.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 300 ❤   {eternalcraft.txt.a8584f387b} 6 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.tectonic_shard}"
+			]
+			icon: "alexscaves:spawn_egg_luxtructosaurus"
+			id: "1EC163125C5B79E9"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B47146964B41386"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1BDFBABAC2CF0CE9"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11FD268CCAE6B9A7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:luxtructosaurus"
+					icon: "alexscaves:spawn_egg_luxtructosaurus"
+					id: "44F2CC95E302CE43"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.luxtructosaurus}"
+			x: 0.25d
+			y: 5.0d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 200 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.dinosaur_chop}, {item.alexscaves.heavy_bone}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_atlatitan"
+			id: "219E24BBC529F3AE"
+			optional: true
+			rewards: [
+				{
+					id: "1222B28E3607F863"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "12BA1DCE7C69A77A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_atlatitan"
+					id: "1EEEF64363FEBB7C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:atlatitan"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.atlatitan}"
+			x: 9.0d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"15DBA101147A4CBF"
+				"10BB592072F6A8BC"
+				"2B9CED88382A1748"
+				"310A1B8AF3D3F48C"
+				"32D92EF92B5B0A5B"
+				"1F6F64C93FABB7F8"
+				"1EC163125C5B79E9"
+				"219E24BBC529F3AE"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.5cd3f3898d}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "17C91E6959E7EC7D"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "11F76A0452EF1F67"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "16D5329B404AB48B"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1049B1F554F1521D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2F8C30C5B7265561"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.8c4725273e}"
+			x: 17.0d
+			y: 4.225d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_cavernes.alexscaves.nucleeper.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.fissile_core}, {item.minecraft.gunpowder}"
+			]
+			icon: "alexscaves:spawn_egg_nucleeper"
+			id: "12204FE2332E5067"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4838D5316548C5E1"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					id: "1043B3584357B9B7"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "1805FF72EDE7E57A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:nucleeper"
+					icon: "alexscaves:spawn_egg_nucleeper"
+					id: "1CC5B3DB2DB25085"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.nucleeper}"
+			x: 0.0d
+			y: 8.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.radgill}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_radgill"
+			id: "3F4B4D2E60700379"
+			optional: true
+			rewards: [
+				{
+					id: "1A1F05A2B5AB7C1C"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1B3BB094E031E772"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_radgill"
+					id: "15642A0EF1A6C41C"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:radgill"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.radgill}"
+			x: 1.5d
+			y: 8.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.green_soylent}, {item.minecraft.rotten_flesh}, {item.alexscaves.charred_remnant}"
+			]
+			icon: "alexscaves:spawn_egg_brainiac"
+			id: "114203C810D8594C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "133FFFE0C833725D"
+					item: "alexscaves:green_soylent"
+					type: "item"
+				}
+				{
+					id: "6A9088461ECEA09D"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "73A89F9451A25A78"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:brainiac"
+					icon: "alexscaves:spawn_egg_brainiac"
+					id: "195E80A5802AE223"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.brainiac}"
+			x: 3.0d
+			y: 8.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 7 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.toxic_paste}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_gammaroach"
+			id: "12C015B3D8FC9683"
+			optional: true
+			rewards: [
+				{
+					id: "1E8C03FE58655972"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1D0001B03E745F8F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_gammaroach"
+					id: "1D9E3A1B3D192E87"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:gammaroach"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gammaroach}"
+			x: 4.5d
+			y: 8.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 12 ❤"
+				"{eternalcraft.txt.62b6495490} {item.minecraft.bone}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_raycat"
+			id: "1C107ACE48FC555A"
+			optional: true
+			rewards: [
+				{
+					id: "1B2518EB08CB6CA4"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1F45109FAD0F0341"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_raycat"
+					id: "17E2413387C43BBB"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:raycat"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.raycat}"
+			x: 6.0d
+			y: 8.3d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_cavernes.alexscaves.tremorzilla.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 250 ❤   {eternalcraft.txt.a8584f387b} 15 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.uranium}, {item.alexscaves.uranium_shard}"
+			]
+			icon: "alexscaves:spawn_egg_tremorzilla"
+			id: "1111B4C9F73813BE"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1EE2F37993AF6064"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "1AB3B4F4AE8BED44"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "623847E80F477F79"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:tremorzilla"
+					icon: "alexscaves:spawn_egg_tremorzilla"
+					id: "4FE8B5D0BEEB8CC6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.tremorzilla}"
+			x: 0.25d
+			y: 10.15d
+		}
+		{
+			dependencies: [
+				"12204FE2332E5067"
+				"3F4B4D2E60700379"
+				"114203C810D8594C"
+				"12C015B3D8FC9683"
+				"1C107ACE48FC555A"
+				"1111B4C9F73813BE"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.fdb2fd7932}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "162679897AF6679D"
+			min_required_dependencies: 4
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12A268A51B57A227"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "16AAA102AA02DE80"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "46C746D25EFF3AC0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "197276C4E1A3BB0D"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.84c1f8ac69}"
+			x: 17.0d
+			y: 9.375d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.lanternfish}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_lanternfish"
+			id: "14F5E77248727CD0"
+			optional: true
+			rewards: [
+				{
+					id: "1018CDF5EE913F9A"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "14A41EFEF2CF4954"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_lanternfish"
+					id: "7A553740DF789032"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:lanternfish"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.lanternfish}"
+			x: 0.0d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.sea_pig}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_sea_pig"
+			id: "1AEBDF5F96753DE6"
+			optional: true
+			rewards: [
+				{
+					id: "112837675D3EBE99"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "3FD3806ACC527E48"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_sea_pig"
+					id: "17622CF6F56A2C90"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:sea_pig"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.sea_pig}"
+			x: 1.5d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 200 ❤   {eternalcraft.txt.a8584f387b} 8 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.enigmatic_engine}, {item.alexscaves.immortal_embryo}, {item.alexscaves.sea_glass_shards}, {item.minecraft.copper_ingot}"
+			]
+			icon: "alexscaves:spawn_egg_hullbreaker"
+			id: "15EC45150C3872CE"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "19515AC2F1C86DDE"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "7D23427D14883987"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "10BA39547FD63AE9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:hullbreaker"
+					icon: "alexscaves:spawn_egg_hullbreaker"
+					id: "1E6B327B450DE6FB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.hullbreaker}"
+			x: 0.25d
+			y: 15.3d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.bioluminesscence}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_gossamer_worm"
+			id: "4B8E2E2D30E60DB8"
+			optional: true
+			rewards: [
+				{
+					id: "4C2747C7852ACC32"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1F12F0BB38B3EF92"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_gossamer_worm"
+					id: "3BFA53C2A20FF5A7"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:gossamer_worm"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gossamer_worm}"
+			x: 3.0d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 4 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.tripodfish}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_tripodfish"
+			id: "1F890B9E07AF25FB"
+			optional: true
+			rewards: [
+				{
+					id: "547A5D245CC581E3"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "10E6E94F5C3202D2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_tripodfish"
+					id: "2EC765B0D59D244E"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:tripodfish"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.tripodfish}"
+			x: 4.5d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+			]
+			icon: "alexscaves:spawn_egg_deep_one"
+			id: "1F8F6A6B046E9242"
+			optional: true
+			rewards: [
+				{
+					id: "51BD17E890B05739"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "580330DCC9B016CA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:deep_one"
+					icon: "alexscaves:spawn_egg_deep_one"
+					id: "1A52A22B49E0BA38"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.deep_one}"
+			x: 6.0d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 30 ❤   {eternalcraft.txt.a8584f387b} 2.5 ❤"
+			]
+			icon: "alexscaves:spawn_egg_deep_one_knight"
+			id: "4479A5B477BCFC4C"
+			optional: true
+			rewards: [
+				{
+					id: "18C21B969C9454E1"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "152329014ED7BF6F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:deep_one_knight"
+					icon: "alexscaves:spawn_egg_deep_one_knight"
+					id: "1B7EC02C62551A0F"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.deep_one_knight}"
+			x: 7.5d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 40 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+			]
+			icon: "alexscaves:spawn_egg_deep_one_mage"
+			id: "1969CB3AB4AF040D"
+			optional: true
+			rewards: [
+				{
+					id: "131ECBD6C0701A3C"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "4BF5748E45547591"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:deep_one_mage"
+					icon: "alexscaves:spawn_egg_deep_one_mage"
+					id: "1D8A52409B7B62EF"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.deep_one_mage}"
+			x: 9.0d
+			y: 13.45d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 0.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.depth_charge}"
+			]
+			icon: "alexscaves:spawn_egg_mine_guardian"
+			id: "1BD15FF9785C6086"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "13A680B2C326235E"
+					item: "alexscaves:depth_charge"
+					type: "item"
+				}
+				{
+					id: "1F6596F0CED64873"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "65D8801C8EFAB5DB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:mine_guardian"
+					icon: "alexscaves:spawn_egg_mine_guardian"
+					id: "1AD931862A3AF7E9"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.mine_guardian}"
+			x: 10.5d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"14F5E77248727CD0"
+				"1AEBDF5F96753DE6"
+				"15EC45150C3872CE"
+				"4B8E2E2D30E60DB8"
+				"1F890B9E07AF25FB"
+				"1F8F6A6B046E9242"
+				"4479A5B477BCFC4C"
+				"1969CB3AB4AF040D"
+				"1BD15FF9785C6086"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.2b02105eb1}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "5A73F9E9B60B7CD6"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3DD53BB1EFEAB968"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "114DB62D5D388BA3"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "10DD611C074CAA7A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "42E0891197B93F02"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.341a78f35b}"
+			x: 17.0d
+			y: 14.525d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.moth_dust}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_gloomoth"
+			id: "7CA313E094515974"
+			optional: true
+			rewards: [
+				{
+					id: "186A35E0D9F95EE5"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "25711E4CB671722C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_gloomoth"
+					id: "116407D9D90F6FA5"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:gloomoth"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gloomoth}"
+			x: 0.0d
+			y: 18.6d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 10 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.dark_tatters}, {item.alexscaves.desolate_dagger}"
+			]
+			icon: "alexscaves:spawn_egg_underzealot"
+			id: "15F4D6A1CBF7D61E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1FCEE0D79230FDDD"
+					item: "alexscaves:dark_tatters"
+					type: "item"
+				}
+				{
+					id: "16F3B96EF8F04796"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "7B339EBFDCC83DFB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:underzealot"
+					icon: "alexscaves:spawn_egg_underzealot"
+					id: "70D613348E26D405"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.underzealot}"
+			x: 1.5d
+			y: 18.6d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.occult_gem}, {item.alexscaves.dark_tatters}"
+			]
+			icon: "alexscaves:spawn_egg_watcher"
+			id: "1FA696964F31DFC2"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6628FC8EC433AAA5"
+					item: "alexscaves:occult_gem"
+					type: "item"
+				}
+				{
+					id: "2840DEEDD0A7DBF0"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "47D9FD8731E12357"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:watcher"
+					icon: "alexscaves:spawn_egg_watcher"
+					id: "162926757C719EA4"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.watcher}"
+			x: 3.0d
+			y: 18.6d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 8 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.corrodent_teeth}, {block.minecraft.coarse_dirt}"
+			]
+			icon: "alexscaves:spawn_egg_corrodent"
+			id: "5752BDD67AA864C5"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "11A60BEA729D8FDF"
+					item: "alexscaves:corrodent_teeth"
+					type: "item"
+				}
+				{
+					id: "1A1B08996EF10186"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1ED33962648169D9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:corrodent"
+					icon: "alexscaves:spawn_egg_corrodent"
+					id: "15CEE64E0D6BC3DA"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.corrodent}"
+			x: 4.5d
+			y: 18.6d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 8 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.guano}, {item.alexscaves.vesper_wing}"
+			]
+			icon: "alexscaves:spawn_egg_vesper"
+			id: "1E72DC5FB57B60C1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "19058FEE617284B3"
+					item: "alexscaves:guano"
+					type: "item"
+				}
+				{
+					id: "53C6734843FCC517"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "10D0679AB61D8491"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:vesper"
+					icon: "alexscaves:spawn_egg_vesper"
+					id: "465662307F564C19"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.vesper}"
+			x: 6.0d
+			y: 18.6d
+		}
+		{
+			description: [
+				"{eternalcraft.q.best_cavernes.alexscaves.forsaken.f}"
+				""
+				"{eternalcraft.txt.6a3243b20a} 125 ❤   {eternalcraft.txt.a8584f387b} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.pure_darkness}"
+			]
+			icon: "alexscaves:spawn_egg_forsaken"
+			id: "64A6A6CF8EEEFE06"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C9DA970CF6F8914"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+				{
+					id: "248EA3CE48F26453"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B775EC489305D44"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:forsaken"
+					icon: "alexscaves:spawn_egg_forsaken"
+					id: "15C4677717A646E3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.forsaken}"
+			x: 0.25d
+			y: 20.45d
+		}
+		{
+			dependencies: [
+				"7CA313E094515974"
+				"15F4D6A1CBF7D61E"
+				"1FA696964F31DFC2"
+				"5752BDD67AA864C5"
+				"1E72DC5FB57B60C1"
+				"64A6A6CF8EEEFE06"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.fdb2fd7932}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "1D3895062A685352"
+			min_required_dependencies: 4
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18C8A0C797CA90A4"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "198C5BF4AF210FC9"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4555C8036E4A9B49"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "141DBC0A5B9F7454"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.40d3060df9}"
+			x: 17.0d
+			y: 19.675d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.sweetish_fish_red}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_sweetish_fish"
+			id: "17BB54D43096E018"
+			optional: true
+			rewards: [
+				{
+					id: "4520AC6097177AEF"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "169437639A78806E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_sweetish_fish"
+					id: "16BFDB41FDF95608"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:sweetish_fish"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.sweetish_fish}"
+			x: 0.0d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 19 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.candy_cane}, {item.alexscaves.sharpened_candy_cane}"
+			]
+			icon: "alexscaves:spawn_egg_caniac"
+			id: "16CC7BEA28C1B519"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "11BF2EE134BE3DD5"
+					item: "alexscaves:candy_cane"
+					type: "item"
+				}
+				{
+					id: "19A6DD9AE1A0E2DC"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "1C44D680EDCA7FEC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:caniac"
+					icon: "alexscaves:spawn_egg_caniac"
+					id: "1095E590794BB0E6"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.caniac}"
+			x: 1.5d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 7 ❤   {eternalcraft.txt.a8584f387b} 2 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.gumball_pile}, {item.minecraft.gunpowder}"
+			]
+			icon: "alexscaves:spawn_egg_gumbeeper"
+			id: "1DDEE09686C8EC76"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5F551C2EAC5B4738"
+					item: "alexscaves:gumball_pile"
+					type: "item"
+				}
+				{
+					id: "17E568BEFE3D7B25"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "534AFB76CDDAC8C8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:gumbeeper"
+					icon: "alexscaves:spawn_egg_gumbeeper"
+					id: "3685D0ECA994FBD9"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gumbeeper}"
+			x: 3.0d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 15 ❤"
+				"{eternalcraft.txt.62b6495490} {block.alexscaves.sweet_puff}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_candicorn"
+			id: "1281FE82F0530A9C"
+			optional: true
+			rewards: [
+				{
+					id: "1DDF7B5529BF71E5"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "16E6F24A39F56842"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_candicorn"
+					id: "1F90F090DB1D16B0"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:candicorn"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.candicorn}"
+			x: 4.5d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 75 ❤   {eternalcraft.txt.a8584f387b} 4.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.sweet_tooth}"
+			]
+			icon: "alexscaves:spawn_egg_gum_worm"
+			id: "17AB3C1203BCD9A8"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1C4D6EB1B715E5D4"
+					item: "alexscaves:sweet_tooth"
+					type: "item"
+				}
+				{
+					id: "7384A26554B5ACB6"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "68F7E76D559A069B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:gum_worm"
+					icon: "alexscaves:spawn_egg_gum_worm"
+					id: "426AF472F67E528B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gum_worm}"
+			x: 6.0d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 2 ❤   {eternalcraft.txt.a8584f387b} 1 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.caramel}"
+			]
+			icon: "alexscaves:spawn_egg_caramel_cube"
+			id: "16B66CB06FD81BD0"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "76273A9B0EEBD755"
+					item: "alexscaves:caramel"
+					type: "item"
+				}
+				{
+					id: "1158FE9732062AE3"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+				{
+					id: "101674EBEA90DF78"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:caramel_cube"
+					icon: "alexscaves:spawn_egg_caramel_cube"
+					id: "72EAADC45BBCD089"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.caramel_cube}"
+			x: 7.5d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 18 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.gelatin_red}, {item.alexscaves.sweetish_fish_red}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_gummy_bear"
+			id: "2377044946058E3D"
+			optional: true
+			rewards: [
+				{
+					id: "1D6B11EE2E67309E"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "1222D2CC82BD3A80"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_gummy_bear"
+					id: "19D8C63608B2C781"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:gummy_bear"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gummy_bear}"
+			x: 9.0d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 20 ❤   {eternalcraft.txt.a8584f387b} 1.5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.radiant_essence}, {item.alexscaves.sugar_staff}, {item.alexscaves.vanilla_ice_cream_scoop}, {item.alexscaves.chocolate_ice_cream_scoop}"
+			]
+			icon: "alexscaves:spawn_egg_licowitch"
+			id: "612F7DEDBE4A3E7A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2CBBAE7D517141A5"
+					item: "alexscaves:radiant_essence"
+					type: "item"
+				}
+				{
+					id: "199EB8A6E45DA628"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+				{
+					id: "13A4F47FBB28B956"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					entity: "alexscaves:licowitch"
+					icon: "alexscaves:spawn_egg_licowitch"
+					id: "1F5EEE3D3C19326C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.licowitch}"
+			x: 10.5d
+			y: 23.75d
+		}
+		{
+			description: [
+				"{eternalcraft.txt.6a3243b20a} 5 ❤"
+				"{eternalcraft.txt.62b6495490} {item.alexscaves.gingerbread_crumbs}"
+				"{eternalcraft.txt.a3716dc1b5}"
+			]
+			icon: "alexscaves:spawn_egg_gingerbread_man"
+			id: "11A2E8C7E61FCF93"
+			optional: true
+			rewards: [
+				{
+					id: "1AB7975118C197F3"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+				{
+					id: "19FA3201577A0B30"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					icon: "alexscaves:spawn_egg_gingerbread_man"
+					id: "10D9D29381928B45"
+					observe_type: 5
+					timer: 0L
+					to_observe: "alexscaves:gingerbread_man"
+					type: "observation"
+				}
+			]
+			title: "{eternalcraft.mob.alexscaves.gingerbread_man}"
+			x: 12.0d
+			y: 23.75d
+		}
+		{
+			dependencies: [
+				"17BB54D43096E018"
+				"16CC7BEA28C1B519"
+				"1DDEE09686C8EC76"
+				"1281FE82F0530A9C"
+				"17AB3C1203BCD9A8"
+				"16B66CB06FD81BD0"
+				"2377044946058E3D"
+				"612F7DEDBE4A3E7A"
+				"11A2E8C7E61FCF93"
+			]
+			description: [
+				"{eternalcraft.txt.560aa64ebc}"
+				""
+				"{eternalcraft.txt.2b02105eb1}"
+			]
+			hide_dependency_lines: true
+			icon: "ftbquests:lootcrate"
+			id: "4ACD37BB1967DE48"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6F1B51778657F7A3"
+					table_id: 5055139730901939494L
+					type: "choice"
+				}
+				{
+					id: "1051532048FEDBBD"
+					item: {
+						Count: 1b
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "butin_chasse_epique"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5874BF3A7EB640EF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "181D1AA2DD8EAAF1"
+					title: "{eternalcraft.txt.3c38d38370}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.txt.e7bc6b4bf1}"
+			x: 17.0d
+			y: 23.825d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.best_cavernes.sub}"
+	]
+	title: "{eternalcraft.ch.best_cavernes.title}"
+}

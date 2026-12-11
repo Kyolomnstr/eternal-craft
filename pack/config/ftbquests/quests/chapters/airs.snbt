@@ -39,6 +39,28 @@
 			x: 12.05d
 			y: 4.025d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.airs.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 16.4d
+			y: 4.025d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.airs.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 13.012d
+		}
 	]
 	order_index: 4
 	quest_links: [ ]
@@ -224,6 +246,12 @@
 					id: "261A327130E92B18"
 					table_id: 2015607439924234350L
 					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "52D3C84993858D98"
+					table_id: 1472178909972197074L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -571,6 +599,12 @@
 					table_id: 2015607439924234350L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1132CC25EAB7D83E"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -694,6 +728,768 @@
 			title: "{eternalcraft.q.airs.charge_navire.title}"
 			x: 15.1d
 			y: 4.763d
+		}
+		{
+			dependencies: [
+				"3581BA7473955B65"
+			]
+			description: [
+				"{eternalcraft.q.airs.bruleur.f}"
+			]
+			hide_dependency_lines: true
+			id: "69BE3E11BB0F270E"
+			rewards: [
+				{
+					id: "44262ADD76939F38"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19B8CD604939C72E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "180E324DA882EDCE"
+					item: "vs_clockwork:coal_burner"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.bruleur.title}"
+			x: 17.85d
+			y: 4.025d
+		}
+		{
+			dependencies: [
+				"69BE3E11BB0F270E"
+			]
+			description: [
+				"{eternalcraft.q.airs.conduits.f}"
+			]
+			id: "4395C6714ED006F4"
+			rewards: [
+				{
+					id: "1D6D20074EAC6B62"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4C82BAAE97BAA3A3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1DA85F80F00F4E47"
+					item: "vs_clockwork:duct"
+					type: "item"
+				}
+				{
+					id: "3BE5D542C4091D3A"
+					item: "vs_clockwork:duct_tank"
+					type: "item"
+				}
+				{
+					id: "6C58F7EE29C9CB23"
+					item: "vs_clockwork:valve_duct"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.conduits.title}"
+			x: 19.45d
+			y: 4.025d
+		}
+		{
+			dependencies: [
+				"4395C6714ED006F4"
+			]
+			description: [
+				"{eternalcraft.q.airs.compresseur.f}"
+			]
+			id: "14071AC7F878C19C"
+			rewards: [
+				{
+					id: "19DEB3DF3266DA76"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E5673BAA286CD8C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DCEFEF968DA5427"
+					item: "vs_clockwork:air_compressor"
+					type: "item"
+				}
+				{
+					id: "100B7547CEC972E2"
+					item: "vs_clockwork:gas_nozzle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.compresseur.title}"
+			x: 21.05d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"14071AC7F878C19C"
+			]
+			description: [
+				"{eternalcraft.q.airs.propulseur.f}"
+			]
+			id: "1599D043D7B69432"
+			rewards: [
+				{
+					id: "3FCAF2D67E4E470C"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "14061B74A822C777"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "105DFC2ABE39E10C"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "731183D6C437B960"
+					item: "vs_clockwork:gas_thruster"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.propulseur.title}"
+			x: 22.65d
+			y: 3.163d
+		}
+		{
+			dependencies: [
+				"4395C6714ED006F4"
+			]
+			description: [
+				"{eternalcraft.q.airs.moteur_gaz.f}"
+			]
+			id: "10E90A460C609F07"
+			rewards: [
+				{
+					id: "1B9A0DC64DC80107"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C5E86E5A9DE45AD"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "427402AFAB7C1915"
+					item: "vs_clockwork:gas_engine"
+					type: "item"
+				}
+				{
+					id: "296671087E452C49"
+					item: "vs_clockwork:sterling_engine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.moteur_gaz.title}"
+			x: 21.05d
+			y: 4.888d
+		}
+		{
+			dependencies: [
+				"10E90A460C609F07"
+			]
+			description: [
+				"{eternalcraft.q.airs.generateur_vapeur.f}"
+			]
+			id: "64E038AADBF2B85E"
+			rewards: [
+				{
+					id: "1088F7E85D9EA75B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6F508309F658FDBD"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "516F2E4CA72D4494"
+					item: "vs_clockwork:steam_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.generateur_vapeur.title}"
+			x: 22.65d
+			y: 4.888d
+		}
+		{
+			dependencies: [
+				"171F9B0654AE88F1"
+			]
+			description: [
+				"{eternalcraft.q.airs.capteurs.f}"
+			]
+			hide_dependency_lines: true
+			id: "1EC7A0BA74862403"
+			rewards: [
+				{
+					id: "13A24CF932A4427C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1411A4B13834A9A0"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A6DFAE34B28114B"
+					item: "vs_clockwork:distance_sensor"
+					type: "item"
+				}
+				{
+					id: "634B729711652BC9"
+					item: "vs_clockwork:gyroscopic_sensor"
+					type: "item"
+				}
+				{
+					id: "4B6F3A0C6731FEB4"
+					item: "vs_clockwork:impact_sensor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.capteurs.title}"
+			x: 0.0d
+			y: 13.012d
+		}
+		{
+			dependencies: [
+				"1EC7A0BA74862403"
+			]
+			description: [
+				"{eternalcraft.q.airs.roue_reaction.f}"
+			]
+			id: "4E3AD33586E7F36A"
+			rewards: [
+				{
+					id: "1C596CC7C9A19C31"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "37E7A2FAB84BB143"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "179DE3C13C42E186"
+					item: "vs_clockwork:reactionwheel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.roue_reaction.title}"
+			x: 1.6d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"1EC7A0BA74862403"
+				"1E083EDB63A8A872"
+			]
+			description: [
+				"{eternalcraft.q.airs.gravitron.f}"
+			]
+			hide_dependency_lines: true
+			id: "17B896B8EF8490E4"
+			rewards: [
+				{
+					id: "68EB2385395176B2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1144A76B3381E759"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61693DE0BC2D4162"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "145EF0369B1506FC"
+					item: "vs_clockwork:gravitron"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.gravitron.title}"
+			x: 1.6d
+			y: 12.1d
+		}
+		{
+			dependencies: [
+				"17B896B8EF8490E4"
+			]
+			description: [
+				"{eternalcraft.q.airs.canon_livraison.f}"
+			]
+			id: "1173BFFF6B257CBA"
+			optional: true
+			rewards: [
+				{
+					id: "7433BF0992A7D825"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1CB3F32AAD25992A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7F7434D5F87881E9"
+					item: "vs_clockwork:delivery_cannon"
+					type: "item"
+				}
+				{
+					id: "1E42B09929595BA6"
+					item: "vs_clockwork:delivery_chute"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.canon_livraison.title}"
+			x: 3.2d
+			y: 12.1d
+		}
+		{
+			dependencies: [
+				"1EC7A0BA74862403"
+				"3D38A47EF79863DA"
+			]
+			description: [
+				"{eternalcraft.q.airs.barres_bois.f}"
+			]
+			hide_dependency_lines: true
+			id: "17F41D8F3A303E2F"
+			optional: true
+			rewards: [
+				{
+					id: "18BD74439FE0B843"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1141A1F4A672C177"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1F91407DA2EA08C3"
+					item: "vs_eureka:dark_oak_ship_helm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.barres_bois.title}"
+			x: 1.6d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "155DDDC8745A20B9"
+			optional: true
+			rewards: [
+				{
+					id: "6FD9DEF58760EF7F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E103C21E9314E5A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "154DFC92CD32B8FD"
+					item: "vs_eureka:oak_ship_helm"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1798B508B1B8B941"
+			optional: true
+			rewards: [
+				{
+					id: "2EBE2C60FB33C442"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "22E88B4E3E95CDE8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1905ACABCA6F1A02"
+					item: "vs_eureka:spruce_ship_helm"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "22C1C1B6C5034D6C"
+			optional: true
+			rewards: [
+				{
+					id: "1BD69B836ADD3523"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18BB6B6D250C17B7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ED6B916C7FE16EC"
+					item: "vs_eureka:birch_ship_helm"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "124968F23991136B"
+			optional: true
+			rewards: [
+				{
+					id: "1808B34E9B6D378C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "69DD95D16251F8CA"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D6D498EFD3438B5"
+					item: "vs_eureka:jungle_ship_helm"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "741D78D8E9D4FE5F"
+			optional: true
+			rewards: [
+				{
+					id: "11D31144BF64DE63"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "133CC8DA44B1AC41"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FC5ACEF4D856297"
+					item: "vs_eureka:acacia_ship_helm"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "120ABAFE0EE08164"
+			optional: true
+			rewards: [
+				{
+					id: "14ADCDBFA074467A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4528CEFFCA7270A7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E451C3719756D1F"
+					item: "vs_eureka:dark_oak_ship_helm"
+					type: "item"
+				}
+			]
+			x: 8.45d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C17271532EC3D8B"
+			optional: true
+			rewards: [
+				{
+					id: "56D6431F7DDC0B40"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15ED2DECDC883777"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "134C7060AC72CCEE"
+					item: "vs_eureka:crimson_ship_helm"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"17F41D8F3A303E2F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1442033B6C7444A3"
+			optional: true
+			rewards: [
+				{
+					id: "73D4DB0F9B679755"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3E06D121C461FC0F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1049A21FE957AA05"
+					item: "vs_eureka:warped_ship_helm"
+					type: "item"
+				}
+			]
+			x: 10.55d
+			y: 13.575d
+		}
+		{
+			dependencies: [
+				"1EC7A0BA74862403"
+			]
+			description: [
+				"{eternalcraft.q.airs.radar.f}"
+			]
+			id: "6834376EAA8C3FD0"
+			rewards: [
+				{
+					id: "5E3F61C752CEBD15"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "235456D5E5462D7C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E799D9F5686D380"
+					item: "create_radar:radar_bearing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.radar.title}"
+			x: 1.6d
+			y: 15.525d
+		}
+		{
+			dependencies: [
+				"6834376EAA8C3FD0"
+			]
+			description: [
+				"{eternalcraft.q.airs.ecran_radar.f}"
+			]
+			id: "142603B6C815A9C9"
+			rewards: [
+				{
+					id: "38B58FA9E7C62430"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1054219691A6C9E4"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B397722C3A27381"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1AF2BD63584E4DAE"
+					item: "create_radar:monitor"
+					type: "item"
+				}
+				{
+					id: "1681CA6BB7A015C8"
+					item: "create_radar:data_link"
+					type: "item"
+				}
+				{
+					id: "16EC95DADB429000"
+					item: "create_radar:radar_receiver_block"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.ecran_radar.title}"
+			x: 3.2d
+			y: 15.525d
 		}
 	]
 	subtitle: [

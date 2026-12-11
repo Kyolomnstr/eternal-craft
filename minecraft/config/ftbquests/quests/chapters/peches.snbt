@@ -39,6 +39,17 @@
 			x: 13.65d
 			y: 4.0d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.peches.sec3}"
+			]
+			image: "eternalcraft:textures/quests/lune_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 18.0d
+			y: 4.0d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -548,6 +559,12 @@
 					table_id: 2031746556941228201L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "145F1379C1DFFF81"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -698,6 +715,1116 @@
 			title: "{eternalcraft.q.peches.roseau.title}"
 			x: 16.7d
 			y: 5.35d
+		}
+		{
+			dependencies: [
+				"14BDFDB2AE3384F0"
+			]
+			description: [
+				"{eternalcraft.q.peches.organes.f}"
+			]
+			hide_dependency_lines: true
+			id: "10AF4DA0E67A6B59"
+			rewards: [
+				{
+					id: "1CAD9031B2978B01"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E44E056558D9CB4"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "19D54B4EDA3FE211"
+					item: "sons_of_sins:spider_heart"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peches.organes.title}"
+			x: 19.45d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4DF0A28C246D4032"
+			optional: true
+			rewards: [
+				{
+					id: "1AAF21A704467B8D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FC00DFE43BAD68A"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17BB1586EA533E8C"
+					item: "sons_of_sins:heart"
+					type: "item"
+				}
+			]
+			x: 21.05d
+			y: 3.475d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10ACFB3ADC775D1F"
+			optional: true
+			rewards: [
+				{
+					id: "1CDC4AAC5671A151"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2EDC5F2F364D4A15"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B8F25509AB52BEF"
+					item: "sons_of_sins:spider_heart"
+					type: "item"
+				}
+			]
+			x: 22.1d
+			y: 3.475d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "68FC8F5151D90832"
+			optional: true
+			rewards: [
+				{
+					id: "1DEB30A99F8403A2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1AAD1D4617FD8261"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18156D99467BC51B"
+					item: "sons_of_sins:ice_heart"
+					type: "item"
+				}
+			]
+			x: 23.15d
+			y: 3.475d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "576141D3602FBF1C"
+			optional: true
+			rewards: [
+				{
+					id: "1F8AF58B6DDFC0FE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D353595729130F1"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16A8F48936C441B6"
+					item: "sons_of_sins:blazing_heart"
+					type: "item"
+				}
+			]
+			x: 24.2d
+			y: 3.475d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15699D2D0441CFF0"
+			optional: true
+			rewards: [
+				{
+					id: "191A1726BB9B8469"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C391F9EE2147FB8"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CDE7BFFAFEB6BF7"
+					item: "sons_of_sins:ribs"
+					type: "item"
+				}
+			]
+			x: 25.25d
+			y: 3.475d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2350FA7FF50DD2E2"
+			optional: true
+			rewards: [
+				{
+					id: "1E61725A3314181F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EBD51BEB98804B5"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16432930E1348E4A"
+					item: "sons_of_sins:creeper_ribs"
+					type: "item"
+				}
+			]
+			x: 26.3d
+			y: 3.475d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7863F9AF125249EF"
+			optional: true
+			rewards: [
+				{
+					id: "173A4B0447584FA9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D8C4354E1E432C9"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "101613DFAA48FEBC"
+					item: "sons_of_sins:charged_creeper_ribs"
+					type: "item"
+				}
+			]
+			x: 21.05d
+			y: 4.525d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "24E7F8FA5AEBA095"
+			optional: true
+			rewards: [
+				{
+					id: "161DA32E02DD1270"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "161F73F94F3B341B"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19944AAA2E8B19F3"
+					item: "sons_of_sins:muscle"
+					type: "item"
+				}
+			]
+			x: 22.1d
+			y: 4.525d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F0B62173C87B6EB"
+			optional: true
+			rewards: [
+				{
+					id: "76740683EF8D348C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E18D02A46C652E8"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "160AE8EE020FEF91"
+					item: "sons_of_sins:enderman_muscle"
+					type: "item"
+				}
+			]
+			x: 23.15d
+			y: 4.525d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DC5EEC00B10C2E2"
+			optional: true
+			rewards: [
+				{
+					id: "17611380FA75CD31"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "185A004DF49AA28D"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "61F27F77AEC4A105"
+					item: "sons_of_sins:ravager_muscle"
+					type: "item"
+				}
+			]
+			x: 24.2d
+			y: 4.525d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1435E500FD28C600"
+			optional: true
+			rewards: [
+				{
+					id: "1EDA2DC23084528B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18034EF025A0EF31"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "634A7C6832CC00C5"
+					item: "sons_of_sins:strider_muscle"
+					type: "item"
+				}
+			]
+			x: 25.25d
+			y: 4.525d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C96EEA3DBB75EBF"
+			optional: true
+			rewards: [
+				{
+					id: "1E66B7DFC60A772A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "64A0E12AD8460EFA"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "391501419D26C495"
+					item: "sons_of_sins:golem_cuirass"
+					type: "item"
+				}
+			]
+			x: 26.3d
+			y: 4.525d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+				"1C02D9EF62A4E3F9"
+			]
+			description: [
+				"{eternalcraft.q.peches.pecheur.f}"
+			]
+			hide_dependency_lines: true
+			id: "157B15FEE2BD1258"
+			rewards: [
+				{
+					id: "1F807F745DB91454"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A99E95D60737FB3"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "35CBF8A423D4B5AA"
+					item: "sons_of_sins:sinful_pickaxe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peches.pecheur.title}"
+			x: 21.05d
+			y: 7.275d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6E0B6FF824C9B020"
+			optional: true
+			rewards: [
+				{
+					id: "5DBF554539ABB005"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B60409E85577CC7"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7C782E5153DE2954"
+					item: "sons_of_sins:flesh_sword"
+					type: "item"
+				}
+			]
+			x: 22.65d
+			y: 6.225d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AF28A67D2A95A9E"
+			optional: true
+			rewards: [
+				{
+					id: "59CFACD81E5566E3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "64C593B23C44405D"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A6FF30DBD6E0D6B"
+					item: "sons_of_sins:flesh_pickaxe"
+					type: "item"
+				}
+			]
+			x: 23.7d
+			y: 6.225d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1642CADB80002687"
+			optional: true
+			rewards: [
+				{
+					id: "7B16AB617DD0BD81"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "64D875616AC4B5EF"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4D3623C345D0A5CE"
+					item: "sons_of_sins:flesh_axe"
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 6.225d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2122FDAF913AFA15"
+			optional: true
+			rewards: [
+				{
+					id: "12FFCFAD31A52D5E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3852AF6DBB28027B"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2C942F83D6D069D8"
+					item: "sons_of_sins:flesh_shovel"
+					type: "item"
+				}
+			]
+			x: 25.8d
+			y: 6.225d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D53F779A3E536E4"
+			optional: true
+			rewards: [
+				{
+					id: "1229584DEEF130EF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "230E76A4C9BA2131"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "322B6D19A0215A7D"
+					item: "sons_of_sins:flesh_hoe"
+					type: "item"
+				}
+			]
+			x: 26.85d
+			y: 6.225d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1268506D945A468F"
+			optional: true
+			rewards: [
+				{
+					id: "1D4D7124C8CC0E24"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7F433F4A38901DB7"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4C3ED0D96D91279A"
+					item: "sons_of_sins:osseous_sword"
+					type: "item"
+				}
+			]
+			x: 22.65d
+			y: 7.275d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15FA2540C4D02003"
+			optional: true
+			rewards: [
+				{
+					id: "61C948E8DF8B6997"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13BF33D11C05E30D"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "31B634F739195A64"
+					item: "sons_of_sins:osseous_pickaxe"
+					type: "item"
+				}
+			]
+			x: 23.7d
+			y: 7.275d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19FBA192C4E2DB5B"
+			optional: true
+			rewards: [
+				{
+					id: "1C1735B17B1D2744"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13508D3386248D44"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B5F1EC31EF195B7"
+					item: "sons_of_sins:osseous_axe"
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 7.275d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B93772281A51C99"
+			optional: true
+			rewards: [
+				{
+					id: "18EA6D39A13A5CA4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "16D4F848B5FAD87F"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13F6B9F9CF224090"
+					item: "sons_of_sins:osseous_shovel"
+					type: "item"
+				}
+			]
+			x: 25.8d
+			y: 7.275d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A2E34EAB12FE644"
+			optional: true
+			rewards: [
+				{
+					id: "590B8FD6A610AEC8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CEE2916F54860C1"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18F4DF7F6224684E"
+					item: "sons_of_sins:osseous_hoe"
+					type: "item"
+				}
+			]
+			x: 26.85d
+			y: 7.275d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "64E0D1FCABC90F28"
+			optional: true
+			rewards: [
+				{
+					id: "1EFA1E94BBD89595"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "66848438153BA832"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1764E36A054524AD"
+					item: "sons_of_sins:sinful_sword"
+					type: "item"
+				}
+			]
+			x: 22.65d
+			y: 8.325d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3E1E37ECB473FF5C"
+			optional: true
+			rewards: [
+				{
+					id: "1B00316D3C1B4D1F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "32FC61496155538B"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A98C57D8B46116B"
+					item: "sons_of_sins:sinful_pickaxe"
+					type: "item"
+				}
+			]
+			x: 23.7d
+			y: 8.325d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CE391816A864999"
+			optional: true
+			rewards: [
+				{
+					id: "22B82C6F65FBBF5E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "100A3849FEED1998"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E602387DAC69993"
+					item: "sons_of_sins:sinful_axe"
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 8.325d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A11E328A6A6851C"
+			optional: true
+			rewards: [
+				{
+					id: "1E1A1AB5435ACA27"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18D121C6AB650D7B"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10D05C9A591CABBD"
+					item: "sons_of_sins:sinful_shovel"
+					type: "item"
+				}
+			]
+			x: 25.8d
+			y: 8.325d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "635F5E30B38AD7DC"
+			optional: true
+			rewards: [
+				{
+					id: "4D37520518CE86E2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1598B5EA6E73D2FE"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5C3BEDAA5822E44B"
+					item: "sons_of_sins:sinful_hoe"
+					type: "item"
+				}
+			]
+			x: 26.85d
+			y: 8.325d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+			]
+			description: [
+				"{eternalcraft.q.peches.demise.f}"
+			]
+			id: "10856EC566EE93A4"
+			optional: true
+			rewards: [
+				{
+					id: "1CD67FA5E610C18C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "272DBEB64967326E"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "524B8CABEED81F87"
+					item: "sons_of_sins:flesh_of_demise"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peches.demise.title}"
+			x: 21.05d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"157B15FEE2BD1258"
+			]
+			description: [
+				"{eternalcraft.q.peches.outil_changeant.f}"
+			]
+			id: "1624B11D0FC0D156"
+			rewards: [
+				{
+					id: "12D612628A70B80A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "65A14882C4DB0C0E"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B2022C3B6DF871E"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1267E23096F22717"
+					item: "sons_of_sins:shape_shifting_tool"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peches.outil_changeant.title}"
+			x: 22.65d
+			y: 10.275d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+				"129EFB8BCD9594BF"
+			]
+			description: [
+				"{eternalcraft.q.peches.marionnette.f}"
+			]
+			hide_dependency_lines: true
+			id: "159EB9B85E474F75"
+			rewards: [
+				{
+					id: "1083C2AFCAA1E10D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "6E2AF6E99FDCC885"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18A9704E3362E7B4"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5D06073BAD9300E6"
+					item: "sons_of_sins:puppet_of_strife"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peches.marionnette.title}"
+			x: 21.05d
+			y: 13.725d
+		}
+		{
+			dependencies: [
+				"10AF4DA0E67A6B59"
+				"129EFB8BCD9594BF"
+			]
+			description: [
+				"{eternalcraft.q.peches.disque_peches.f}"
+			]
+			hide_dependency_lines: true
+			id: "3741B2778FFC880C"
+			optional: true
+			rewards: [
+				{
+					id: "1C5544AB3E1CDF5D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1EED600281F7F36D"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1320EDED4C12EDA1"
+					item: "sons_of_sins:sins_music_disc"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peches.disque_peches.title}"
+			x: 21.05d
+			y: 15.45d
 		}
 	]
 	subtitle: [

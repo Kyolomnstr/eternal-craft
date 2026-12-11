@@ -39,6 +39,39 @@
 			x: 8.85d
 			y: 2.725d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.ordinateurs.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 14.8d
+			y: 2.725d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.ordinateurs.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 19.15d
+			y: 2.725d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.ordinateurs.sec5}"
+			]
+			image: "eternalcraft:textures/quests/soleil_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 23.5d
+			y: 2.725d
+		}
 	]
 	order_index: 3
 	quest_links: [ ]
@@ -360,6 +393,12 @@
 					table_id: 2015607439924234350L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1BF9FE22252A8507"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -626,6 +665,12 @@
 					table_id: 2015607439924234350L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "11812F9789165CF5"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -639,6 +684,401 @@
 			title: "{eternalcraft.q.ordinateurs.tableau_bord.title}"
 			x: 13.5d
 			y: 4.15d
+		}
+		{
+			dependencies: [
+				"13A767D601A4A0AF"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.cable.f}"
+			]
+			hide_dependency_lines: true
+			id: "15E7485ADC2C2206"
+			rewards: [
+				{
+					id: "128795AE27A6E69B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5E2A7BFA9B27B1B9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "10597B0A382C37AF"
+					item: "computercraft:cable"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.cable.title}"
+			x: 16.25d
+			y: 2.725d
+		}
+		{
+			dependencies: [
+				"15E7485ADC2C2206"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.modem_end.f}"
+			]
+			id: "1566C6100919D2E8"
+			rewards: [
+				{
+					id: "55A37070A9AE0D0A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3799F5C357F0519D"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DBD95D62BBF7417"
+					item: "computercraft:wireless_modem_advanced"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.modem_end.title}"
+			x: 17.85d
+			y: 0.45d
+		}
+		{
+			dependencies: [
+				"15E7485ADC2C2206"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.relais.f}"
+			]
+			id: "10031509DC1BBDE6"
+			rewards: [
+				{
+					id: "11495D8E80C84373"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7ACF2F86AD043DB8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6FBBB13DF8BDE352"
+					item: "computercraft:redstone_relay"
+					type: "item"
+				}
+				{
+					id: "1CFC68D0431956AF"
+					item: "advancedperipherals:redstone_integrator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.relais.title}"
+			x: 17.85d
+			y: 1.925d
+		}
+		{
+			dependencies: [
+				"15E7485ADC2C2206"
+				"4187AB6A7560461D"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.poche_avancee.f}"
+			]
+			hide_dependency_lines: true
+			id: "6E91C8ADC3E1BFEC"
+			rewards: [
+				{
+					id: "1087809500BA8E71"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19165A92A17B2813"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1CC5555272E03683"
+					item: "computercraft:pocket_computer_advanced"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.poche_avancee.title}"
+			x: 17.85d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"15E7485ADC2C2206"
+				"11A27305D789CFAB"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.ecran_geant.f}"
+			]
+			hide_dependency_lines: true
+			id: "27C4F7BF24F654D0"
+			rewards: [
+				{
+					id: "19617B1BF404FF1E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4273B0CCB31CF2D9"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 12L
+					id: "387565A02111F7E1"
+					item: "computercraft:monitor_advanced"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.ecran_geant.title}"
+			x: 17.85d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"111CD76D481B9AE1"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.lecteur_blocs.f}"
+			]
+			hide_dependency_lines: true
+			id: "668B341553E8AD53"
+			rewards: [
+				{
+					id: "12E94218A025A7D4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "179963A63F2E58C3"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1D15FFE9318CEBF7"
+					item: "advancedperipherals:block_reader"
+					type: "item"
+				}
+				{
+					id: "2FEC10D0091B9EDB"
+					item: "advancedperipherals:energy_detector"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.lecteur_blocs.title}"
+			x: 20.6d
+			y: 2.725d
+		}
+		{
+			dependencies: [
+				"668B341553E8AD53"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.memoire.f}"
+			]
+			id: "1B6C14E9CA71CB58"
+			rewards: [
+				{
+					id: "143E4375BA68CCFA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "73280A9B3BE9665E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6BD99D8FA927ED88"
+					item: "advancedperipherals:memory_card"
+					type: "item"
+				}
+				{
+					id: "192BF6A9613B59D5"
+					item: "advancedperipherals:nbt_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.memoire.title}"
+			x: 22.2d
+			y: 1.988d
+		}
+		{
+			dependencies: [
+				"668B341553E8AD53"
+				"1388A8DC43189C75"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.controle_chunk.f}"
+			]
+			hide_dependency_lines: true
+			id: "20C6A7A98CE46D9C"
+			rewards: [
+				{
+					id: "15172E8E3F34EF64"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "65B143BADE32ECAF"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1AF35ADC74A3D91C"
+					item: "advancedperipherals:chunk_controller"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.controle_chunk.title}"
+			x: 22.2d
+			y: 3.463d
+		}
+		{
+			dependencies: [
+				"5BB8163E645F00A0"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.noyau_faible.f}"
+			]
+			hide_dependency_lines: true
+			id: "6E26C793F533ED26"
+			rewards: [
+				{
+					id: "10BDC33559E9BC69"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "766E920A0554D0C6"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B14F1AA6DA90C9F"
+					item: "advancedperipherals:weak_automata_core"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.noyau_faible.title}"
+			x: 24.95d
+			y: 2.725d
+		}
+		{
+			dependencies: [
+				"6E26C793F533ED26"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.noyau_elevage.f}"
+			]
+			id: "1BADDE69FA64A2EE"
+			rewards: [
+				{
+					id: "1EED028452C25676"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "151077B7FEFC92EE"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B8D43B0C3E08C62"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1DF43B7DCF52C34B"
+					item: "advancedperipherals:husbandry_automata_core"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.noyau_elevage.title}"
+			x: 26.55d
+			y: 1.8d
+		}
+		{
+			dependencies: [
+				"6E26C793F533ED26"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.noyau_end.f}"
+			]
+			id: "15703EC860A16D74"
+			rewards: [
+				{
+					id: "46C65BF0EBA09FD1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "246A9522CB213BD5"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12359775377DFB26"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7EF97A200C5CD846"
+					item: "advancedperipherals:end_automata_core"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.noyau_end.title}"
+			x: 26.55d
+			y: 3.65d
 		}
 	]
 	subtitle: [
