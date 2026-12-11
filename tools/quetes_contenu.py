@@ -203,7 +203,7 @@ def usines(M):
     c.a("sequence", "Assemblage séquencé", "create:precision_mechanism", ["deployeur", "remplisseur"], 1,
         "Plusieurs étapes, dans l'ordre, sur un tapis. C'est ainsi que naît la précision.")
     c.a("moteur", "Le moteur électrique", ["createaddition:electric_motor", "createaddition:alternator"], "sequence", 2,
-        "Create Crafts & Additions transforme la rotation en électricité, et inversement.")
+        "Create Crafts and Additions transforme la rotation en électricité, et inversement.")
     c.a("laminoir", "Le laminoir", "createaddition:rolling_mill", "moteur", 1, "Des plaques, des tiges, des fils.")
     c.a("trancheur", "Le trancheur", "sliceanddice:slicer", "deployeur", 1, "Pour automatiser la cuisine de Farmer's Delight.")
     c.a("enchantement", "Enchanter à la chaîne", "create_enchantment_industry:blaze_enchanter", "remplisseur", 2,
@@ -497,7 +497,7 @@ def malum(M):
 
 
 def forbidden(M):
-    c = _ch(M, "forbidden", "lune", "Forbidden & Arcanus", "forbidden_arcanus:hephaestus_forge",
+    c = _ch(M, "forbidden", "lune", "Forbidden et Arcanus", "forbidden_arcanus:hephaestus_forge",
             "Forges anciennes, reliques et métaux interdits.", True)
     c.a("cristal", "Le cristal arcanique", ("forbidden_arcanus:arcane_crystal", 4), (), 1,
         "Un cristal qui pulse doucement, caché dans la roche.")

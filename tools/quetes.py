@@ -55,6 +55,41 @@ def snbt(v, ind: int = 0) -> str:
     raise TypeError(v)
 
 
+def check_format(v, where: str = "") -> list[str]:
+    """Reproduit les regles du lecteur de texte de FTB Library : un & doit etre suivi d'un code
+    (0-9, a-f, k-o, r, #) ou ecrit \\& ; pas d'accolade isolee (substitution {cle})."""
+    errs: list[str] = []
+    if isinstance(v, dict):
+        for k, x in v.items():
+            errs += check_format(x, f"{where}/{k}")
+    elif isinstance(v, list):
+        for n, x in enumerate(v):
+            errs += check_format(x, f"{where}[{n}]")
+    elif isinstance(v, str):
+        i, depth = 0, 0
+        while i < len(v):
+            ch = v[i]
+            if ch == "\\":
+                i += 2
+                continue
+            if ch == "&":
+                nxt = v[i + 1] if i + 1 < len(v) else ""
+                if not nxt or nxt.lower() not in "0123456789abcdefklmnor#":
+                    errs.append(f"{where}: & invalide dans {v!r}")
+            elif ch == "{":
+                depth += 1
+                if depth > 1:
+                    errs.append(f"{where}: accolades imbriquees dans {v!r}")
+            elif ch == "}":
+                depth -= 1
+                if depth < 0:
+                    errs.append(f"{where}: accolade fermante isolee dans {v!r}")
+            i += 1
+        if depth > 0:
+            errs.append(f"{where}: accolade non fermee dans {v!r}")
+    return errs
+
+
 class Raw:
     def __init__(self, s: str):
         self.s = s
@@ -547,6 +582,11 @@ def main(argv: list[str]):
             missing += sorted(f"[dimension] {d}" for d in DIMS if d not in known_ents)
         if missing:
             raise SystemExit("introuvables dans le pack :\n  " + "\n  ".join(missing))
+    errs = [e for c in chaps for e in check_format({"title": c.title, "subtitle": c.subtitle, "quests": c.quests}, c.key)]
+    errs += [e for k, tb in TABLES.items() for e in check_format(tb["title"], k)]
+    errs += [e for k, g in GROUPS for e in check_format(g, k)]
+    if errs:
+        raise SystemExit("texte mal formate pour FTB Quests :\n  " + "\n  ".join(errs))
     for c in chaps:
         c.layout()
     if out.exists():
