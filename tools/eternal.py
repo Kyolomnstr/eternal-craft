@@ -179,7 +179,7 @@ def cmd_update(spec_path: str):
         else:
             fid = str(e["curseforge"])
             new_name = e["filename"]
-            data = get(f"https://mediafilez.forgecdn.net/files/{fid[:4]}/{int(fid[4:])}/{urllib.parse.quote(new_name)}")
+            data = get(f"https://mediafilez.forgecdn.net/files/{int(fid) // 1000}/{int(fid) % 1000}/{urllib.parse.quote(new_name)}")
             text = (
                 f"filename = {q(new_name)}\n{head}"
                 f"x-prismlauncher-release-type = 'release'\nx-prismlauncher-version-number = {q(new_name.removesuffix('.jar'))}\n\n"

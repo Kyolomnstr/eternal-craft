@@ -51,9 +51,9 @@ ServerEvents.recipes(event => {
   book_upgrade('ars_nouveau:apprentice_spell_book', [
     {item: 'ars_nouveau:novice_spell_book'},
     {item: 'forbidden_arcanus:obsidian_skull'},
-    {item: 'sullysmod:polished_jade'},
-    {item: 'sullysmod:polished_jade'},
-    {item: 'sullysmod:polished_jade'},
+    {item: 'sullysmod:jade'},
+    {item: 'sullysmod:jade'},
+    {item: 'sullysmod:jade'},
     {item: 'create:polished_rose_quartz'},
     {item: 'create:polished_rose_quartz'},
     {item: 'ars_nouveau:blaze_fiber'},

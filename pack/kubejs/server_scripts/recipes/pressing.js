@@ -31,12 +31,13 @@ ServerEvents.recipes(event => {
   const compressor = (output, input) => {
     event.custom({
       type: 'ad_astra:compressing',
-      input: Item.of(input).toJson(),
-      output: {
+      cookingtime: 200,
+      energy: 20,
+      ingredient: InputItem.of(input).ingredient.toJson(),
+      result: {
         id: OutputItem.of(output).item.id,
         count: OutputItem.of(output).item.count
-      },
-      cookTime: 200
+      }
     }).id(`${ID_PREFIX}ad_astra_compressing/${OutputItem.of(output).item.id.replace(':', '/')}_from_${InputItem.of(input).ingredient.first.id.replace(':', '_')}`);
   };
 

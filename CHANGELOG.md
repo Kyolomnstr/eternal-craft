@@ -1,5 +1,116 @@
 # Changelog Eternal Craft
 
+## 0.5.0 (2026-12-11)
+
+### Mises à jour de mods (lot C)
+
+Les grosses mises à jour qui attendaient d'être testées sur une copie du monde :
+
+- **TaCZ** 1.2.0 (+ addon et Tweaks) : beaucoup de nouvelles armes et accessoires.
+- **Create : Clockwork** 0.5.7 (+ Eureka 1.6.4 et le nouveau mod **Kelvin**, sorti du jar de Clockwork) :
+  nouveaux blocs (gimbal bearing, moteur Stirling), propulseurs refaits, quelques recettes changées.
+- **JEI** 15.75 (+ la nouvelle bibliothèque **MezzConfig**), et donc **Polymorph** 0.49.11.
+- **Farmer's Delight** 1.3.4 (+ Twilight's Flavors & Delight) : nouveaux blocs et plats ; le panier devient
+  panier en bambou / panier en bois.
+- **Open Parties and Claims** 0.34, et donc **Xaero's Minimap** 26.6 et **World Map** 1.47 : les commandes
+  s'appellent maintenant `/opac`, `/oclaims` et `/oparties`.
+- **MineColonies** passe de la snapshot à la version stable 1318 (+ Structurize, BlockUI, Domum Ornamentum).
+- **Sophisticated Backpacks / Storage** et leur bibliothèque, **Tetra**, **The Bumblezone**, **Aquamirae**,
+  **FancyMenu**, **Integrated Dynamics** (et sa suite), **Raised**, **Joy of Painting**, **Music Maker**,
+  **Goblin Traders**, **Simple Voice Chat**, **AllTheLeaks**, et d'autres (liste complète plus bas).
+- **Sully's Mod** 3.3, **Every Compat** 2.9.30, **Critters and Companions** et **Right Click Harvest** :
+  vérifiés sur la copie du monde, aucun de leurs blocs ou objets supprimés n'y était posé ou rangé.
+
+### Gardé à son ancienne version
+
+- **Galosphere** reste en 1.4.1 : la 1.5 supprime le baromètre, la balance en argent et le modèle
+  d'amélioration en argent. Il y en a dans le monde (2 modèles rangés dans le réseau ME, une balance dans une
+  structure) : ils auraient disparu.
+- **Simple Discord RPC** et **CraterLib** restent en 4.0.1 / 2.1.4 : leurs nouvelles versions font planter le
+  jeu au démarrage.
+
+### Réglages
+
+- Every Compat 2.9.30 ajoute un module pour Rechiseled qui crée environ 8 500 nouveaux blocs (variantes
+  ciselées de chaque bois) : le jeu manquait de mémoire au chargement. Ce module est désactivé ; ces blocs
+  n'existaient pas avant, rien ne disparaît.
+- La configuration de JEI passe au nouveau format (dossier `config/jei/client`) ; les anciens réglages du pack
+  sont repris.
+
+### Corrigé
+
+- Les recettes du compresseur d'Ad Astra ajoutées par le pack (plaques à partir de lingots) ne se chargeaient
+  pas : elles fonctionnent maintenant.
+- Polissage du jade de Sully's Mod (meule et papier de verre) adapté au nouveau nom du jade.
+
+Testé sur une copie du monde du serveur (serveur dédié) et en client. Le livre de quêtes est inchangé :
+tous ses objets existent toujours.
+
+### Mods ajoutes
+
+- Kelvin (1.20.1-0.5.2-forge)
+- MezzConfig (0.7.3)
+
+### Mods mis a jour
+
+- [TaCZ] Timeless and Classics Zero Guns : tacz-1.20.1-1.1.8-hotfix.jar -> 1.2.0-hotfix
+- AEInfinityBooster : AEInfinityBooster v1.20.1-1.0.0+51 -> aeinfinitybooster-forge-2.1.2-mc1.20.1
+- AllTheLeaks (Memory Leak Fix) : alltheleaks-0.1.3-beta+1.20.1-forge.jar -> alltheleaks-1.1.6-1.20.1-forge
+- Almanac Lib : almanac-1.20.x-forge-1.0.2.jar -> 1.26.11.1
+- Aquamirae [Forge Edition] : Aquamirae 6.0.0 -> 6.4.0
+- BlockUI : blockui-1.20.1-1.0.190-snapshot.jar -> blockui-1.20.1-1.0.193
+- Chunk Sending : chunksending-1.20.1-2.8.jar -> chunksending-1.20.1-4.1
+- Clockwork : 1.20.1-forge-0.5.6 -> 1.20.1-forge-0.5.7.2
+- Create: Dragons Plus : Create: Dragons Plus 1.11.7 for Create 1.20.1-6.0.8 -> 1.11.9
+- Create: Enchantment Industry : Create: Enchantment Industry 2.5.2 for Create 6.0.8-291 -> 2.5.4b
+- Critters and Companions : [Forge] Critters and Companions 2.7.0 -> 2.7.2
+- Cyclops Core : CyclopsCore-1.20.1-1.19.10.jar -> CyclopsCore-1.20.1-1.22.5
+- Domum Ornamentum : domum_ornamentum-1.20.1-1.0.303-snapshot-universal.jar -> domum_ornamentum-1.20.1-1.0.304-snapshot-universal
+- Every Compat (Wood Good) : 1.20-2.9.24-forge -> 1.20-2.9.30-forge
+- FancyMenu : [Forge] v3.5.0 MC 1.20.1 -> 3.11.2-1.20.1-forge
+- Farmer's Delight : Farmer's Delight 1.2.7 - 1.20.1 -> 1.20.1-1.3.4
+- Farsight [Forge/Neo] : farsight-1.20.1-3.7.jar -> farsight-1.20.1-5.8
+- Framework : Framework 0.7.15 -> framework-forge-1.20.1-0.8.0
+- Global Packs : Global Packs - Forge - 1.19.4 - v1.16.2 -> globalpacks-forge-1.20.1-19.3.7
+- Goblin Traders : Goblin Traders 1.9.3 -> goblintraders-forge-1.20.1-1.11.5
+- Integrated Crafting : IntegratedCrafting-1.20.1-1.1.11.jar -> IntegratedCrafting-1.20.1-1.4.11
+- Integrated Dynamics : IntegratedDynamics-1.20.1-1.25.6.jar -> IntegratedDynamics-1.20.1-1.31.5
+- Integrated Terminals : IntegratedTerminals-1.20.1-1.6.6.jar -> IntegratedTerminals-1.20.1-1.7.2
+- Integrated Tunnels : IntegratedTunnels-1.20.1-1.8.36.jar -> IntegratedTunnels-1.20.1-1.10.1
+- Joy of Painting : Forge 1.20.1 - Version 1.0.1 -> 1.20.1-2.0.0
+- Just Enough Items (JEI) : 15.20.0.106 for Forge 1.20.1 -> 15.75.0.244
+- KubeJS Create : KubeJS Create Forge 2001.2.5-build.2 -> 2001.3.0-build.8+forge
+- Let Me Despawn : letmedespawn-1.20.x-forge-1.5.0.jar -> 1.26.11.1
+- MineColonies : minecolonies-1.20.1-1.1.1278-snapshot.jar -> minecolonies-1.20.1-1.1.1318
+- Music Maker : Forge 1.20.1 - Version 1.0.2 -> 1.20.1-1.2.0
+- mutil : mutil-1.20.1-6.2.0.jar -> 6.3.0
+- Obscure API [Forge Edition] : Obscure API 15 -> 18
+- Open Parties and Claims : b0.24.0 for Forge 1.20(.1) -> forge-1.20.1-0.34.1
+- Polymorph (Fabric/Forge/Quilt) : 0.49.9+1.20.1 -> 0.49.11+1.20.1
+- Raised : Raised 4.0.1 (Forge 1.20.1) -> Forge-1.20.1-6.0.3
+- RightClickHarvest : V4.5.3+1.20.1 (Forge 1.20.1) -> 4.7.2+1.20.1
+- Serene Seasons Plus : Forge-1.20.1-5.1.2 -> Forge-Version-sereneseasonsplus-1.20.1-5.2.4.1
+- Simple Voice Chat : [FORGE][1.20.1] Simple Voice Chat 1.20.1-2.6.22 -> voicechat-forge-1.20.1-2.6.27
+- Sophisticated Backpacks : sophisticatedbackpacks-1.20.1-3.24.67.2109.jar -> sophisticatedbackpacks-1.20.1-3.26.26.2283
+- Sophisticated Backpacks Create Integration : sophisticatedbackpackscreateintegration-1.20.1-0.1.9.151.jar -> sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193
+- Sophisticated Core : sophisticatedcore-1.20.1-1.3.83.2295.jar -> sophisticatedcore-1.20.1-1.5.47.2523
+- Sophisticated Storage : sophisticatedstorage-1.20.1-1.4.85.2124.jar -> sophisticatedstorage-1.20.1-1.5.28.2262
+- Sophisticated Storage Create Integration : sophisticatedstoragecreateintegration-1.20.1-0.1.24.221.jar -> sophisticatedstoragecreateintegration-1.20.1-0.1.29.261
+- Structurize : structurize-1.20.1-1.0.818.jar -> structurize-1.20.1-1.0.826
+- Sullys Mod : 3.2.1-beta -> 3.3.1-beta
+- TaCZ addon : taczaddon-1.1.8.1-hotfix5-forge-1.20.1.jar -> 1.2.0
+- TaCZ Tweaks : TaCZ Tweaks 2.14.2 for TaCZ 1.1.8 -> 2.15.0
+- Tetra : tetra-1.20.1-6.9.0.jar -> 6.17.0
+- tetracelium : tetracelium-1.20.1-1.3.1.jar -> 1.3.2
+- Tetranomicon : Tetranomicon 1.6.1 - 1.20.1 -> tetranomicon-1.6.2-1.20.1
+- The Bumblezone (NeoForge/Forge) : The Bumblezone v7.13.4 (1.20.1 MC Forge) -> 7.20.1+1.20.1-forge
+- Twilight's Flavors & Delight : twilightdelight-2.0.13.jar -> twilightdelight-2.2.10
+- VS Eureka Mod : [Forge 1.20.1] v1.6.3 -> 1.20.1-forge-1.6.4
+- Xaero's Minimap : 25.2.0_Forge_1.20 -> forge-1.20.1-26.6.0
+- Xaero's World Map : 1.39.4_Forge_1.20 -> forge-1.20.1-1.47.0
+
+369 mods actifs.
+
 ## 0.4.0 (2026-12-09)
 
 ### Le livre de quêtes
