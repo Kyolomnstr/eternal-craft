@@ -676,6 +676,9 @@ def need_bootstrap() -> Path:
     return BOOTSTRAP
 
 
+CLIENT_JVM_ARGS = "-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=130 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1NewSizePercent=28 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:+PerfDisableSharedMem -XX:+UseStringDeduplication"
+
+
 def client_instance_cfg() -> str:
     return "\n".join([
         "[General]",
@@ -684,8 +687,11 @@ def client_instance_cfg() -> str:
         f"name={PACK_NAME}",
         "iconKey=eternal_craft",
         "OverrideMemory=true",
-        "MinMemAlloc=512",
-        "MaxMemAlloc=9112",
+        "MinMemAlloc=2048",
+        "MaxMemAlloc=8192",
+        # Arguments Java 17 conseilles (G1, pauses courtes) ; repris dans le changelog 0.6.0.
+        "OverrideJavaArgs=true",
+        f"JvmArgs={CLIENT_JVM_ARGS}",
         "OverrideCommands=true",
         # Format QSettings : valeur entre guillemets, guillemets internes echappes, sinon
         # Prism lit `$INST_JAVA-jar ...` (guillemets perdus) et la commande echoue.
@@ -712,8 +718,8 @@ def build_client_zip(version: str) -> Path:
         if (MC / "icon.png").is_file():
             z.write(MC / "icon.png", "eternal_craft.png")
         z.write(need_bootstrap(), "minecraft/packwiz-installer-bootstrap.jar")
-        # Reglages conseilles (distance de simulation 6, de rendu 10) ; le reste reste par defaut.
-        z.writestr("minecraft/options.txt", "renderDistance:10\nsimulationDistance:6\n")
+        # Reglages conseilles (rendu 8 avec les shaders, simulation 6) ; le reste reste par defaut.
+        z.writestr("minecraft/options.txt", "renderDistance:8\nsimulationDistance:6\nentityShadows:false\n")
     return out
 
 

@@ -23,8 +23,9 @@ installe Forge, met le pack à jour à chaque démarrage (sans les mods purement
 ## Crédits
 
 Base : [Valhelsia 6](https://www.curseforge.com/minecraft/modpacks/valhelsia-6) (menus, packs de ressources Valhelsia).
-Shaders : Complementary Reimagined / Unbound / Shaders et Spooklementary, par Complementary Development
+Shaders : Complementary Reimagined / Unbound et Spooklementary, par Complementary Development
 (redistribués selon leur licence ; tout problème lié à leur usage dans ce pack relève de l'auteur du pack).
+MakeUp - Ultra Fast, par Javier Garduño (LGPL 3.0).
 Packs de ressources de xali (CC BY-NC 4.0).
 
 ## Ce que contient le dépôt

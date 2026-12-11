@@ -1114,7 +1114,7 @@ hash = "dfae4a12bf924a5e12380032ff257ec535c6b003fef539a3893adb05c0a69c56"
 
 [[files]]
 file = "config/artifacts/common.json5"
-hash = "2936143a8d2b7e3fb4f31cb2824c362eba11a0f0f79a2bb31d3d399454a42f41"
+hash = "f7735184f2e10b00e7ad6b0ca3f8054f127021772945022530d90e04cc8487c6"
 
 [[files]]
 file = "config/atmospheric-common.toml"
@@ -1146,7 +1146,7 @@ hash = "2e83e8a8f8e120214aeb50f55eb08f26c53b90e841c1949a9b7ca400f6c34088"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "4b15cfda6c28b1c442438a7e8ef9da04874d10171f74e20edee57c4312fca088"
+hash = "cba0ad262d1c3ba9d6ca00bcf4643316c22cb4a9cef91e6bb350f85406bda3d0"
 
 [[files]]
 file = "config/berry_good-common.toml"
@@ -1510,7 +1510,7 @@ hash = "e2e70f6e04d8f636c52148b16aa73a2cbf70e10ce92314feadfd286b453631c1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "009a12562dcfbd5607e76cd131d41a6447223105bcdb9d372fa8b1f08196c17d"
+hash = "27c8b4d17edbdd10729b873ebfafc8c87cf2801598d4b28d208017609772f575"
 
 [[files]]
 file = "config/disenchanting_table-client.toml"
@@ -2342,7 +2342,7 @@ hash = "ed5963ab9132632e89ea83f63f992f793f102d114b77938514d89d255a5754f7"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "12c5c5605095f109bc90294b068d3d6ab1601efa3b0f5420bd305f7524cbb883"
+hash = "4711c1047295ba07a6c5cf6a5ce824df900fcf563e8bbd4bb9d4fc23feff18bd"
 
 [[files]]
 file = "config/paintings-client.toml"
@@ -2497,6 +2497,14 @@ file = "config/serverconfigupdater-common.toml"
 hash = "50afd7f8c66163682e5451a3a1627776c00580943ea902c692041c6ddafa34dc"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "c270a8ac5b6ba97ce547a5e78fefdc31c5f3f780ecb0b9fc0fdc0c560eadfd36"
+
+[[files]]
+file = "config/servercore/optimizations.yml"
+hash = "299965ce464b4c0bb4a79dfd2dba2cdfd63f3360628b0d5b0d3b3988003f4f0d"
+
+[[files]]
 file = "config/simple-rpc/server-entries.toml"
 hash = "c0f805a22438339d68aacf46339f6f9d47cd9737ab0a6e4c8af3b772f7028849"
 
@@ -2538,7 +2546,7 @@ hash = "5a8b5e5eca6cee82b97a45811975a9487749803b714f9489e1741e51c60964d8"
 
 [[files]]
 file = "config/snowundertrees-common.toml"
-hash = "c554d592cbfb283aefeee5de67b89d84c51fdd305712d329b153beb7c9a7068a"
+hash = "61840126441ab922967bdcf50899909dec1057b55c2eb1fdc66d964d0a4b88dd"
 
 [[files]]
 file = "config/sodiumextras-client.toml"
@@ -3250,6 +3258,11 @@ hash = "dd052c61ee04940bc3c5dc3b6a93714b93ccad8fc2cfdd680434ec227bb6df8d"
 metafile = true
 
 [[files]]
+file = "mods/ai-improvements.pw.toml"
+hash = "f218e432c59a3568a8e91abd443d112cd6f76eeaf52adb94f5d388127e507923"
+metafile = true
+
+[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "2dfcd2103770caa065fce7a617da8c76350ee37f437009150d76b40990b82f28"
 metafile = true
@@ -3380,6 +3393,11 @@ hash = "8151493fdb605dfd92f86cf53b334b265fe224cf4ac1375b6663a07cec413c5a"
 metafile = true
 
 [[files]]
+file = "mods/async-locator.pw.toml"
+hash = "7ecbb925c476bf5e9e621a9271c41608eaa07045b9ad779d221721e2749f79d9"
+metafile = true
+
+[[files]]
 file = "mods/atmospheric.pw.toml"
 hash = "a8f94d1ee75ce432bb537617d274be0334ff3b6d1e550c7aed63aa95062ade19"
 metafile = true
@@ -3392,6 +3410,11 @@ metafile = true
 [[files]]
 file = "mods/bad-wither-no-cookie-reloaded.pw.toml"
 hash = "5cc875a404b5a1e9f114e84a8b573be42fe3995b013ade9125225af976e1735c"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "b16a56da1440367d5ed7874df8a1d2dc22ef3f20230d1ad8ef6fe163ddb28bb0"
 metafile = true
 
 [[files]]
@@ -3835,6 +3858,11 @@ hash = "d73a15593792148a71f92063b1fcd575c0d3ca6d9f6974cbb514fea3be427e20"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "f1ec182e03ef66f34881cea200756563e2951f46398a78447d0f7bf43ba0fdc9"
+metafile = true
+
+[[files]]
 file = "mods/etched.pw.toml"
 hash = "5768e20950e73667938e34667aeaf317a48db4bb204b16365db46c7fe9683238"
 metafile = true
@@ -4052,6 +4080,11 @@ metafile = true
 [[files]]
 file = "mods/iceberg.pw.toml"
 hash = "41177fd9335c0d00bba3fbe45026e34d7e8b021e5c171ab3188077c1d402534f"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "31f14494696d29dbc6bd2e1e2b43ba13aee96b45f4e0c12efecc6744927897cf"
 metafile = true
 
 [[files]]
@@ -4620,6 +4653,11 @@ hash = "287a6508a3cef3d7e83c3bfc4857a8a343f765ee78f9492f77b3f6f28376e8c3"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "f6015ae6517a6920b54adc51026640f7b7c975e4abe1a535d2e1d055880e6e8e"
+metafile = true
+
+[[files]]
 file = "mods/simple-backups.pw.toml"
 hash = "71a64392e3626c164219b3ddde2184787b06f00ae503af08b974fb7157be4d16"
 metafile = true
@@ -5059,32 +5097,28 @@ hash = "c8cc326760aa09539ad103c946d2d79d80a8767088b072cbe107a0894fe510db"
 preserve = true
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.1.1.zip.txt"
-hash = "d260b30f339767715a07898a93bacfab1ab63ccc60c43170573c03e5e891bb6a"
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip"
+hash = "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928"
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.4.zip"
-hash = "13af6c439ef8651916b18d2d658f134b07ce3c2e835d23d37d5d24c5d43284de"
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "b06e184860ce16b332ffadbdf7333c75b543422ac028207e17f25488cb64ab75"
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.4.zip.txt"
-hash = "c79dc29915c3f2e16b8bdec9c1bf69bc7b202885d54a6d594b1714e694061874"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip"
+hash = "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4"
 
 [[files]]
-file = "shaderpacks/ComplementaryShaders_r5.1.1+Valhelsia_r1.1.zip"
-hash = "07856a18c07415491d35442ea528184f0b30e8d6f0bb0f2bf30e78defc7c4ff5"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
+hash = "0a7444f1b49d87d67def31bbef0b7b19f44641946d1270f203b164ab8aff1bd8"
 
 [[files]]
-file = "shaderpacks/ComplementaryShaders_r5.1.1+Valhelsia_r1.1.zip.txt"
-hash = "2aa1fcc06abb47da861a159d78aea826a3984b39134de6caebcd68f068a2e61f"
+file = "shaderpacks/MakeUp-UltraFast-9.6b.zip"
+hash = "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206"
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip.txt"
-hash = "6f53ed9b90f5e1edc4f51983fd9464a8ed8beb96a02f67844a9c244fdbc104c8"
-
-[[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.4.zip"
-hash = "e8c87ded236db9db6b8072cb1b2db6738ce5e1503502e0047bba89e21400e2fa"
+file = "shaderpacks/MakeUp-UltraFast-9.6b.zip.txt"
+hash = "df8d91142083e4def7a933738e8b6c26ccc53252b91c487a9adf145359d25a7a"
 
 [[files]]
 file = "shaderpacks/Spooklementary_1.1.zip"

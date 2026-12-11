@@ -1,9 +1,9 @@
 version:3465
 enableVsync:false
 realmsNotifications:false
-renderDistance:12
-simulationDistance:12
-entityDistanceScaling:1.0
+renderDistance:8
+simulationDistance:6
+entityDistanceScaling:0.75
 guiScale:3
 maxFps:120
 mipmapLevels:0
@@ -19,3 +19,5 @@ soundCategory_neutral:1.0
 soundCategory_player:1.0
 soundCategory_ambient:0.5
 soundCategory_voice:1.0
+entityShadows:false
+biomeBlendRadius:1

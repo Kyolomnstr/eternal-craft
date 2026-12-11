@@ -1,5 +1,59 @@
 # Changelog Eternal Craft
 
+## 0.6.0 (2026-12-11)
+
+### Performances
+
+Version centrée sur la fluidité, côté serveur comme côté client. Rien n'est retiré du monde.
+
+- **Serveur** : **ServerCore** ajoute une « portée d'activation » : les monstres et animaux loin des joueurs
+  bougent moins souvent, et le serveur baisse tout seul la distance de simulation (jusqu'à 4) si ça rame.
+  Les habitants MineColonies, les villageois, les gardes et les familiers d'Ars Nouveau ne sont jamais
+  ralentis. Les contraptions Create et les vaisseaux restent actifs dans toute la distance de simulation.
+  Une limite de reproduction empêche les élevages géants (32 animaux du même type dans 64 blocs).
+- **AI Improvements** (IA des mobs plus légère) et **Async Locator** (les cartes au trésor et `/locate` ne
+  figent plus le serveur).
+- **Client** : **Entity Culling** (ne dessine plus ce qui est caché derrière les murs), **ImmediatelyFast**
+  (interface, textes et cartes plus rapides) et **BadOptimizations**.
+- **Snow Under Trees** n'ajoute plus de neige sous les arbres pendant les chutes de neige (il parcourait tous
+  les chunks à chaque tick) ; la neige posée à la génération reste.
+- Les mimics des campements d'Artifacts sont moins fréquents dans les nouveaux campements (35 % → 15 %).
+
+Mesure sur une copie du monde (serveur dédié, sans joueur) : **27,5 ms → 17 ms par tick** (−37 %).
+
+### Shaders
+
+- **Complementary Reimagined** passe en r5.10.1 et devient le shader activé par défaut, avec un réglage
+  équilibré : ombres courtes (96 blocs), reflets simples, anticrénelage FXAA. Mesuré à **50 FPS en moyenne**
+  (60 max avec la synchro verticale) sur une GTX 1050 en distance de rendu 8.
+- **MakeUp - Ultra Fast** est ajouté comme alternative légère si les FPS chutent. **Complementary Unbound**
+  passe aussi en r5.10.1.
+- Pour changer : Options → Vidéo → Packs de shaders (ou touche **O**). La touche **K** coupe/rallume les shaders.
+
+### Réglages conseillés
+
+- **Mémoire (Prism → Modifier l'instance → Paramètres → Java)** : 8 Go si tu joues sur le serveur du
+  portable ; 9 Go si tu joues en solo sur le PC fixe (le jeu fait aussi tourner le monde). Ne monte pas au-delà
+  avec 16 Go de RAM.
+- **Arguments Java** (même écran, case « Arguments JVM ») :
+  `-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=130 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1NewSizePercent=28 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:+PerfDisableSharedMem -XX:+UseStringDeduplication`
+  (déjà inclus dans le zip client pour une nouvelle installation).
+- **En jeu** : distance de rendu 8 avec les shaders (10-12 sans), distance de simulation 6, ombres des
+  entités désactivées. Ce sont les valeurs par défaut d'une nouvelle installation.
+- **Serveur** : le `user_jvm_args.txt` du zip serveur contient maintenant les flags d'Aikar (Java 17) ;
+  garde `view-distance=8` et `simulation-distance=6`.
+
+### Mods ajoutes
+
+- AI Improvements (0.5.2)
+- Async Locator (1.20-1.3.0)
+- BadOptimizations (3.0.1)
+- Entity Culling (1.12.3)
+- ImmediatelyFast (1.5.5+1.20.4-forge)
+- ServerCore (1.5.2+1.20.1)
+
+375 mods actifs.
+
 ## 0.5.0 (2026-12-11)
 
 ### Mises à jour de mods (lot C)
