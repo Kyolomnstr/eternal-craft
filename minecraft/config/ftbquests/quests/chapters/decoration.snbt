@@ -1,0 +1,920 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "decoration"
+	group: "142961ACC79B33C5"
+	icon: "supplementaries:flag_white"
+	id: "17D04DE298D43A74"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.decoration.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.decoration.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.decoration.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 19.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.decoration.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 29.25d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.decoration.lanterne.f}"
+			]
+			id: "1BB767F1BEBA304A"
+			rewards: [
+				{
+					id: "16F35BD79B5DEF44"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B6DC7C1BDE2A84E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C56A9E6BB6A5F68"
+					item: "supplementaries:sconce"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.lanterne.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.enseigne.f}"
+			]
+			id: "217A8233E48CC65A"
+			rewards: [
+				{
+					id: "170253819FAF0B98"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1153250848B385AE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6F2C390C235CFCDE"
+					item: "supplementaries:sign_post_oak"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.enseigne.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.pot.f}"
+			]
+			id: "1B6F9887E2565706"
+			rewards: [
+				{
+					id: "17EE6283109CA5BF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16C8BFD12FF3788C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6FCD429E03355FCA"
+					item: "supplementaries:flower_box"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.pot.title}"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.jarre.f}"
+			]
+			id: "11B8195EECBF4AD1"
+			rewards: [
+				{
+					id: "1F3A80DE1BC0EDF6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D92B4375C53A8DA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12668D9206FCAF7A"
+					item: "supplementaries:jar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.jarre.title}"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"217A8233E48CC65A"
+			]
+			description: [
+				"{eternalcraft.q.decoration.drapeau.f}"
+			]
+			id: "1ABB34E35094C05A"
+			rewards: [
+				{
+					id: "3E2F7C2B91623A5D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "22785E3277232BE9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "128894DB1407D027"
+					item: "supplementaries:flag_white"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.drapeau.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1BB767F1BEBA304A"
+			]
+			description: [
+				"{eternalcraft.q.decoration.horloge.f}"
+			]
+			id: "1FB47A4FE4AAA809"
+			rewards: [
+				{
+					id: "6C588D9E6A086DD0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "122676B4C43C05F4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "20AE4F8B2DB2C35A"
+					item: "supplementaries:clock_block"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.horloge.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.demi_vertical.f}"
+			]
+			id: "53B0A77DC8785824"
+			rewards: [
+				{
+					id: "78D3490376B3F689"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "294F39102357DD8E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "61F140205F81D63F"
+					item: "quark:oak_vertical_slab"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.demi_vertical.title}"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.pont.f}"
+			]
+			id: "12F39177E60A382C"
+			rewards: [
+				{
+					id: "1DE81241DAF1CA57"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15CFEA2345163358"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5F577AE6801FDB7D"
+					item: "mcwbridges:rope_oak_bridge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.pont.title}"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"12F39177E60A382C"
+			]
+			description: [
+				"{eternalcraft.q.decoration.trappe.f}"
+			]
+			id: "22C0594AD146B6F6"
+			rewards: [
+				{
+					id: "3C065D200408DA63"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "131BA9F2AC3177E6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14B1098795E3AEF9"
+					item: "mcwtrpdoors:oak_barn_trapdoor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.trappe.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.framed.f}"
+			]
+			id: "2E985EDA8D4C4773"
+			rewards: [
+				{
+					id: "7808CC7DFBFA01DD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "73332C02539D1D70"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1153FCD4216F4A25"
+					item: "framedblocks:framed_cube"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.framed.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"2E985EDA8D4C4773"
+			]
+			description: [
+				"{eternalcraft.q.decoration.framed_marteau.f}"
+			]
+			id: "164DDAC373A9CABC"
+			rewards: [
+				{
+					id: "16977604E697F11F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "548C4C1220BB74A2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1428DB8703D7F7AD"
+					item: "framedblocks:framed_hammer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.framed_marteau.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.ciseau.f}"
+			]
+			id: "1087C52964EED70B"
+			rewards: [
+				{
+					id: "51533DA5E3BE3A8D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F0C1E234D728BAC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D4B8CB57701A560"
+					item: "rechiseled:chisel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.ciseau.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.brindilles.f}"
+			]
+			id: "12C1530FD33623C4"
+			rewards: [
+				{
+					id: "13D881FFFD81A308"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "148B30159B8484FC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D2C82C5523DDE07"
+					item: "twigs:twig"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.brindilles.title}"
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.argile.f}"
+			]
+			id: "6C58DB0A2D53C9BC"
+			optional: true
+			rewards: [
+				{
+					id: "15B8C6CFA10B032B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "42F6CC64C7BE7C4A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7ACC8BD5415E42CC"
+					item: "clayworks:terracotta_bricks"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.argile.title}"
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.meuble.f}"
+			]
+			id: "1A79C8E10B2A73E8"
+			rewards: [
+				{
+					id: "4ACCC3CE70FC16CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BA2BCB03A8D6ABA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "195EFF0E1AC05F1C"
+					item: "valhelsia_furniture:oak_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.meuble.title}"
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1A79C8E10B2A73E8"
+			]
+			description: [
+				"{eternalcraft.q.decoration.refurbished.f}"
+			]
+			id: "1B94605896248F33"
+			rewards: [
+				{
+					id: "1B961DC596664F93"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13EC1D559ACE5F97"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4B3113F701EDB013"
+					item: "refurbished_furniture:oak_kitchen_sink"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.refurbished.title}"
+			x: 1.75d
+			y: 19.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.guirlande.f}"
+			]
+			id: "1CF42E44FD38609D"
+			rewards: [
+				{
+					id: "1B221F84D8702E9B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5282E1E6A3859D18"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AC79D4C3321B3C1"
+					item: "fairylights:fastener"
+					type: "item"
+				}
+				{
+					id: "30267158A3FF5524"
+					item: "fairylights:fairy_light"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.guirlande.title}"
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1CF42E44FD38609D"
+			]
+			description: [
+				"{eternalcraft.q.decoration.lanterne_papier.f}"
+			]
+			id: "125C6BBD80730BD0"
+			rewards: [
+				{
+					id: "10F249B2CDB29A6A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AFDAE5ED7BBEC7D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BD983FA1FDEB7CB"
+					item: "fairylights:paper_lantern"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.lanterne_papier.title}"
+			x: 1.75d
+			y: 20.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.chevalet.f}"
+			]
+			id: "169FD822A5921A54"
+			rewards: [
+				{
+					id: "44C315095C889076"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D95E57A20E6882D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "126A25AB47358D82"
+					item: "xercapaint:item_easel"
+					type: "item"
+				}
+				{
+					id: "1983364FA7DBFA51"
+					item: "xercapaint:item_palette"
+					type: "item"
+				}
+				{
+					id: "44C5037DD40ABE63"
+					item: "xercapaint:item_canvas"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.chevalet.title}"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.peluche.f}"
+			]
+			id: "1E272D39C686B9A1"
+			optional: true
+			rewards: [
+				{
+					id: "13F4456CD7BC1DA6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "22A98AA4138E1E37"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1211F7CAA7484063"
+					item: "plushie_buddies:plushie_creeper"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.peluche.title}"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"1ABB34E35094C05A"
+				"2E985EDA8D4C4773"
+				"1B94605896248F33"
+				"1CF42E44FD38609D"
+				"1087C52964EED70B"
+			]
+			description: [
+				"{eternalcraft.q.decoration.belle_base.f}"
+			]
+			id: "62F99C03F7CE925B"
+			rewards: [
+				{
+					id: "1F26CD0E629F99CD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1BED48DC8436288E"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B9394F11B3097D0"
+					title: "{eternalcraft.txt.6b7b3a8beb}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.decoration.belle_base.title}"
+			x: 3.5d
+			y: 19.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.architecte.f}"
+			]
+			id: "3A60AF1029116D29"
+			rewards: [
+				{
+					id: "1313BA254C338DE7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "163ECFEA86D77568"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "111021F3ACB84BFB"
+					item: "domum_ornamentum:architectscutter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.architecte.title}"
+			x: 0.0d
+			y: 24.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.foyer.f}"
+			]
+			id: "123754F534E9B644"
+			rewards: [
+				{
+					id: "1136E722C831FA74"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "144FC22AA632196D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "161A0AD9F7F0F04E"
+					item: "hearth_and_home:brick_chimney"
+					type: "item"
+				}
+				{
+					id: "18127D21EBA26C56"
+					item: "hearth_and_home:oak_parquet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.foyer.title}"
+			x: 0.0d
+			y: 26.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.scierie_bois.f}"
+			]
+			id: "162F242B2BBF82FC"
+			rewards: [
+				{
+					id: "10B246343D34C5D7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14A250CB8C703739"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15D59BC171E7EB50"
+					item: "woodworks:sawmill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.scierie_bois.title}"
+			x: 0.0d
+			y: 27.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.lanternes.f}"
+			]
+			id: "1CF21AD70B034C38"
+			optional: true
+			rewards: [
+				{
+					id: "148AE955E5DDE530"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "41E50759D3CECC3A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "26E1C9B7ACCD41D7"
+					item: "suppsquared:copper_lantern"
+					type: "item"
+				}
+				{
+					id: "1B2C19DDBF2B197B"
+					item: "suppsquared:item_shelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.lanternes.title}"
+			x: 0.0d
+			y: 29.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.musique.f}"
+			]
+			id: "13FDF04D8455A01E"
+			optional: true
+			rewards: [
+				{
+					id: "1A316E6F4257E09C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13A94B32C255EA74"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "12958C0251E5AC88"
+					item: "xercamusic:guitar"
+					type: "item"
+				}
+				{
+					id: "2DC8B9492445F156"
+					item: "xercamusic:music_sheet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.musique.title}"
+			x: 0.0d
+			y: 30.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.structures.f}"
+			]
+			id: "175D07CFFB5FB3F6"
+			optional: true
+			rewards: [
+				{
+					id: "1F9FBA6C1C5F99C8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "141BD2F5FEB32786"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "206DA686CB43BD43"
+					item: "valhelsia_structures:glazed_jar"
+					type: "item"
+				}
+				{
+					id: "1B1F87351BBE9A1A"
+					item: "valhelsia_structures:brazier"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.structures.title}"
+			x: 0.0d
+			y: 32.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.decoration.papillons.f}"
+			]
+			id: "12C5F2066DFC9F14"
+			optional: true
+			rewards: [
+				{
+					id: "14FDBC65D03CE8E6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7E8BA5AB6FB99B2D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3328DBBB3C709A8C"
+					item: "pridemoths:moth_jar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.decoration.papillons.title}"
+			x: 0.0d
+			y: 33.75d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.decoration.sub}"
+	]
+	title: "{eternalcraft.ch.decoration.title}"
+}

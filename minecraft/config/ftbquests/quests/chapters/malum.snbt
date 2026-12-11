@@ -5,15 +5,49 @@
 	group: "620FFB7AAF03AF9B"
 	icon: "malum:encyclopedia_arcana"
 	id: "7C0EABBBC134CBB9"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.malum.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.malum.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.malum.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 16.0d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oUne faux qui libère l'esprit des créatures."
+				"{eternalcraft.q.malum.faux.f}"
 				""
-				"Les monstres tués à la faux laissent des esprits."
+				"{eternalcraft.q.malum.faux.i}"
 			]
 			id: "70D1049745766A6F"
 			rewards: [
@@ -35,16 +69,40 @@
 					type: "item"
 				}
 			]
-			title: "La faux grossière"
+			title: "{eternalcraft.q.malum.faux.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.malum.encyclopedie.f}"
+			]
+			id: "145D2328B3E08C1F"
+			rewards: [
+				{
+					id: "1F213714C12C4050"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "3986F3617DF9BC1A"
+					item: "malum:encyclopedia_arcana"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.encyclopedie.title}"
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"70D1049745766A6F"
 			]
 			description: [
-				"&7&oSacrés, sinistres, aériens, terrestres... Chaque créature a le sien."
+				"{eternalcraft.q.malum.esprits.f}"
 			]
 			id: "1CF4F7DA9356B788"
 			rewards: [
@@ -71,20 +129,83 @@
 							value: "malum:aspected_spirits"
 						}
 					}
-					title: "16 esprits"
+					title: "{eternalcraft.txt.23563460c4}"
 					type: "item"
 				}
 			]
-			title: "Des esprits"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.malum.esprits.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.malum.pierre_ame.f}"
+				""
+				"{eternalcraft.q.malum.pierre_ame.i}"
+			]
+			id: "1209F4F9F9FC8A2D"
+			rewards: [
+				{
+					id: "1B744EC14E355C01"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DDE09DF006003FC"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "71FB01FB2DA51DAE"
+					item: "malum:processed_soulstone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.pierre_ame.title}"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3A804E69CD01EB72"
+			]
+			description: [
+				"{eternalcraft.q.malum.charbon.f}"
+			]
+			id: "12621A61BFA9B8FB"
+			rewards: [
+				{
+					id: "4373B6729E50589D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E38273BEB88C6D7"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1830688167304CB3"
+					item: "malum:arcane_charcoal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.charbon.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"1CF4F7DA9356B788"
 			]
 			description: [
-				"&7&oIl infuse les esprits dans la matière."
+				"{eternalcraft.q.malum.autel.f}"
 			]
 			id: "57759AB83D707D62"
 			rewards: [
@@ -99,6 +220,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "59AB573CF83514C9"
@@ -106,13 +229,13 @@
 					type: "item"
 				}
 			]
-			title: "L'autel des esprits"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.malum.autel.title}"
+			x: 3.5d
+			y: 2.25d
 		}
 		{
 			description: [
-				"&7&oUn arbre qui pousse près des esprits."
+				"{eternalcraft.q.malum.runewood.f}"
 			]
 			id: "3A804E69CD01EB72"
 			rewards: [
@@ -135,16 +258,79 @@
 					type: "item"
 				}
 			]
-			title: "Le bois runique"
+			title: "{eternalcraft.q.malum.runewood.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"57759AB83D707D62"
 			]
 			description: [
-				"&7&oUn métal qui garde un peu de chaque âme."
+				"{eternalcraft.q.malum.tissu.f}"
+			]
+			id: "1BC3C609354AE475"
+			rewards: [
+				{
+					id: "144E2D83EC82506C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D3E02923E0B216D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1E7565AF1E8D41F3"
+					item: "malum:spirit_fabric"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.tissu.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1BC3C609354AE475"
+			]
+			description: [
+				"{eternalcraft.q.malum.bourse.f}"
+			]
+			id: "14E62D628923F567"
+			rewards: [
+				{
+					id: "1050151CA8DA2B4B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "145634500D5BC389"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5D4F72159BF782FB"
+					item: "malum:spirit_pouch"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.bourse.title}"
+			x: 7.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"57759AB83D707D62"
+			]
+			description: [
+				"{eternalcraft.q.malum.acier.f}"
 			]
 			id: "19BA97E2F0F8875E"
 			rewards: [
@@ -167,16 +353,16 @@
 					type: "item"
 				}
 			]
-			title: "L'acier imprégné d'âme"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.malum.acier.title}"
+			x: 0.0d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"57759AB83D707D62"
 			]
 			description: [
-				"&7&oUn or béni par les esprits."
+				"{eternalcraft.q.malum.or.f}"
 			]
 			id: "16EF346F78756DA9"
 			rewards: [
@@ -199,16 +385,16 @@
 					type: "item"
 				}
 			]
-			title: "L'or sacré"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.malum.or.title}"
+			x: 0.0d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"16EF346F78756DA9"
 			]
 			description: [
-				"&7&oPour garder les esprits sous la main."
+				"{eternalcraft.q.malum.jarre.f}"
 			]
 			id: "76F9C3CAE52E672F"
 			rewards: [
@@ -230,9 +416,116 @@
 					type: "item"
 				}
 			]
-			title: "La jarre à esprits"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.malum.jarre.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"19BA97E2F0F8875E"
+			]
+			description: [
+				"{eternalcraft.q.malum.faux_acier.f}"
+			]
+			id: "1CF4ED755D706453"
+			rewards: [
+				{
+					id: "16BA3BC6902E749D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D4DD8A08A83596F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E17625A9411F70D"
+					item: "malum:soul_stained_steel_scythe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.faux_acier.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1BC3C609354AE475"
+			]
+			description: [
+				"{eternalcraft.q.malum.chasseur.f}"
+			]
+			id: "4620564B51D6BFE0"
+			optional: true
+			rewards: [
+				{
+					id: "1C5DA54591D6AC15"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4D7FB203E70311BD"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1C03ED036742E899"
+					item: "malum:soul_hunter_cloak"
+					type: "item"
+				}
+				{
+					id: "181DBA0CD7007F3C"
+					item: "malum:soul_hunter_robe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.chasseur.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"19BA97E2F0F8875E"
+			]
+			description: [
+				"{eternalcraft.q.malum.armure.f}"
+			]
+			id: "27106492F28B9730"
+			optional: true
+			rewards: [
+				{
+					id: "13F659100927C7FA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14A0C4D46D43A8E0"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1EA820280A89E7A8"
+					item: "malum:soul_stained_steel_helmet"
+					type: "item"
+				}
+				{
+					id: "28A4A2D17BE1A144"
+					item: "malum:soul_stained_steel_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.armure.title}"
+			x: 1.75d
+			y: 8.75d
 		}
 		{
 			dependencies: [
@@ -240,7 +533,7 @@
 				"16EF346F78756DA9"
 			]
 			description: [
-				"&7&oIl améliore les objets avec les esprits."
+				"{eternalcraft.q.malum.creuset.f}"
 			]
 			id: "2B7EB84B9F3D31A5"
 			rewards: [
@@ -255,6 +548,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "15B797C513B8525A"
@@ -262,16 +557,211 @@
 					type: "item"
 				}
 			]
-			title: "Le creuset des esprits"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.malum.creuset.title}"
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			dependencies: [
 				"2B7EB84B9F3D31A5"
 			]
 			description: [
-				"&7&oNeuf lingots chargés d'âmes. Tu maîtrises la magie des esprits."
+				"{eternalcraft.q.malum.catalyseur.f}"
+			]
+			id: "15547E7A48DDB579"
+			rewards: [
+				{
+					id: "1112146951E55B0E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C834B5124D4B5ED"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1058A4877521D41F"
+					item: "malum:spirit_catalyzer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.catalyseur.title}"
+			x: 1.75d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"2B7EB84B9F3D31A5"
+			]
+			description: [
+				"{eternalcraft.q.malum.diapason.f}"
+			]
+			id: "1A049942F7F26527"
+			rewards: [
+				{
+					id: "1C6DF4C5384CAE4B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BF54EEE6058E0D5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "751CB136D2A1F0F5"
+					item: "malum:tuning_fork"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.diapason.title}"
+			x: 1.75d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"57759AB83D707D62"
+			]
+			description: [
+				"{eternalcraft.q.malum.plinthe.f}"
+			]
+			id: "5FA824F334406505"
+			rewards: [
+				{
+					id: "2922600595CB4EC8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "165505A1ED8743E1"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3083277A6013F82A"
+					item: "malum:ritual_plinth"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.plinthe.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"57759AB83D707D62"
+			]
+			description: [
+				"{eternalcraft.q.malum.totem.f}"
+			]
+			id: "6EEE89DF091AB95C"
+			rewards: [
+				{
+					id: "28AE083BBF05362B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4F3D1EDCAB20C9E8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17E89C0876DFBC03"
+					item: "malum:totemic_staff"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.totem.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"2B7EB84B9F3D31A5"
+			]
+			description: [
+				"{eternalcraft.q.malum.etabli_runes.f}"
+			]
+			id: "6DB876C94EF64CE4"
+			rewards: [
+				{
+					id: "52969FE6D218B4F9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6D123696E8A8DFD8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E9C5A309720BF7A"
+					item: "malum:runic_workbench"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.etabli_runes.title}"
+			x: 1.75d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"16EF346F78756DA9"
+			]
+			description: [
+				"{eternalcraft.q.malum.anneau.f}"
+			]
+			id: "1CAB94A098C9BBE6"
+			optional: true
+			rewards: [
+				{
+					id: "18BCB8E6BC382599"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "75E9FF8434B5A218"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "172E054104C9A618"
+					item: "malum:gilded_ring"
+					type: "item"
+				}
+				{
+					id: "15DD39BDE0734B3E"
+					item: "malum:ring_of_esoteric_spoils"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.anneau.title}"
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"2B7EB84B9F3D31A5"
+			]
+			description: [
+				"{eternalcraft.q.malum.rituel.f}"
 			]
 			id: "14BA9CD66AF684FF"
 			rewards: [
@@ -295,13 +785,197 @@
 					type: "item"
 				}
 			]
-			title: "&9Le bloc d'acier d'âme"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.malum.rituel.title}"
+			x: 1.75d
+			y: 18.25d
+		}
+		{
+			dependencies: [
+				"57759AB83D707D62"
+			]
+			description: [
+				"{eternalcraft.q.malum.ether.f}"
+			]
+			id: "110EA64B7453964D"
+			optional: true
+			rewards: [
+				{
+					id: "29228880EE4D1039"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "29367EB30E0829F5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 8L
+					id: "1B09CC1DB02004CF"
+					item: "malum:hex_ash"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.ether.title}"
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"14BA9CD66AF684FF"
+			]
+			description: [
+				"{eternalcraft.q.malum.etain.f}"
+			]
+			id: "19285A0B81DB438C"
+			rewards: [
+				{
+					id: "14E5D5370335E421"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16971AEE4D6FE1BC"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "192B2739D8A8D4CF"
+					item: "malum:malignant_lead"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.etain.title}"
+			x: 3.5d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"19285A0B81DB438C"
+			]
+			description: [
+				"{eternalcraft.q.malum.etain_malin.f}"
+			]
+			id: "1FB0ADAAC67A4C2F"
+			rewards: [
+				{
+					id: "15FCFBD5EC4C83A2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1CF10D221A7F6607"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "15B387022A4692B3"
+					item: "malum:malignant_pewter_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.etain_malin.title}"
+			x: 5.25d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1FB0ADAAC67A4C2F"
+			]
+			description: [
+				"{eternalcraft.q.malum.forteresse.f}"
+			]
+			id: "143358F2CC9AAA75"
+			rewards: [
+				{
+					id: "4A023A1EE260778E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "116E515798EFCF4F"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3605A8E63F52F9BC"
+					item: "malum:malignant_stronghold_helmet"
+					type: "item"
+				}
+				{
+					id: "1DAEF37AC2F9AE9A"
+					item: "malum:malignant_stronghold_chestplate"
+					type: "item"
+				}
+				{
+					id: "138677F6A8CDB305"
+					item: "malum:malignant_stronghold_leggings"
+					type: "item"
+				}
+				{
+					id: "5FA6711E0504AD8D"
+					item: "malum:malignant_stronghold_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.forteresse.title}"
+			x: 7.0d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"1FB0ADAAC67A4C2F"
+			]
+			description: [
+				"{eternalcraft.q.malum.ombre.f}"
+			]
+			id: "1335EBA616430F4D"
+			optional: true
+			rewards: [
+				{
+					id: "1E8E46F0F7EE330D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "10F9CA796B7748CE"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "19F4C3DF9B7BC309"
+					item: "malum:umbral_spirit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.ombre.title}"
+			x: 7.0d
+			y: 16.75d
 		}
 	]
 	subtitle: [
-		"Âmes et esprits : la magie sombre qui se récolte sur les créatures. &7(optionnel)"
+		"{eternalcraft.ch.malum.sub}"
 	]
-	title: "&9Malum"
+	title: "{eternalcraft.ch.malum.title}"
 }

@@ -5,15 +5,49 @@
 	group: "2F7BA8F7F01B5866"
 	icon: "vs_eureka:oak_ship_helm"
 	id: "72E455DC16E5C2AC"
-	images: [ ]
-	order_index: 3
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.airs.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.airs.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.airs.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 14.5d
+		}
+	]
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oTout navire volant commence par une barre."
+				"{eternalcraft.q.airs.barre.f}"
 				""
-				"Pose-la sur ta construction : clic droit pour l'assembler en navire."
+				"{eternalcraft.q.airs.barre.i}"
 			]
 			id: "15C119AB43A9AEA0"
 			rewards: [
@@ -35,16 +69,16 @@
 					type: "item"
 				}
 			]
-			title: "La barre du navire"
+			title: "{eternalcraft.q.airs.barre.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"15C119AB43A9AEA0"
 			]
 			description: [
-				"&7&oPlus il y a de ballons, plus ça monte."
+				"{eternalcraft.q.airs.ballon.f}"
 			]
 			id: "7A023C3320D2DA5B"
 			rewards: [
@@ -67,16 +101,16 @@
 					type: "item"
 				}
 			]
-			title: "Des ballons"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.airs.ballon.title}"
+			x: 1.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"15C119AB43A9AEA0"
 			]
 			description: [
-				"&7&oIl avance au charbon. Le vent n'a qu'à bien se tenir."
+				"{eternalcraft.q.airs.moteur.f}"
 			]
 			id: "12CCDB1D5DF64158"
 			rewards: [
@@ -98,16 +132,16 @@
 					type: "item"
 				}
 			]
-			title: "Le moteur"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.airs.moteur.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"15C119AB43A9AEA0"
 			]
 			description: [
-				"&7&oPour rester bien sagement en place à quai."
+				"{eternalcraft.q.airs.ancre.f}"
 			]
 			id: "14D788DFB98A0FF2"
 			rewards: [
@@ -129,9 +163,45 @@
 					type: "item"
 				}
 			]
-			title: "L'ancre"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.airs.ancre.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7A023C3320D2DA5B"
+			]
+			description: [
+				"{eternalcraft.q.airs.flotteur.f}"
+			]
+			id: "10415A39550944E6"
+			rewards: [
+				{
+					id: "272060D46B98BB43"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A7AF52E42567816"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11E7643961E6FA81"
+					item: "vs_eureka:floater"
+					type: "item"
+				}
+				{
+					id: "1E8CF5B43F633900"
+					item: "vs_eureka:ballast"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.flotteur.title}"
+			x: 3.5d
+			y: 0.75d
 		}
 		{
 			dependencies: [
@@ -139,9 +209,9 @@
 				"12CCDB1D5DF64158"
 			]
 			description: [
-				"&7&oLe sol s'éloigne, les nuages approchent. Le Soleil n'a jamais été si proche."
+				"{eternalcraft.q.airs.envol.f}"
 				""
-				"Garde ton navire petit au début : moins de blocs, moins de lag."
+				"{eternalcraft.q.airs.envol.i}"
 			]
 			id: "3D38A47EF79863DA"
 			rewards: [
@@ -161,20 +231,20 @@
 			tasks: [
 				{
 					id: "1325477953E56146"
-					title: "Je vole !"
+					title: "{eternalcraft.txt.03e50ce341}"
 					type: "checkmark"
 				}
 			]
-			title: "&6Premier envol"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.airs.envol.title}"
+			x: 3.5d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"3D38A47EF79863DA"
 			]
 			description: [
-				"&7&oClockwork ajoute des ailes, des hélices et des mécanismes pour les grands navires."
+				"{eternalcraft.q.airs.clockwork.f}"
 			]
 			id: "1FE711DF72DA272C"
 			rewards: [
@@ -189,6 +259,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "10237B7EE88ECF70"
@@ -196,16 +268,16 @@
 					type: "item"
 				}
 			]
-			title: "La physique de Clockwork"
-			x: 6.0d
-			y: 0.0d
+			title: "{eternalcraft.q.airs.clockwork.title}"
+			x: 0.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
 				"1FE711DF72DA272C"
 			]
 			description: [
-				"&7&oPour planer au lieu de flotter."
+				"{eternalcraft.q.airs.aile.f}"
 			]
 			id: "18F525062C84E192"
 			rewards: [
@@ -228,9 +300,254 @@
 					type: "item"
 				}
 			]
-			title: "Des ailes"
-			x: 8.0d
-			y: 0.0d
+			title: "{eternalcraft.q.airs.aile.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1FE711DF72DA272C"
+			]
+			description: [
+				"{eternalcraft.q.airs.helice.f}"
+			]
+			id: "1A2666CEAF237CDA"
+			rewards: [
+				{
+					id: "18D02A6F490B5208"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F95BF313C52FBB2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15E024427AD4A558"
+					item: "vs_clockwork:propeller_bearing"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "130C4FD4C590EB33"
+					item: "vs_clockwork:propeller_blade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.helice.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"18F525062C84E192"
+			]
+			description: [
+				"{eternalcraft.q.airs.volets.f}"
+			]
+			id: "1F304EA284A6022C"
+			rewards: [
+				{
+					id: "1045BCB9660AEF9E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A5F5D65B67578F5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BD0DF23A7232F68"
+					item: "vs_clockwork:flap_bearing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5958305E6E15A3E0"
+					item: "vs_clockwork:flap"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.volets.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1FE711DF72DA272C"
+			]
+			description: [
+				"{eternalcraft.q.airs.gaz.f}"
+			]
+			id: "3581BA7473955B65"
+			rewards: [
+				{
+					id: "478C2F0FE9A74D59"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "571BE03F38AE74AE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6063EDA842197679"
+					item: "vs_clockwork:gas_heater"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "58683D56440BA90F"
+					item: "vs_clockwork:balloon_casing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.gaz.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1A2666CEAF237CDA"
+			]
+			description: [
+				"{eternalcraft.q.airs.gyroscope.f}"
+			]
+			id: "171F9B0654AE88F1"
+			rewards: [
+				{
+					id: "1B087B72B41A0CE3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "36ED9C7F14E32E44"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1388B43727AB48B9"
+					item: "vs_clockwork:gyro"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.gyroscope.title}"
+			x: 3.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1A2666CEAF237CDA"
+			]
+			description: [
+				"{eternalcraft.q.airs.siege.f}"
+			]
+			id: "18B990847B0BCF72"
+			rewards: [
+				{
+					id: "79D280CAF73BE726"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15B73215A46C0BFA"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17A2157859D8DCE4"
+					item: "vs_clockwork:command_seat"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.siege.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"18B990847B0BCF72"
+			]
+			description: [
+				"{eternalcraft.q.airs.aeronaute.f}"
+			]
+			id: "113A6823B0A3A9D3"
+			optional: true
+			rewards: [
+				{
+					id: "10E804321D9512B4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7CCE09201519DA73"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B7AC5F46BEEB44F"
+					item: "vs_clockwork:aeronaut_goggles"
+					type: "item"
+				}
+				{
+					id: "50174B5E2098DD73"
+					item: "vs_clockwork:aeronaut_jacket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.aeronaute.title}"
+			x: 5.25d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1FE711DF72DA272C"
+			]
+			description: [
+				"{eternalcraft.q.airs.wanderlite.f}"
+			]
+			id: "1E083EDB63A8A872"
+			optional: true
+			rewards: [
+				{
+					id: "1924C4730A4714EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AFFE08EB3CAA07A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "1FB9C0CFA6621476"
+					item: "vs_clockwork:wanderlite_crystal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.wanderlite.title}"
+			x: 1.75d
+			y: 10.25d
 		}
 		{
 			dependencies: [
@@ -238,7 +555,7 @@
 				"14D788DFB98A0FF2"
 			]
 			description: [
-				"&7&oUne maison qui vole. La liberté absolue."
+				"{eternalcraft.q.airs.dirigeable.f}"
 			]
 			id: "1F2B5A5332107775"
 			rewards: [
@@ -258,17 +575,122 @@
 			tasks: [
 				{
 					id: "1A83E7CB89CD0479"
-					title: "Mon dirigeable est prêt"
+					title: "{eternalcraft.txt.2bf8d44adc}"
 					type: "checkmark"
 				}
 			]
-			title: "&6Le grand dirigeable"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.airs.dirigeable.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"3D38A47EF79863DA"
+			]
+			description: [
+				"{eternalcraft.q.airs.jauges.f}"
+			]
+			id: "175BDD1F1A013123"
+			optional: true
+			rewards: [
+				{
+					id: "791ABAD8F4F5710F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3193D05160FF084A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B72D7083E3556F2"
+					item: "valkyrien_logistics:position_gauge"
+					type: "item"
+				}
+				{
+					id: "1A5C6481FD74D985"
+					item: "valkyrien_logistics:linear_velocity_gauge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.jauges.title}"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"3D38A47EF79863DA"
+			]
+			description: [
+				"{eternalcraft.q.airs.altimetre.f}"
+			]
+			id: "11460E96127C7AF2"
+			optional: true
+			rewards: [
+				{
+					id: "1C37DE7EC226E7ED"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "148D3ED04E63A795"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B514A7989837F6A"
+					item: "vs_clockwork:alt_meter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.altimetre.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1F2B5A5332107775"
+			]
+			description: [
+				"{eternalcraft.q.airs.charge_navire.f}"
+			]
+			id: "1B205ACD20B08CA9"
+			optional: true
+			rewards: [
+				{
+					id: "10357A52D4630D64"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13986FCAF3B8A574"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "19AB28E2276711EC"
+					item: "vschunkloader:chunk_loader"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.charge_navire.title}"
+			x: 0.0d
+			y: 16.0d
 		}
 	]
 	subtitle: [
-		"Valkyrien Skies, Eureka et Clockwork : du radeau volant au grand dirigeable."
+		"{eternalcraft.ch.airs.sub}"
 	]
-	title: "&6Dans les airs"
+	title: "{eternalcraft.ch.airs.title}"
 }

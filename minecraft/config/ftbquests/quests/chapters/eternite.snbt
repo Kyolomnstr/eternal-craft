@@ -2,16 +2,16 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "eternite"
-	group: "142961ACC79B33C5"
+	group: "29C43DE79CC6E1F5"
 	icon: "minecraft:nether_star"
 	id: "17F0326DA9F909B1"
 	images: [ ]
-	order_index: 6
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oLe savoir des machines, de la rotation à la conquête des étoiles."
+				"{eternalcraft.q.eternite.part_soleil.f}"
 			]
 			id: "1AFF2F4925FA0955"
 			rewards: [
@@ -51,13 +51,13 @@
 					type: "item"
 				}
 			]
-			title: "&6La part du Soleil"
+			title: "{eternalcraft.q.eternite.part_soleil.title}"
 			x: 0.0d
-			y: -1.5d
+			y: 0.0d
 		}
 		{
 			description: [
-				"&7&oLe savoir des mystères, du mana aux âmes."
+				"{eternalcraft.q.eternite.part_lune.f}"
 			]
 			id: "7DE7F4A040546AFE"
 			rewards: [
@@ -96,13 +96,13 @@
 					type: "item"
 				}
 			]
-			title: "&9La part de la Lune"
+			title: "{eternalcraft.q.eternite.part_lune.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oLes trophées de tes plus grands combats."
+				"{eternalcraft.q.eternite.part_equinoxe.f}"
 			]
 			id: "1C1D434B7409A6AF"
 			rewards: [
@@ -141,9 +141,55 @@
 					type: "item"
 				}
 			]
-			title: "&eLa part de l'Équinoxe"
+			title: "{eternalcraft.q.eternite.part_equinoxe.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.eternite.part_mondes.f}"
+			]
+			id: "13BF83A5B2E6F8E1"
+			optional: true
+			rewards: [
+				{
+					id: "1832AD7FDED467CD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1967442764F31BE3"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "10CF00A3F8208260"
+					item: "aether:phoenix_chestplate"
+					type: "item"
+				}
+				{
+					id: "1AE026D4582779B9"
+					item: "deeperdarker:soul_elytra"
+					type: "item"
+				}
+				{
+					id: "174E152A5FE8D88F"
+					item: "undergarden:forgotten_ingot"
+					type: "item"
+				}
+				{
+					id: "55D7CB49F879D989"
+					item: "the_bumblezone:essence_of_the_bees"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.eternite.part_mondes.title}"
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -152,9 +198,9 @@
 				"1C1D434B7409A6AF"
 			]
 			description: [
-				"&7&oLe soleil se lève, la lune se couche, et tout recommence. Ce monde est le tien, pour toujours."
+				"{eternalcraft.q.eternite.eternite.f}"
 				""
-				"Merci d'avoir joué à Eternal Craft."
+				"{eternalcraft.q.eternite.eternite.i}"
 			]
 			id: "199E18DAEC989092"
 			rewards: [
@@ -174,17 +220,17 @@
 			tasks: [
 				{
 					id: "17D11056B77C0340"
-					title: "Pour toujours"
+					title: "{eternalcraft.txt.4d53c828c2}"
 					type: "checkmark"
 				}
 			]
-			title: "&dL'Éternité"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.eternite.eternite.title}"
+			x: 1.75d
+			y: 2.25d
 		}
 	]
 	subtitle: [
-		"Le chapitre final : réunir le meilleur du Soleil, de la Lune et de l'Équinoxe."
+		"{eternalcraft.ch.eternite.sub}"
 	]
-	title: "&eL'Éternité"
+	title: "{eternalcraft.ch.eternite.title}"
 }

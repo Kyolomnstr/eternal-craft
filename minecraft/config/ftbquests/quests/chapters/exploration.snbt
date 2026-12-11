@@ -2,16 +2,50 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "exploration"
-	group: "142961ACC79B33C5"
+	group: "163C0F8531403265"
 	icon: "minecraft:compass"
 	id: "1F3312C40747F84E"
-	images: [ ]
-	order_index: 4
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.exploration.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 0.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.exploration.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 5.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.exploration.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.0d
+		}
+	]
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oElle indique le chemin vers n'importe quel biome. Pratique pour les cueilleurs de fleurs rares."
+				"{eternalcraft.q.exploration.boussole.f}"
 			]
 			id: "1700E30DDFC8EBBF"
 			rewards: [
@@ -33,252 +67,77 @@
 					type: "item"
 				}
 			]
-			title: "La boussole des biomes"
+			title: "{eternalcraft.q.exploration.boussole.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"1700E30DDFC8EBBF"
-			]
 			description: [
-				"&7&oUn monde de feu, de lave et de forteresses."
-				""
-				"Un portail d'obsidienne, un briquet, et beaucoup de prudence."
+				"{eternalcraft.q.exploration.carte_vide.f}"
 			]
-			id: "16967742DC694373"
+			id: "655747446B2C87C0"
 			rewards: [
 				{
-					id: "1674633C118774F0"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1385D1C2F95B0645"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					dimension: "minecraft:the_nether"
-					icon: "minecraft:obsidian"
-					id: "120172020E63493E"
-					type: "dimension"
-				}
-			]
-			title: "Le Nether"
-			x: 2.0d
-			y: -3.75d
-		}
-		{
-			dependencies: [
-				"1700E30DDFC8EBBF"
-			]
-			description: [
-				"&7&oUn monde où le soleil ne se lève jamais tout à fait."
-				""
-				"Jette un diamant dans un bassin d'eau entouré de fleurs."
-			]
-			id: "56EBF1146F8B7713"
-			rewards: [
-				{
-					id: "133F3DE9D9BDA468"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "466197F4175198A9"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					dimension: "twilightforest:twilight_forest"
-					icon: "twilightforest:twilight_portal_miniature_structure"
-					id: "135805A53ACE2C4F"
-					type: "dimension"
-				}
-			]
-			title: "La Forêt du Crépuscule"
-			x: 2.0d
-			y: -2.25d
-		}
-		{
-			dependencies: [
-				"1700E30DDFC8EBBF"
-			]
-			description: [
-				"&7&oDes îles flottantes, au-dessus des nuages, plus près du soleil."
-				""
-				"Un portail en pierre lumineuse, allumé avec un seau d'eau."
-			]
-			id: "7007407795EDFA91"
-			rewards: [
-				{
-					id: "189676D55D099B86"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "10D8FCF69B70808A"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					dimension: "aether:the_aether"
-					icon: "minecraft:glowstone"
-					id: "1EFAAF27F40E554D"
-					type: "dimension"
-				}
-			]
-			title: "L'Aether"
-			x: 2.0d
-			y: -0.75d
-		}
-		{
-			dependencies: [
-				"1700E30DDFC8EBBF"
-			]
-			description: [
-				"&7&oSous le monde, un autre monde, où personne n'a jamais vu le ciel."
-				""
-				"Un portail en pierre taillée, allumé avec le catalyseur."
-			]
-			id: "169A593A10E583E7"
-			rewards: [
-				{
-					id: "6F3AA740E1F234EA"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "4D0F902DFE36981B"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					dimension: "undergarden:undergarden"
-					icon: "undergarden:catalyst"
-					id: "6759DE656F491321"
-					type: "dimension"
-				}
-			]
-			title: "L'Undergarden"
-			x: 2.0d
-			y: 0.75d
-		}
-		{
-			dependencies: [
-				"1700E30DDFC8EBBF"
-			]
-			description: [
-				"&7&oUne dimension entière de miel et d'abeilles. Bzzz."
-				""
-				"Lance une perle de l'Ender dans un nid d'abeilles."
-			]
-			id: "1A30BA08D6CBDAD1"
-			rewards: [
-				{
-					id: "2B57C871247BC23D"
+					id: "1D5C80AFB2735315"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "1A4A0032F8CD155C"
+					id: "1F506F7132338D9A"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					dimension: "the_bumblezone:the_bumblezone"
-					icon: "minecraft:bee_nest"
-					id: "203C0785300895BD"
-					type: "dimension"
+					id: "1B49D42F7C7754F6"
+					item: "minecraft:map"
+					type: "item"
 				}
 			]
-			title: "La Bumblezone"
-			x: 2.0d
-			y: 2.25d
+			title: "{eternalcraft.q.exploration.carte_vide.title}"
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
-				"16967742DC694373"
+				"655747446B2C87C0"
 			]
 			description: [
-				"&7&oDerrière les cités antiques, le silence a un royaume."
+				"{eternalcraft.q.exploration.longue_vue.f}"
 			]
-			id: "1855ED7877D299CD"
+			id: "16CFFAA8C0CD93A7"
 			rewards: [
 				{
-					id: "1BE614CA0E751CAF"
+					id: "13AA5A497E03A817"
 					type: "xp"
-					xp: 60
+					xp: 25
 				}
 				{
-					id: "1FB66787581CD199"
-					table_id: 1410957008786808058L
+					id: "1B54201909C4B51C"
+					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					dimension: "deeperdarker:otherside"
-					icon: "deeperdarker:heart_of_the_deep"
-					id: "1AA7D80F8A9A1AE7"
-					type: "dimension"
+					id: "100815737EA5AE99"
+					item: "minecraft:spyglass"
+					type: "item"
 				}
 			]
-			title: "L'Autre Côté"
-			x: 4.0d
-			y: -0.75d
-		}
-		{
-			dependencies: [
-				"16967742DC694373"
-			]
-			description: [
-				"&7&oLe bout du monde. Il y a quelqu'un qui t'attend là-bas."
-			]
-			id: "1CBECE38555D3F7B"
-			rewards: [
-				{
-					id: "1964F659CAB88115"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1D04E4DD6E4019E5"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					dimension: "minecraft:the_end"
-					icon: "minecraft:ender_eye"
-					id: "4AC9119A60CB6D44"
-					type: "dimension"
-				}
-			]
-			title: "L'End"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.exploration.longue_vue.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"1700E30DDFC8EBBF"
 			]
 			description: [
-				"&7&oLes cartes au trésor des grottes mènent vers des cavernes magnétiques, primordiales ou toxiques."
+				"{eternalcraft.q.exploration.grottes.f}"
 				""
-				"La galène vient des Forlorn Hollows, le néodyme des grottes magnétiques."
+				"{eternalcraft.q.exploration.grottes.i}"
 			]
 			id: "7726922D9DC7868D"
 			rewards: [
@@ -307,9 +166,484 @@
 					type: "item"
 				}
 			]
-			title: "Les grottes d'Alex"
-			x: 2.0d
-			y: 3.75d
+			title: "{eternalcraft.q.exploration.grottes.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"655747446B2C87C0"
+			]
+			description: [
+				"{eternalcraft.q.exploration.butin.f}"
+			]
+			id: "10F6BB04284A57F7"
+			rewards: [
+				{
+					id: "18414CFD2AD1190D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E7EFF81457A6D12"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7DAF801342E5DA6F"
+					item: "minecraft:chest"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.exploration.butin.title}"
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"10F6BB04284A57F7"
+			]
+			description: [
+				"{eternalcraft.q.exploration.donjon.f}"
+			]
+			id: "6EC83DBB9FDA0146"
+			rewards: [
+				{
+					id: "1AE9FA7D55B8CD61"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "188E5CC7D115B550"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "73F61D58617A80EB"
+					title: "{eternalcraft.txt.1336f351f7}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.exploration.donjon.title}"
+			x: 1.75d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"6EC83DBB9FDA0146"
+			]
+			description: [
+				"{eternalcraft.q.exploration.temple.f}"
+			]
+			id: "4AA0FE5F7A0691D9"
+			rewards: [
+				{
+					id: "136D74749B2D0501"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1574040EE16D75ED"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C1DC882AD165DB1"
+					title: "{eternalcraft.txt.b1d94dcff4}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.exploration.temple.title}"
+			x: 3.5d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"6EC83DBB9FDA0146"
+			]
+			description: [
+				"{eternalcraft.q.exploration.forteresse.f}"
+			]
+			id: "1169C9A1471A2B99"
+			rewards: [
+				{
+					id: "2107670B8D9144A2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FB6720EE89DDFDD"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4E719DADDE3AA707"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.exploration.forteresse.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"10F6BB04284A57F7"
+			]
+			description: [
+				"{eternalcraft.q.exploration.valhelsia.f}"
+			]
+			id: "1DE6362AE8757E59"
+			rewards: [
+				{
+					id: "177F72B43AC48756"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11428E4223B76EB5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14780D09E7B1F43C"
+					title: "{eternalcraft.txt.0d99e38a32}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.exploration.valhelsia.title}"
+			x: 1.75d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"1DE6362AE8757E59"
+			]
+			description: [
+				"{eternalcraft.q.exploration.gobelin.f}"
+			]
+			id: "19D70E9CC3B25E7F"
+			rewards: [
+				{
+					id: "49BFB1E19840CD5B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "188A08A99CF0D0AE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1437087A75CDB78F"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.exploration.gobelin.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"4AA0FE5F7A0691D9"
+			]
+			description: [
+				"{eternalcraft.q.exploration.artefact.f}"
+			]
+			id: "3013520FDB51E12D"
+			rewards: [
+				{
+					id: "318A584FDBDE2DF7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1BF549B3819BEB37"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					icon: "artifacts:lucky_scarf"
+					id: "14D66879796828FF"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "curios:charm"
+						}
+					}
+					title: "{eternalcraft.txt.e4b5bb3011}"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.exploration.artefact.title}"
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"{eternalcraft.q.exploration.nether.f}"
+				""
+				"{eternalcraft.q.exploration.nether.i}"
+			]
+			id: "16967742DC694373"
+			rewards: [
+				{
+					id: "1674633C118774F0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1385D1C2F95B0645"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					icon: "minecraft:obsidian"
+					id: "120172020E63493E"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.nether.title}"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"{eternalcraft.q.exploration.crepuscule.f}"
+				""
+				"{eternalcraft.q.exploration.crepuscule.i}"
+			]
+			id: "56EBF1146F8B7713"
+			rewards: [
+				{
+					id: "133F3DE9D9BDA468"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "466197F4175198A9"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "twilightforest:twilight_forest"
+					icon: "twilightforest:twilight_portal_miniature_structure"
+					id: "135805A53ACE2C4F"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.crepuscule.title}"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"{eternalcraft.q.exploration.aether.f}"
+				""
+				"{eternalcraft.q.exploration.aether.i}"
+			]
+			id: "7007407795EDFA91"
+			rewards: [
+				{
+					id: "189676D55D099B86"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "10D8FCF69B70808A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "aether:the_aether"
+					icon: "minecraft:glowstone"
+					id: "1EFAAF27F40E554D"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.aether.title}"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"{eternalcraft.q.exploration.undergarden.f}"
+				""
+				"{eternalcraft.q.exploration.undergarden.i}"
+			]
+			id: "169A593A10E583E7"
+			rewards: [
+				{
+					id: "6F3AA740E1F234EA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D0F902DFE36981B"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "undergarden:undergarden"
+					icon: "undergarden:catalyst"
+					id: "6759DE656F491321"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.undergarden.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
+			description: [
+				"{eternalcraft.q.exploration.ruche.f}"
+				""
+				"{eternalcraft.q.exploration.ruche.i}"
+			]
+			id: "1A30BA08D6CBDAD1"
+			rewards: [
+				{
+					id: "2B57C871247BC23D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A4A0032F8CD155C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					dimension: "the_bumblezone:the_bumblezone"
+					icon: "minecraft:bee_nest"
+					id: "203C0785300895BD"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.ruche.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"16967742DC694373"
+			]
+			description: [
+				"{eternalcraft.q.exploration.otherside.f}"
+			]
+			id: "1855ED7877D299CD"
+			rewards: [
+				{
+					id: "1BE614CA0E751CAF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FB66787581CD199"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					icon: "deeperdarker:heart_of_the_deep"
+					id: "1AA7D80F8A9A1AE7"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.otherside.title}"
+			x: 1.75d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"16967742DC694373"
+			]
+			description: [
+				"{eternalcraft.q.exploration.end.f}"
+			]
+			id: "1CBECE38555D3F7B"
+			rewards: [
+				{
+					id: "1964F659CAB88115"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D04E4DD6E4019E5"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					icon: "minecraft:ender_eye"
+					id: "4AC9119A60CB6D44"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.end.title}"
+			x: 1.75d
+			y: 13.75d
 		}
 		{
 			dependencies: [
@@ -320,7 +654,7 @@
 				"1CBECE38555D3F7B"
 			]
 			description: [
-				"&7&oTu as marché sous six ciels différents. Peu de gens peuvent en dire autant."
+				"{eternalcraft.q.exploration.voyageur.f}"
 			]
 			id: "1146F4EDBBE9763A"
 			rewards: [
@@ -340,17 +674,52 @@
 			tasks: [
 				{
 					id: "326719F0B5DCB6AC"
-					title: "J'ai tout vu"
+					title: "{eternalcraft.txt.00e661526b}"
 					type: "checkmark"
 				}
 			]
-			title: "Grand voyageur"
-			x: 6.0d
-			y: 0.0d
+			title: "{eternalcraft.q.exploration.voyageur.title}"
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"1146F4EDBBE9763A"
+			]
+			description: [
+				"{eternalcraft.q.exploration.orbite.f}"
+			]
+			id: "1CBADFC4EA306317"
+			optional: true
+			rewards: [
+				{
+					id: "1983FD0444DCC187"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "445973BDFE5AD745"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					dimension: "ad_astra:moon"
+					icon: "ad_astra:moon_globe"
+					id: "44EAD05B30FA1FAF"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.exploration.orbite.title}"
+			x: 5.25d
+			y: 13.0d
 		}
 	]
 	subtitle: [
-		"Grottes, structures, autres dimensions : le monde est plus grand qu'il n'y paraît."
+		"{eternalcraft.ch.exploration.sub}"
 	]
-	title: "&eExploration"
+	title: "{eternalcraft.ch.exploration.title}"
 }

@@ -1,0 +1,1098 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "abeilles"
+	group: "14BA86B96F50ED8B"
+	icon: "productivebees:advanced_oak_beehive"
+	id: "7768AF9555136396"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.abeilles.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.abeilles.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 7.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.abeilles.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.abeilles.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 20.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.abeilles.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 27.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.abeilles.miel.f}"
+				""
+				"{eternalcraft.q.abeilles.miel.i}"
+			]
+			id: "1A5CB311CE56C491"
+			rewards: [
+				{
+					id: "1F7CD6CE74347DFA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16A58679B182B2A1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "16E14754CE59F683"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.miel.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1A5CB311CE56C491"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.rayon.f}"
+			]
+			id: "13B8843527A01697"
+			rewards: [
+				{
+					id: "1572FD2362CE1794"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "25F6A63335775821"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2A4ACABFE4FBD8E1"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.rayon.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"13B8843527A01697"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.cage.f}"
+				""
+				"{eternalcraft.q.abeilles.cage.i}"
+			]
+			id: "5336F1CC388B1F9B"
+			rewards: [
+				{
+					id: "1CDDA5FA6936D527"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11D37EA1F5E70518"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AAB0FA6C278AAE0"
+					item: "productivebees:bee_cage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.cage.title}"
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"13B8843527A01697"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.ruche_avancee.f}"
+			]
+			id: "676195F1B68E1431"
+			rewards: [
+				{
+					id: "1401F774AEE54759"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1628787AAB17688C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E5E6747D422F91A"
+					item: "productivebees:advanced_oak_beehive"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.ruche_avancee.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"676195F1B68E1431"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.extension.f}"
+			]
+			id: "1E9F3609D3DB3F37"
+			rewards: [
+				{
+					id: "2ED42077E9BC7BCB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "64ED1C59A357E56E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D2AE7E6461E2460"
+					item: "productivebees:expansion_box_oak"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.extension.title}"
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5336F1CC388B1F9B"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.localisateur.f}"
+			]
+			id: "4387771C2BDEA5AD"
+			rewards: [
+				{
+					id: "6DC1584B16F894FF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "316C630FE4B875A5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B92D7B98785C822"
+					item: "productivebees:nest_locator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.localisateur.title}"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5336F1CC388B1F9B"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.friandise.f}"
+			]
+			id: "7D65A60B59EAF5B6"
+			rewards: [
+				{
+					id: "6574B620874FA0C4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "710E3EE74972669B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "18FCE6B416401AE5"
+					item: "productivebees:honey_treat"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.friandise.title}"
+			x: 5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"676195F1B68E1431"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.centrifugeuse.f}"
+			]
+			id: "16116A413FC218B5"
+			rewards: [
+				{
+					id: "1CCDDE25ACC73D8F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "11E286665CEF5F45"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2C30787DE2D17930"
+					item: "productivebees:centrifuge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.centrifugeuse.title}"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"16116A413FC218B5"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.cire.f}"
+			]
+			id: "7F994744812ED397"
+			rewards: [
+				{
+					id: "120B4C9789A82B7B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1003C6CB83AE903C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1CAA005AB0F1B983"
+					item: "productivebees:wax"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.cire.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"16116A413FC218B5"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.centrifugeuse_elec.f}"
+			]
+			id: "5820D5B4EBC91058"
+			rewards: [
+				{
+					id: "7151DBE17F8AE8B7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5CC8B8049733F7A6"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6D15FD9E5B1896BC"
+					item: "productivebees:powered_centrifuge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.centrifugeuse_elec.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"16116A413FC218B5"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.embouteilleur.f}"
+			]
+			id: "7C6766CE4CFCFA44"
+			rewards: [
+				{
+					id: "5F2A96A7332D0815"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "180B3A5CEDB7ADF6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "106357697CF8D17C"
+					item: "productivebees:bottler"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.embouteilleur.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"7C6766CE4CFCFA44"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.generateur_miel.f}"
+			]
+			id: "186ED7B6AE49E4D5"
+			optional: true
+			rewards: [
+				{
+					id: "15FE983EE76DE723"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2B2318EFBD96A7D1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1D0CC2800753BC1F"
+					item: "productivebees:honey_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.generateur_miel.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"7D65A60B59EAF5B6"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.incubateur.f}"
+			]
+			id: "625A0DBE60D8F86B"
+			rewards: [
+				{
+					id: "18E87021D6839F4D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15D50CA9411EC1D8"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1426167B5A0F7846"
+					item: "productivebees:incubator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.incubateur.title}"
+			x: 0.0d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"625A0DBE60D8F86B"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.chambre_reprod.f}"
+			]
+			id: "1F11D3BA55E0F774"
+			rewards: [
+				{
+					id: "1C6BC40F39FEA8C4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "53602D0733242EDB"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "13A7E4255E1A0D38"
+					item: "productivebees:breeding_chamber"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.chambre_reprod.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"625A0DBE60D8F86B"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.gene.f}"
+			]
+			id: "280628856B3B3F76"
+			rewards: [
+				{
+					id: "193CC57CF8C8A5A6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CB4927B4E888F68"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D09EFCFB000E44A"
+					item: "productivebees:gene_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.gene.title}"
+			x: 1.75d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"676195F1B68E1431"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.amelio_prod.f}"
+			]
+			id: "42FC197FB05B8A83"
+			rewards: [
+				{
+					id: "709CA387C7FC77CF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "67A592E31AC9B6A2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B768F4F57499069"
+					item: "productivebees:upgrade_productivity"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.amelio_prod.title}"
+			x: 0.0d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"42FC197FB05B8A83"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.amelio_prod4.f}"
+			]
+			id: "1BA52D460ED3BDC7"
+			rewards: [
+				{
+					id: "2484923611E187FA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1760BB7E368054A3"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1946029E59EEB9E7"
+					item: "productivebees:upgrade_productivity_4"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.amelio_prod4.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1F11D3BA55E0F774"
+				"5820D5B4EBC91058"
+				"1BA52D460ED3BDC7"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.ruche_reine.f}"
+			]
+			id: "11DD015EB898313C"
+			rewards: [
+				{
+					id: "1081B4743AA99D3B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "15895920C52BCF59"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F2194ED9DA22258"
+					title: "{eternalcraft.txt.8c81fece67}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.ruche_reine.title}"
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.abeilles.pollen.f}"
+				""
+				"{eternalcraft.q.abeilles.pollen.i}"
+			]
+			id: "77ABC9E1AA1F0D06"
+			rewards: [
+				{
+					id: "16EE589C7AB488F1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D13B0A943212355"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "43EF21DB52992980"
+					item: "productivetrees:pollen"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.pollen.title}"
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"77ABC9E1AA1F0D06"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.tamis.f}"
+			]
+			id: "1620B79FCC6E7C30"
+			rewards: [
+				{
+					id: "1E176427BB62BC3E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10D4C13C73FC13F6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "108396E34DED8611"
+					item: "productivetrees:pollen_sifter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.tamis.title}"
+			x: 1.75d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"77ABC9E1AA1F0D06"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.pomme.f}"
+			]
+			id: "1BF96A5FB397098B"
+			rewards: [
+				{
+					id: "1A5B906477D9D2CE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11A2D695ACA5DD5E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7081712440C407F1"
+					item: "productivetrees:granny_smith_apple"
+					type: "item"
+				}
+				{
+					id: "61741706DC5CC19D"
+					item: "productivetrees:golden_delicious_apple"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.pomme.title}"
+			x: 1.75d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"77ABC9E1AA1F0D06"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.agrumes.f}"
+			]
+			id: "104DD411C1938B15"
+			rewards: [
+				{
+					id: "14CF0B32C4C9A226"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D9991702E48D0C5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14D035743B4E36F9"
+					item: "productivetrees:orange"
+					type: "item"
+				}
+				{
+					id: "15C0D942A4AF7396"
+					item: "productivetrees:lemon"
+					type: "item"
+				}
+				{
+					id: "4EC8422902F8D02A"
+					item: "productivetrees:lime"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.agrumes.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"77ABC9E1AA1F0D06"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.noix.f}"
+			]
+			id: "43060934C28BAFAE"
+			rewards: [
+				{
+					id: "1EF181E1686CF60A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6A60042855BCBECE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19B5A09C982C7C7B"
+					item: "productivetrees:hazelnut"
+					type: "item"
+				}
+				{
+					id: "15BEFAC73619FF0B"
+					item: "productivetrees:almond"
+					type: "item"
+				}
+				{
+					id: "1A53216F0CFB405D"
+					item: "productivetrees:pecan"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.noix.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"104DD411C1938B15"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.exotiques.f}"
+			]
+			id: "197E003D1C1B54C5"
+			rewards: [
+				{
+					id: "1933C567BF854F20"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16E49045D0598218"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15BF25E37BBEAD19"
+					item: "productivetrees:mango"
+					type: "item"
+				}
+				{
+					id: "138C8673ED06290D"
+					item: "productivetrees:banana"
+					type: "item"
+				}
+				{
+					id: "7FE75F8C242D9C8A"
+					item: "productivetrees:coconut"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.exotiques.title}"
+			x: 3.5d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"197E003D1C1B54C5"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.cafe.f}"
+			]
+			id: "1A73A51D5A8EA3DF"
+			rewards: [
+				{
+					id: "131F45BE361B46DA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17EBBF88F37CE34F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1446E011AD02DED5"
+					item: "productivetrees:roasted_coffee_bean"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.cafe.title}"
+			x: 5.25d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"77ABC9E1AA1F0D06"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.scierie.f}"
+			]
+			id: "1ED7CC1A230E9ED7"
+			rewards: [
+				{
+					id: "1CB7C31230583BC2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "442C7EEF599B7FBB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7EB5AC855E42CE78"
+					item: "productivetrees:sawmill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.scierie.title}"
+			x: 1.75d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"1ED7CC1A230E9ED7"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.sirop.f}"
+			]
+			id: "68706DDE29BA6AFA"
+			rewards: [
+				{
+					id: "1A05E86C89736F10"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6709301FCD28643F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "261695E2F163E56B"
+					item: "productivetrees:maple_syrup"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.sirop.title}"
+			x: 3.5d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"43060934C28BAFAE"
+				"1A73A51D5A8EA3DF"
+				"68706DDE29BA6AFA"
+				"1BF96A5FB397098B"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.verger.f}"
+			]
+			id: "1BB92BD68E0302CA"
+			rewards: [
+				{
+					id: "4BC4CC50606675D2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "71ED6FF7AEDF338C"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C48DDF3FD46E252"
+					title: "{eternalcraft.txt.e8b8144501}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.verger.title}"
+			x: 7.0d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"1A5CB311CE56C491"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.lampe_miel.f}"
+			]
+			id: "113C2BD467FEE9D0"
+			rewards: [
+				{
+					id: "152810D5D37DD5FD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C28D94AD18D9807"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "45664868FA23B944"
+					item: "buzzier_bees:honey_lamp"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.lampe_miel.title}"
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"1A5CB311CE56C491"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.trefle.f}"
+			]
+			id: "69B334BEE92E9A5B"
+			optional: true
+			rewards: [
+				{
+					id: "717DD854A6AB327E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "175E848D92183665"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "147DC900650AE914"
+					item: "buzzier_bees:four_leaf_clover"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.trefle.title}"
+			x: 0.0d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"1A5CB311CE56C491"
+			]
+			description: [
+				"{eternalcraft.q.abeilles.pomme_miel.f}"
+			]
+			id: "451220AD97EF6C23"
+			rewards: [
+				{
+					id: "65657E79262F30CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DD2E84DF03DBBAE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "54616EC383C68522"
+					item: "buzzier_bees:honey_apple"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.abeilles.pomme_miel.title}"
+			x: 0.0d
+			y: 29.0d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.abeilles.sub}"
+	]
+	title: "{eternalcraft.ch.abeilles.title}"
+}

@@ -1,0 +1,604 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "profondeurs"
+	group: "163C0F8531403265"
+	icon: "deeperdarker:heart_of_the_deep"
+	id: "2D2E89F4CE156DC1"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.profondeurs.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.profondeurs.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 6.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.profondeurs.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 10.0d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.profondeurs.sculk.f}"
+				""
+				"{eternalcraft.q.profondeurs.sculk.i}"
+			]
+			id: "107D2C54BA0E326A"
+			rewards: [
+				{
+					id: "1144AD03475C85A6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "570F59BC5433C35C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "19EFCF5BFE58A451"
+					item: "minecraft:sculk"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.sculk.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"107D2C54BA0E326A"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.eclat_echo.f}"
+			]
+			id: "2CC8B023C955E8B6"
+			rewards: [
+				{
+					id: "19702613DA073451"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18432B44F1244A05"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "70F7140EA3842678"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.eclat_echo.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2CC8B023C955E8B6"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.boussole_retour.f}"
+			]
+			id: "531D36D253F510A7"
+			rewards: [
+				{
+					id: "1735594DE46B5BD2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "64CEFDD34CFF9CD6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "155AA574603300AB"
+					item: "minecraft:recovery_compass"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.boussole_retour.title}"
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"107D2C54BA0E326A"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.vase.f}"
+			]
+			id: "5A2E2137859ED531"
+			rewards: [
+				{
+					id: "17A26D85E6B3A14B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17CCA0C89FA05B98"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1ECCC8EC0856AE37"
+					item: "deeperdarker:ancient_vase"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.vase.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"107D2C54BA0E326A"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.os_sculk.f}"
+			]
+			id: "2CCEE561BAB6F367"
+			rewards: [
+				{
+					id: "46F8BA0022F742C2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "144C0D6BFF6573E3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11F6162CBD7D5643"
+					item: "deeperdarker:sculk_bone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.os_sculk.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2CCEE561BAB6F367"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.transmetteur.f}"
+			]
+			id: "12A599D115A4D162"
+			optional: true
+			rewards: [
+				{
+					id: "12BBA9E5F29CBFB8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A204F18637CAA79"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "19D7700C1582574A"
+					item: "deeperdarker:sculk_transmitter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.transmetteur.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"2CC8B023C955E8B6"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.coeur.f}"
+			]
+			id: "1CC1191616B3884E"
+			rewards: [
+				{
+					id: "19B45B2B848AE51D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "168BE26034E0EF45"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4B57ADA4EAB02AF0"
+					item: "deeperdarker:heart_of_the_deep"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.coeur.title}"
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"1CC1191616B3884E"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.ardoise.f}"
+			]
+			id: "36FCB3F640415AE3"
+			rewards: [
+				{
+					id: "1AB3838B838585E1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "38A7C9FD3092B6FE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5FC79FCCB11E709A"
+					item: "deeperdarker:gloomslate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.ardoise.title}"
+			x: 1.75d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"36FCB3F640415AE3"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.resonarium.f}"
+			]
+			id: "1E36AD9BC93DC338"
+			rewards: [
+				{
+					id: "17C2EA5CD6F73033"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "77CAAA1DB2C11AA3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "46A309B1B38EBA85"
+					item: "deeperdarker:resonarium"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.resonarium.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1E36AD9BC93DC338"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.plaque.f}"
+			]
+			id: "5E3D892CDFD00062"
+			rewards: [
+				{
+					id: "4E74CFAD03C1E1E9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2F10748F9BB66D9E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5532D0C1EFC0F7C5"
+					item: "deeperdarker:resonarium_plate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.plaque.title}"
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"5E3D892CDFD00062"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.baton.f}"
+			]
+			id: "1431B18D1DD8A7BB"
+			rewards: [
+				{
+					id: "15305B31B5A18078"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D3A5EEB54E61AB3"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "18BC8528016A54DC"
+					item: "deeperdarker:sonorous_staff"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.baton.title}"
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"36FCB3F640415AE3"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.ame.f}"
+			]
+			id: "124E957A8203F381"
+			rewards: [
+				{
+					id: "19AFC87317E73BF0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18A3B928A2A8817D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "42ABC31B7132B45C"
+					item: "deeperdarker:soul_crystal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.ame.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"124E957A8203F381"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.elytres.f}"
+			]
+			id: "1E51C3900BD6BCEE"
+			rewards: [
+				{
+					id: "131598121F034ADE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1489561E93FE4C08"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "12DCCBCE63C7FA71"
+					item: "deeperdarker:soul_elytra"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.elytres.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1CC1191616B3884E"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.gabarit.f}"
+			]
+			id: "13678B0A4F60E2C6"
+			rewards: [
+				{
+					id: "10A39BF314DE1567"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "314CCD245539323A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F24BBB862EBB8EB"
+					item: "deeperdarker:warden_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.gabarit.title}"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"13678B0A4F60E2C6"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.carapace.f}"
+			]
+			id: "6FCDBFA43C8963FA"
+			rewards: [
+				{
+					id: "1DD546477537FD78"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1EFD1CC1CBA4B874"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "11E299375619E33E"
+					item: "deeperdarker:warden_carapace"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.carapace.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"6FCDBFA43C8963FA"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.armure_warden.f}"
+			]
+			id: "1BEA43563E19C5D1"
+			rewards: [
+				{
+					id: "1FCBF486FB5D3C4B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1989409A59E65CEC"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2A19981D8715F0DF"
+					item: "deeperdarker:warden_helmet"
+					type: "item"
+				}
+				{
+					id: "13E384299B89F1F8"
+					item: "deeperdarker:warden_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.armure_warden.title}"
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1E51C3900BD6BCEE"
+				"1BEA43563E19C5D1"
+				"1431B18D1DD8A7BB"
+			]
+			description: [
+				"{eternalcraft.q.profondeurs.maitre_silence.f}"
+			]
+			id: "37A0190C4A51144A"
+			rewards: [
+				{
+					id: "407FCD9E36B396E1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1DF54170221C6A1F"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7759A1BA255C22DF"
+					title: "{eternalcraft.txt.0b2f0d8fa6}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.profondeurs.maitre_silence.title}"
+			x: 5.25d
+			y: 10.0d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.profondeurs.sub}"
+	]
+	title: "{eternalcraft.ch.profondeurs.title}"
+}

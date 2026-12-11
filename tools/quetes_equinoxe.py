@@ -382,6 +382,9 @@ from quetes_eq_mondes import (aether, alexscaves, bumblezone, crepuscule, explor
                               profondeurs, undergarden)
 from quetes_eq_aventure import armes, bestiaire, boss, equipement, eternite  # noqa: E402
 
-CHAPITRES = [premiers_pas, stockage, qualite_vie, decoration, ferme_cuisine, abeilles, peche, elevage, colonies,
-             exploration, nether, crepuscule, aether, undergarden, bumblezone, alexscaves, profondeurs, fin,
-             bestiaire, boss, equipement, armes, eternite]
+from quetes_eq_complements import biomes, plus, _bestiaire, _deco, _ferme, _qualite  # noqa: E402
+
+CHAPITRES = [premiers_pas, stockage, plus(qualite_vie, _qualite), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
+             abeilles, peche, elevage, colonies,
+             exploration, biomes, nether, crepuscule, aether, undergarden, bumblezone, alexscaves, profondeurs, fin,
+             plus(bestiaire, _bestiaire), boss, equipement, armes, eternite]

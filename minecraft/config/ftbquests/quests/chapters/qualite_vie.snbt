@@ -1,0 +1,736 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qualite_vie"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:campfire"
+	id: "3B129A05F944DF60"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.qualite_vie.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 0.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.qualite_vie.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 5.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.qualite_vie.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 9.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.qualite_vie.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 14.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.qualite_vie.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 20.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.waystone_trouvee.f}"
+				""
+				"{eternalcraft.q.qualite_vie.waystone_trouvee.i}"
+			]
+			id: "18D338EC8DCFCE1D"
+			rewards: [
+				{
+					id: "10544B6594076914"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16DE56BDC4EE27D0"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C3CD58EE5C2EDBA"
+					item: "waystones:waystone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.waystone_trouvee.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18D338EC8DCFCE1D"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.parchemin.f}"
+			]
+			id: "425B8A90AD2636EC"
+			rewards: [
+				{
+					id: "3265219D3B5FB71B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "512EBC94669CCA74"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17DCC55AF9B9C181"
+					item: "waystones:return_scroll"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.parchemin.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18D338EC8DCFCE1D"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.pierre_warp.f}"
+			]
+			id: "1E85EDB804BDDDC3"
+			rewards: [
+				{
+					id: "12B63BCEE0C378C8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "39079A09F6DFE4B5"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1970ED739B22DDAD"
+					item: "waystones:warp_stone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.pierre_warp.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1E85EDB804BDDDC3"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.sharestone.f}"
+			]
+			id: "18AC74378191ED59"
+			rewards: [
+				{
+					id: "1C21F666794A365F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BDBF88618E9E0A3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2383DC698942F15B"
+					item: "waystones:sharestone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.sharestone.title}"
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.ascenseur.f}"
+			]
+			id: "786FCFEBD889D241"
+			rewards: [
+				{
+					id: "1AFAC632BB8094F5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E4AB453E0BB6803"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1DFD5008FEBB8A0A"
+					item: "elevatorid:elevator_white"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.ascenseur.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.sac_couchage.f}"
+			]
+			id: "1CC32AEB70CC5F1A"
+			rewards: [
+				{
+					id: "1BF0F38187C91D35"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C5DD660A7A908E4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "16859A3888890CE2"
+					item: "comforts:sleeping_bag_white"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.sac_couchage.title}"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1CC32AEB70CC5F1A"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.hamac.f}"
+			]
+			id: "1B49BE5DB7A77C35"
+			rewards: [
+				{
+					id: "17086BD6941A6EB0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F227010B343D55B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1491F607AA96B2E5"
+					item: "comforts:hammock_white"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.hamac.title}"
+			x: 1.75d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"1CC32AEB70CC5F1A"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.feu_camp.f}"
+			]
+			id: "37ABBECDBA6C6100"
+			rewards: [
+				{
+					id: "4BE10FB3026D8976"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7C6543265B746F6B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7A747D8B3DADAD48"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.feu_camp.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.megatorche.f}"
+			]
+			id: "4F09D6962D0CEBE2"
+			rewards: [
+				{
+					id: "1FCAC5E2FA6E3CFF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FF46F8D7FF5FEDA"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "10F0B72ACE70D205"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.megatorche.title}"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"4F09D6962D0CEBE2"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.lampe_effroi.f}"
+			]
+			id: "105039388227BB0E"
+			optional: true
+			rewards: [
+				{
+					id: "11360BB2D6E2F3CB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "52CAFD576DF6CB61"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "18B0244C1D0BECB1"
+					item: "torchmaster:dreadlamp"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.lampe_effroi.title}"
+			x: 1.75d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"4F09D6962D0CEBE2"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.lanterne_feral.f}"
+			]
+			id: "53E08DB93410E3F7"
+			rewards: [
+				{
+					id: "1A529304D3DDB5D7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "144B56920A2DDF35"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6CFE391EFF8977A5"
+					item: "torchmaster:feral_flare_lantern"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.lanterne_feral.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.totem.f}"
+				""
+				"{eternalcraft.q.qualite_vie.totem.i}"
+			]
+			id: "3943CCF86DDBCD8E"
+			optional: true
+			rewards: [
+				{
+					id: "14E05DF0B5CBF85A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1755B7F9659615D8"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1851052C83DCC3B5"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.totem.title}"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.craie.f}"
+			]
+			id: "126F36B9BE03DD49"
+			rewards: [
+				{
+					id: "45EE1341FA49382D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19774362E11F6C87"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A36E05658C64208"
+					item: "chalk:chalk"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.craie.title}"
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.pancarte.f}"
+			]
+			id: "1D8D1C9E71D2D9A9"
+			rewards: [
+				{
+					id: "180E492F6580C244"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4C3283C4236AE3BE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15E3437726E0DAA3"
+					item: "minecraft:writable_book"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.pancarte.title}"
+			x: 0.0d
+			y: 14.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.musique.f}"
+			]
+			id: "13AF7EC8EB011B67"
+			optional: true
+			rewards: [
+				{
+					id: "17DF7197AF26D818"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13ECF9C8ED6DE0F7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "18DE11326824F7A3"
+					item: "etched:etching_table"
+					type: "item"
+				}
+				{
+					id: "7E1A1CBFE9D02E5A"
+					item: "etched:blank_music_disc"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.musique.title}"
+			x: 0.0d
+			y: 15.75d
+		}
+		{
+			dependencies: [
+				"13AF7EC8EB011B67"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.boombox.f}"
+			]
+			id: "3FD2E7FA617E0472"
+			optional: true
+			rewards: [
+				{
+					id: "11BBA37CE586EC7E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11FF506C07163A0E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "17FDDEA79F1FC967"
+					item: "etched:boombox"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.boombox.title}"
+			x: 1.75d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"18AC74378191ED59"
+				"37ABBECDBA6C6100"
+				"4F09D6962D0CEBE2"
+				"126F36B9BE03DD49"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.ensemble.f}"
+			]
+			id: "16605026B88ADF78"
+			rewards: [
+				{
+					id: "1A3F05FAB5AE9C44"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "18A2014B7D54E6F0"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F1C0CF6D3E493C3"
+					title: "{eternalcraft.txt.1594b38041}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.ensemble.title}"
+			x: 1.75d
+			y: 13.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.plaque_vecteur.f}"
+			]
+			id: "6668BAF1EEA76155"
+			rewards: [
+				{
+					id: "15BEBD622F8BF350"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10752C0F8A0407BE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1C9C95E7289C10BC"
+					item: "darkutils:vector_plate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.plaque_vecteur.title}"
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"6668BAF1EEA76155"
+			]
+			description: [
+				"{eternalcraft.q.qualite_vie.charmes.f}"
+			]
+			id: "1295174C89F45662"
+			optional: true
+			rewards: [
+				{
+					id: "114F18B9686519DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18E45322EF86AB8A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4EA9F8CEB97B1660"
+					item: "darkutils:charm_sleep"
+					type: "item"
+				}
+				{
+					id: "1C21AC93771C1CCB"
+					item: "darkutils:charm_portal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.charmes.title}"
+			x: 1.75d
+			y: 20.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.enclos.f}"
+			]
+			id: "1DC9944A53C1DB8B"
+			optional: true
+			rewards: [
+				{
+					id: "7C3A58517AD6CA37"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "180CD0187D31F7F3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1DE2F63A9FD8F934"
+					item: "animal_pen:animal_cage"
+					type: "item"
+				}
+				{
+					id: "1AAA26E1836EEFC8"
+					item: "animal_pen:animal_pen_oak"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.enclos.title}"
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.qualite_vie.filtres.f}"
+			]
+			id: "1E0363F3B0278B5C"
+			optional: true
+			rewards: [
+				{
+					id: "13BCCBC6A4E9D5BC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6CED48358FD2D6F5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "16C4D02B077D3BDF"
+					item: "itemfilters:tag"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.qualite_vie.filtres.title}"
+			x: 0.0d
+			y: 21.5d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.qualite_vie.sub}"
+	]
+	title: "{eternalcraft.ch.qualite_vie.title}"
+}

@@ -2,76 +2,118 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "energie"
-	group: "2F7BA8F7F01B5866"
+	group: "17EBD54683A76C48"
 	icon: "powah:energizing_orb"
 	id: "7F825F32DAAD1A57"
-	images: [ ]
-	order_index: 8
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.energie.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.energie.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.energie.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 16.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.energie.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 21.0d
+		}
+	]
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oDes tiges autour, des objets dedans : l'énergie les transforme."
+				"{eternalcraft.q.energie.livre_powah.f}"
+				""
+				"{eternalcraft.q.energie.livre_powah.i}"
 			]
-			id: "16A73C95679996A1"
+			id: "477350D961D7D9EF"
 			rewards: [
 				{
-					id: "66327F43FEAC353C"
+					id: "1183343CEDA23DF0"
 					type: "xp"
-					xp: 25
-				}
-				{
-					id: "168F26F5866B0332"
-					table_id: 1790351251110755744L
-					type: "random"
+					xp: 10
 				}
 			]
+			shape: "square"
 			tasks: [
 				{
-					id: "520F278E63DE9423"
-					item: "powah:energizing_orb"
+					id: "69A5C80F39029694"
+					item: "powah:book"
 					type: "item"
 				}
 			]
-			title: "L'orbe énergisant"
+			title: "{eternalcraft.q.energie.livre_powah.title}"
 			x: 0.0d
-			y: -1.5d
+			y: 1.5d
 		}
 		{
-			dependencies: [
-				"16A73C95679996A1"
-			]
 			description: [
-				"&7&oPlus il y a de tiges, plus ça va vite."
+				"{eternalcraft.q.energie.uraninite.f}"
+				""
+				"{eternalcraft.q.energie.uraninite.i}"
 			]
-			id: "1E41E4AB6115B615"
+			id: "1BD73611EBE69751"
 			rewards: [
 				{
-					id: "4C9D6BF020BD42E0"
+					id: "1076246A64BCE76E"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "617E9E9E3D1C7A80"
+					id: "13DBCEAD9D776E97"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					count: 4L
-					id: "162B3F9A88490B82"
-					item: "powah:energizing_rod_starter"
+					count: 8L
+					id: "18243B03C1691330"
+					item: "powah:uraninite"
 					type: "item"
 				}
 			]
-			title: "La tige énergisante"
-			x: 2.0d
-			y: -3.0d
+			title: "{eternalcraft.q.energie.uraninite.title}"
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			description: [
-				"&7&oLe liant de toutes les machines de Powah."
+				"{eternalcraft.q.energie.pate.f}"
 			]
 			id: "1E173CFF358F899C"
 			rewards: [
@@ -94,16 +136,108 @@
 					type: "item"
 				}
 			]
-			title: "La pâte diélectrique"
+			title: "{eternalcraft.q.energie.pate.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 4.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.energie.orbe.f}"
+			]
+			id: "16A73C95679996A1"
+			rewards: [
+				{
+					id: "66327F43FEAC353C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "168F26F5866B0332"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "520F278E63DE9423"
+					item: "powah:energizing_orb"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.orbe.title}"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"16A73C95679996A1"
+			]
+			description: [
+				"{eternalcraft.q.energie.tige.f}"
+			]
+			id: "1E41E4AB6115B615"
+			rewards: [
+				{
+					id: "4C9D6BF020BD42E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "617E9E9E3D1C7A80"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "162B3F9A88490B82"
+					item: "powah:energizing_rod_starter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.tige.title}"
+			x: 1.75d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1E41E4AB6115B615"
+			]
+			description: [
+				"{eternalcraft.q.energie.acier_energise.f}"
+			]
+			id: "13C02DDEB175C9D1"
+			rewards: [
+				{
+					id: "11AA6DB58ECB096F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "219FCD05AF12AAB6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "14F7BEBBDA0E21D2"
+					item: "powah:steel_energized"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.acier_energise.title}"
+			x: 3.5d
+			y: 5.25d
 		}
 		{
 			dependencies: [
 				"1E173CFF358F899C"
 			]
 			description: [
-				"&7&oPour stocker."
+				"{eternalcraft.q.energie.cellule.f}"
 			]
 			id: "1298C73C122A7F5E"
 			rewards: [
@@ -125,16 +259,48 @@
 					type: "item"
 				}
 			]
-			title: "La cellule d'énergie"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.energie.cellule.title}"
+			x: 1.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"1E173CFF358F899C"
 			]
 			description: [
-				"&7&oEncore le Soleil, toujours le Soleil."
+				"{eternalcraft.q.energie.cables_powah.f}"
+			]
+			id: "2C07C8942C52817B"
+			rewards: [
+				{
+					id: "7C543838B1FE775D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7FE21216D0E0C0B8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1B78772BB0BE6F05"
+					item: "powah:energy_cable_starter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.cables_powah.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1E173CFF358F899C"
+			]
+			description: [
+				"{eternalcraft.q.energie.solaire.f}"
 			]
 			id: "18A7B17999F38FD9"
 			rewards: [
@@ -156,16 +322,16 @@
 					type: "item"
 				}
 			]
-			title: "Le panneau solaire de Powah"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.energie.solaire.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"1E173CFF358F899C"
 			]
 			description: [
-				"&7&oDe la lave et de la glace, et c'est parti."
+				"{eternalcraft.q.energie.thermo.f}"
 			]
 			id: "1057D0BC0A124E66"
 			rewards: [
@@ -187,9 +353,248 @@
 					type: "item"
 				}
 			]
-			title: "Le générateur thermique"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.energie.thermo.title}"
+			x: 1.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1E173CFF358F899C"
+			]
+			description: [
+				"{eternalcraft.q.energie.furnator.f}"
+			]
+			id: "1AD6996739F79471"
+			rewards: [
+				{
+					id: "2B3F13D535363544"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17F56F5D6AF45841"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7A7A4934BFC043C7"
+					item: "powah:furnator_starter"
+					type: "item"
+				}
+				{
+					id: "4190B607D1D861C5"
+					item: "powah:magmator_starter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.furnator.title}"
+			x: 1.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1298C73C122A7F5E"
+			]
+			description: [
+				"{eternalcraft.q.energie.transmetteur.f}"
+			]
+			id: "4D596FB19EA81984"
+			optional: true
+			rewards: [
+				{
+					id: "1C3B8B3298358768"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A6F7D5BD70BAEB1"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6FEF431553980D9C"
+					item: "powah:player_transmitter_starter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.transmetteur.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1298C73C122A7F5E"
+			]
+			description: [
+				"{eternalcraft.q.energie.ender.f}"
+			]
+			id: "5AFD9D6D80F45982"
+			optional: true
+			rewards: [
+				{
+					id: "1F3ECF9FABC2D632"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7BEE71B1510197C4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "181B2575CF485719"
+					item: "powah:ender_core"
+					type: "item"
+				}
+				{
+					id: "2FF2807BF75E519B"
+					item: "powah:ender_cell_starter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.ender.title}"
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"13C02DDEB175C9D1"
+			]
+			description: [
+				"{eternalcraft.q.energie.blazing.f}"
+			]
+			id: "1CDD21868ACFA8EF"
+			rewards: [
+				{
+					id: "145B3E2FA4D38699"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "687539BDDE3B61F9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2AFF522A15E5627B"
+					item: "powah:crystal_blazing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.blazing.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1CDD21868ACFA8EF"
+			]
+			description: [
+				"{eternalcraft.q.energie.niotic.f}"
+			]
+			id: "58108B21EB23446B"
+			rewards: [
+				{
+					id: "119596744DFDAF61"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C34701227F58F50"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "42E32C3DA47672C7"
+					item: "powah:crystal_niotic"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.niotic.title}"
+			x: 1.75d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"58108B21EB23446B"
+			]
+			description: [
+				"{eternalcraft.q.energie.spirited.f}"
+			]
+			id: "1D703D675EE151A1"
+			rewards: [
+				{
+					id: "17A83608FA747C1F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "416C32DCBDADDD2E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "31A6C798296D43A5"
+					item: "powah:crystal_spirited"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.spirited.title}"
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"1D703D675EE151A1"
+			]
+			description: [
+				"{eternalcraft.q.energie.nitro.f}"
+			]
+			id: "1D336B0888BC089E"
+			rewards: [
+				{
+					id: "15BEBB4DAEF04465"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "117F87AF72B19A3C"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "57DAB94E2063DF9B"
+					item: "powah:crystal_nitro"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.nitro.title}"
+			x: 5.25d
+			y: 11.0d
 		}
 		{
 			dependencies: [
@@ -197,7 +602,7 @@
 				"1057D0BC0A124E66"
 			]
 			description: [
-				"&7&oUn gros bloc d'énergie, à refroidir avec soin."
+				"{eternalcraft.q.energie.reacteur_powah.f}"
 			]
 			id: "1B3A8E8666DBD710"
 			rewards: [
@@ -212,6 +617,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					count: 36L
@@ -220,15 +627,51 @@
 					type: "item"
 				}
 			]
-			title: "Le réacteur de Powah"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.energie.reacteur_powah.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1D336B0888BC089E"
+				"1B3A8E8666DBD710"
+			]
+			description: [
+				"{eternalcraft.q.energie.reacteur_nitro.f}"
+			]
+			id: "4550033DB85A9991"
+			optional: true
+			rewards: [
+				{
+					id: "15C96F3DDBB958A2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "34AF5A2D71F862C6"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 36L
+					id: "1E90CFCDE8B5A27D"
+					item: "powah:reactor_nitro"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.reacteur_nitro.title}"
+			x: 7.0d
+			y: 11.0d
 		}
 		{
 			description: [
-				"&7&oUn métal radioactif jaune. Ne le mange pas."
+				"{eternalcraft.q.energie.yellorium.f}"
 				""
-				"On le trouve sous terre ; il alimente les réacteurs d'Extreme Reactors."
+				"{eternalcraft.q.energie.yellorium.i}"
 			]
 			id: "17731235C0E79F0E"
 			rewards: [
@@ -251,16 +694,48 @@
 					type: "item"
 				}
 			]
-			title: "Le yellorium"
+			title: "{eternalcraft.q.energie.yellorium.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"17731235C0E79F0E"
 			]
 			description: [
-				"&7&oUn réacteur à fission, à construire bloc par bloc. Son énergie alimente toute une base."
+				"{eternalcraft.q.energie.graphite.f}"
+			]
+			id: "16C5B4B4768B027C"
+			rewards: [
+				{
+					id: "182771352FAC29C9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "49A6B6CC70F95E3D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "11579F4E0B797FD5"
+					item: "bigreactors:graphite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.graphite.title}"
+			x: 1.75d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"17731235C0E79F0E"
+			]
+			description: [
+				"{eternalcraft.q.energie.reacteur.f}"
 			]
 			id: "12C3C6C9A87DA1C5"
 			rewards: [
@@ -295,13 +770,488 @@
 					type: "item"
 				}
 			]
-			title: "&6Le grand réacteur"
-			x: 2.0d
-			y: 3.0d
+			title: "{eternalcraft.q.energie.reacteur.title}"
+			x: 1.75d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"12C3C6C9A87DA1C5"
+			]
+			description: [
+				"{eternalcraft.q.energie.barres.f}"
+			]
+			id: "18A4EE18071DD1F9"
+			rewards: [
+				{
+					id: "1F2A5F153C175BBC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4FF515FED92FC4DC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1798DFE4A1F42F17"
+					item: "bigreactors:basic_reactorcontrolrod"
+					type: "item"
+				}
+				{
+					id: "129410E9CE424ED0"
+					item: "bigreactors:basic_reactorsolidaccessport"
+					type: "item"
+				}
+				{
+					id: "4BA651EB93D18624"
+					item: "bigreactors:basic_reactorpowertapfe_passive"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.barres.title}"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"12C3C6C9A87DA1C5"
+			]
+			description: [
+				"{eternalcraft.q.energie.cyanite.f}"
+			]
+			id: "1106C4E659333451"
+			rewards: [
+				{
+					id: "1CC9900077F44F08"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18C71A52407C4D32"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3CC5528544342D11"
+					item: "bigreactors:cyanite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.cyanite.title}"
+			x: 3.5d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1106C4E659333451"
+			]
+			description: [
+				"{eternalcraft.q.energie.blutonium.f}"
+			]
+			id: "1087FBF39469A401"
+			rewards: [
+				{
+					id: "4BCBFC38469EA865"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3FBE3EFB6A1DDC20"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "632C1B772E6678F8"
+					item: "bigreactors:blutonium_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.blutonium.title}"
+			x: 5.25d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"12C3C6C9A87DA1C5"
+			]
+			description: [
+				"{eternalcraft.q.energie.turbine.f}"
+			]
+			id: "314F6353C0E3BE67"
+			rewards: [
+				{
+					id: "12DDC0CEC5DFF6F7"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "157BAFCB21F3958B"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1373C15CF3AFEF2A"
+					item: "bigreactors:basic_turbinecontroller"
+					type: "item"
+				}
+				{
+					count: 26L
+					id: "77F88D7E8619289D"
+					item: "bigreactors:basic_turbinecasing"
+					type: "item"
+				}
+				{
+					id: "13AA29EC9176B18D"
+					item: "bigreactors:basic_turbinerotorbearing"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "333B6E6BCA85C1A4"
+					item: "bigreactors:basic_turbinerotorshaft"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "18BEDCC4144DCB89"
+					item: "bigreactors:basic_turbinerotorblade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.turbine.title}"
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1106C4E659333451"
+			]
+			description: [
+				"{eternalcraft.q.energie.retraitement.f}"
+			]
+			id: "1B898096E37E4195"
+			optional: true
+			rewards: [
+				{
+					id: "78DD0973789AE61B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17AB1405A492AEB0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "107BA37B94C48636"
+					item: "bigreactors:reprocessorcontroller"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "141652C5A2CCF706"
+					item: "bigreactors:reprocessorcasing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.retraitement.title}"
+			x: 5.25d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1087FBF39469A401"
+			]
+			description: [
+				"{eternalcraft.q.energie.ludicrite.f}"
+			]
+			id: "1A8AB5C3BC12045F"
+			optional: true
+			rewards: [
+				{
+					id: "10D4BE423F6D590C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13EDA08D1B36869D"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "1CCDBBF3FC8FAF87"
+					item: "bigreactors:ludicrite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.ludicrite.title}"
+			x: 7.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"314F6353C0E3BE67"
+			]
+			description: [
+				"{eternalcraft.q.energie.reacteur_renforce.f}"
+			]
+			id: "1158053B2A6C848B"
+			rewards: [
+				{
+					id: "15935D2B26A77D17"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "10BBE803B89B52F5"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "110B6BE5B64DBDDA"
+					item: "bigreactors:reinforced_reactorcontroller"
+					type: "item"
+				}
+				{
+					count: 26L
+					id: "1351B39FD4EE26EC"
+					item: "bigreactors:reinforced_reactorcasing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.reacteur_renforce.title}"
+			x: 5.25d
+			y: 17.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.energie.flux.f}"
+				""
+				"{eternalcraft.q.energie.flux.i}"
+			]
+			id: "6FB2378C60474A9F"
+			rewards: [
+				{
+					id: "545B9A94224D3CF9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1644DE4249F08690"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "70CE0BC4583E58C6"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.flux.title}"
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"6FB2378C60474A9F"
+			]
+			description: [
+				"{eternalcraft.q.energie.coeur_flux.f}"
+			]
+			id: "1B6ECF17195EAB40"
+			rewards: [
+				{
+					id: "1AF1CC0B9E331B02"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4360CADA1ACD40F1"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1070AE888B581E69"
+					item: "fluxnetworks:flux_core"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.coeur_flux.title}"
+			x: 1.75d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"1B6ECF17195EAB40"
+			]
+			description: [
+				"{eternalcraft.q.energie.prises.f}"
+			]
+			id: "167C57B49EF97305"
+			rewards: [
+				{
+					id: "1C131127A89E4703"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4AD6437A85492934"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1331CF1CFBEA6C24"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+				{
+					id: "579A9180F9052FDA"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.prises.title}"
+			x: 3.5d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"167C57B49EF97305"
+			]
+			description: [
+				"{eternalcraft.q.energie.stockage_flux.f}"
+			]
+			id: "16BC276AD9C4D88D"
+			rewards: [
+				{
+					id: "15FC94F3819154B1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "79513E8F8F4DDF37"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1071973D9B35351E"
+					item: "fluxnetworks:basic_flux_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.stockage_flux.title}"
+			x: 5.25d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"167C57B49EF97305"
+			]
+			description: [
+				"{eternalcraft.q.energie.controleur_flux.f}"
+			]
+			id: "3A1EC0E93CC4BF47"
+			optional: true
+			rewards: [
+				{
+					id: "107F2E629C320CE9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "26663BB96E57FF77"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "24E9A2A60E5075CA"
+					item: "fluxnetworks:flux_controller"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.controleur_flux.title}"
+			x: 5.25d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"16BC276AD9C4D88D"
+				"12C3C6C9A87DA1C5"
+			]
+			description: [
+				"{eternalcraft.q.energie.reseau_flux.f}"
+			]
+			id: "5DDC1945AA17B59B"
+			rewards: [
+				{
+					id: "3388EA8D13C9C7AD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "359A2A2D7192ABCB"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "18CF5B2C5C2E9E73"
+					title: "{eternalcraft.txt.0768034a9b}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.energie.reseau_flux.title}"
+			x: 7.0d
+			y: 21.0d
 		}
 	]
 	subtitle: [
-		"Powah et Extreme Reactors : beaucoup, beaucoup d'énergie. &7(optionnel)"
+		"{eternalcraft.ch.energie.sub}"
 	]
-	title: "&6Énergie"
+	title: "{eternalcraft.ch.energie.title}"
 }

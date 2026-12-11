@@ -1,0 +1,475 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "armes"
+	group: "29C43DE79CC6E1F5"
+	icon: "tacz:gun_smith_table"
+	id: "145C960387242C7A"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.armes.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.armes.etabli.f}"
+				""
+				"{eternalcraft.q.armes.etabli.i}"
+			]
+			id: "189FAD3A0E695DAD"
+			rewards: [
+				{
+					id: "1EA534385755AB44"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B57C7B62235859B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C0CAE5F50B78E5F"
+					item: "tacz:gun_smith_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.etabli.title}"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"189FAD3A0E695DAD"
+			]
+			description: [
+				"{eternalcraft.q.armes.etabli_a.f}"
+			]
+			id: "1234AF49AB8B5731"
+			rewards: [
+				{
+					id: "17DE3D9A3707AE4E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13B5AD3C524B72E2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E4EF26013B34B19"
+					item: "tacz:workbench_a"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.etabli_a.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"189FAD3A0E695DAD"
+			]
+			description: [
+				"{eternalcraft.q.armes.etabli_b.f}"
+			]
+			id: "1883AC9C16F30939"
+			rewards: [
+				{
+					id: "5F8587AB130A7F4B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15B199039EBE4142"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DA85FA5823B7CB6"
+					item: "tacz:workbench_b"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.etabli_b.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1234AF49AB8B5731"
+			]
+			description: [
+				"{eternalcraft.q.armes.etabli_c.f}"
+			]
+			id: "1D41B1282F36ED8C"
+			rewards: [
+				{
+					id: "2288C84416505395"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7D59CF5F115B128E"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6630B48BA2DBF3ED"
+					item: "tacz:workbench_c"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.etabli_c.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"189FAD3A0E695DAD"
+			]
+			description: [
+				"{eternalcraft.q.armes.arme.f}"
+			]
+			id: "6F2E7292FF65320F"
+			rewards: [
+				{
+					id: "55191C1EDD8EA948"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16EFAA7C3C2C0975"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "199CA70216DBE74A"
+					item: "tacz:modern_kinetic_gun"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.arme.title}"
+			x: 1.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1234AF49AB8B5731"
+			]
+			description: [
+				"{eternalcraft.q.armes.munitions.f}"
+			]
+			id: "19244DA712B45E70"
+			rewards: [
+				{
+					id: "1A53891F41DC8F25"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "194E877E3F24FCD6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "16031551B68F7F8D"
+					item: "tacz:ammo"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.munitions.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"19244DA712B45E70"
+			]
+			description: [
+				"{eternalcraft.q.armes.boite_munitions.f}"
+			]
+			id: "149CA20C62DA3867"
+			rewards: [
+				{
+					id: "4CE926724935D789"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13E061151C2127CB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "69348D9F2C3BF985"
+					item: "tacz:ammo_box"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.boite_munitions.title}"
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1883AC9C16F30939"
+			]
+			description: [
+				"{eternalcraft.q.armes.accessoire.f}"
+			]
+			id: "10F8AA3B007C62FF"
+			rewards: [
+				{
+					id: "22C695042F5E036A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11E373D0798F7A9F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13C46CBD698CB9F6"
+					item: "tacz:attachment"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.accessoire.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1D41B1282F36ED8C"
+			]
+			description: [
+				"{eternalcraft.q.armes.grenade.f}"
+			]
+			id: "112DCCDE6EA6399D"
+			rewards: [
+				{
+					id: "18294689AE191DC8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D4A7281696AF6CC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12F3801C58C8C3CC"
+					item: "tacz:m67"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.grenade.title}"
+			x: 5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6F2E7292FF65320F"
+			]
+			description: [
+				"{eternalcraft.q.armes.cible.f}"
+			]
+			id: "682A46547D7527E5"
+			rewards: [
+				{
+					id: "12E83039274B51CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5C9ADF62B79DA142"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E94CAD743CBFD7A"
+					item: "tacz:target"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.cible.title}"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6F2E7292FF65320F"
+			]
+			description: [
+				"{eternalcraft.q.armes.ratelier.f}"
+			]
+			id: "16EBFB14E08CF287"
+			optional: true
+			rewards: [
+				{
+					id: "75FC8D5DD6DDEA56"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1469E85739760743"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3EB9985C9A00ED6A"
+					item: "tacz:gun_pegboard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.ratelier.title}"
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"16EBFB14E08CF287"
+			]
+			description: [
+				"{eternalcraft.q.armes.vitrine.f}"
+			]
+			id: "17D1B9DE75F66A37"
+			optional: true
+			rewards: [
+				{
+					id: "146DC7A3A5F5CEA4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "20E709F29644CE16"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7C8E66741D62B295"
+					item: "tacz:gun_display_case"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.vitrine.title}"
+			x: 5.25d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"149CA20C62DA3867"
+			]
+			description: [
+				"{eternalcraft.q.armes.stockage.f}"
+			]
+			id: "1FC9724EE6AA67D3"
+			rewards: [
+				{
+					id: "121FE84C22BCE400"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AA90E5B17D05C9A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7800A125AE917F4B"
+					item: "tacz:ammo_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.armes.stockage.title}"
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"10F8AA3B007C62FF"
+				"112DCCDE6EA6399D"
+				"682A46547D7527E5"
+				"1FC9724EE6AA67D3"
+			]
+			description: [
+				"{eternalcraft.q.armes.tireur.f}"
+			]
+			id: "4D0171226624C3F8"
+			rewards: [
+				{
+					id: "1841A07F35968414"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5915922BC80D0D7A"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "41498DE9BFCDA9A8"
+					title: "{eternalcraft.txt.c211a621ad}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.armes.tireur.title}"
+			x: 8.75d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.armes.sub}"
+	]
+	title: "{eternalcraft.ch.armes.title}"
+}

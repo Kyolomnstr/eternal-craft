@@ -1,0 +1,651 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "biomes"
+	group: "163C0F8531403265"
+	icon: "biomesoplenty:jacaranda_sapling"
+	id: "16573FC8637C02D1"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.biomes.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.biomes.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 12.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.biomes.jacaranda.f}"
+			]
+			id: "16995949150FB63B"
+			rewards: [
+				{
+					id: "41297ED52EBD3331"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15D557A5081CB4AA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12459F5F5E6A8861"
+					item: "biomesoplenty:jacaranda_sapling"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.jacaranda.title}"
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"16995949150FB63B"
+			]
+			description: [
+				"{eternalcraft.q.biomes.arbres_bop.f}"
+			]
+			id: "70AE8949467D2E76"
+			rewards: [
+				{
+					id: "52218F66515DADA3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "368066584C7CFA79"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D81ED3E84361068"
+					item: "biomesoplenty:fir_sapling"
+					type: "item"
+				}
+				{
+					id: "5583194150CE69BF"
+					item: "biomesoplenty:mahogany_sapling"
+					type: "item"
+				}
+				{
+					id: "6677F23A9323D34F"
+					item: "biomesoplenty:magic_sapling"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.arbres_bop.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16995949150FB63B"
+			]
+			description: [
+				"{eternalcraft.q.biomes.lavande.f}"
+			]
+			id: "13C10585FA4AD935"
+			optional: true
+			rewards: [
+				{
+					id: "41D763993E3F87A8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14508F433EFA37FE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "12D1D6D6079F469B"
+					item: "biomesoplenty:lavender"
+					type: "item"
+				}
+				{
+					id: "11FF64C44BC6C4A8"
+					item: "biomesoplenty:glowflower"
+					type: "item"
+				}
+				{
+					id: "2F32B2884129629A"
+					item: "biomesoplenty:burning_blossom"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.lavande.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.biomes.erable.f}"
+			]
+			id: "3DAC9A9A2AAC03D3"
+			rewards: [
+				{
+					id: "6FC23166E10963A9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17D5DEC7AA205D82"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "142528DAF325D352"
+					item: "autumnity:maple_sapling"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.erable.title}"
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"3DAC9A9A2AAC03D3"
+			]
+			description: [
+				"{eternalcraft.q.biomes.sirop.f}"
+			]
+			id: "1929A284710995F1"
+			rewards: [
+				{
+					id: "695A5770BFC8EC7D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1864B0E3B8B2B107"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F9D320A6ACA8B66"
+					item: "autumnity:sap_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.sirop.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1929A284710995F1"
+			]
+			description: [
+				"{eternalcraft.q.biomes.crepes.f}"
+			]
+			id: "10C7D52A8EFDF587"
+			optional: true
+			rewards: [
+				{
+					id: "15E0F129B194F149"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EACC69B29FA79AC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "1D431BFB9FAFD414"
+					item: "autumnity:pancake"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.crepes.title}"
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"3DAC9A9A2AAC03D3"
+			]
+			description: [
+				"{eternalcraft.q.biomes.escargot.f}"
+			]
+			id: "6730AC7B4FAAA239"
+			optional: true
+			rewards: [
+				{
+					id: "557789089ECF7A38"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F32B5213FB6BB0F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10B234FB72F059A6"
+					item: "autumnity:snail_shell_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.escargot.title}"
+			x: 1.75d
+			y: 4.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.biomes.desert.f}"
+			]
+			id: "13320535F3E4245E"
+			rewards: [
+				{
+					id: "1697F95E34DCE3A3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E75AAC863325053"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6E3F4586A806C9ED"
+					item: "atmospheric:aloe_vera"
+					type: "item"
+				}
+				{
+					id: "14FC19915A46ED2B"
+					item: "atmospheric:barrel_cactus"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.desert.title}"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"13320535F3E4245E"
+			]
+			description: [
+				"{eternalcraft.q.biomes.fruit_dragon.f}"
+			]
+			id: "4A2FEE5520E05B80"
+			rewards: [
+				{
+					id: "14DD1A6786F1401C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "127CCB17139F62C9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DBCB97965ACF505"
+					item: "atmospheric:dragon_fruit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.fruit_dragon.title}"
+			x: 1.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"13320535F3E4245E"
+			]
+			description: [
+				"{eternalcraft.q.biomes.passion.f}"
+			]
+			id: "30591C09A6EAC013"
+			optional: true
+			rewards: [
+				{
+					id: "17D080A8C34AA025"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "164EB39F81FDA243"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5BD6638090473A1A"
+					item: "atmospheric:passion_fruit"
+					type: "item"
+				}
+				{
+					id: "1494268547238F6F"
+					item: "atmospheric:blood_orange"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.passion.title}"
+			x: 1.75d
+			y: 7.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.biomes.argent.f}"
+			]
+			id: "1807712D6FC3CB33"
+			rewards: [
+				{
+					id: "1AEEAA08ADD98974"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E58BEC4533D6C15"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "11E509E8873FCC1C"
+					item: "galosphere:raw_silver"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.argent.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1807712D6FC3CB33"
+			]
+			description: [
+				"{eternalcraft.q.biomes.allurite.f}"
+			]
+			id: "1878DB8E743900BD"
+			rewards: [
+				{
+					id: "15F8A25D16FDDEA2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1764E99E4404DF25"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "59082BB60FF3D13E"
+					item: "galosphere:allurite_shard"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1A07D8BF27FCAFE8"
+					item: "galosphere:lumiere_shard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.allurite.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1878DB8E743900BD"
+			]
+			description: [
+				"{eternalcraft.q.biomes.barometre.f}"
+			]
+			id: "77B53B944417CE01"
+			optional: true
+			rewards: [
+				{
+					id: "74B9462064DBC26D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "104F5547895F8BAD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "33CFA36058BF5BE7"
+					item: "galosphere:barometer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.barometre.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1878DB8E743900BD"
+			]
+			description: [
+				"{eternalcraft.q.biomes.spectre.f}"
+			]
+			id: "69BDBABA2D9C8874"
+			optional: true
+			rewards: [
+				{
+					id: "17BBEB3D51713333"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "17B6724E40719650"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1724BB9898C98BAE"
+					item: "galosphere:bottle_of_spectre"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.spectre.title}"
+			x: 3.5d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1878DB8E743900BD"
+			]
+			description: [
+				"{eternalcraft.q.biomes.lampe.f}"
+			]
+			id: "1CABEC9CFD666B73"
+			optional: true
+			rewards: [
+				{
+					id: "1DE759CF48F8C395"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "76A2AF99DFA71FEC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1CAFD958D9BC9573"
+					item: "galosphere:lumiere_lamp"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.lampe.title}"
+			x: 3.5d
+			y: 13.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.biomes.marbre.f}"
+			]
+			id: "1D6899138EB83920"
+			rewards: [
+				{
+					id: "1015AC2589E41D66"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "770760B8931C95EE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1EB78941A728A8B7"
+					item: "yungscavebiomes:marble"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1E3B7B4E5A145F7D"
+					item: "yungscavebiomes:travertine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.marbre.title}"
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"1D6899138EB83920"
+			]
+			description: [
+				"{eternalcraft.q.biomes.peche_epineuse.f}"
+			]
+			id: "1A112FE50DC940B8"
+			optional: true
+			rewards: [
+				{
+					id: "335AAA35ECB6492C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5721B64FA2D39B9D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "27C3F0769907E486"
+					item: "yungscavebiomes:prickly_peach"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.biomes.peche_epineuse.title}"
+			x: 1.75d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"70AE8949467D2E76"
+				"3DAC9A9A2AAC03D3"
+				"13320535F3E4245E"
+				"1878DB8E743900BD"
+			]
+			description: [
+				"{eternalcraft.q.biomes.voyageur.f}"
+			]
+			id: "339700A66C44F9BF"
+			rewards: [
+				{
+					id: "274C38736B4127E6"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1E86E156658BD6A3"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "77DFD30B57E358DE"
+					title: "{eternalcraft.txt.555cba7f51}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.biomes.voyageur.title}"
+			x: 3.5d
+			y: 14.75d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.biomes.sub}"
+	]
+	title: "{eternalcraft.ch.biomes.title}"
+}

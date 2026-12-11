@@ -214,6 +214,8 @@ def ae2(M):
         "Un assembleur géant à plusieurs blocs, qui fabrique tout en parallèle.", "A giant multiblock assembler that crafts everything in parallel.", opt=True)
     c.a("disques", "Les disques", "Disk Drives", "ae2things:disk_drive_1k", "cellule", 1,
         "AE2 Things : des cellules qui gardent les objets avec toutes leurs données.", "AE2 Things: cells that keep items with all their data.", opt=True)
+    c.a("mega_disques", "Les grands disques", "MEGA Disk Drives", "ae2_mega_things:item_disk_drive_1m", ["disques", "mega"], 1,
+        "AE2 Mega Things : les disques d'AE2 Things, en version MEGA.", "AE2 Mega Things: AE2 Things disks, MEGA-sized.", opt=True)
     c.a("chimique", "Les cellules chimiques", "Chemical Cells", "appmek:chemical_storage_cell_1k", "fluides_ae", 1,
         "Applied Mekanistics : les gaz de Mekanism dans ton réseau.", "Applied Mekanistics: Mekanism gases in your network.", opt=True)
     c.a("source_ae", "Les cellules de source", "Source Cells", "arseng:source_storage_cell_1k", "fluides_ae", 1,

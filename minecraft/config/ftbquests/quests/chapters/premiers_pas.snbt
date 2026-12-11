@@ -5,21 +5,46 @@
 	group: "142961ACC79B33C5"
 	icon: "minecraft:oak_sapling"
 	id: "107A02E3B4A934C6"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.premiers_pas.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.premiers_pas.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 12.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oLe soleil se lève, la lune n'est jamais loin."
+				"{eternalcraft.q.premiers_pas.bienvenue.l0}"
 				""
-				"Eternal Craft est un monde fait pour durer des années. Ce livre de quêtes te guide sans te presser :"
+				"{eternalcraft.q.premiers_pas.bienvenue.l2}"
 				""
-				"&eL'Équinoxe&r : les bases, l'exploration, la vie de tous les jours."
-				"&6Voie du Soleil&r : machines, engrenages et technologie."
-				"&9Voie de la Lune&r : magie, rituels et mystères."
+				"{eternalcraft.q.premiers_pas.bienvenue.l4}"
+				"{eternalcraft.q.premiers_pas.bienvenue.l5}"
+				"{eternalcraft.q.premiers_pas.bienvenue.l6}"
 				""
-				"Rien n'est obligatoire : suis l'ordre qui te plaît. En équipe, la progression est partagée."
+				"{eternalcraft.q.premiers_pas.bienvenue.l8}"
+				""
+				"{eternalcraft.q.premiers_pas.bienvenue.l10}"
 			]
 			icon: "minecraft:clock"
 			id: "19805AB8077BFC53"
@@ -39,26 +64,25 @@
 			]
 			shape: "hexagon"
 			size: 2.0d
-			subtitle: "Lis-moi d'abord"
 			tasks: [
 				{
 					id: "32AE4C34518AB2B6"
-					title: "C'est parti !"
+					title: "{eternalcraft.txt.ac65eb67c9}"
 					type: "checkmark"
 				}
 			]
-			title: "&eBienvenue dans Eternal Craft"
+			title: "{eternalcraft.q.premiers_pas.bienvenue.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 3.75d
 		}
 		{
 			dependencies: [
 				"19805AB8077BFC53"
 			]
 			description: [
-				"&7&oPersonne ne connaît par cœur les recettes de 360 mods. Même pas les plus vieux sages."
+				"{eternalcraft.q.premiers_pas.jei.l0}"
 				""
-				"À droite de ton inventaire, la liste JEI montre tous les objets. Survole un objet et appuie sur &eR&r pour sa recette, sur &eU&r pour voir à quoi il sert. Tape un nom dans la barre en bas pour chercher."
+				"{eternalcraft.q.premiers_pas.jei.l2}"
 			]
 			icon: "minecraft:knowledge_book"
 			id: "1F1A1407A704C1FA"
@@ -69,26 +93,25 @@
 					xp: 10
 				}
 			]
-			subtitle: "JEI"
 			tasks: [
 				{
 					id: "25D0250E2C5801A5"
-					title: "Compris"
+					title: "{eternalcraft.txt.2cf4d86504}"
 					type: "checkmark"
 				}
 			]
-			title: "Le grand livre des recettes"
-			x: -2.5d
-			y: -3.0d
+			title: "{eternalcraft.q.premiers_pas.jei.title}"
+			x: 1.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"19805AB8077BFC53"
 			]
 			description: [
-				"&7&oLe monde est grand. Ta mémoire, un peu moins."
+				"{eternalcraft.q.premiers_pas.carte.f}"
 				""
-				"La mini-carte est en haut de l'écran. &eM&r ouvre la grande carte, &eB&r crée un point de passage (maison, mine, base d'un ami). Tes morts y sont marquées aussi."
+				"{eternalcraft.q.premiers_pas.carte.i}"
 			]
 			icon: "minecraft:filled_map"
 			id: "4BCEC238B163E336"
@@ -104,26 +127,25 @@
 					xp: 10
 				}
 			]
-			subtitle: "Carte Xaero"
 			tasks: [
 				{
 					id: "1741C5FC0DA60E46"
-					title: "Compris"
+					title: "{eternalcraft.txt.2cf4d86504}"
 					type: "checkmark"
 				}
 			]
-			title: "Ne jamais se perdre"
-			x: -2.5d
-			y: -1.5d
+			title: "{eternalcraft.q.premiers_pas.carte.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"19805AB8077BFC53"
 			]
 			description: [
-				"&7&oUn coin de monde rien qu'à toi, que personne ne viendra creuser."
+				"{eternalcraft.q.premiers_pas.claims.f}"
 				""
-				"Sur la grande carte (&eM&r), clic droit sur les chunks pour les protéger. Les membres de ton groupe peuvent y construire, les autres non."
+				"{eternalcraft.q.premiers_pas.claims.i}"
 			]
 			icon: "minecraft:white_banner"
 			id: "1BF5463A64ED3EB5"
@@ -140,26 +162,25 @@
 					xp: 10
 				}
 			]
-			subtitle: "Open Parties and Claims"
 			tasks: [
 				{
 					id: "1E4C15D5EEA1E0B5"
-					title: "Compris"
+					title: "{eternalcraft.txt.2cf4d86504}"
 					type: "checkmark"
 				}
 			]
-			title: "Tes terres"
-			x: -2.5d
-			y: 0.0d
+			title: "{eternalcraft.q.premiers_pas.claims.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"19805AB8077BFC53"
 			]
 			description: [
-				"&7&oParler à quelqu'un au fond d'une mine, c'est quand même plus chaleureux."
+				"{eternalcraft.q.premiers_pas.vocal.f}"
 				""
-				"Le chat vocal marche par proximité : plus on est près, mieux on s'entend. &eV&r ouvre les réglages (micro, volume, groupes, et le mode : appuyer pour parler ou détection de la voix)."
+				"{eternalcraft.q.premiers_pas.vocal.i}"
 			]
 			icon: "minecraft:note_block"
 			id: "16F6162AC6151494"
@@ -170,26 +191,25 @@
 					xp: 10
 				}
 			]
-			subtitle: "Simple Voice Chat"
 			tasks: [
 				{
 					id: "1C61C8AD19DA993C"
-					title: "Compris"
+					title: "{eternalcraft.txt.2cf4d86504}"
 					type: "checkmark"
 				}
 			]
-			title: "Une voix dans la nuit"
-			x: -2.5d
-			y: 1.5d
+			title: "{eternalcraft.q.premiers_pas.vocal.title}"
+			x: 1.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"19805AB8077BFC53"
 			]
 			description: [
-				"&7&oUne aventure qui dure des années se vit mieux à plusieurs."
+				"{eternalcraft.q.premiers_pas.equipe.f}"
 				""
-				"Tape &e/ftbteams party create&r pour créer ton équipe, puis &e/ftbteams party invite <pseudo>&r. Dans une équipe, les quêtes faites par l'un comptent pour tous."
+				"{eternalcraft.q.premiers_pas.equipe.i}"
 			]
 			icon: "minecraft:cake"
 			id: "18DC49E7794CE4C5"
@@ -205,24 +225,52 @@
 					xp: 20
 				}
 			]
-			subtitle: "FTB Teams"
 			tasks: [
 				{
 					id: "4101BE8DAAFA0F70"
-					title: "C'est fait"
+					title: "{eternalcraft.txt.a8e5658c23}"
 					type: "checkmark"
 				}
 			]
-			title: "Jouer ensemble"
-			x: -2.5d
-			y: 3.0d
+			title: "{eternalcraft.q.premiers_pas.equipe.title}"
+			x: 1.75d
+			y: 6.0d
 		}
 		{
 			dependencies: [
 				"19805AB8077BFC53"
 			]
 			description: [
-				"&7&oToute grande aventure commence par un arbre un peu moins grand."
+				"{eternalcraft.q.premiers_pas.langue.f}"
+				""
+				"{eternalcraft.q.premiers_pas.langue.i}"
+			]
+			icon: "minecraft:writable_book"
+			id: "1D978BA4A9C991A5"
+			rewards: [
+				{
+					id: "714DEB28519F19BE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1B998C665DF3D409"
+					title: "{eternalcraft.txt.2cf4d86504}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.premiers_pas.langue.title}"
+			x: 1.75d
+			y: 7.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.premiers_pas.bois.f}"
+				""
+				"{eternalcraft.q.premiers_pas.bois.i}"
 			]
 			id: "1C7201893F014755"
 			rewards: [
@@ -250,20 +298,20 @@
 							value: "minecraft:logs"
 						}
 					}
-					title: "16 bûches (n'importe lesquelles)"
+					title: "{eternalcraft.txt.daa63b73b2}"
 					type: "item"
 				}
 			]
-			title: "Coupe du bois"
-			x: 2.5d
-			y: 0.0d
+			title: "{eternalcraft.q.premiers_pas.bois.title}"
+			x: 0.0d
+			y: 12.5d
 		}
 		{
 			dependencies: [
 				"1C7201893F014755"
 			]
 			description: [
-				"&7&oQuatre planches, une infinité de possibilités."
+				"{eternalcraft.q.premiers_pas.etabli.f}"
 			]
 			id: "193AB01E8D16FFAD"
 			rewards: [
@@ -281,16 +329,16 @@
 					type: "item"
 				}
 			]
-			title: "Un établi"
-			x: 4.5d
-			y: -1.0d
+			title: "{eternalcraft.q.premiers_pas.etabli.title}"
+			x: 1.75d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"1C7201893F014755"
 			]
 			description: [
-				"&7&oLe bois, c'est bien. La pierre, c'est mieux. Le diamant... patience."
+				"{eternalcraft.q.premiers_pas.pierre.f}"
 			]
 			id: "6EC2C373806D1ACB"
 			rewards: [
@@ -323,20 +371,20 @@
 							value: "forge:cobblestone"
 						}
 					}
-					title: "32 pierres taillées"
+					title: "{eternalcraft.txt.a02f18c6ec}"
 					type: "item"
 				}
 			]
-			title: "L'âge de pierre"
-			x: 4.5d
-			y: 1.0d
+			title: "{eternalcraft.q.premiers_pas.pierre.title}"
+			x: 1.75d
+			y: 13.25d
 		}
 		{
 			dependencies: [
 				"6EC2C373806D1ACB"
 			]
 			description: [
-				"&7&oFais cuire ta viande : les zombies n'apprécient pas les gens bien nourris."
+				"{eternalcraft.q.premiers_pas.four.f}"
 			]
 			id: "1270DFB19411452E"
 			rewards: [
@@ -354,16 +402,16 @@
 					type: "item"
 				}
 			]
-			title: "Un four"
-			x: 6.5d
-			y: 1.0d
+			title: "{eternalcraft.q.premiers_pas.four.title}"
+			x: 3.5d
+			y: 13.25d
 		}
 		{
 			dependencies: [
 				"193AB01E8D16FFAD"
 			]
 			description: [
-				"&7&oLa nuit appartient à la lune. Toi, tu as le droit de dormir."
+				"{eternalcraft.q.premiers_pas.lit.f}"
 			]
 			id: "13F7594FAE6900CD"
 			rewards: [
@@ -390,20 +438,20 @@
 							value: "minecraft:beds"
 						}
 					}
-					title: "Un lit"
+					title: "{eternalcraft.txt.4957177ed2}"
 					type: "item"
 				}
 			]
-			title: "Une bonne nuit"
-			x: 6.5d
-			y: -1.0d
+			title: "{eternalcraft.q.premiers_pas.lit.title}"
+			x: 3.5d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"13F7594FAE6900CD"
 			]
 			description: [
-				"&7&oIl grognait, il est tombé. Tu n'es plus tout à fait un débutant."
+				"{eternalcraft.q.premiers_pas.zombie.f}"
 			]
 			id: "1AAB2FB72AECEF27"
 			optional: true
@@ -419,6 +467,7 @@
 					xp: 20
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					entity: "minecraft:zombie"
@@ -428,16 +477,18 @@
 					value: 1L
 				}
 			]
-			title: "Première nuit"
-			x: 8.5d
-			y: -1.0d
+			title: "{eternalcraft.q.premiers_pas.zombie.title}"
+			x: 5.25d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"1270DFB19411452E"
 			]
 			description: [
-				"&7&oLe métal qui fait tourner le monde. Et bientot, les engrenages."
+				"{eternalcraft.q.premiers_pas.fer.f}"
+				""
+				"{eternalcraft.q.premiers_pas.fer.i}"
 			]
 			id: "3980ABB560B2F377"
 			rewards: [
@@ -460,16 +511,16 @@
 					type: "item"
 				}
 			]
-			title: "Le fer"
-			x: 8.5d
-			y: 1.0d
+			title: "{eternalcraft.q.premiers_pas.fer.title}"
+			x: 5.25d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"3980ABB560B2F377"
 			]
 			description: [
-				"&7&oUne pioche qui ne casse pas au premier caillou."
+				"{eternalcraft.q.premiers_pas.outils_fer.f}"
 			]
 			id: "128454611BFBC5A2"
 			rewards: [
@@ -492,16 +543,16 @@
 					type: "item"
 				}
 			]
-			title: "Outils de fer"
-			x: 10.5d
-			y: 2.0d
+			title: "{eternalcraft.q.premiers_pas.outils_fer.title}"
+			x: 7.0d
+			y: 11.0d
 		}
 		{
 			dependencies: [
 				"3980ABB560B2F377"
 			]
 			description: [
-				"&7&oLe monde est vaste et pas toujours aimable. Habille-toi chaudement."
+				"{eternalcraft.q.premiers_pas.armure_fer.f}"
 			]
 			id: "1879E5314386A67A"
 			rewards: [
@@ -523,16 +574,16 @@
 					type: "item"
 				}
 			]
-			title: "Armure de fer"
-			x: 10.5d
-			y: 0.0d
+			title: "{eternalcraft.q.premiers_pas.armure_fer.title}"
+			x: 7.0d
+			y: 12.5d
 		}
 		{
 			dependencies: [
 				"3980ABB560B2F377"
 			]
 			description: [
-				"&7&oParce qu'on ramasse toujours plus qu'on ne pensait."
+				"{eternalcraft.q.premiers_pas.sac.f}"
 			]
 			id: "626DFB047269A2F2"
 			rewards: [
@@ -550,16 +601,16 @@
 					type: "item"
 				}
 			]
-			title: "Un sac à dos"
-			x: 6.5d
-			y: 3.0d
+			title: "{eternalcraft.q.premiers_pas.sac.title}"
+			x: 7.0d
+			y: 14.0d
 		}
 		{
 			dependencies: [
 				"626DFB047269A2F2"
 			]
 			description: [
-				"&7&oCes vieilles pierres relient les lieux que tu as déjà visités. Pratique pour rentrer dîner."
+				"{eternalcraft.q.premiers_pas.waystone.f}"
 			]
 			id: "204287F384E98B18"
 			optional: true
@@ -576,6 +627,7 @@
 					xp: 30
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "1517E4D827BFF7D0"
@@ -583,9 +635,9 @@
 					type: "item"
 				}
 			]
-			title: "Les pierres de passage"
-			x: 8.5d
-			y: 3.0d
+			title: "{eternalcraft.q.premiers_pas.waystone.title}"
+			x: 8.75d
+			y: 13.25d
 		}
 		{
 			dependencies: [
@@ -593,7 +645,7 @@
 				"1879E5314386A67A"
 			]
 			description: [
-				"&7&oIls brillent dans le noir des cavernes, comme de petites étoiles tombées."
+				"{eternalcraft.q.premiers_pas.diamant.f}"
 			]
 			id: "1F17B378FA946409"
 			rewards: [
@@ -618,16 +670,18 @@
 					type: "item"
 				}
 			]
-			title: "Des diamants !"
-			x: 12.5d
-			y: 1.0d
+			title: "{eternalcraft.q.premiers_pas.diamant.title}"
+			x: 8.75d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"1F17B378FA946409"
 			]
 			description: [
-				"&7&oUn peu de lapis, un peu d'expérience, et tes outils murmurent des mots anciens."
+				"{eternalcraft.q.premiers_pas.enchantement.f}"
+				""
+				"{eternalcraft.q.premiers_pas.enchantement.i}"
 			]
 			id: "1B0BEC82CDBD62FD"
 			optional: true
@@ -645,6 +699,7 @@
 					type: "item"
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "6542881E673B73E0"
@@ -652,21 +707,21 @@
 					type: "item"
 				}
 			]
-			title: "La table d'enchantement"
-			x: 14.5d
-			y: 2.5d
+			title: "{eternalcraft.q.premiers_pas.enchantement.title}"
+			x: 10.5d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"1F17B378FA946409"
 			]
 			description: [
-				"&7&oA l'équinoxe, le jour et la nuit sont égaux. À toi de pencher d'un côté... ou des deux."
+				"{eternalcraft.q.premiers_pas.choix.l0}"
 				""
-				"&6Voie du Soleil&r : commence par le chapitre &6Les engrenages&r (Create)."
-				"&9Voie de la Lune&r : ses chapitres arrivent bientot."
+				"{eternalcraft.q.premiers_pas.choix.l2}"
+				"{eternalcraft.q.premiers_pas.choix.l3}"
 				""
-				"Rien ne t'empêche de suivre les deux. Les meilleures bases mélangent souvent magie et machines."
+				"{eternalcraft.q.premiers_pas.choix.l5}"
 			]
 			icon: "minecraft:compass"
 			id: "150D21E306F37AD1"
@@ -692,17 +747,84 @@
 			tasks: [
 				{
 					id: "1B05ADB0D496DA6E"
-					title: "Je suis prêt"
+					title: "{eternalcraft.txt.5b3ff77531}"
 					type: "checkmark"
 				}
 			]
-			title: "&eChoisis ta voie"
-			x: 14.5d
-			y: -0.5d
+			title: "{eternalcraft.q.premiers_pas.choix.title}"
+			x: 10.5d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"1270DFB19411452E"
+			]
+			description: [
+				"{eternalcraft.q.premiers_pas.saisons.f}"
+				""
+				"{eternalcraft.q.premiers_pas.saisons.i}"
+			]
+			id: "1CA7D2B984731A8D"
+			rewards: [
+				{
+					id: "18B19ACB64FBA47A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14D6682636614498"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6B0B82589DBCE292"
+					item: "sereneseasons:calendar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.premiers_pas.saisons.title}"
+			x: 5.25d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"1270DFB19411452E"
+			]
+			description: [
+				"{eternalcraft.q.premiers_pas.faim.f}"
+				""
+				"{eternalcraft.q.premiers_pas.faim.i}"
+			]
+			id: "103E030B23C8CF17"
+			rewards: [
+				{
+					id: "122AB22F5206552C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15F11EED72ABEA65"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "7C9710CC4D0FF184"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.premiers_pas.faim.title}"
+			x: 5.25d
+			y: 14.75d
 		}
 	]
 	subtitle: [
-		"Le début de tout. Deux voies s'ouvriront ensuite."
+		"{eternalcraft.ch.premiers_pas.sub}"
 	]
-	title: "&ePremiers pas"
+	title: "{eternalcraft.ch.premiers_pas.title}"
 }

@@ -5,15 +5,49 @@
 	group: "2F7BA8F7F01B5866"
 	icon: "create:track_station"
 	id: "2D33D70950889CD9"
-	images: [ ]
-	order_index: 2
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.rails.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.rails.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 10.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.rails.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 17.5d
+		}
+	]
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oDes traverses, des rails, et l'horizon."
+				"{eternalcraft.q.rails.voie.f}"
 				""
-				"La voie se pose en ligne droite ou en courbe : vise un point au loin avec la voie en main."
+				"{eternalcraft.q.rails.voie.i}"
 			]
 			id: "18D2A9E17ABC8614"
 			rewards: [
@@ -36,13 +70,13 @@
 					type: "item"
 				}
 			]
-			title: "Une voie ferrée"
+			title: "{eternalcraft.q.rails.voie.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oLa base de toute locomotive."
+				"{eternalcraft.q.rails.boitier.f}"
 			]
 			id: "126926850329CD63"
 			rewards: [
@@ -65,16 +99,16 @@
 					type: "item"
 				}
 			]
-			title: "Le boîtier ferroviaire"
+			title: "{eternalcraft.q.rails.boitier.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"18D2A9E17ABC8614"
 			]
 			description: [
-				"&7&oLe point de départ de chaque voyage."
+				"{eternalcraft.q.rails.gare.f}"
 			]
 			id: "1103DBAC818C1772"
 			rewards: [
@@ -96,16 +130,16 @@
 					type: "item"
 				}
 			]
-			title: "La gare"
-			x: 2.0d
-			y: -0.75d
+			title: "{eternalcraft.q.rails.gare.title}"
+			x: 1.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"126926850329CD63"
 			]
 			description: [
-				"&7&oAssis aux commandes, tu tiens le monde au bout des rails."
+				"{eternalcraft.q.rails.commandes.f}"
 			]
 			id: "7179C5C9E102A2FD"
 			rewards: [
@@ -127,9 +161,9 @@
 					type: "item"
 				}
 			]
-			title: "Le poste de conduite"
-			x: 2.0d
-			y: 0.75d
+			title: "{eternalcraft.q.rails.commandes.title}"
+			x: 1.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -137,7 +171,7 @@
 				"7179C5C9E102A2FD"
 			]
 			description: [
-				"&7&oAssemble-le à la gare : un poste de conduite, des roues (bogies), et tout ce que tu veux dessus."
+				"{eternalcraft.q.rails.train.f}"
 			]
 			id: "1302F1C9DD27E015"
 			rewards: [
@@ -157,20 +191,84 @@
 			tasks: [
 				{
 					id: "1F1DC2877E531D69"
-					title: "Tchou tchou !"
+					title: "{eternalcraft.txt.5d3f255a06}"
 					type: "checkmark"
 				}
 			]
-			title: "&6Ton premier train"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.rails.train.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"18D2A9E17ABC8614"
+			]
+			description: [
+				"{eternalcraft.q.rails.aiguillage.f}"
+			]
+			id: "1107D1CEF8221F43"
+			rewards: [
+				{
+					id: "438F236421DD61D6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E8CF6734DB7682B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19944D2F2F594728"
+					item: "railways:track_switch_andesite"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.aiguillage.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"18D2A9E17ABC8614"
+			]
+			description: [
+				"{eternalcraft.q.rails.draisine.f}"
+			]
+			id: "6B6E9CC3ECB009B8"
+			optional: true
+			rewards: [
+				{
+					id: "42B666FF3E4F3D36"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7AB6E4B62BE2FBA5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "12ABD5B394B4D20F"
+					item: "railways:handcar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.draisine.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"1302F1C9DD27E015"
 			]
 			description: [
-				"&7&oDeux trains, une seule voie : les signaux évitent la catastrophe."
+				"{eternalcraft.q.rails.signal.f}"
 			]
 			id: "34D916DA535F97BA"
 			rewards: [
@@ -193,16 +291,16 @@
 					type: "item"
 				}
 			]
-			title: "Les signaux"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.rails.signal.title}"
+			x: 0.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"1302F1C9DD27E015"
 			]
 			description: [
-				"&7&oTon train part et revient tout seul, à l'heure dite."
+				"{eternalcraft.q.rails.horaire.f}"
 			]
 			id: "1523A246523F97C1"
 			rewards: [
@@ -217,6 +315,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1608184F53F4449A"
@@ -224,16 +324,47 @@
 					type: "item"
 				}
 			]
-			title: "L'horaire"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.rails.horaire.title}"
+			x: 0.0d
+			y: 11.0d
 		}
 		{
 			dependencies: [
 				"34D916DA535F97BA"
 			]
 			description: [
-				"&7&oLe charme des vieux chemins de fer."
+				"{eternalcraft.q.rails.observateur.f}"
+			]
+			id: "14E7BC0F875CF577"
+			rewards: [
+				{
+					id: "5CA0A6375AE1155D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15B37DBFED64B51D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "36B037A31B70CE1A"
+					item: "create:track_observer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.observateur.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"34D916DA535F97BA"
+			]
+			description: [
+				"{eternalcraft.q.rails.semaphore.f}"
 			]
 			id: "14785039368E452E"
 			optional: true
@@ -249,6 +380,7 @@
 					type: "random"
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "1405E012D20F4466"
@@ -256,16 +388,16 @@
 					type: "item"
 				}
 			]
-			title: "Le sémaphore"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.rails.semaphore.title}"
+			x: 1.75d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"1523A246523F97C1"
 			]
 			description: [
-				"&7&oPose-la sur un animal : il conduira le train pour toi."
+				"{eternalcraft.q.rails.conducteur.f}"
 			]
 			id: "11D63806678111DC"
 			optional: true
@@ -281,6 +413,7 @@
 					type: "random"
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "1C48D024A9C8262F"
@@ -288,13 +421,242 @@
 					type: "item"
 				}
 			]
-			title: "La casquette du conducteur"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.rails.conducteur.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1523A246523F97C1"
+			]
+			description: [
+				"{eternalcraft.q.rails.sifflet.f}"
+			]
+			id: "1CA215D9929C113B"
+			rewards: [
+				{
+					id: "4354902305F7D501"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ED4639DC0A48A74"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14CD44481B9A5AD0"
+					item: "railways:conductor_whistle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.sifflet.title}"
+			x: 1.75d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"34D916DA535F97BA"
+			]
+			description: [
+				"{eternalcraft.q.rails.attelage.f}"
+			]
+			id: "10D6E4C5EA2A1710"
+			optional: true
+			rewards: [
+				{
+					id: "5F42DBA34A8EEAEC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "170DEDB3C0B43657"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7832B8BCAB858547"
+					item: "railways:track_coupler"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.attelage.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1302F1C9DD27E015"
+			]
+			description: [
+				"{eternalcraft.q.rails.locometal.f}"
+			]
+			id: "77CB6AAE1D2CE6EA"
+			rewards: [
+				{
+					id: "126A32944EC4FE99"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2C427624B5694C42"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "11C2DA7A41C34812"
+					item: "railways:riveted_locometal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.locometal.title}"
+			x: 0.0d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"77CB6AAE1D2CE6EA"
+			]
+			description: [
+				"{eternalcraft.q.rails.peinture.f}"
+			]
+			id: "1E8131D8C2B7338D"
+			optional: true
+			rewards: [
+				{
+					id: "751754A45CEE9772"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "61451E2BC9033FE6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1BFA908C9B9A3302"
+					item: "railways:black_paint_pitcher"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.peinture.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"77CB6AAE1D2CE6EA"
+			]
+			description: [
+				"{eternalcraft.q.rails.cheminee.f}"
+			]
+			id: "39127DFCC54D2E14"
+			optional: true
+			rewards: [
+				{
+					id: "4EA93D52BE485F9E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18ED7715C11F6939"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B0CF088D804A606"
+					item: "railways:smokestack_caboosestyle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.cheminee.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"77CB6AAE1D2CE6EA"
+			]
+			description: [
+				"{eternalcraft.q.rails.tampon.f}"
+			]
+			id: "176F361E7A930E40"
+			optional: true
+			rewards: [
+				{
+					id: "13877450092CC90D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4D5239B5E15345E1"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "56797CFC225E46EF"
+					item: "railways:buffer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.rails.tampon.title}"
+			x: 1.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1523A246523F97C1"
+				"34D916DA535F97BA"
+			]
+			description: [
+				"{eternalcraft.q.rails.reseau_ferre.f}"
+			]
+			id: "66862F600DDD6757"
+			rewards: [
+				{
+					id: "469CE39402FAB597"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "17DB3BBC734FD416"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4E5133436BBA5D26"
+					title: "{eternalcraft.txt.42df59726b}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.rails.reseau_ferre.title}"
+			x: 0.0d
+			y: 18.25d
 		}
 	]
 	subtitle: [
-		"Les trains de Create et Steam 'n' Rails : relier les bases, les colonies et les mines."
+		"{eternalcraft.ch.rails.sub}"
 	]
-	title: "&6Les rails"
+	title: "{eternalcraft.ch.rails.title}"
 }

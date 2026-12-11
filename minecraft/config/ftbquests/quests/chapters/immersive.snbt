@@ -2,18 +2,63 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "immersive"
-	group: "2F7BA8F7F01B5866"
+	group: "4492AF370DBB4B4A"
 	icon: "immersiveengineering:hammer"
 	id: "1D6D168994F5F61E"
-	images: [ ]
-	order_index: 6
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.immersive.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.immersive.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 6.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.immersive.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 14.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.immersive.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 26.25d
+		}
+	]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oL'outil qui assemble les grandes machines."
+				"{eternalcraft.q.immersive.marteau.f}"
 				""
-				"Construis la structure, puis frappe le bloc central avec le marteau."
+				"{eternalcraft.q.immersive.marteau.i}"
 			]
 			id: "53D394ECC1FEA0B6"
 			rewards: [
@@ -35,13 +80,13 @@
 					type: "item"
 				}
 			]
-			title: "Le marteau d'ingénieur"
+			title: "{eternalcraft.q.immersive.marteau.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 0.75d
 		}
 		{
 			description: [
-				"&7&oToutes les structures y sont dessinées."
+				"{eternalcraft.q.immersive.manuel.f}"
 			]
 			id: "132A9B2194D2E018"
 			rewards: [
@@ -63,16 +108,16 @@
 					type: "item"
 				}
 			]
-			title: "Le manuel de l'ingénieur"
+			title: "{eternalcraft.q.immersive.manuel.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"53D394ECC1FEA0B6"
 			]
 			description: [
-				"&7&o27 briques pour un four qui cuit le charbon."
+				"{eternalcraft.q.immersive.four_coke.f}"
 			]
 			id: "73A0F3EBA62E9D9C"
 			rewards: [
@@ -95,8 +140,8 @@
 					type: "item"
 				}
 			]
-			title: "Le four à coke"
-			x: 2.0d
+			title: "{eternalcraft.q.immersive.four_coke.title}"
+			x: 1.75d
 			y: 0.0d
 		}
 		{
@@ -104,7 +149,7 @@
 				"73A0F3EBA62E9D9C"
 			]
 			description: [
-				"&7&oUn charbon plus pur, et une huile qui sent fort."
+				"{eternalcraft.q.immersive.coke.f}"
 			]
 			id: "688BAB4D6C16905E"
 			rewards: [
@@ -127,16 +172,16 @@
 					type: "item"
 				}
 			]
-			title: "Le coke et la créosote"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.immersive.coke.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"688BAB4D6C16905E"
 			]
 			description: [
-				"&7&oDes planches imprégnées de créosote. Indestructibles ou presque."
+				"{eternalcraft.q.immersive.bois_traite.f}"
 			]
 			id: "1C694DD7E1F8C874"
 			rewards: [
@@ -159,16 +204,16 @@
 					type: "item"
 				}
 			]
-			title: "Le bois traité"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.immersive.bois_traite.title}"
+			x: 5.25d
+			y: 0.75d
 		}
 		{
 			dependencies: [
 				"688BAB4D6C16905E"
 			]
 			description: [
-				"&7&oIl transforme le fer en acier."
+				"{eternalcraft.q.immersive.haut_fourneau.f}"
 			]
 			id: "19A99CFCF7BD1629"
 			rewards: [
@@ -191,16 +236,16 @@
 					type: "item"
 				}
 			]
-			title: "Le haut-fourneau"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.immersive.haut_fourneau.title}"
+			x: 5.25d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"19A99CFCF7BD1629"
 			]
 			description: [
-				"&7&oLa base de toute l'ingénierie."
+				"{eternalcraft.q.immersive.acier.f}"
 			]
 			id: "6170710F7939485D"
 			rewards: [
@@ -215,6 +260,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					count: 8L
@@ -223,16 +270,146 @@
 					type: "item"
 				}
 			]
-			title: "L'acier"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.immersive.acier.title}"
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"53D394ECC1FEA0B6"
+			]
+			description: [
+				"{eternalcraft.q.immersive.fondeur.f}"
+			]
+			id: "1518CD2BB0807596"
+			rewards: [
+				{
+					id: "646CE1F21E1558F3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C9B97DB4EA2A49B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1052E69D7402BD3E"
+					item: "immersiveengineering:alloybrick"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.fondeur.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"132A9B2194D2E018"
+			]
+			description: [
+				"{eternalcraft.q.immersive.chanvre.f}"
+				""
+				"{eternalcraft.q.immersive.chanvre.i}"
+			]
+			id: "699E92022CBB27C5"
+			rewards: [
+				{
+					id: "19D7A9115AACB12C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A6DEC86B81FD6DF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "360152121D65F6DB"
+					item: "immersiveengineering:hemp_fiber"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.chanvre.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6170710F7939485D"
+			]
+			description: [
+				"{eternalcraft.q.immersive.etabli.f}"
+			]
+			id: "1EDE6B74BFBC6FAB"
+			rewards: [
+				{
+					id: "530F0EA5C525412D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17DFDC3F61EC03B7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B8B79495D12DE05"
+					item: "immersiveengineering:workbench"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.etabli.title}"
+			x: 8.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1EDE6B74BFBC6FAB"
+			]
+			description: [
+				"{eternalcraft.q.immersive.etabli_circuits.f}"
+			]
+			id: "1B2B980568F049F7"
+			optional: true
+			rewards: [
+				{
+					id: "1D3749A2879BA6DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "70EEA3DBDDD6994C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1ADA84450FCDDACF"
+					item: "immersiveengineering:circuit_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.etabli_circuits.title}"
+			x: 10.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"1C694DD7E1F8C874"
 			]
 			description: [
-				"&7&oLa nature produit l'énergie, la dynamo la transforme."
+				"{eternalcraft.q.immersive.moulin.f}"
 			]
 			id: "15E7BDD56171BEA9"
 			rewards: [
@@ -259,16 +436,16 @@
 					type: "item"
 				}
 			]
-			title: "Moulin à vent et roue à eau"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.immersive.moulin.title}"
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: [
 				"15E7BDD56171BEA9"
 			]
 			description: [
-				"&7&oLa rotation devient électricité."
+				"{eternalcraft.q.immersive.dynamo.f}"
 			]
 			id: "162D7AA79E4654FB"
 			rewards: [
@@ -290,16 +467,16 @@
 					type: "item"
 				}
 			]
-			title: "La dynamo"
-			x: 10.0d
-			y: -1.5d
+			title: "{eternalcraft.q.immersive.dynamo.title}"
+			x: 1.75d
+			y: 6.5d
 		}
 		{
 			dependencies: [
 				"162D7AA79E4654FB"
 			]
 			description: [
-				"&7&oDes câbles suspendus entre des connecteurs. Comme dans les vieux villages."
+				"{eternalcraft.q.immersive.fils.f}"
 			]
 			id: "41121D5B7EE0CF56"
 			rewards: [
@@ -322,16 +499,16 @@
 					type: "item"
 				}
 			]
-			title: "Les fils de cuivre"
-			x: 12.0d
-			y: -0.75d
+			title: "{eternalcraft.q.immersive.fils.title}"
+			x: 3.5d
+			y: 5.75d
 		}
 		{
 			dependencies: [
 				"41121D5B7EE0CF56"
 			]
 			description: [
-				"&7&oDe l'énergie en réserve."
+				"{eternalcraft.q.immersive.condensateur.f}"
 			]
 			id: "1C7D7366CF909BCE"
 			rewards: [
@@ -353,16 +530,163 @@
 					type: "item"
 				}
 			]
-			title: "Le condensateur"
-			x: 14.0d
-			y: 0.0d
+			title: "{eternalcraft.q.immersive.condensateur.title}"
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1C7D7366CF909BCE"
+			]
+			description: [
+				"{eternalcraft.q.immersive.electrum.f}"
+			]
+			id: "4ECBA854CF3F3965"
+			rewards: [
+				{
+					id: "58D442F63E22AB84"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1628953460DD1B97"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "11CCB66F0483C698"
+					item: "immersiveengineering:wirecoil_electrum"
+					type: "item"
+				}
+				{
+					id: "12A4E56D276336E3"
+					item: "immersiveengineering:transformer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.electrum.title}"
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"4ECBA854CF3F3965"
+			]
+			description: [
+				"{eternalcraft.q.immersive.haute_tension.f}"
+			]
+			id: "10B15A523A77FEA0"
+			rewards: [
+				{
+					id: "142F8BC057F2C910"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1CEEB1844571CDD1"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "10A87162A85806EA"
+					item: "immersiveengineering:wirecoil_steel"
+					type: "item"
+				}
+				{
+					id: "1125B01CE0FBB1F5"
+					item: "immersiveengineering:capacitor_hv"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.haute_tension.title}"
+			x: 8.75d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"162D7AA79E4654FB"
+			]
+			description: [
+				"{eternalcraft.q.immersive.thermo.f}"
+			]
+			id: "1FDEF129D760E1EE"
+			optional: true
+			rewards: [
+				{
+					id: "47677DAD270B9671"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6D61C7D896FACF6F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2941CCFA643E5757"
+					item: "immersiveengineering:thermoelectric_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.thermo.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"41121D5B7EE0CF56"
+			]
+			description: [
+				"{eternalcraft.q.immersive.lumiere.f}"
+			]
+			id: "1DFC68D85005ED57"
+			optional: true
+			rewards: [
+				{
+					id: "40B595DCF1737537"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19061BE65C43345E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1495191F6BEEFAB6"
+					item: "immersiveengineering:electric_lantern"
+					type: "item"
+				}
+				{
+					id: "1A94A1E61E129B3A"
+					item: "immersiveengineering:floodlight"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.lumiere.title}"
+			x: 5.25d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"6170710F7939485D"
 			]
 			description: [
-				"&7&oLes pièces des grandes machines : broyeur, presse, raffinerie..."
+				"{eternalcraft.q.immersive.ingenierie.f}"
 			]
 			id: "1D40767F9AE80F99"
 			rewards: [
@@ -377,6 +701,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "41FDF4724237C4E7"
@@ -389,72 +715,396 @@
 					type: "item"
 				}
 			]
-			title: "Les blocs d'ingénierie"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.immersive.ingenierie.title}"
+			x: 0.0d
+			y: 11.5d
 		}
 		{
 			dependencies: [
-				"6170710F7939485D"
+				"1D40767F9AE80F99"
 			]
 			description: [
-				"&7&oPour fabriquer les outils et les armes."
+				"{eternalcraft.q.immersive.presse.f}"
 			]
-			id: "1EDE6B74BFBC6FAB"
+			id: "2337EEE029332007"
 			rewards: [
 				{
-					id: "530F0EA5C525412D"
+					id: "162A73BA8E7C303B"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "17DFDC3F61EC03B7"
+					id: "31A86700BF270445"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "1B8B79495D12DE05"
-					item: "immersiveengineering:workbench"
+					id: "14CDB77986EBB0CC"
+					item: "immersiveengineering:metal_press"
+					type: "item"
+				}
+				{
+					id: "1505CD523F6AA04A"
+					item: "immersiveengineering:mold_plate"
 					type: "item"
 				}
 			]
-			title: "L'établi de l'ingénieur"
-			x: 10.0d
-			y: 1.5d
+			title: "{eternalcraft.q.immersive.presse.title}"
+			x: 1.75d
+			y: 10.0d
 		}
 		{
 			dependencies: [
-				"1EDE6B74BFBC6FAB"
+				"1D40767F9AE80F99"
 			]
 			description: [
-				"&7&oSix coups, et beaucoup de style."
+				"{eternalcraft.q.immersive.broyeur.f}"
 			]
-			id: "16A915753B38445C"
-			optional: true
+			id: "2E9A188A7CB30366"
 			rewards: [
 				{
-					id: "1CDF6C07460E6910"
+					id: "165B8C7BF583A269"
 					type: "xp"
-					xp: 60
+					xp: 25
 				}
 				{
-					id: "1A6FDB4DBBA58F54"
-					table_id: 1678651733283522648L
+					id: "11E2648A6F82D552"
+					table_id: 1790351251110755744L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "352333AFF51A62A4"
-					item: "immersiveengineering:revolver"
+					id: "185A1808DE153BD8"
+					item: "immersiveengineering:crusher"
 					type: "item"
 				}
 			]
-			title: "Le revolver"
-			x: 12.0d
-			y: 0.75d
+			title: "{eternalcraft.q.immersive.broyeur.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"6170710F7939485D"
+			]
+			description: [
+				"{eternalcraft.q.immersive.haut_fourneau_avance.f}"
+			]
+			id: "1E53DEFB8DA76E77"
+			rewards: [
+				{
+					id: "36706E2FDECAEF91"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C61E1F2EE7ECD3A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "1A413FAF815FB27F"
+					item: "immersiveengineering:blastbrick_reinforced"
+					type: "item"
+				}
+				{
+					id: "174F641EAFD29751"
+					item: "immersiveengineering:blastfurnace_preheater"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.haut_fourneau_avance.title}"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"1D40767F9AE80F99"
+			]
+			description: [
+				"{eternalcraft.q.immersive.scierie.f}"
+			]
+			id: "1C2A14A9030FF6DC"
+			optional: true
+			rewards: [
+				{
+					id: "1221AA847F69639B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13630100134A56DE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "142775785175938A"
+					item: "immersiveengineering:sawmill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.scierie.title}"
+			x: 1.75d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"1D40767F9AE80F99"
+			]
+			description: [
+				"{eternalcraft.q.immersive.diesel.f}"
+			]
+			id: "473A6DA966E04EE1"
+			rewards: [
+				{
+					id: "45089805DB29D428"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A5F24029ECCC95C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "190DAAAE7588DB9F"
+					item: "immersiveengineering:squeezer"
+					type: "item"
+				}
+				{
+					id: "18B9312F33BB2910"
+					item: "immersiveengineering:fermenter"
+					type: "item"
+				}
+				{
+					id: "1920E2E6790310B5"
+					item: "immersiveengineering:refinery"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.diesel.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"473A6DA966E04EE1"
+			]
+			description: [
+				"{eternalcraft.q.immersive.generateur_diesel.f}"
+			]
+			id: "29C2C1C43028371F"
+			rewards: [
+				{
+					id: "11544A27F9A0F48E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "73D883EA786AC65C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "137EB6F73DB82E14"
+					item: "immersiveengineering:diesel_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.generateur_diesel.title}"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"10B15A523A77FEA0"
+			]
+			description: [
+				"{eternalcraft.q.immersive.arc.f}"
+			]
+			id: "17FC7EED0B8AA777"
+			rewards: [
+				{
+					id: "65A565FC8E716A7B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1109AA78E9D70CD9"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "10F601774A56CCB3"
+					item: "immersiveengineering:arc_furnace"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1DC56415CF541709"
+					item: "immersiveengineering:graphite_electrode"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.arc.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"10B15A523A77FEA0"
+			]
+			description: [
+				"{eternalcraft.q.immersive.excavatrice.f}"
+				""
+				"{eternalcraft.q.immersive.excavatrice.i}"
+			]
+			id: "19CE3797DF6F871B"
+			rewards: [
+				{
+					id: "1A55320EE8541187"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2D3C6EEE29F6BA93"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "26A0095F9BDE810F"
+					item: "immersiveengineering:excavator"
+					type: "item"
+				}
+				{
+					id: "115ACB94B72A1B82"
+					item: "immersiveengineering:bucket_wheel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.excavatrice.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1D40767F9AE80F99"
+			]
+			description: [
+				"{eternalcraft.q.immersive.echantillon.f}"
+			]
+			id: "1DB71E82F046610A"
+			rewards: [
+				{
+					id: "18A3CF02E560F5F8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5CF876A5D53D3715"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14CF526D37257C53"
+					item: "immersiveengineering:sample_drill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.echantillon.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1C7D7366CF909BCE"
+			]
+			description: [
+				"{eternalcraft.q.immersive.cloche.f}"
+			]
+			id: "170FF7DC3B566E6B"
+			rewards: [
+				{
+					id: "5FFD4CC5C1581812"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7F64E265E8766241"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1028D7A081624DB5"
+					item: "immersiveengineering:cloche"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.cloche.title}"
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1D40767F9AE80F99"
+			]
+			description: [
+				"{eternalcraft.q.immersive.embouteilleuse.f}"
+			]
+			id: "37D507D4F84E816E"
+			optional: true
+			rewards: [
+				{
+					id: "4B8D2A0F7C591D25"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7B6437DB35F2A46E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1377771D53A1A186"
+					item: "immersiveengineering:bottling_machine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.embouteilleuse.title}"
+			x: 1.75d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -462,7 +1112,7 @@
 				"1C7D7366CF909BCE"
 			]
 			description: [
-				"&7&oBroyeur, presse métallique ou excavatrice : construis-en une et regarde-la s'animer."
+				"{eternalcraft.q.immersive.grande_machine.f}"
 			]
 			id: "18C06BD64D57AB2A"
 			rewards: [
@@ -482,17 +1132,333 @@
 			tasks: [
 				{
 					id: "1DA9CA7B02EC148B"
-					title: "Ma machine tourne"
+					title: "{eternalcraft.txt.41d14f7fe9}"
 					type: "checkmark"
 				}
 			]
-			title: "&6Une grande machine"
-			x: 16.0d
-			y: 0.0d
+			title: "{eternalcraft.q.immersive.grande_machine.title}"
+			x: 1.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"6170710F7939485D"
+			]
+			description: [
+				"{eternalcraft.q.immersive.convoyeur.f}"
+			]
+			id: "242F1022DDA78D50"
+			rewards: [
+				{
+					id: "698EFD90C08E1FFD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15FBFB51DE9FC1F2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1DFED4B2266D10AD"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.convoyeur.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"1EDE6B74BFBC6FAB"
+			]
+			description: [
+				"{eternalcraft.q.immersive.foreuse.f}"
+			]
+			id: "53E207B24D74D7A6"
+			rewards: [
+				{
+					id: "2A85E3013C01374F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1CA4105002C5789E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1301E4D6BBA5E946"
+					item: "immersiveengineering:drill"
+					type: "item"
+				}
+				{
+					id: "1113BE6A39918E3D"
+					item: "immersiveengineering:drillhead_steel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.foreuse.title}"
+			x: 0.0d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"53E207B24D74D7A6"
+			]
+			description: [
+				"{eternalcraft.q.immersive.scie_circulaire.f}"
+			]
+			id: "1E796FACD7FEAA48"
+			optional: true
+			rewards: [
+				{
+					id: "1BD63A12FC8F28B9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10CF3CD115D1E931"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "178EA1B0B7EC93DA"
+					item: "immersiveengineering:buzzsaw"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.scie_circulaire.title}"
+			x: 1.75d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"1EDE6B74BFBC6FAB"
+			]
+			description: [
+				"{eternalcraft.q.immersive.revolver.f}"
+			]
+			id: "16A915753B38445C"
+			optional: true
+			rewards: [
+				{
+					id: "1CDF6C07460E6910"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A6FDB4DBBA58F54"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "352333AFF51A62A4"
+					item: "immersiveengineering:revolver"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.revolver.title}"
+			x: 0.0d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"10B15A523A77FEA0"
+			]
+			description: [
+				"{eternalcraft.q.immersive.grappin.f}"
+			]
+			id: "1EA7F503F9928EFF"
+			rewards: [
+				{
+					id: "3FDC999B7FF1521B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "199373E47CBFF5F4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3B91B5113960C834"
+					item: "immersiveengineering:skyhook"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.grappin.title}"
+			x: 0.0d
+			y: 26.25d
+		}
+		{
+			dependencies: [
+				"10B15A523A77FEA0"
+			]
+			description: [
+				"{eternalcraft.q.immersive.tesla.f}"
+			]
+			id: "10D4F936D5C5111C"
+			rewards: [
+				{
+					id: "1FA36BDB900A4C4B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "180C97C302A4A208"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E6E5D5140D0A077"
+					item: "immersiveengineering:tesla_coil"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.tesla.title}"
+			x: 0.0d
+			y: 27.75d
+		}
+		{
+			dependencies: [
+				"16A915753B38445C"
+			]
+			description: [
+				"{eternalcraft.q.immersive.tourelle.f}"
+			]
+			id: "1AFAFFDD3DAA0672"
+			optional: true
+			rewards: [
+				{
+					id: "5A181F6C9C288047"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13DF97C6FAAA376D"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "147B9182C96973EF"
+					item: "immersiveengineering:turret_gun"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.tourelle.title}"
+			x: 1.75d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"10B15A523A77FEA0"
+			]
+			description: [
+				"{eternalcraft.q.immersive.railgun.f}"
+			]
+			id: "2CFB69ACE763C87C"
+			rewards: [
+				{
+					id: "1DAD85FF9120D882"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1E1FEFD24DB7B2F5"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "174B313DD2D3274C"
+					item: "immersiveengineering:railgun"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.railgun.title}"
+			x: 0.0d
+			y: 29.25d
+		}
+		{
+			dependencies: [
+				"1EDE6B74BFBC6FAB"
+			]
+			description: [
+				"{eternalcraft.q.immersive.armure_acier.f}"
+			]
+			id: "1F470463B583B942"
+			optional: true
+			rewards: [
+				{
+					id: "17981270A0AE9B50"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "425B6AE07A66CE4A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "50E871288E8F4BE9"
+					item: "immersiveengineering:armor_steel_helmet"
+					type: "item"
+				}
+				{
+					id: "156A52F246665CD1"
+					item: "immersiveengineering:armor_steel_chestplate"
+					type: "item"
+				}
+				{
+					id: "18FF1C14C90BDED3"
+					item: "immersiveengineering:armor_steel_leggings"
+					type: "item"
+				}
+				{
+					id: "59A026626D97DC90"
+					item: "immersiveengineering:armor_steel_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.armure_acier.title}"
+			x: 0.0d
+			y: 30.75d
 		}
 	]
 	subtitle: [
-		"De grandes machines à plusieurs blocs, au charme industriel. &7(optionnel)"
+		"{eternalcraft.ch.immersive.sub}"
 	]
-	title: "&6Immersive Engineering"
+	title: "{eternalcraft.ch.immersive.title}"
 }

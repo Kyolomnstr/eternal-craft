@@ -1,0 +1,1486 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "terramity"
+	group: "13802C4A83AD6EAB"
+	icon: "terramity:ruby"
+	id: "3CB07889EE410CBD"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.terramity.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.terramity.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.terramity.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.terramity.sec3}"
+			]
+			image: "eternalcraft:textures/quests/lune_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 20.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.terramity.sec4}"
+			]
+			image: "eternalcraft:textures/quests/lune_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 28.25d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.terramity.rubis.f}"
+				""
+				"{eternalcraft.q.terramity.rubis.i}"
+			]
+			id: "5F02576E21661CD5"
+			rewards: [
+				{
+					id: "2A605A6AD0B55FEE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "21A6F5329309A33B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "178F16805E501A48"
+					item: "terramity:ruby"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.rubis.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.terramity.saphir.f}"
+			]
+			id: "1462B58A09059B2B"
+			rewards: [
+				{
+					id: "10088DB7E6A08B82"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1912DA09599871A8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1B807632A4787B5C"
+					item: "terramity:sapphire"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.saphir.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.terramity.topaze.f}"
+			]
+			id: "5279EEE62348259F"
+			rewards: [
+				{
+					id: "1F4D9846CB16494C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3E7A693501291BDE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "558BAC9F526E5A30"
+					item: "terramity:topaz"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.topaze.title}"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5F02576E21661CD5"
+				"1462B58A09059B2B"
+			]
+			description: [
+				"{eternalcraft.q.terramity.outils_gemmes.f}"
+			]
+			id: "7C3DF9A0BA407DEE"
+			rewards: [
+				{
+					id: "1A0C1FABCD7BDA4D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "54A6D7F01DFC229C"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1EF170B9932FA7EA"
+					item: "terramity:ruby_sword"
+					type: "item"
+				}
+				{
+					id: "24694E7AC5466E9D"
+					item: "terramity:sapphire_pickaxe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.outils_gemmes.title}"
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"5279EEE62348259F"
+			]
+			description: [
+				"{eternalcraft.q.terramity.armure_topaze.f}"
+			]
+			id: "70713D191BD4EB29"
+			optional: true
+			rewards: [
+				{
+					id: "1886FD9CD8C22D7E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B91CD83BA585876"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "12EB965B41766222"
+					item: "terramity:topaz_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "17AE125658459D9E"
+					item: "terramity:topaz_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "1A26810E8AB35A89"
+					item: "terramity:topaz_armor_leggings"
+					type: "item"
+				}
+				{
+					id: "167A1456E8DC3171"
+					item: "terramity:topaz_armor_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.armure_topaze.title}"
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"7C3DF9A0BA407DEE"
+			]
+			description: [
+				"{eternalcraft.q.terramity.iridium.f}"
+			]
+			id: "1BAE6AE8FC4FDAD7"
+			rewards: [
+				{
+					id: "11DF6DBEDF775328"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5AD3DE331B27DA82"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "155C6D4C21569B5F"
+					item: "terramity:iridium"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.iridium.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1BAE6AE8FC4FDAD7"
+			]
+			description: [
+				"{eternalcraft.q.terramity.onyx.f}"
+			]
+			id: "754E081F3BB769BA"
+			rewards: [
+				{
+					id: "17DA7481A8515490"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "347DA14B2B12C182"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "2DBEA32EEB645094"
+					item: "terramity:onyx"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.onyx.title}"
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1BAE6AE8FC4FDAD7"
+			]
+			description: [
+				"{eternalcraft.q.terramity.dimlite.f}"
+			]
+			id: "1C64F51B594A23B7"
+			rewards: [
+				{
+					id: "1424DF9E90E37E04"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "30CA4550B7DC4A22"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "2F4A54A5C3FD377F"
+					item: "terramity:dimlite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.dimlite.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"7C3DF9A0BA407DEE"
+			]
+			description: [
+				"{eternalcraft.q.terramity.anneau.f}"
+				""
+				"{eternalcraft.q.terramity.anneau.i}"
+			]
+			id: "13B5FDDDADAB1289"
+			rewards: [
+				{
+					id: "19EC4ABB7F23E9FD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "28C9AD73D3027138"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "774C67BAF949F428"
+					item: "terramity:diamond_ring"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.anneau.title}"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"13B5FDDDADAB1289"
+			]
+			description: [
+				"{eternalcraft.q.terramity.nuage.f}"
+			]
+			id: "1704173B738B8D13"
+			rewards: [
+				{
+					id: "13093FCE79D6A824"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3AFF80403AAF3E80"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "59AA213E26F30327"
+					item: "terramity:cloud_in_a_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.nuage.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1704173B738B8D13"
+			]
+			description: [
+				"{eternalcraft.q.terramity.ceinture.f}"
+			]
+			id: "174365D586F121CC"
+			rewards: [
+				{
+					id: "1572BC9C42C32F7E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B3E96EC9D88A1F2"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4EDD884AE375C9D9"
+					item: "terramity:anti_gravity_belt"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.ceinture.title}"
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"13B5FDDDADAB1289"
+			]
+			description: [
+				"{eternalcraft.q.terramity.puissance.f}"
+			]
+			id: "10BFF19CE1ABEA48"
+			rewards: [
+				{
+					id: "1A6C4C5BD6F43C37"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "60668346111E8E6F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11D5781074192EBA"
+					item: "terramity:band_of_power"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.puissance.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"13B5FDDDADAB1289"
+			]
+			description: [
+				"{eternalcraft.q.terramity.agilite.f}"
+			]
+			id: "138A3B51B8F6295F"
+			optional: true
+			rewards: [
+				{
+					id: "64E2385A39CB9046"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2EAFDB57A2D9AF5A"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1A3135C1180F9D1C"
+					item: "terramity:agility_ring"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.agilite.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"174365D586F121CC"
+			]
+			description: [
+				"{eternalcraft.q.terramity.charme.f}"
+			]
+			id: "137DF5EE84D1172A"
+			optional: true
+			rewards: [
+				{
+					id: "10E89A55AEA04374"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "573DF86308CC96B2"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "13002AF446F19E60"
+					item: "terramity:hover_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.charme.title}"
+			x: 5.25d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"13B5FDDDADAB1289"
+			]
+			description: [
+				"{eternalcraft.q.terramity.de.f}"
+			]
+			id: "7B784A129197B3E6"
+			optional: true
+			rewards: [
+				{
+					id: "1C3601A769721DD8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11FEAFC79543061F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "11209C94CD17BA34"
+					item: "terramity:lucky_dice"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.de.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1BAE6AE8FC4FDAD7"
+			]
+			description: [
+				"{eternalcraft.q.terramity.armurier.f}"
+			]
+			id: "16E61A3DC93B3EE0"
+			rewards: [
+				{
+					id: "567E127F418D13E5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E1A2451CB0CC39D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17B23FEB01145247"
+					item: "terramity:gunsmith_station"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.armurier.title}"
+			x: 0.0d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"16E61A3DC93B3EE0"
+			]
+			description: [
+				"{eternalcraft.q.terramity.pistolet.f}"
+			]
+			id: "127E79DBB7D70655"
+			rewards: [
+				{
+					id: "1B939F508F451457"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6E061F865854CB1B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C5D88DF77830A83"
+					item: "terramity:basic_pistol"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "15AF80886263D25B"
+					item: "terramity:copper_round"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.pistolet.title}"
+			x: 1.75d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"127E79DBB7D70655"
+			]
+			description: [
+				"{eternalcraft.q.terramity.fusil.f}"
+			]
+			id: "153120C8CB4BA546"
+			rewards: [
+				{
+					id: "6AEA752E50C9B219"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AAB741320658426"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1030FDFA0BD3240E"
+					item: "terramity:basic_rifle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.fusil.title}"
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"127E79DBB7D70655"
+			]
+			description: [
+				"{eternalcraft.q.terramity.sac_munitions.f}"
+			]
+			id: "195A464636E38D7B"
+			optional: true
+			rewards: [
+				{
+					id: "1135BC2979D66EC8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3E4085BEC4EE522A"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1D1BA0E19EEC2DA3"
+					item: "terramity:ammo_bag"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.sac_munitions.title}"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"153120C8CB4BA546"
+			]
+			description: [
+				"{eternalcraft.q.terramity.six_coups.f}"
+			]
+			id: "77B712884D8B80EA"
+			optional: true
+			rewards: [
+				{
+					id: "745BAED6D5A63326"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4F829CE5AAF23F01"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1A208FDAA28686C0"
+					item: "terramity:six_shooter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.six_coups.title}"
+			x: 5.25d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"153120C8CB4BA546"
+			]
+			description: [
+				"{eternalcraft.q.terramity.lance_roquette.f}"
+			]
+			id: "1DD0541DF64ABECF"
+			rewards: [
+				{
+					id: "1AB52730090BA759"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3A85D4E89FAD26B4"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4435C54DD513EC95"
+					item: "terramity:rocket_launcher"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.lance_roquette.title}"
+			x: 5.25d
+			y: 14.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.terramity.gnome.f}"
+				""
+				"{eternalcraft.q.terramity.gnome.i}"
+			]
+			id: "1626403A0D573518"
+			rewards: [
+				{
+					id: "5F79DA3B537F140D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5F934740EA4E2FD5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "terramity:cave_gnome"
+					id: "1715F16B7DA95DBE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.gnome.title}"
+			x: 0.0d
+			y: 18.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.terramity.fees.f}"
+				""
+				"{eternalcraft.q.terramity.fees.i}"
+			]
+			id: "4A1F5D5B7DB2BC2D"
+			rewards: [
+				{
+					id: "4FB429B2EFFA5B81"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19E56EBA6A543CF6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4FA41D261048E43E"
+					item: "terramity:fairy_dust"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.fees.title}"
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"1626403A0D573518"
+			]
+			description: [
+				"{eternalcraft.q.terramity.roi_gnome.f}"
+			]
+			id: "47785EF70F94FFC9"
+			rewards: [
+				{
+					id: "2A02F6C00F418A80"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1720B75416494688"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:royal_gnome"
+					icon: "terramity:belt_of_the_gnome_king"
+					id: "14B218FA15BFE21D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.roi_gnome.title}"
+			x: 1.75d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"47785EF70F94FFC9"
+			]
+			description: [
+				"{eternalcraft.q.terramity.statue.f}"
+			]
+			id: "220DCE596A196577"
+			optional: true
+			rewards: [
+				{
+					id: "3CCCDCBB0911EEE4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14EE80DFB5309028"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "161617D5C4ED18FF"
+					item: "terramity:golden_gnome_statue"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.statue.title}"
+			x: 3.5d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"4A1F5D5B7DB2BC2D"
+			]
+			description: [
+				"{eternalcraft.q.terramity.super_renifleur.f}"
+			]
+			id: "19F3BCDE7B0776A2"
+			optional: true
+			rewards: [
+				{
+					id: "6D2B934DEF08379F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "65E6BD81FBD3E307"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:super_sniffer"
+					icon: "terramity:super_sniffers_pelt"
+					id: "128CB6090063CC7C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.super_renifleur.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"47785EF70F94FFC9"
+			]
+			description: [
+				"{eternalcraft.q.terramity.gob.f}"
+			]
+			id: "1B9D8E56DF573C7A"
+			optional: true
+			rewards: [
+				{
+					id: "6610C4D60641CF59"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1129127ADFA1B552"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:gob"
+					icon: "terramity:gobs_claymore"
+					id: "11AE86CB803CF7A5"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.gob.title}"
+			x: 3.5d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"47785EF70F94FFC9"
+			]
+			description: [
+				"{eternalcraft.q.terramity.gundalf.f}"
+			]
+			id: "15C8CBC652A2152A"
+			optional: true
+			rewards: [
+				{
+					id: "13BD143E49D438F9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15B47CDE0D9D5914"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:gundalf"
+					icon: "terramity:gundalfs_hat_helmet"
+					id: "4FC5AC967100624A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.gundalf.title}"
+			x: 3.5d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"754E081F3BB769BA"
+			]
+			description: [
+				"{eternalcraft.q.terramity.duskrok.f}"
+			]
+			id: "121C687D47E1709B"
+			rewards: [
+				{
+					id: "100BD1810605732A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "6F50716F61A83243"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:duskrok"
+					icon: "terramity:duskrok_greatsword"
+					id: "7C07F93BAF84B79E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.duskrok.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"121C687D47E1709B"
+			]
+			description: [
+				"{eternalcraft.q.terramity.hellrok.f}"
+			]
+			id: "14E5D413C3A04651"
+			rewards: [
+				{
+					id: "20DACAD9272490F4"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4C29091B2B73C86C"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:hellrok"
+					icon: "terramity:hellrok_gigaton_hammer"
+					id: "1FB1743EDD1D1E76"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.hellrok.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"19F3BCDE7B0776A2"
+			]
+			description: [
+				"{eternalcraft.q.terramity.ultra_renifleur.f}"
+			]
+			id: "1C3EDB476F21A153"
+			optional: true
+			rewards: [
+				{
+					id: "6E9718FC595F36CA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C636C0E8E643BC3"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:ultra_sniffer"
+					icon: "terramity:ultra_sniffers_pelt"
+					id: "17739BD7588FB4FC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.ultra_renifleur.title}"
+			x: 3.5d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"14E5D413C3A04651"
+			]
+			description: [
+				"{eternalcraft.q.terramity.gardien.f}"
+			]
+			id: "5EF2365B9D5ACC2C"
+			optional: true
+			rewards: [
+				{
+					id: "11EC529CE7478F2B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1487BEFB000C4545"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:trial_guardian"
+					id: "11572314B451B903"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.terramity.gardien.title}"
+			x: 3.5d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"754E081F3BB769BA"
+			]
+			description: [
+				"{eternalcraft.q.terramity.cosmilite.f}"
+			]
+			id: "3BD5995013251352"
+			rewards: [
+				{
+					id: "16D0A1EC52BF30A8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13AF54BF2406989B"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "17D4AE2000A5FDA6"
+					item: "terramity:cosmilite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.cosmilite.title}"
+			x: 0.0d
+			y: 26.75d
+		}
+		{
+			dependencies: [
+				"14E5D413C3A04651"
+			]
+			description: [
+				"{eternalcraft.q.terramity.hellspec.f}"
+			]
+			id: "14077C004ECD8862"
+			rewards: [
+				{
+					id: "22F5CD8EE22ABF98"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "21C023F058E538A0"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "1A05FC31ACB8BABE"
+					item: "terramity:hellspec_alloy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.hellspec.title}"
+			x: 0.0d
+			y: 28.25d
+		}
+		{
+			dependencies: [
+				"1C64F51B594A23B7"
+			]
+			description: [
+				"{eternalcraft.q.terramity.nyxium.f}"
+			]
+			id: "7832A84D47E9B820"
+			rewards: [
+				{
+					id: "16B37AE712AF6392"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "44AB48E79A91F8AB"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "184A0D74A55C225C"
+					item: "terramity:nyxium"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.nyxium.title}"
+			x: 0.0d
+			y: 29.75d
+		}
+		{
+			dependencies: [
+				"7832A84D47E9B820"
+			]
+			description: [
+				"{eternalcraft.q.terramity.armure_nyxium.f}"
+			]
+			id: "3A71992FAE5FDCC7"
+			rewards: [
+				{
+					id: "6620E101E3E457CE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4A479C28F94C10EA"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F43D174A7451946"
+					item: "terramity:nyxium_knight_helmet"
+					type: "item"
+				}
+				{
+					id: "122AD0AE9D2FC80C"
+					item: "terramity:nyxium_knight_chestplate"
+					type: "item"
+				}
+				{
+					id: "157B16C3F265F914"
+					item: "terramity:nyxium_knight_leggings"
+					type: "item"
+				}
+				{
+					id: "10FAAC92DF4A95E4"
+					item: "terramity:nyxium_knight_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.armure_nyxium.title}"
+			x: 1.75d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"3BD5995013251352"
+			]
+			description: [
+				"{eternalcraft.q.terramity.reverium.f}"
+			]
+			id: "182E0BB301A8766C"
+			optional: true
+			rewards: [
+				{
+					id: "1708B61B9FC00C7B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "69BE174B5BEE7193"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "6E87886248A5C522"
+					item: "terramity:reverium"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.reverium.title}"
+			x: 1.75d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"3BD5995013251352"
+			]
+			description: [
+				"{eternalcraft.q.terramity.virentium.f}"
+			]
+			id: "100B82871732D48F"
+			optional: true
+			rewards: [
+				{
+					id: "1B90E7C8A0E544BF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14B5A6E6C128EC90"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "1861B48E4083A85C"
+					item: "terramity:virentium_alloy_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.virentium.title}"
+			x: 1.75d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"3BD5995013251352"
+				"14077C004ECD8862"
+			]
+			description: [
+				"{eternalcraft.q.terramity.vide.f}"
+			]
+			id: "6B8E33A51CAE4A1E"
+			rewards: [
+				{
+					id: "1C06E62A62BDD94F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7B4BFFB9FA2188D9"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "787388C584DAAC80"
+					item: "terramity:void_alloy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.vide.title}"
+			x: 1.75d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"6B8E33A51CAE4A1E"
+			]
+			description: [
+				"{eternalcraft.q.terramity.exodium.f}"
+			]
+			id: "1B0B5FE8A34BE55C"
+			rewards: [
+				{
+					id: "17725B79F1289B8E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "145084A7C1039F15"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 2L
+					id: "3D411C200553D00F"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.exodium.title}"
+			x: 3.5d
+			y: 28.25d
+		}
+		{
+			dependencies: [
+				"1B0B5FE8A34BE55C"
+			]
+			description: [
+				"{eternalcraft.q.terramity.sorcier_exodium.f}"
+			]
+			id: "197A13527A34FE24"
+			rewards: [
+				{
+					id: "180AA5CD5C16C4EA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3750480513D79AC9"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "14760F6AB0AEBB6D"
+					item: "terramity:exodium_warlock_helmet"
+					type: "item"
+				}
+				{
+					id: "69A214523B3C48F4"
+					item: "terramity:exodium_warlock_chestplate"
+					type: "item"
+				}
+				{
+					id: "1CF0D5E753A07E37"
+					item: "terramity:exodium_warlock_leggings"
+					type: "item"
+				}
+				{
+					id: "5FE5B6F3D59C807A"
+					item: "terramity:exodium_warlock_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.terramity.sorcier_exodium.title}"
+			x: 5.25d
+			y: 28.25d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.terramity.sub}"
+	]
+	title: "{eternalcraft.ch.terramity.title}"
+}

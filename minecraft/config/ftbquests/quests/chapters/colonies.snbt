@@ -2,18 +2,63 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "colonies"
-	group: "142961ACC79B33C5"
+	group: "14BA86B96F50ED8B"
 	icon: "minecolonies:supplycampdeployer"
 	id: "11A91F42ACAD414E"
-	images: [ ]
-	order_index: 3
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.colonies.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.colonies.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.colonies.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 15.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.colonies.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 22.5d
+		}
+	]
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oToute colonie commence par une tente et un peu de courage."
+				"{eternalcraft.q.colonies.camp.f}"
 				""
-				"Pose-le, il construit un petit camp avec un coffre de départ."
+				"{eternalcraft.q.colonies.camp.i}"
 			]
 			id: "19C849E2C4AAE0FF"
 			rewards: [
@@ -35,16 +80,16 @@
 					type: "item"
 				}
 			]
-			title: "Le camp de ravitaillement"
+			title: "{eternalcraft.q.colonies.camp.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"19C849E2C4AAE0FF"
 			]
 			description: [
-				"&7&oLe cœur de ta colonie. Choisis bien l'endroit : tout se construira autour."
+				"{eternalcraft.q.colonies.mairie.f}"
 			]
 			id: "1114254184D4F182"
 			rewards: [
@@ -59,6 +104,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					id: "4CFFED0EBE733365"
@@ -66,16 +113,16 @@
 					type: "item"
 				}
 			]
-			title: "L'hôtel de ville"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.colonies.mairie.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"1114254184D4F182"
 			]
 			description: [
-				"&7&oIl montre où chaque bâtiment va se poser, avant même la première pierre."
+				"{eternalcraft.q.colonies.sceptre.f}"
 			]
 			id: "1938C885EF22778A"
 			rewards: [
@@ -97,16 +144,16 @@
 					type: "item"
 				}
 			]
-			title: "L'outil de construction"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.colonies.sceptre.title}"
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"1114254184D4F182"
 			]
 			description: [
-				"&7&oIl construit tout le reste. Donne-lui des matériaux, il fera des merveilles."
+				"{eternalcraft.q.colonies.batisseur.f}"
 			]
 			id: "29E176E87AAA8A93"
 			rewards: [
@@ -128,16 +175,16 @@
 					type: "item"
 				}
 			]
-			title: "Le bâtisseur"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.colonies.batisseur.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"29E176E87AAA8A93"
 			]
 			description: [
-				"&7&oPlus de maisons, plus de colons."
+				"{eternalcraft.q.colonies.maison.f}"
 			]
 			id: "700867890CDB8773"
 			rewards: [
@@ -159,16 +206,80 @@
 					type: "item"
 				}
 			]
-			title: "Une maison pour les colons"
-			x: 6.0d
-			y: -1.5d
+			title: "{eternalcraft.q.colonies.maison.title}"
+			x: 5.25d
+			y: 0.75d
 		}
 		{
 			dependencies: [
 				"29E176E87AAA8A93"
 			]
 			description: [
-				"&7&oDes colons qui mangent bien travaillent bien."
+				"{eternalcraft.q.colonies.presse_papier.f}"
+			]
+			id: "1AD5548A4A1F0120"
+			rewards: [
+				{
+					id: "16DAE943B299C9C5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7A4705059335E87B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B2BB8C6EE8FA6D6"
+					item: "minecolonies:clipboard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.presse_papier.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1114254184D4F182"
+			]
+			description: [
+				"{eternalcraft.q.colonies.banniere.f}"
+			]
+			id: "12957B97EC815AF7"
+			optional: true
+			rewards: [
+				{
+					id: "4573E14274407FEC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "168C2E6B98D66704"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "154718AA30B05F32"
+					item: "minecolonies:colony_banner"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.banniere.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"29E176E87AAA8A93"
+			]
+			description: [
+				"{eternalcraft.q.colonies.cuisine.f}"
 			]
 			id: "1CDABAEBE7AD063D"
 			rewards: [
@@ -190,16 +301,16 @@
 					type: "item"
 				}
 			]
-			title: "Le restaurant"
-			x: 6.0d
-			y: 0.0d
+			title: "{eternalcraft.q.colonies.cuisine.title}"
+			x: 0.0d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"29E176E87AAA8A93"
 			]
 			description: [
-				"&7&oLe bois et la pierre ne viendront pas tout seuls."
+				"{eternalcraft.q.colonies.bucheron.f}"
 			]
 			id: "17D68B32E46EC8C0"
 			rewards: [
@@ -226,16 +337,16 @@
 					type: "item"
 				}
 			]
-			title: "Bûcheron et mineur"
-			x: 6.0d
-			y: 1.5d
+			title: "{eternalcraft.q.colonies.bucheron.title}"
+			x: 0.0d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"1CDABAEBE7AD063D"
 			]
 			description: [
-				"&7&oDe quoi remplir les assiettes du restaurant."
+				"{eternalcraft.q.colonies.fermier.f}"
 			]
 			id: "34CECFD61D27E92D"
 			rewards: [
@@ -262,47 +373,276 @@
 					type: "item"
 				}
 			]
-			title: "Fermier et pêcheur"
-			x: 8.0d
-			y: -1.5d
+			title: "{eternalcraft.q.colonies.fermier.title}"
+			x: 1.75d
+			y: 6.5d
 		}
 		{
 			dependencies: [
-				"700867890CDB8773"
+				"34CECFD61D27E92D"
 			]
 			description: [
-				"&7&oLes nuits sont longues, et les zombies curieux."
+				"{eternalcraft.q.colonies.boulangerie.f}"
 			]
-			id: "1E50A78EAF45D22A"
+			id: "1C23AAE9916ADA7F"
 			rewards: [
 				{
-					id: "209A59E10BBDD75E"
+					id: "1190475C51993FE3"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "600BD62E2E32B950"
+					id: "12B0011297984710"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "1C5B0192423ECD86"
-					item: "minecolonies:blockhutguardtower"
+					id: "63F4043A6A62F3F4"
+					item: "minecolonies:blockhutbaker"
 					type: "item"
 				}
 			]
-			title: "La tour de garde"
-			x: 8.0d
-			y: 0.0d
+			title: "{eternalcraft.q.colonies.boulangerie.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"34CECFD61D27E92D"
+			]
+			description: [
+				"{eternalcraft.q.colonies.eleveurs.f}"
+			]
+			id: "18A15B8E82738390"
+			rewards: [
+				{
+					id: "5F29473B075DA022"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2DDFF720E9A97508"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "57834D93F5CB0042"
+					item: "minecolonies:blockhutcowboy"
+					type: "item"
+				}
+				{
+					id: "11F02C563164DFE2"
+					item: "minecolonies:blockhutshepherd"
+					type: "item"
+				}
+				{
+					id: "62FD92179C965B6A"
+					item: "minecolonies:blockhutchickenherder"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.eleveurs.title}"
+			x: 3.5d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"17D68B32E46EC8C0"
 			]
 			description: [
-				"&7&oLes objets circulent tout seuls entre les bâtiments."
+				"{eternalcraft.q.colonies.scierie.f}"
+			]
+			id: "179033A638445FDB"
+			rewards: [
+				{
+					id: "171FABEF7E83B17D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6B51BC2EECBDC149"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14CFB77F6C8D1F61"
+					item: "minecolonies:blockhutsawmill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.scierie.title}"
+			x: 1.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"17D68B32E46EC8C0"
+			]
+			description: [
+				"{eternalcraft.q.colonies.tailleur.f}"
+			]
+			id: "12941F8017257492"
+			rewards: [
+				{
+					id: "5EE81E61B4A38331"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12EBFED9B6E9D309"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5AF7EFB3B91010DD"
+					item: "minecolonies:blockhutstonemason"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.tailleur.title}"
+			x: 1.75d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"12941F8017257492"
+			]
+			description: [
+				"{eternalcraft.q.colonies.forgeron.f}"
+			]
+			id: "114D75C1CD38C256"
+			rewards: [
+				{
+					id: "1D701EF17F9C78EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EC1CB0045B7B65F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "193B146A3CAC3EC2"
+					item: "minecolonies:blockhutblacksmith"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.forgeron.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"114D75C1CD38C256"
+			]
+			description: [
+				"{eternalcraft.q.colonies.fonderie.f}"
+			]
+			id: "7C477DB50AF6B203"
+			rewards: [
+				{
+					id: "113DB557A39C475D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7300E1A946AD7498"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "58955B5EF0295199"
+					item: "minecolonies:blockhutsmeltery"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.fonderie.title}"
+			x: 5.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"34CECFD61D27E92D"
+			]
+			description: [
+				"{eternalcraft.q.colonies.composteur.f}"
+			]
+			id: "599E7734612D7FC4"
+			rewards: [
+				{
+					id: "1AD5A71A95E84E19"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1369040012BC89BB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1EC9F54E1BEE26EB"
+					item: "minecolonies:blockhutcomposter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.composteur.title}"
+			x: 3.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"18A15B8E82738390"
+			]
+			description: [
+				"{eternalcraft.q.colonies.apiculteur.f}"
+			]
+			id: "17E5FE61D84318FA"
+			optional: true
+			rewards: [
+				{
+					id: "1E1780982932D81B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14687D17FB7E55B8"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "166F212108B74CF7"
+					item: "minecolonies:blockhutbeekeeper"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.apiculteur.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"17D68B32E46EC8C0"
+			]
+			description: [
+				"{eternalcraft.q.colonies.entrepot.f}"
 			]
 			id: "124E3064887D4332"
 			rewards: [
@@ -317,6 +657,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1B2A2C5B300D4FAB"
@@ -329,40 +671,133 @@
 					type: "item"
 				}
 			]
-			title: "Entrepôt et coursier"
-			x: 8.0d
-			y: 1.5d
+			title: "{eternalcraft.q.colonies.entrepot.title}"
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			dependencies: [
-				"1E50A78EAF45D22A"
+				"700867890CDB8773"
 			]
 			description: [
-				"&7&oElle empêche les monstres d'apparaître dans un grand rayon. Les gnomes de Terramity aussi."
+				"{eternalcraft.q.colonies.taverne.f}"
 			]
-			id: "1A7091FF7C921CAA"
+			id: "114BB30B16BCB4CB"
 			rewards: [
 				{
-					id: "1A88EBA41E6A8FB7"
+					id: "38A8B49B63CF39AB"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "102C40504C096193"
+					id: "1BD571756E4AA0E4"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "3B0A6F6E2D79634A"
-					item: "torchmaster:megatorch"
+					id: "7C68E1913763015C"
+					item: "minecolonies:blockhuttavern"
 					type: "item"
 				}
 			]
-			title: "La Méga Torche"
-			x: 10.0d
-			y: -0.75d
+			title: "{eternalcraft.q.colonies.taverne.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"700867890CDB8773"
+			]
+			description: [
+				"{eternalcraft.q.colonies.ecole.f}"
+			]
+			id: "1E226FD2A28EA8B1"
+			rewards: [
+				{
+					id: "101AD98B11E9F1E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "65EB2DF8C1EA1EEB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B80CD39959672A7"
+					item: "minecolonies:blockhutschool"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.ecole.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1E226FD2A28EA8B1"
+			]
+			description: [
+				"{eternalcraft.q.colonies.bibliotheque.f}"
+			]
+			id: "16513FDEA8B07004"
+			rewards: [
+				{
+					id: "1CEB527A24C570CF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6C8FF4266A74815B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1259B9FED9F0F5E8"
+					item: "minecolonies:blockhutlibrary"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.bibliotheque.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"700867890CDB8773"
+			]
+			description: [
+				"{eternalcraft.q.colonies.hopital.f}"
+			]
+			id: "658BAC14F1599F7C"
+			rewards: [
+				{
+					id: "152C6072328776CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6BD379C118E58C8C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7877236F6F999721"
+					item: "minecolonies:blockhuthospital"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.hopital.title}"
+			x: 0.0d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -370,7 +805,7 @@
 				"34CECFD61D27E92D"
 			]
 			description: [
-				"&7&oLe savoir rend la colonie plus forte, recherche après recherche."
+				"{eternalcraft.q.colonies.universite.f}"
 			]
 			id: "132087E1AAD2C5B8"
 			rewards: [
@@ -394,13 +829,304 @@
 					type: "item"
 				}
 			]
-			title: "L'université"
-			x: 10.0d
-			y: 0.75d
+			title: "{eternalcraft.q.colonies.universite.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"132087E1AAD2C5B8"
+			]
+			description: [
+				"{eternalcraft.q.colonies.mecanicien.f}"
+			]
+			id: "1D3390D6C75F0DCA"
+			rewards: [
+				{
+					id: "1C3ED20C9A81F17D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19019CC8C50BDD96"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1CA5A0FAE34B0E7C"
+					item: "minecolonies:blockhutmechanic"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.mecanicien.title}"
+			x: 3.5d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"132087E1AAD2C5B8"
+			]
+			description: [
+				"{eternalcraft.q.colonies.alchimiste.f}"
+			]
+			id: "193EAA3AA1CBDEED"
+			optional: true
+			rewards: [
+				{
+					id: "31CC93F885302161"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AF08B1407AC11E4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10A681C987A58059"
+					item: "minecolonies:blockhutalchemist"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.alchimiste.title}"
+			x: 3.5d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"132087E1AAD2C5B8"
+			]
+			description: [
+				"{eternalcraft.q.colonies.enchanteur.f}"
+			]
+			id: "186B7473CACE046D"
+			rewards: [
+				{
+					id: "6AFE2C80B32566F4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "652AADFA3ECBF15A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1BCDC2DA8D007728"
+					item: "minecolonies:blockhutenchanter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.enchanteur.title}"
+			x: 3.5d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"700867890CDB8773"
+			]
+			description: [
+				"{eternalcraft.q.colonies.garde.f}"
+			]
+			id: "1E50A78EAF45D22A"
+			rewards: [
+				{
+					id: "209A59E10BBDD75E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "600BD62E2E32B950"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C5B0192423ECD86"
+					item: "minecolonies:blockhutguardtower"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.garde.title}"
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"1E50A78EAF45D22A"
+			]
+			description: [
+				"{eternalcraft.q.colonies.torche.f}"
+			]
+			id: "1A7091FF7C921CAA"
+			rewards: [
+				{
+					id: "1A88EBA41E6A8FB7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "102C40504C096193"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3B0A6F6E2D79634A"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.torche.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"1E50A78EAF45D22A"
+			]
+			description: [
+				"{eternalcraft.q.colonies.caserne.f}"
+			]
+			id: "730CD52CFCA90998"
+			rewards: [
+				{
+					id: "1FB92FABDE57BE67"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "124D979B152CC073"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "133D03DF809CE6F3"
+					item: "minecolonies:blockhutbarracks"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.caserne.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"1E50A78EAF45D22A"
+			]
+			description: [
+				"{eternalcraft.q.colonies.archers.f}"
+			]
+			id: "1B9DB5324DB15BC8"
+			rewards: [
+				{
+					id: "1DA690F054F865BF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17CF2D144504CA15"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "79F5E7426CF38B55"
+					item: "minecolonies:blockhutarchery"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.archers.title}"
+			x: 1.75d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"1E50A78EAF45D22A"
+			]
+			description: [
+				"{eternalcraft.q.colonies.academie.f}"
+			]
+			id: "199EC72E69BE978F"
+			rewards: [
+				{
+					id: "18FED5473035924F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CF4E7FD7ACDAC92"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18B6B5AF4D055796"
+					item: "minecolonies:blockhutcombatacademy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.academie.title}"
+			x: 1.75d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"132087E1AAD2C5B8"
+				"730CD52CFCA90998"
+				"7C477DB50AF6B203"
+				"114BB30B16BCB4CB"
+				"186B7473CACE046D"
+			]
+			description: [
+				"{eternalcraft.q.colonies.ville.f}"
+			]
+			id: "4D5552457712A4FD"
+			rewards: [
+				{
+					id: "5C9DB605B43CA530"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "35C5FED2B1821676"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "103BF965761310D2"
+					title: "{eternalcraft.txt.baef153ff0}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.colonies.ville.title}"
+			x: 3.5d
+			y: 22.5d
 		}
 	]
 	subtitle: [
-		"MineColonies : fonde un village de colons et regarde-le grandir. &7(optionnel)"
+		"{eternalcraft.ch.colonies.sub}"
 	]
-	title: "&eColonies"
+	title: "{eternalcraft.ch.colonies.title}"
 }

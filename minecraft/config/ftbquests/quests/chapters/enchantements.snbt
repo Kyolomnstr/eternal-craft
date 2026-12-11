@@ -1,0 +1,982 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "enchantements"
+	group: "13802C4A83AD6EAB"
+	icon: "minecraft:enchanting_table"
+	id: "10E0E84E05272912"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.enchantements.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.enchantements.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.enchantements.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 15.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.enchantements.sec3}"
+			]
+			image: "eternalcraft:textures/quests/lune_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 21.75d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.enchantements.table.f}"
+			]
+			id: "1BE2D91C1DB1A6DA"
+			rewards: [
+				{
+					id: "16634822B177C148"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "152E6D49B45F35BB"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19616ED5DB0FAFBC"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.table.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1BE2D91C1DB1A6DA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.etageres.f}"
+				""
+				"{eternalcraft.q.enchantements.etageres.i}"
+			]
+			id: "1DE68B803E73675F"
+			rewards: [
+				{
+					id: "600364BFF13A83F9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2B6B0CAA2B2F1804"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 15L
+					id: "6B0FC683AD8DE0CE"
+					item: "minecraft:bookshelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.etageres.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1BE2D91C1DB1A6DA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.enclume.f}"
+			]
+			id: "12D6816EEA029E83"
+			rewards: [
+				{
+					id: "1C1579FDBC943B43"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3E9A408EED53F1C9"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12311C6981F5021C"
+					item: "minecraft:anvil"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.enclume.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1BE2D91C1DB1A6DA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.meule.f}"
+			]
+			id: "3F1675CB1A60C500"
+			optional: true
+			rewards: [
+				{
+					id: "50D4A4231A3F77C3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18FD8A821055E1D4"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3326240D601BD7FF"
+					item: "minecraft:grindstone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.meule.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1DE68B803E73675F"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.lecture.f}"
+				""
+				"{eternalcraft.q.enchantements.lecture.i}"
+			]
+			icon: "apotheosis:hellshelf"
+			id: "2CEE44A474DBF349"
+			rewards: [
+				{
+					id: "14B3A30F2CE75730"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1378B7AA6837F29F"
+					title: "{eternalcraft.txt.d57eeefbb5}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.lecture.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2CEE44A474DBF349"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.hellshelf.f}"
+			]
+			id: "13E4FC45963C2FBA"
+			rewards: [
+				{
+					id: "19457275DC7A0070"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "103CF1645917A5C5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1AA7B1E8A3E8E5E9"
+					item: "apotheosis:hellshelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.hellshelf.title}"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"2CEE44A474DBF349"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.seashelf.f}"
+			]
+			id: "757A7FCA4B6B2A8F"
+			rewards: [
+				{
+					id: "1D30B17EC364A5EE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "35B498088A10CF60"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "140A83B402B4396A"
+					item: "apotheosis:seashelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.seashelf.title}"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"13E4FC45963C2FBA"
+				"757A7FCA4B6B2A8F"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.infusees.f}"
+			]
+			id: "1BA0B888193AC04C"
+			rewards: [
+				{
+					id: "16E14D6B70414211"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "184AEC144DFDA8B3"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4F3CE1676EACE58B"
+					item: "apotheosis:infused_hellshelf"
+					type: "item"
+				}
+				{
+					id: "1063162C93B78BFC"
+					item: "apotheosis:infused_seashelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.infusees.title}"
+			x: 1.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1BA0B888193AC04C"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.deepshelf.f}"
+			]
+			id: "3AB6BAD60A22178D"
+			rewards: [
+				{
+					id: "467788FAE6B0C9C3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "44FB977E2FE3E689"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "1A33D3CB37A3A77B"
+					item: "apotheosis:deepshelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.deepshelf.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1BA0B888193AC04C"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.endshelf.f}"
+			]
+			id: "123CE8DC4B5D10A0"
+			rewards: [
+				{
+					id: "1564EF86F2D4643B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E45506E9D3BE2E4"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "31111C8A67DF06CE"
+					item: "apotheosis:endshelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.endshelf.title}"
+			x: 3.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"123CE8DC4B5D10A0"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.draconique.f}"
+			]
+			id: "1B397DB9EBF82747"
+			rewards: [
+				{
+					id: "11F46831E08115B4"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5F561A89D0FF23E7"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "67B00D5A5E9DA5D5"
+					item: "apotheosis:draconic_endshelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.draconique.title}"
+			x: 5.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"3AB6BAD60A22178D"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.tresor.f}"
+			]
+			id: "5C7AB8123A6B7D6D"
+			optional: true
+			rewards: [
+				{
+					id: "1591F0F86044D093"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "120D9DC4FB23086F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "366B6DB1252045E4"
+					item: "apotheosis:treasure_shelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.tresor.title}"
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"3AB6BAD60A22178D"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.filtre.f}"
+			]
+			id: "16C5B9F0C8FBF2F4"
+			optional: true
+			rewards: [
+				{
+					id: "179B302403DF332B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1829E168DBFD8112"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "118C5B42ADEA6285"
+					item: "apotheosis:filtering_shelf"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.filtre.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"123CE8DC4B5D10A0"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.bibliotheque.f}"
+			]
+			id: "2D6E5FDAA693AFA7"
+			rewards: [
+				{
+					id: "4EB79DE71265A8F1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E1D55078D9C3083"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B501625412D7674"
+					item: "apotheosis:library"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.bibliotheque.title}"
+			x: 5.25d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"2D6E5FDAA693AFA7"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.bibliotheque_ender.f}"
+			]
+			id: "3EA528819A8AE308"
+			optional: true
+			rewards: [
+				{
+					id: "1EA52D1BC8768D13"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3CA9BEF00DF70F83"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7719E16C5C052913"
+					item: "apotheosis:ender_library"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.bibliotheque_ender.title}"
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1BE2D91C1DB1A6DA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.materiaux.f}"
+			]
+			id: "134D75F85AFC9F11"
+			rewards: [
+				{
+					id: "105A1766D172A8CE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "40BA1A245C32313B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "75319E4DFD011ECB"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "15AEA4DB75AE14B8"
+					item: "apotheosis:common_material"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.materiaux.title}"
+			x: 0.0d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"134D75F85AFC9F11"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.gemme.f}"
+			]
+			id: "261BF274A1354DFA"
+			rewards: [
+				{
+					id: "193C1E63358B8C62"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C0B8B8AEA24487C"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "105A18E2B112DD86"
+					item: "apotheosis:gem"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.gemme.title}"
+			x: 1.75d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"261BF274A1354DFA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.sertissage.f}"
+			]
+			id: "19477182DFC4D32C"
+			rewards: [
+				{
+					id: "1456BB8C3F87A4E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "330306995AFA09E1"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11C99E5EF42027DA"
+					item: "apotheosis:sigil_of_socketing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.sertissage.title}"
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"261BF274A1354DFA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.taille.f}"
+			]
+			id: "1C56C5E2877228AC"
+			rewards: [
+				{
+					id: "1EBBDF15ADA68245"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19D2ED8E6C90491A"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3148145097E5CE78"
+					item: "apotheosis:gem_cutting_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.taille.title}"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"134D75F85AFC9F11"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.reforge.f}"
+			]
+			id: "3925040A6F4DAAA0"
+			rewards: [
+				{
+					id: "7357E9C0DC70C5BF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4ADE591CA6689352"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "11DFE4EF6B14D999"
+					item: "apotheosis:reforging_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.reforge.title}"
+			x: 1.75d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"134D75F85AFC9F11"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.rare.f}"
+			]
+			id: "165A980F2C07DF1B"
+			rewards: [
+				{
+					id: "7849C14896246325"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D96AE6555F59B46"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1E27660461275542"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.rare.title}"
+			x: 1.75d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"165A980F2C07DF1B"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.epique.f}"
+			]
+			id: "16A1ADD71CAA2A3C"
+			rewards: [
+				{
+					id: "1627D061E198916F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E63A3248CF2DC60"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "21DD73785CA15A33"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.epique.title}"
+			x: 3.5d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"16A1ADD71CAA2A3C"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.mythique.f}"
+			]
+			id: "1075848C3380205C"
+			rewards: [
+				{
+					id: "2D90F9996A7129DF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4986808649E557D5"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "198B544BB5B7B53F"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.mythique.title}"
+			x: 5.25d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"165A980F2C07DF1B"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.augmentation.f}"
+			]
+			id: "1EAE2D023FFC6FF6"
+			optional: true
+			rewards: [
+				{
+					id: "18C11BCE67B9C2A6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "65F0BFB192BEDF91"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1D1F32380D05E113"
+					item: "apotheosis:augmenting_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.augmentation.title}"
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"12D6816EEA029E83"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.tome.f}"
+			]
+			id: "7D75F48DA2AA94D9"
+			rewards: [
+				{
+					id: "1B5E222C5765CD13"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "65F7B6C275EA2C54"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1283F18AD29C0B9E"
+					item: "apotheosis:scrap_tome"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.tome.title}"
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"7D75F48DA2AA94D9"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.extraction.f}"
+			]
+			id: "1E3614446B461B0A"
+			rewards: [
+				{
+					id: "281A1A9FDAD9A42D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2047B1A95520DA93"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C05036562770C55"
+					item: "apotheosis:extraction_tome"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.extraction.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"1BE2D91C1DB1A6DA"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.charme.f}"
+			]
+			id: "10EAB91A56E759FF"
+			optional: true
+			rewards: [
+				{
+					id: "191C967E87E2E3AE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10CC1D0A12C0885F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "13A765AC40A5BC88"
+					item: "apotheosis:potion_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.charme.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"1B397DB9EBF82747"
+				"2D6E5FDAA693AFA7"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.maitre.f}"
+			]
+			id: "18C73F114FB29CDA"
+			rewards: [
+				{
+					id: "57E0DE699C3BAFD9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "16A95A04EE5FE1F9"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "12C8836DBE97AF39"
+					title: "{eternalcraft.txt.c74e5c99bd}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.maitre.title}"
+			x: 0.0d
+			y: 23.25d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.enchantements.sub}"
+	]
+	title: "{eternalcraft.ch.enchantements.title}"
+}

@@ -1,0 +1,935 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "crepuscule"
+	group: "163C0F8531403265"
+	icon: "twilightforest:twilight_portal_miniature_structure"
+	id: "1A2DB685F5291DB1"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.crepuscule.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.crepuscule.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.crepuscule.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.crepuscule.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 19.5d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.crepuscule.luciole.f}"
+			]
+			id: "3D468DD054C805A3"
+			rewards: [
+				{
+					id: "12F90B85077DBE58"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EA6596668DF6449"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FEB01CB88F660AA"
+					item: "twilightforest:firefly_jar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.luciole.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.crepuscule.carte_magique.f}"
+				""
+				"{eternalcraft.q.crepuscule.carte_magique.i}"
+			]
+			id: "30676BE4FB465A09"
+			rewards: [
+				{
+					id: "1B96392B5D0B9DAE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E5DF538FA08DD6A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DEB1646854F08F4"
+					item: "twilightforest:magic_map"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.carte_magique.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.crepuscule.racine.f}"
+			]
+			id: "1758B23BD809268B"
+			rewards: [
+				{
+					id: "411A2F232BCC11CB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18D22B81176486A4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "114093826E6DB4C6"
+					item: "twilightforest:liveroot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.racine.title}"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1758B23BD809268B"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.bois_fer.f}"
+			]
+			id: "501D53417C6F8D74"
+			rewards: [
+				{
+					id: "4DD126C3E82787F4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "72257E226D7BBFB7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1398F6DAA8EDB592"
+					item: "twilightforest:ironwood_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.bois_fer.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"501D53417C6F8D74"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.outils_bois_fer.f}"
+			]
+			id: "1F9A1001AF85F80B"
+			rewards: [
+				{
+					id: "1BA33E7BF3DE2B8F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B881AB801BD1FCF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17C0D08FC2DED7A4"
+					item: "twilightforest:ironwood_pickaxe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.outils_bois_fer.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.crepuscule.baies_torche.f}"
+			]
+			id: "5F1DAE4C74D751EF"
+			rewards: [
+				{
+					id: "38E444B1475E5FCA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10C2B1F6BD9A0021"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1E1BC632B9DA5B3A"
+					item: "twilightforest:torchberries"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.baies_torche.title}"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"30676BE4FB465A09"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.table_desassemblage.f}"
+			]
+			id: "31D3EB10D347DB1B"
+			rewards: [
+				{
+					id: "1F58AD2F73497934"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "18E2B961243F269D"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "73C910E697052464"
+					item: "twilightforest:uncrafting_table"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.table_desassemblage.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"30676BE4FB465A09"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.ecaille.f}"
+			]
+			id: "168B288230C9891B"
+			rewards: [
+				{
+					id: "736EB92BC2E43B4E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B5263803493F247"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 6L
+					id: "1DAFB5D639F16450"
+					item: "twilightforest:naga_scale"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.ecaille.title}"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"168B288230C9891B"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.armure_naga.f}"
+			]
+			id: "17EB811525E2D9AE"
+			rewards: [
+				{
+					id: "38E98E20B5EB33C6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "441CD43F9C299268"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7E38D79A1A73EE26"
+					item: "twilightforest:naga_chestplate"
+					type: "item"
+				}
+				{
+					id: "1F06D2B536361798"
+					item: "twilightforest:naga_leggings"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.armure_naga.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"168B288230C9891B"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.sceptre_vie.f}"
+			]
+			id: "28DC330AE0D1F0AE"
+			rewards: [
+				{
+					id: "1BA6677FCE9D2612"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "628B2A9E73EE3E31"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A4BB59300C95363"
+					item: "twilightforest:lifedrain_scepter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.sceptre_vie.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"28DC330AE0D1F0AE"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.couronne.f}"
+			]
+			id: "4E0B1E0005F5E27A"
+			optional: true
+			rewards: [
+				{
+					id: "1508F4D94BE17579"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5FFDF98DA7362B51"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "43A6A8D2E4587017"
+					item: "twilightforest:lich_trophy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.couronne.title}"
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"28DC330AE0D1F0AE"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.meef.f}"
+			]
+			id: "1B42D00392120C7D"
+			rewards: [
+				{
+					id: "1AC92236777F7B02"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1419E3D7001D2004"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "154C0AC36E61D6BC"
+					item: "twilightforest:cooked_meef"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.meef.title}"
+			x: 0.0d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"1B42D00392120C7D"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.pioche_labyrinthe.f}"
+			]
+			id: "188031B0D4BA2FF8"
+			rewards: [
+				{
+					id: "525E735E7061B930"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "42635C5CBF937221"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C501DA0086A4D00"
+					item: "twilightforest:mazebreaker_pickaxe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.pioche_labyrinthe.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"188031B0D4BA2FF8"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.sang_feu.f}"
+			]
+			id: "1A6605EC04FE99DB"
+			rewards: [
+				{
+					id: "153C51207222102F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1EC6AE7DD62F45C9"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1390CA6202255A88"
+					item: "twilightforest:fiery_blood"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.sang_feu.title}"
+			x: 3.5d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"1A6605EC04FE99DB"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.lingot_feu.f}"
+			]
+			id: "75A572C7446C7A7F"
+			rewards: [
+				{
+					id: "17C75DCCE7D22F6E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "168BB48C0B9FC670"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "4B4CCFD52093748F"
+					item: "twilightforest:fiery_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.lingot_feu.title}"
+			x: 5.25d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"75A572C7446C7A7F"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.armure_feu.f}"
+			]
+			id: "538A6FF7C74684A7"
+			rewards: [
+				{
+					id: "10D096E75D2035AE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "7216B36AB8D34DF2"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "16E63A3B343EB76F"
+					item: "twilightforest:fiery_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.armure_feu.title}"
+			x: 7.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"28DC330AE0D1F0AE"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.fourrure.f}"
+			]
+			id: "5088657E27C886C0"
+			rewards: [
+				{
+					id: "1A166BE1DB0E2104"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12E6185D51767704"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1573B193E9235766"
+					item: "twilightforest:arctic_fur"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.fourrure.title}"
+			x: 0.0d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"5088657E27C886C0"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.armure_arctique.f}"
+			]
+			id: "171E25B82834E52D"
+			rewards: [
+				{
+					id: "13DCF7615E07B5D7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11162109724AAD01"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "193BD9209948E379"
+					item: "twilightforest:arctic_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.armure_arctique.title}"
+			x: 1.75d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"5088657E27C886C0"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.fourrure_alpha.f}"
+			]
+			id: "11D44690A62F9021"
+			rewards: [
+				{
+					id: "15FB89A1E2FEAF56"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13D2D039B0FE8D0C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1ABDE079EF43688A"
+					item: "twilightforest:alpha_yeti_fur"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.fourrure_alpha.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"11D44690A62F9021"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.bombe_glace.f}"
+			]
+			id: "191936C01DF6AB5A"
+			rewards: [
+				{
+					id: "32B1C51B759FE1F2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A0EBF342578DF8E"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C3F9919F62CCCD3"
+					item: "twilightforest:ice_bomb"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.bombe_glace.title}"
+			x: 3.5d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"1758B23BD809268B"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.feuille_acier.f}"
+			]
+			id: "13231155B4E1E222"
+			rewards: [
+				{
+					id: "62F1D0BE7184666C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "115BF55FD3F63DB9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "145223E6FDCBF9A9"
+					item: "twilightforest:steeleaf_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.feuille_acier.title}"
+			x: 0.0d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"28DC330AE0D1F0AE"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.carminite.f}"
+			]
+			id: "54CA72B929F25353"
+			rewards: [
+				{
+					id: "249793C997BA79E2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17A774D08090DC5E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1DF78236A9FD0C09"
+					item: "twilightforest:carminite"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.carminite.title}"
+			x: 0.0d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"54CA72B929F25353"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.larmes_feu.f}"
+			]
+			id: "1135821FEBF095EB"
+			rewards: [
+				{
+					id: "111CAC051A403CED"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1121091FE5295B7F"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A3C2D7342AD438D"
+					item: "twilightforest:fiery_tears"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.larmes_feu.title}"
+			x: 1.75d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"75A572C7446C7A7F"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.metal_chevalier.f}"
+			]
+			id: "1CF39AE44FEA2307"
+			rewards: [
+				{
+					id: "178CE276D602BFCA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1695D3647B40EEB0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "141A386AAC25CEC7"
+					item: "twilightforest:knightmetal_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.metal_chevalier.title}"
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"1CF39AE44FEA2307"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.bloc_chaine.f}"
+			]
+			id: "129400B0EBF87A61"
+			rewards: [
+				{
+					id: "199B2147BE7EC66F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1991F86D68C20EB7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "271770D9E28DE38B"
+					item: "twilightforest:block_and_chain"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.bloc_chaine.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"1A6605EC04FE99DB"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.trophee_hydre.f}"
+			]
+			id: "5811C24AED533C46"
+			optional: true
+			rewards: [
+				{
+					id: "20A7E6535D600656"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E0CB96E7CA92CC6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3872A2EE337BC5D6"
+					item: "twilightforest:hydra_trophy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.trophee_hydre.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"538A6FF7C74684A7"
+				"191936C01DF6AB5A"
+				"1135821FEBF095EB"
+				"129400B0EBF87A61"
+				"13231155B4E1E222"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.forteresse_finale.f}"
+			]
+			id: "17BBC6D511B6935B"
+			rewards: [
+				{
+					id: "1C51674C871BF2B7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1A784D118071A54C"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "42BDF023DE9EEA0B"
+					title: "{eternalcraft.txt.b89e168eeb}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.forteresse_finale.title}"
+			x: 3.5d
+			y: 19.5d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.crepuscule.sub}"
+	]
+	title: "{eternalcraft.ch.crepuscule.title}"
+}

@@ -5,15 +5,60 @@
 	group: "2F7BA8F7F01B5866"
 	icon: "create:cogwheel"
 	id: "6AC9F2BB176D18C5"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.engrenages.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.engrenages.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.engrenages.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 16.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.engrenages.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 21.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oDe l'andésite, un peu de fer, et le premier rouage du Soleil se met a tourner."
+				"{eternalcraft.q.engrenages.andesite.f}"
 				""
-				"L'alliage d'andésite est la base de presque toutes les machines de Create. Garde-en toujours sous la main."
+				"{eternalcraft.q.engrenages.andesite.i}"
 			]
 			id: "14BD1B54AAABC8E4"
 			rewards: [
@@ -39,8 +84,38 @@
 					type: "item"
 				}
 			]
-			title: "&6L'alliage d'andésite"
+			title: "{eternalcraft.q.engrenages.andesite.title}"
 			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"14BD1B54AAABC8E4"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.ponder.f}"
+				""
+				"{eternalcraft.q.engrenages.ponder.i}"
+			]
+			icon: "create:goggles"
+			id: "12025962E672471D"
+			rewards: [
+				{
+					id: "19C5EA95B3DD2AED"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "10910B5C86969B23"
+					title: "{eternalcraft.txt.f6744a1c63}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.ponder.title}"
+			x: 1.75d
 			y: 0.0d
 		}
 		{
@@ -48,7 +123,7 @@
 				"14BD1B54AAABC8E4"
 			]
 			description: [
-				"&7&oUn simple bâton de pierre... qui transporte la force d'un bout à l'autre de ta base."
+				"{eternalcraft.q.engrenages.arbre.f}"
 			]
 			id: "1D57C17188F12B4C"
 			rewards: [
@@ -67,16 +142,16 @@
 					type: "item"
 				}
 			]
-			title: "Arbres de transmission"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.engrenages.arbre.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"14BD1B54AAABC8E4"
 			]
 			description: [
-				"&7&oUn grand rouage fait tourner un petit plus vite. Un petit fait tourner un grand plus fort."
+				"{eternalcraft.q.engrenages.rouages.f}"
 			]
 			id: "1DA09725D171353F"
 			rewards: [
@@ -106,16 +181,16 @@
 					type: "item"
 				}
 			]
-			title: "Rouages"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.engrenages.rouages.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"14BD1B54AAABC8E4"
 			]
 			description: [
-				"&7&oTourne, démonte, ajuste. Le meilleur ami de l'ingénieur."
+				"{eternalcraft.q.engrenages.cle.f}"
 			]
 			id: "1C1F5E12DE5FC826"
 			rewards: [
@@ -133,16 +208,16 @@
 					type: "item"
 				}
 			]
-			title: "La clé de Create"
-			x: 0.0d
-			y: 2.5d
+			title: "{eternalcraft.q.engrenages.cle.title}"
+			x: 1.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"14BD1B54AAABC8E4"
 			]
 			description: [
-				"&7&oAvec elles, tu vois la vitesse et la contrainte de chaque machine. Indispensables."
+				"{eternalcraft.q.engrenages.lunettes.f}"
 			]
 			id: "1088837466876B38"
 			rewards: [
@@ -159,16 +234,49 @@
 					type: "item"
 				}
 			]
-			title: "Lunettes d'ingénieur"
-			x: 0.0d
-			y: -2.5d
+			title: "{eternalcraft.q.engrenages.lunettes.title}"
+			x: 1.75d
+			y: 6.0d
 		}
 		{
 			dependencies: [
 				"1D57C17188F12B4C"
 			]
 			description: [
-				"&7&oLa rivière travaille pour toi, jour et nuit, sans jamais se plaindre."
+				"{eternalcraft.q.engrenages.manivelle.f}"
+				""
+				"{eternalcraft.q.engrenages.manivelle.i}"
+			]
+			id: "74B3536BA9A7950D"
+			rewards: [
+				{
+					id: "1CC6DE13266AD917"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18E66A6AD1AF18A6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "114CF6B77F07894D"
+					item: "create:hand_crank"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.manivelle.title}"
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1D57C17188F12B4C"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.roue.f}"
 			]
 			id: "5DCEC046C681B5A1"
 			rewards: [
@@ -191,16 +299,47 @@
 					type: "item"
 				}
 			]
-			title: "La roue à eau"
-			x: 4.0d
-			y: -2.5d
+			title: "{eternalcraft.q.engrenages.roue.title}"
+			x: 3.5d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"5DCEC046C681B5A1"
 			]
 			description: [
-				"&7&oLe vent, souffle du soleil. Plus il y a de voiles, plus ca tourne fort."
+				"{eternalcraft.q.engrenages.grande_roue.f}"
+			]
+			id: "1877AA1D33B542E1"
+			rewards: [
+				{
+					id: "7A0AC6A882863B33"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B8EA719FBC2AF03"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C78F9D77943D44B"
+					item: "create:large_water_wheel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.grande_roue.title}"
+			x: 5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5DCEC046C681B5A1"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.moulin.f}"
 			]
 			id: "7DCD427C93A8FCAA"
 			optional: true
@@ -217,6 +356,7 @@
 					xp: 30
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "1CADE18FB5B389F7"
@@ -230,9 +370,122 @@
 					type: "item"
 				}
 			]
-			title: "Le moulin à vent"
-			x: 6.0d
-			y: -2.5d
+			title: "{eternalcraft.q.engrenages.moulin.title}"
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1088837466876B38"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.compteurs.f}"
+				""
+				"{eternalcraft.q.engrenages.compteurs.i}"
+			]
+			id: "124DFDCB5C9DC25A"
+			rewards: [
+				{
+					id: "1891EF65CD930FB8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D8A6047EDD53B05"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13F17B075E761046"
+					item: "create:speedometer"
+					type: "item"
+				}
+				{
+					id: "14213ACB696FDC9D"
+					item: "create:stressometer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.compteurs.title}"
+			x: 3.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"1DA09725D171353F"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.boite.f}"
+			]
+			id: "4A25BDD238398F63"
+			rewards: [
+				{
+					id: "7CD868F055D14921"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "60384BE25C60473A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15C17CECBD0A8BB1"
+					item: "create:gearbox"
+					type: "item"
+				}
+				{
+					id: "10798DD6BBA09BAE"
+					item: "create:clutch"
+					type: "item"
+				}
+				{
+					id: "137EB0E5E07A7C9B"
+					item: "create:gearshift"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.boite.title}"
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"4A25BDD238398F63"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.chaine.f}"
+			]
+			id: "2D0B5E69FD6E8B56"
+			optional: true
+			rewards: [
+				{
+					id: "577589EC0220ADEC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "65FB95226977AD60"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "1F1A6E8023272503"
+					item: "create:encased_chain_drive"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.chaine.title}"
+			x: 5.25d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -240,7 +493,7 @@
 				"1DA09725D171353F"
 			]
 			description: [
-				"&7&oDes planches, un alliage, et tes machines ont enfin un habit."
+				"{eternalcraft.q.engrenages.boitier.f}"
 			]
 			id: "13750B9A174EDACD"
 			rewards: [
@@ -259,16 +512,16 @@
 					type: "item"
 				}
 			]
-			title: "Boîtier en andésite"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.engrenages.boitier.title}"
+			x: 0.0d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"13750B9A174EDACD"
 			]
 			description: [
-				"&7&oPose un lingot dessous, elle en fait une plaque. Tchac."
+				"{eternalcraft.q.engrenages.presse.f}"
 			]
 			id: "28ECF1631E23135C"
 			rewards: [
@@ -291,16 +544,54 @@
 					type: "item"
 				}
 			]
-			title: "La presse mécanique"
-			x: 6.0d
-			y: -0.5d
+			title: "{eternalcraft.q.engrenages.presse.title}"
+			x: 1.75d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"28ECF1631E23135C"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.plaques.f}"
+			]
+			id: "14464E11A7733E47"
+			rewards: [
+				{
+					id: "4402911568CCD431"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1840126FE021220B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1277FE9B8D2C99BB"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "139E678C06DF611F"
+					item: "create:copper_sheet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.plaques.title}"
+			x: 3.5d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"13750B9A174EDACD"
 			]
 			description: [
-				"&7&oUn bassin, un fouet géant, et la cuisine devient de l'industrie."
+				"{eternalcraft.q.engrenages.melangeur.f}"
 			]
 			id: "15556AFDB083889A"
 			rewards: [
@@ -328,16 +619,16 @@
 					type: "item"
 				}
 			]
-			title: "Bassin et mélangeur"
-			x: 6.0d
-			y: 1.5d
+			title: "{eternalcraft.q.engrenages.melangeur.title}"
+			x: 1.75d
+			y: 11.0d
 		}
 		{
 			dependencies: [
 				"1DA09725D171353F"
 			]
 			description: [
-				"&7&oElle réduit le gravier, les minerais et les fleurs en poudre. Patiente et infatigable."
+				"{eternalcraft.q.engrenages.meule.f}"
 			]
 			id: "1958B0750813F5C9"
 			rewards: [
@@ -355,16 +646,50 @@
 					type: "item"
 				}
 			]
-			title: "La meule"
-			x: 4.0d
-			y: 2.5d
+			title: "{eternalcraft.q.engrenages.meule.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1958B0750813F5C9"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.zinc.f}"
+				""
+				"{eternalcraft.q.engrenages.zinc.i}"
+			]
+			id: "1D1EEE6CAFB11298"
+			rewards: [
+				{
+					id: "149103574685AEF5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D5FDF458956A9FD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "58F8F08AC4276011"
+					item: "create:zinc_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.zinc.title}"
+			x: 1.75d
+			y: 12.5d
 		}
 		{
 			dependencies: [
 				"28ECF1631E23135C"
 			]
 			description: [
-				"&7&oDerriere un feu, il cuit. Derrière de l'eau, il lave. Derrière de la lave, il fond."
+				"{eternalcraft.q.engrenages.ventilateur.f}"
 			]
 			id: "17344146B5CD3144"
 			rewards: [
@@ -387,16 +712,50 @@
 					type: "item"
 				}
 			]
-			title: "Le ventilateur"
-			x: 8.0d
-			y: -2.0d
+			title: "{eternalcraft.q.engrenages.ventilateur.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"17344146B5CD3144"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.lavage.f}"
+				""
+				"{eternalcraft.q.engrenages.lavage.i}"
+			]
+			id: "126A5A71018A8B8D"
+			rewards: [
+				{
+					id: "140474F8F48911D5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "103DC1EDBC29E5F6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1FA10B65950A4910"
+					item: "create:crushed_raw_iron"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.lavage.title}"
+			x: 5.25d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"28ECF1631E23135C"
 			]
 			description: [
-				"&7&oLes objets voyagent tout seuls. Toi, tu peux enfin t'asseoir."
+				"{eternalcraft.q.engrenages.tapis.f}"
 			]
 			id: "12139A6A3F4647E9"
 			rewards: [
@@ -425,16 +784,54 @@
 					type: "item"
 				}
 			]
-			title: "Tapis roulants"
-			x: 8.0d
-			y: 0.0d
+			title: "{eternalcraft.q.engrenages.tapis.title}"
+			x: 3.5d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"12139A6A3F4647E9"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.entonnoirs.f}"
+			]
+			id: "471E7E218BCE9A3A"
+			rewards: [
+				{
+					id: "1AE5ADA54BF4B473"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13A6FE0E0B48B52E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "158E20CB21CA559E"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1C68DCF510AF8BCB"
+					item: "create:andesite_tunnel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.entonnoirs.title}"
+			x: 5.25d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"15556AFDB083889A"
 			]
 			description: [
-				"&7&oPour creuser et couper sans lever le petit doigt."
+				"{eternalcraft.q.engrenages.perceuse.f}"
 			]
 			id: "10A52BE96913433C"
 			rewards: [
@@ -462,16 +859,54 @@
 					type: "item"
 				}
 			]
-			title: "Perceuse et scie"
-			x: 8.0d
-			y: 2.0d
+			title: "{eternalcraft.q.engrenages.perceuse.title}"
+			x: 3.5d
+			y: 13.25d
 		}
 		{
 			dependencies: [
 				"10A52BE96913433C"
 			]
 			description: [
-				"&7&oL'eau, la lave, le miel... tout ce qui coule peut maintenant voyager."
+				"{eternalcraft.q.engrenages.recolteuse.f}"
+			]
+			id: "773609323328DAE1"
+			optional: true
+			rewards: [
+				{
+					id: "68E4C123C80E8A57"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10CCDB4C9017A96F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1E715EB159DC628E"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "1DBA89E40D100982"
+					item: "create:mechanical_plough"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.recolteuse.title}"
+			x: 5.25d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"10A52BE96913433C"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.fluides.f}"
 			]
 			id: "510DEA386D55F125"
 			optional: true
@@ -488,6 +923,7 @@
 					xp: 30
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
 					count: 8L
@@ -506,9 +942,247 @@
 					type: "item"
 				}
 			]
-			title: "Tuyaux et pompes"
-			x: 10.0d
-			y: 2.0d
+			title: "{eternalcraft.q.engrenages.fluides.title}"
+			x: 5.25d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"13750B9A174EDACD"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.roulement.f}"
+			]
+			id: "11ED2EFF7503CE8C"
+			rewards: [
+				{
+					id: "75D08080A2D5AB86"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AB973E183CE0CB8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7D0D697889BFBEF2"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.roulement.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"11ED2EFF7503CE8C"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.colle.f}"
+				""
+				"{eternalcraft.q.engrenages.colle.i}"
+			]
+			id: "1C9FEE9C264CE982"
+			rewards: [
+				{
+					id: "1917B510DD938011"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15F6EA888D1B71A2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A0A131EB812879F"
+					item: "create:super_glue"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.colle.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"11ED2EFF7503CE8C"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.piston.f}"
+			]
+			id: "1DF0699D8F5E7450"
+			rewards: [
+				{
+					id: "160256B1C14111CB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DE7367459C3514F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1082A04E666C9C57"
+					item: "create:mechanical_piston"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "481DBC5A2626F8C8"
+					item: "create:piston_extension_pole"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.piston.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1DF0699D8F5E7450"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.poulie.f}"
+			]
+			id: "14AB7FE821C0EADE"
+			rewards: [
+				{
+					id: "109F36947A77E639"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15BE1F15897BFE1C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B193568AC4D765A"
+					item: "create:rope_pulley"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.poulie.title}"
+			x: 3.5d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"14AB7FE821C0EADE"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.ascenseur.f}"
+			]
+			id: "1BC6F63755A8635A"
+			optional: true
+			rewards: [
+				{
+					id: "6A65D0ED8455492F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A9B9BDD8645F186"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "66D8E937AB855186"
+					item: "create:elevator_pulley"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.ascenseur.title}"
+			x: 5.25d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"1DF0699D8F5E7450"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.chariot.f}"
+			]
+			id: "43FFC7AC85BFEAFD"
+			optional: true
+			rewards: [
+				{
+					id: "1E8E2B786F13C839"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "171310C1A3D50168"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1C27A4924A34DA2F"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1622D47343682B25"
+					item: "create:gantry_shaft"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.chariot.title}"
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"28ECF1631E23135C"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.quartz_rose.f}"
+				""
+				"{eternalcraft.q.engrenages.quartz_rose.i}"
+			]
+			id: "177791C9289B600C"
+			rewards: [
+				{
+					id: "18962ABC5CCB8F78"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "358F415FCC6E91B5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1E44BA94C8AFC95D"
+					item: "create:polished_rose_quartz"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.quartz_rose.title}"
+			x: 0.0d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -516,9 +1190,9 @@
 				"12139A6A3F4647E9"
 			]
 			description: [
-				"&7&oCuivre et zinc fondus ensemble : la couleur du soleil couchant."
+				"{eternalcraft.q.engrenages.laiton.f}"
 				""
-				"Mélange du cuivre et du zinc dans un bassin chauffé (un brûleur à blaze sous le bassin)."
+				"{eternalcraft.q.engrenages.laiton.i}"
 			]
 			id: "19E40AF370B6D507"
 			rewards: [
@@ -543,16 +1217,16 @@
 					type: "item"
 				}
 			]
-			title: "&6Le laiton"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.engrenages.laiton.title}"
+			x: 0.0d
+			y: 21.0d
 		}
 		{
 			dependencies: [
 				"19E40AF370B6D507"
 			]
 			description: [
-				"&7&oUne petite lueur rouge : la première étincelle d'intelligence de tes machines."
+				"{eternalcraft.q.engrenages.tube.f}"
 			]
 			id: "1DD23FB7AB8931DF"
 			rewards: [
@@ -576,16 +1250,16 @@
 					type: "item"
 				}
 			]
-			title: "Tubes électroniques"
-			x: 12.0d
-			y: -1.5d
+			title: "{eternalcraft.q.engrenages.tube.title}"
+			x: 1.75d
+			y: 20.25d
 		}
 		{
 			dependencies: [
 				"19E40AF370B6D507"
 			]
 			description: [
-				"&7&oDes machines plus fines, plus précises, plus... dorées."
+				"{eternalcraft.q.engrenages.boitier_laiton.f}"
 			]
 			id: "1DEFECF1B3B4FB64"
 			rewards: [
@@ -609,9 +1283,9 @@
 					type: "item"
 				}
 			]
-			title: "Boîtier en laiton"
-			x: 12.0d
-			y: 1.5d
+			title: "{eternalcraft.q.engrenages.boitier_laiton.title}"
+			x: 1.75d
+			y: 21.75d
 		}
 		{
 			dependencies: [
@@ -619,9 +1293,9 @@
 				"1DEFECF1B3B4FB64"
 			]
 			description: [
-				"&7&oUne horloge du soleil, rouage après rouage, plaque après plaque."
+				"{eternalcraft.q.engrenages.mecanisme.f}"
 				""
-				"C'est la clé des machines avancées de Create. La suite de la Voie du Soleil t'attend."
+				"{eternalcraft.q.engrenages.mecanisme.i}"
 			]
 			id: "6006C06CB6F7E8C8"
 			rewards: [
@@ -650,13 +1324,13 @@
 					type: "item"
 				}
 			]
-			title: "&6Le mécanisme de précision"
-			x: 14.0d
-			y: 0.0d
+			title: "{eternalcraft.q.engrenages.mecanisme.title}"
+			x: 3.5d
+			y: 21.0d
 		}
 	]
 	subtitle: [
-		"Create : la rotation, les machines et l'automatisation."
+		"{eternalcraft.ch.engrenages.sub}"
 	]
-	title: "&6Les engrenages"
+	title: "{eternalcraft.ch.engrenages.title}"
 }

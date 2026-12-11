@@ -2,16 +2,50 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "etoiles"
-	group: "2F7BA8F7F01B5866"
+	group: "4492AF370DBB4B4A"
 	icon: "ad_astra:tier_1_rocket"
 	id: "13B0544BBDA0E84A"
-	images: [ ]
-	order_index: 9
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.etoiles.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.etoiles.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 10.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.etoiles.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 15.25d
+		}
+	]
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oDu fer chauffé avec du charbon, dans un four... ou ailleurs."
+				"{eternalcraft.q.etoiles.acier.f}"
 			]
 			id: "69E6D74FCFB82292"
 			rewards: [
@@ -34,16 +68,47 @@
 					type: "item"
 				}
 			]
-			title: "L'acier d'Ad Astra"
+			title: "{eternalcraft.q.etoiles.acier.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"69E6D74FCFB82292"
 			]
 			description: [
-				"&7&oIl fabrique les plaques des fusées."
+				"{eternalcraft.q.etoiles.generateur.f}"
+			]
+			id: "1415556056CD9762"
+			rewards: [
+				{
+					id: "4544212B416DBFD9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "26006EE45ACCB819"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5EEF5508556240ED"
+					item: "ad_astra:coal_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.generateur.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"69E6D74FCFB82292"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.compresseur.f}"
 			]
 			id: "1233275B401C1EC8"
 			rewards: [
@@ -65,16 +130,54 @@
 					type: "item"
 				}
 			]
-			title: "Le compresseur"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.compresseur.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"1233275B401C1EC8"
 			]
 			description: [
-				"&7&oToutes les fusées naissent ici."
+				"{eternalcraft.q.etoiles.plaques.f}"
+			]
+			id: "12113DC53C3B5A32"
+			rewards: [
+				{
+					id: "3868924B23B6151A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13CDA0A76676BDA4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7421357A1C7E8647"
+					item: "ad_astra:steel_plate"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6C66AF83EB59B19E"
+					item: "ad_astra:steel_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.plaques.title}"
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1233275B401C1EC8"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.etabli.f}"
 			]
 			id: "43C64F72FC146910"
 			rewards: [
@@ -89,6 +192,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "13CA76DD96616339"
@@ -96,16 +201,96 @@
 					type: "item"
 				}
 			]
-			title: "L'établi de la NASA"
-			x: 4.0d
-			y: -1.5d
+			title: "{eternalcraft.q.etoiles.etabli.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"12113DC53C3B5A32"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.pieces.f}"
+			]
+			id: "10F9C47B961A01A1"
+			rewards: [
+				{
+					id: "1A80FFF29A0A5335"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "70F45B09E64C20FB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3AAB7A89A4E2F79D"
+					item: "ad_astra:steel_engine"
+					type: "item"
+				}
+				{
+					id: "105BC1B8FB8A3745"
+					item: "ad_astra:steel_tank"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1F7B5D967D750C8E"
+					item: "ad_astra:rocket_fin"
+					type: "item"
+				}
+				{
+					id: "60E83748DC883A19"
+					item: "ad_astra:rocket_nose_cone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.pieces.title}"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"69E6D74FCFB82292"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.petrole.f}"
+				""
+				"{eternalcraft.q.etoiles.petrole.i}"
+			]
+			id: "2661BF3233A01B9C"
+			rewards: [
+				{
+					id: "11E43262859FB6E3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18AC08084930EAAA"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7F6B188E7E50B0E4"
+					item: "ad_astra:oil_bucket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.petrole.title}"
+			x: 1.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"1233275B401C1EC8"
 			]
 			description: [
-				"&7&oDu pétrole, et le voilà prêt à brûler."
+				"{eternalcraft.q.etoiles.raffinerie.f}"
 			]
 			id: "1B726A336428655E"
 			rewards: [
@@ -127,16 +312,48 @@
 					type: "item"
 				}
 			]
-			title: "La raffinerie de carburant"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.raffinerie.title}"
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1B726A336428655E"
+				"2661BF3233A01B9C"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.carburant.f}"
+			]
+			id: "1362A816A13793A4"
+			rewards: [
+				{
+					id: "171AD38122EB44DF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "135D2531A87695A0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "47EA433495318D59"
+					item: "ad_astra:fuel_bucket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.carburant.title}"
+			x: 5.25d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"1233275B401C1EC8"
 			]
 			description: [
-				"&7&oDans l'espace, pas d'air. Il faut en emporter."
+				"{eternalcraft.q.etoiles.oxygene.f}"
 			]
 			id: "17CD96D83E02BE2D"
 			rewards: [
@@ -158,16 +375,16 @@
 					type: "item"
 				}
 			]
-			title: "Le chargeur d'oxygène"
-			x: 4.0d
-			y: 1.5d
+			title: "{eternalcraft.q.etoiles.oxygene.title}"
+			x: 3.5d
+			y: 5.25d
 		}
 		{
 			dependencies: [
 				"17CD96D83E02BE2D"
 			]
 			description: [
-				"&7&oRemplie d'oxygène, elle te garde en vie."
+				"{eternalcraft.q.etoiles.combinaison.f}"
 			]
 			id: "50BD69CA12525382"
 			rewards: [
@@ -182,6 +399,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "248D907D337DC4C8"
@@ -204,9 +423,40 @@
 					type: "item"
 				}
 			]
-			title: "La combinaison spatiale"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.etoiles.combinaison.title}"
+			x: 5.25d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"43C64F72FC146910"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.pas_de_tir.f}"
+			]
+			id: "1F4CB2E15B5D6CB9"
+			rewards: [
+				{
+					id: "1A1BEDA0BC41D6D8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B7538C5B0BB780C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "335630F762AD3D47"
+					item: "ad_astra:launch_pad"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.pas_de_tir.title}"
+			x: 5.25d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -214,7 +464,7 @@
 				"1B726A336428655E"
 			]
 			description: [
-				"&7&oLe compte à rebours commence. 3... 2... 1..."
+				"{eternalcraft.q.etoiles.fusee.f}"
 			]
 			id: "10D549F87B2ED998"
 			rewards: [
@@ -238,9 +488,9 @@
 					type: "item"
 				}
 			]
-			title: "&6La fusée de palier 1"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.etoiles.fusee.title}"
+			x: 5.25d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -248,7 +498,7 @@
 				"50BD69CA12525382"
 			]
 			description: [
-				"&7&oTu marches là où la lune brille la nuit. La Voie de la Lune prend un autre sens."
+				"{eternalcraft.q.etoiles.lune.f}"
 			]
 			id: "1F9D0B212FF9C1B7"
 			rewards: [
@@ -273,16 +523,86 @@
 					type: "dimension"
 				}
 			]
-			title: "La Lune"
-			x: 8.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.lune.title}"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"10D549F87B2ED998"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.orbite.f}"
+				""
+				"{eternalcraft.q.etoiles.orbite.i}"
+			]
+			id: "4D958B331D90461A"
+			optional: true
+			rewards: [
+				{
+					id: "12DF121364798A4C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C914522A1FF998B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					dimension: "ad_astra:earth_orbit"
+					icon: "ad_astra:earth_globe"
+					id: "388540010AD23348"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.orbite.title}"
+			x: 0.0d
+			y: 11.0d
 		}
 		{
 			dependencies: [
 				"1F9D0B212FF9C1B7"
 			]
 			description: [
-				"&7&oLe métal de la Lune."
+				"{eternalcraft.q.etoiles.fromage.f}"
+			]
+			id: "3BA5975EC8B15580"
+			optional: true
+			rewards: [
+				{
+					id: "706146A812029B85"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1894D1716437DFA4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "1291320286B9DF61"
+					item: "ad_astra:cheese"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.fromage.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1F9D0B212FF9C1B7"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.desh.f}"
 			]
 			id: "7E31D6D5E584C286"
 			rewards: [
@@ -305,16 +625,117 @@
 					type: "item"
 				}
 			]
-			title: "Le desh"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.desh.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1F9D0B212FF9C1B7"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.distributeur.f}"
+				""
+				"{eternalcraft.q.etoiles.distributeur.i}"
+			]
+			id: "4C4960F73A42A113"
+			rewards: [
+				{
+					id: "45CDD76C3DB6BFB0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "36F8B8D79D710B46"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "10EA45D48D7AEB34"
+					item: "ad_astra:oxygen_distributor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.distributeur.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"4C4960F73A42A113"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.gravite.f}"
+			]
+			id: "6F1D2ABF36B63073"
+			optional: true
+			rewards: [
+				{
+					id: "3C9FC03382641416"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BCEF814187643D8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "71711E5B0B739B35"
+					item: "ad_astra:gravity_normalizer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.gravite.title}"
+			x: 3.5d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"7E31D6D5E584C286"
 			]
 			description: [
-				"&7&oPlus loin, plus fort."
+				"{eternalcraft.q.etoiles.rover.f}"
+			]
+			id: "2138F9EF61D4034D"
+			optional: true
+			rewards: [
+				{
+					id: "1BAD86486A3ADABA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EB80E27E857D84F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "15174A2FC3E0D997"
+					item: "ad_astra:tier_1_rover"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.rover.title}"
+			x: 3.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"7E31D6D5E584C286"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.fusee2.f}"
 			]
 			id: "1A5A5A5C7616B892"
 			rewards: [
@@ -329,6 +750,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "18CBE34754E56147"
@@ -336,16 +759,16 @@
 					type: "item"
 				}
 			]
-			title: "La fusée de palier 2"
-			x: 12.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.fusee2.title}"
+			x: 3.5d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"1A5A5A5C7616B892"
 			]
 			description: [
-				"&7&oLa planète rouge. Poussiéreuse, mais si belle."
+				"{eternalcraft.q.etoiles.mars.f}"
 			]
 			id: "1084AE1B1EB4CDFF"
 			rewards: [
@@ -370,16 +793,16 @@
 					type: "dimension"
 				}
 			]
-			title: "Mars"
-			x: 14.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.mars.title}"
+			x: 0.0d
+			y: 15.25d
 		}
 		{
 			dependencies: [
 				"1084AE1B1EB4CDFF"
 			]
 			description: [
-				"&7&oLe métal de Mars."
+				"{eternalcraft.q.etoiles.ostrum.f}"
 			]
 			id: "183ACAE6CB001288"
 			rewards: [
@@ -402,16 +825,50 @@
 					type: "item"
 				}
 			]
-			title: "L'ostrum"
-			x: 16.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.ostrum.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1084AE1B1EB4CDFF"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.raptor.f}"
+			]
+			id: "12494F27D473184B"
+			optional: true
+			rewards: [
+				{
+					id: "197A0CA7948A28A0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "45AA497E24670308"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					entity: "ad_astra:martian_raptor"
+					id: "52C727F7B134A952"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.etoiles.raptor.title}"
+			x: 1.75d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"183ACAE6CB001288"
 			]
 			description: [
-				"&7&oVers les planètes brûlantes."
+				"{eternalcraft.q.etoiles.fusee3.f}"
 			]
 			id: "5F63297515F03392"
 			rewards: [
@@ -426,6 +883,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "148CC5A45B4741A5"
@@ -433,16 +892,16 @@
 					type: "item"
 				}
 			]
-			title: "La fusée de palier 3"
-			x: 18.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.fusee3.title}"
+			x: 3.5d
+			y: 15.25d
 		}
 		{
 			dependencies: [
 				"5F63297515F03392"
 			]
 			description: [
-				"&7&oUne planète de feu, sous des pluies acides."
+				"{eternalcraft.q.etoiles.venus.f}"
 			]
 			id: "69B0F9252F4C2181"
 			rewards: [
@@ -467,16 +926,50 @@
 					type: "dimension"
 				}
 			]
-			title: "Vénus"
-			x: 20.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.venus.title}"
+			x: 5.25d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"5F63297515F03392"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.mercure.f}"
+			]
+			id: "1FC640B28CE163B7"
+			rewards: [
+				{
+					id: "722F1BEB7532723F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14695E4AEC8BCDA8"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					dimension: "ad_astra:mercury"
+					icon: "ad_astra:mercury_globe"
+					id: "1BB09FA98C67C69F"
+					type: "dimension"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.mercure.title}"
+			x: 5.25d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"69B0F9252F4C2181"
 			]
 			description: [
-				"&7&oLe métal de Vénus. Il brûle encore."
+				"{eternalcraft.q.etoiles.calorite.f}"
 			]
 			id: "189043B36EE36D45"
 			rewards: [
@@ -499,16 +992,64 @@
 					type: "item"
 				}
 			]
-			title: "La calorite"
-			x: 22.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.calorite.title}"
+			x: 7.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"69B0F9252F4C2181"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.netherite_spatiale.f}"
+			]
+			id: "1EE296DA66F7732F"
+			rewards: [
+				{
+					id: "4CD60E977FD5B743"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16D0696AE3DCCAC8"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "10D002E956F50C3D"
+					item: "ad_astra:netherite_space_helmet"
+					type: "item"
+				}
+				{
+					id: "10EDA920BD7E3ED5"
+					item: "ad_astra:netherite_space_suit"
+					type: "item"
+				}
+				{
+					id: "24E8B1F01EE06AC6"
+					item: "ad_astra:netherite_space_pants"
+					type: "item"
+				}
+				{
+					id: "1CE6DE38D7106669"
+					item: "ad_astra:netherite_space_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.netherite_spatiale.title}"
+			x: 7.0d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"189043B36EE36D45"
 			]
 			description: [
-				"&7&oLa plus grande de toutes."
+				"{eternalcraft.q.etoiles.fusee4.f}"
 			]
 			id: "197A3B457AAF808D"
 			rewards: [
@@ -523,6 +1064,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "41AEFA39A322AEA3"
@@ -530,16 +1073,16 @@
 					type: "item"
 				}
 			]
-			title: "La fusée de palier 4"
-			x: 24.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.fusee4.title}"
+			x: 8.75d
+			y: 14.5d
 		}
 		{
 			dependencies: [
 				"197A3B457AAF808D"
 			]
 			description: [
-				"&7&oUne planète gelée, autour d'une autre étoile. Tu es allé plus loin que le Soleil lui-même."
+				"{eternalcraft.q.etoiles.glacio.f}"
 			]
 			id: "12777836D5B77CFF"
 			rewards: [
@@ -564,13 +1107,154 @@
 					type: "dimension"
 				}
 			]
-			title: "&6Glacio"
-			x: 26.0d
-			y: 0.0d
+			title: "{eternalcraft.q.etoiles.glacio.title}"
+			x: 10.5d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"12777836D5B77CFF"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.belier.f}"
+			]
+			id: "1D1FCAE560101C5D"
+			optional: true
+			rewards: [
+				{
+					id: "687F51725A9B069E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2B058B3DBA397EF6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					entity: "ad_astra:glacian_ram"
+					id: "1B740666FC13FEC1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.etoiles.belier.title}"
+			x: 12.25d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"189043B36EE36D45"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.jet_suit.f}"
+			]
+			id: "1299B9B3A9F3CF90"
+			rewards: [
+				{
+					id: "13B4CC028148D8EC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2FE40651D140C1CF"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "13372FEB72BA2829"
+					item: "ad_astra:jet_suit_helmet"
+					type: "item"
+				}
+				{
+					id: "15CCF997FF6E17E7"
+					item: "ad_astra:jet_suit"
+					type: "item"
+				}
+				{
+					id: "1F66E13D493DB19D"
+					item: "ad_astra:jet_suit_pants"
+					type: "item"
+				}
+				{
+					id: "1E88F5384F160C2B"
+					item: "ad_astra:jet_suit_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.jet_suit.title}"
+			x: 8.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"12777836D5B77CFF"
+			]
+			description: [
+				"{eternalcraft.q.etoiles.globes.f}"
+			]
+			id: "1BC4C9B2931EA75F"
+			optional: true
+			rewards: [
+				{
+					id: "1BDD82108386A656"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1AB980E11109129E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "165AE4BC41BDFF4F"
+					item: "ad_astra:earth_globe"
+					type: "item"
+				}
+				{
+					id: "71AAC48F74CAF096"
+					item: "ad_astra:moon_globe"
+					type: "item"
+				}
+				{
+					id: "1DFA5EAF75091698"
+					item: "ad_astra:mars_globe"
+					type: "item"
+				}
+				{
+					id: "13621C06789A50BE"
+					item: "ad_astra:venus_globe"
+					type: "item"
+				}
+				{
+					id: "195F6185EB88DC42"
+					item: "ad_astra:mercury_globe"
+					type: "item"
+				}
+				{
+					id: "1ED562CF04F64E26"
+					item: "ad_astra:glacio_globe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.etoiles.globes.title}"
+			x: 12.25d
+			y: 16.0d
 		}
 	]
 	subtitle: [
-		"Ad Astra : fusées, combinaisons spatiales, la Lune et les planètes."
+		"{eternalcraft.ch.etoiles.sub}"
 	]
-	title: "&6Vers les étoiles"
+	title: "{eternalcraft.ch.etoiles.title}"
 }

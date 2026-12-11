@@ -2,16 +2,61 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "boss"
-	group: "142961ACC79B33C5"
+	group: "29C43DE79CC6E1F5"
 	icon: "minecraft:dragon_head"
 	id: "4278FBDBE9CC0114"
-	images: [ ]
-	order_index: 5
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.boss.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.boss.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.boss.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 17.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.boss.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 22.5d
+		}
+	]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oAu fond des monuments marins, un vieux poisson très grognon."
+				"{eternalcraft.q.boss.gardien.f}"
 			]
 			id: "1CB4A729DCF0B584"
 			rewards: [
@@ -26,6 +71,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					entity: "minecraft:elder_guardian"
@@ -35,15 +82,15 @@
 					value: 1L
 				}
 			]
-			title: "Le grand gardien"
+			title: "{eternalcraft.q.boss.gardien.title}"
 			x: 0.0d
-			y: -6.0d
+			y: 0.0d
 		}
 		{
 			description: [
-				"&7&oTrois crânes, du sable des âmes, et une très mauvaise idée."
+				"{eternalcraft.q.boss.wither.f}"
 				""
-				"Combats-le loin de ta base. Très loin."
+				"{eternalcraft.q.boss.wither.i}"
 			]
 			id: "35696B1C6A2318FF"
 			rewards: [
@@ -69,13 +116,13 @@
 					value: 1L
 				}
 			]
-			title: "Le Wither"
+			title: "{eternalcraft.q.boss.wither.title}"
 			x: 0.0d
-			y: -4.5d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oElle règne sur l'End depuis toujours. Plus pour longtemps."
+				"{eternalcraft.q.boss.dragon.f}"
 			]
 			id: "42C24E57C7D7CDBF"
 			rewards: [
@@ -101,13 +148,13 @@
 					value: 1L
 				}
 			]
-			title: "Le dragon de l'End"
+			title: "{eternalcraft.q.boss.dragon.title}"
 			x: 0.0d
-			y: -3.0d
+			y: 3.0d
 		}
 		{
 			description: [
-				"&7&oIl ne voit rien. Il entend tout. Marche doucement."
+				"{eternalcraft.q.boss.warden.f}"
 			]
 			id: "2BB10D77758682B1"
 			optional: true
@@ -134,13 +181,388 @@
 					value: 1L
 				}
 			]
-			title: "Le Warden"
+			title: "{eternalcraft.q.boss.warden.title}"
 			x: 0.0d
-			y: -1.5d
+			y: 4.5d
 		}
 		{
 			description: [
-				"&7&oLa gardienne de la cour de la Forêt du Crépuscule. Elle ouvre la voie aux autres."
+				"{eternalcraft.q.boss.wroughtnaut.f}"
+			]
+			id: "176473710D78159A"
+			rewards: [
+				{
+					id: "34A7F627471315EB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5AAC57C200B6A9AB"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:ferrous_wroughtnaut"
+					icon: "mowziesmobs:wrought_axe"
+					id: "1F9E1C934985E8F0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.wroughtnaut.title}"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.frostmaw.f}"
+			]
+			id: "4DA2241B6E2A2316"
+			rewards: [
+				{
+					id: "175FF3F83F76F5E1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15D63FF3EE1E623F"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:frostmaw"
+					icon: "mowziesmobs:ice_crystal"
+					id: "7A3C679718E4C7BA"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.frostmaw.title}"
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"176473710D78159A"
+			]
+			description: [
+				"{eternalcraft.q.boss.umvuthi.f}"
+			]
+			id: "78575ADBB515E1F0"
+			rewards: [
+				{
+					id: "55DD4BD1FEE0879C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "56605CB57F01E9EF"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:umvuthi"
+					icon: "mowziesmobs:sol_visage"
+					id: "1D3BB3C259D07B78"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.umvuthi.title}"
+			x: 1.75d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"176473710D78159A"
+			]
+			description: [
+				"{eternalcraft.q.boss.sculpteur.f}"
+			]
+			id: "19F0EED7046E47A2"
+			rewards: [
+				{
+					id: "1FB895157177AE4F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1293A713ACB09B78"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:sculptor"
+					icon: "mowziesmobs:earthrend_gauntlet"
+					id: "2DCEF0F5725AF3D4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.sculpteur.title}"
+			x: 1.75d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"1CB4A729DCF0B584"
+			]
+			description: [
+				"{eternalcraft.q.boss.executeur.f}"
+			]
+			id: "1BAF70C81B7E534F"
+			optional: true
+			rewards: [
+				{
+					id: "1C8EADDB71632412"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "68B931D43894AC5D"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "savage_and_ravage:executioner"
+					icon: "savage_and_ravage:cleaver_of_beheading"
+					id: "162D07A9B0E0B590"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.executeur.title}"
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.cornelia.f}"
+			]
+			id: "3AF5A271CB8C75AF"
+			rewards: [
+				{
+					id: "13ECB4C26A8B6E27"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "527F4764CAB46AD2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "aquamirae:captain_cornelia"
+					icon: "aquamirae:ship_graveyard_echo"
+					id: "368E7E8685C58072"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.cornelia.title}"
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"3AF5A271CB8C75AF"
+			]
+			description: [
+				"{eternalcraft.q.boss.mere_labyrinthe.f}"
+			]
+			id: "155895F74E92354D"
+			rewards: [
+				{
+					id: "3D4235805DDC0A9F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "190532F3F0E6ECE6"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "aquamirae:maze_mother"
+					icon: "aquamirae:maze_rose"
+					id: "177332D2EAA968CC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.mere_labyrinthe.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"3AF5A271CB8C75AF"
+			]
+			description: [
+				"{eternalcraft.q.boss.hullbreaker.f}"
+			]
+			id: "34D4B218751DC8A2"
+			rewards: [
+				{
+					id: "1EDA48AD5702365A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3501CDA64135B59F"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:hullbreaker"
+					icon: "alexscaves:submarine"
+					id: "751968A6BB0F6E69"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.hullbreaker.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"34D4B218751DC8A2"
+			]
+			description: [
+				"{eternalcraft.q.boss.tremorzilla.f}"
+			]
+			id: "576EFB313756408A"
+			optional: true
+			rewards: [
+				{
+					id: "250F4A7E08E9AE5F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "70FB9011EF5F564F"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:tremorzilla"
+					icon: "alexscaves:uranium"
+					id: "15EEBC1B25F1BC08"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.tremorzilla.title}"
+			x: 3.5d
+			y: 11.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.gardien_oublie.f}"
+			]
+			id: "15B9A83591D62077"
+			rewards: [
+				{
+					id: "190063B578F27E58"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3D68BC513F752C45"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "undergarden:forgotten_guardian"
+					icon: "undergarden:forgotten_ingot"
+					id: "14BAB14FA1373FA9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.gardien_oublie.title}"
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"15B9A83591D62077"
+			]
+			description: [
+				"{eternalcraft.q.boss.rodeur.f}"
+			]
+			id: "1991B3EDE1072783"
+			rewards: [
+				{
+					id: "102158C97BA7AE8D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "199FA793F4BB23D5"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "deeperdarker:stalker"
+					icon: "deeperdarker:soul_crystal"
+					id: "10741FF8F1C7F65C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.rodeur.title}"
+			x: 1.75d
+			y: 13.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.naga.f}"
 			]
 			id: "1282410B87B3DE2E"
 			rewards: [
@@ -155,6 +577,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					entity: "twilightforest:naga"
@@ -164,16 +588,16 @@
 					value: 1L
 				}
 			]
-			title: "La Naga"
+			title: "{eternalcraft.q.boss.naga.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 17.5d
 		}
 		{
 			dependencies: [
 				"1282410B87B3DE2E"
 			]
 			description: [
-				"&7&oAu sommet de sa tour, elle se cache derrière ses copies."
+				"{eternalcraft.q.boss.liche.f}"
 			]
 			id: "1AEAA46844898B5D"
 			rewards: [
@@ -188,6 +612,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					entity: "twilightforest:lich"
@@ -197,16 +623,16 @@
 					value: 1L
 				}
 			]
-			title: "La Liche"
-			x: 2.0d
-			y: -0.75d
+			title: "{eternalcraft.q.boss.liche.title}"
+			x: 1.75d
+			y: 17.5d
 		}
 		{
 			dependencies: [
 				"1AEAA46844898B5D"
 			]
 			description: [
-				"&7&oAu cœur du labyrinthe, une vache très, très en colère."
+				"{eternalcraft.q.boss.minoshroom.f}"
 			]
 			id: "11DB4853B7EC7E21"
 			rewards: [
@@ -221,6 +647,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					entity: "twilightforest:minoshroom"
@@ -230,16 +658,16 @@
 					value: 1L
 				}
 			]
-			title: "Le Minoshroom"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.boss.minoshroom.title}"
+			x: 3.5d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"1AEAA46844898B5D"
 			]
 			description: [
-				"&7&oTrois têtes, un marais de feu, et zéro patience."
+				"{eternalcraft.q.boss.hydre.f}"
 			]
 			id: "26969F1A663E955F"
 			rewards: [
@@ -265,16 +693,51 @@
 					value: 1L
 				}
 			]
-			title: "L'Hydre"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.boss.hydre.title}"
+			x: 3.5d
+			y: 17.5d
 		}
 		{
 			dependencies: [
 				"26969F1A663E955F"
 			]
 			description: [
-				"&7&oAu sommet de la tour noire, ses larmes brûlent."
+				"{eternalcraft.q.boss.chevalier.f}"
+			]
+			id: "24528092916C99C1"
+			rewards: [
+				{
+					id: "4D4CB1A89C7D18ED"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "77F3FB7354387F35"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "twilightforest:knight_phantom"
+					icon: "twilightforest:knightmetal_ingot"
+					id: "62B2ADB31107525D"
+					type: "kill"
+					value: 6L
+				}
+			]
+			title: "{eternalcraft.q.boss.chevalier.title}"
+			x: 5.25d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"26969F1A663E955F"
+			]
+			description: [
+				"{eternalcraft.q.boss.ur_ghast.f}"
 			]
 			id: "5464D0F16C734FE3"
 			rewards: [
@@ -300,16 +763,51 @@
 					value: 1L
 				}
 			]
-			title: "L'Ur-Ghast"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.boss.ur_ghast.title}"
+			x: 5.25d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1AEAA46844898B5D"
+			]
+			description: [
+				"{eternalcraft.q.boss.yeti_alpha.f}"
+			]
+			id: "74E70F3776D014CF"
+			rewards: [
+				{
+					id: "2A25C985613564C9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13B335C86E784440"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "twilightforest:alpha_yeti"
+					icon: "twilightforest:alpha_yeti_fur"
+					id: "145C9659D34B20A1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.yeti_alpha.title}"
+			x: 3.5d
+			y: 19.0d
 		}
 		{
 			dependencies: [
 				"26969F1A663E955F"
 			]
 			description: [
-				"&7&oLe palais de glace a une maîtresse, et elle n'aime pas les visiteurs."
+				"{eternalcraft.q.boss.reine.f}"
 			]
 			id: "11C1D0A95372B408"
 			rewards: [
@@ -335,13 +833,48 @@
 					value: 1L
 				}
 			]
-			title: "La Reine des neiges"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.boss.reine.title}"
+			x: 5.25d
+			y: 19.0d
 		}
 		{
 			description: [
-				"&7&oDans le temple d'argent de l'Aether, elle attend un adversaire digne d'elle."
+				"{eternalcraft.q.boss.slider.f}"
+			]
+			id: "682D8FAFE326CDEE"
+			rewards: [
+				{
+					id: "21987C2141B52684"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1506954D53D48826"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "aether:slider"
+					icon: "aether:bronze_dungeon_key"
+					id: "10BA1E6EF174D93E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.slider.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"682D8FAFE326CDEE"
+			]
+			description: [
+				"{eternalcraft.q.boss.valkyrie.f}"
 			]
 			id: "456CB2262A2FD948"
 			rewards: [
@@ -356,6 +889,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					entity: "aether:valkyrie_queen"
@@ -365,16 +900,16 @@
 					value: 1L
 				}
 			]
-			title: "La Reine des Valkyries"
-			x: 0.0d
-			y: 1.5d
+			title: "{eternalcraft.q.boss.valkyrie.title}"
+			x: 1.75d
+			y: 22.5d
 		}
 		{
 			dependencies: [
 				"456CB2262A2FD948"
 			]
 			description: [
-				"&7&oLe maître de l'Aether, plus près du soleil que quiconque. Le symbole même de la Voie du Soleil."
+				"{eternalcraft.q.boss.esprit_soleil.f}"
 			]
 			id: "1661862517EE7B46"
 			rewards: [
@@ -400,99 +935,81 @@
 					value: 1L
 				}
 			]
-			title: "L'Esprit du Soleil"
-			x: 2.0d
-			y: 0.75d
+			title: "{eternalcraft.q.boss.esprit_soleil.title}"
+			x: 3.5d
+			y: 22.5d
 		}
 		{
-			description: [
-				"&7&oUne armure vide qui garde son donjon souterrain. Frappe-le dans le dos."
+			dependencies: [
+				"1661862517EE7B46"
 			]
-			id: "176473710D78159A"
+			description: [
+				"{eternalcraft.q.boss.roi_baleines.f}"
+			]
+			id: "1D77499244CC9D45"
+			optional: true
 			rewards: [
 				{
-					id: "34A7F627471315EB"
+					id: "40B85640B591E140"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
-					id: "5AAC57C200B6A9AB"
-					table_id: 1410957008786808058L
+					id: "1350815FB81DC8F5"
+					table_id: 5990497685062925435L
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
-					entity: "mowziesmobs:ferrous_wroughtnaut"
-					icon: "mowziesmobs:wrought_axe"
-					id: "1F9E1C934985E8F0"
+					entity: "lost_aether_content:aerwhale_king"
+					icon: "lost_aether_content:platinum_key"
+					id: "23B8A14881BDE934"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "Le Wroughtnaut ferreux"
-			x: 0.0d
-			y: 3.0d
+			title: "{eternalcraft.q.boss.roi_baleines.title}"
+			x: 5.25d
+			y: 21.75d
 		}
 		{
-			description: [
-				"&7&oIl dort dans la neige. Mieux vaut ne pas le réveiller... sauf si on veut son cristal."
+			dependencies: [
+				"42C24E57C7D7CDBF"
 			]
-			id: "4DA2241B6E2A2316"
+			description: [
+				"{eternalcraft.q.boss.leviathan.f}"
+			]
+			id: "3AF8BAA3F4D6FCA1"
+			optional: true
 			rewards: [
 				{
-					id: "175FF3F83F76F5E1"
+					id: "604791AD51727DAC"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
-					id: "15D63FF3EE1E623F"
-					table_id: 1410957008786808058L
+					id: "6F0355AB8ADF62C6"
+					table_id: 5990497685062925435L
 					type: "random"
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
-					entity: "mowziesmobs:frostmaw"
-					icon: "mowziesmobs:ice_crystal"
-					id: "7A3C679718E4C7BA"
+					entity: "enlightened_end:void_leviathan"
+					icon: "enlightened_end:adamantite_ingot"
+					id: "3AA283407F21E85B"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "Le Frostmaw"
+			title: "{eternalcraft.q.boss.leviathan.title}"
 			x: 0.0d
-			y: 4.5d
-		}
-		{
-			description: [
-				"&7&oSur son navire fantôme des mers glacées, elle cherche encore son équipage."
-			]
-			id: "3AF5A271CB8C75AF"
-			rewards: [
-				{
-					id: "13ECB4C26A8B6E27"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "527F4764CAB46AD2"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					entity: "aquamirae:captain_cornelia"
-					icon: "aquamirae:ship_graveyard_echo"
-					id: "368E7E8685C58072"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "La capitaine Cornelia"
-			x: 0.0d
-			y: 6.0d
+			y: 23.25d
 		}
 		{
 			dependencies: [
@@ -503,7 +1020,7 @@
 				"1661862517EE7B46"
 			]
 			description: [
-				"&7&oOn racontera tes combats au coin du feu, dans chaque colonie du monde."
+				"{eternalcraft.q.boss.legende.f}"
 			]
 			id: "1D289DFC31091F92"
 			rewards: [
@@ -523,17 +1040,17 @@
 			tasks: [
 				{
 					id: "1212A05BC2A37235"
-					title: "Je suis une légende"
+					title: "{eternalcraft.txt.1cd331641b}"
 					type: "checkmark"
 				}
 			]
-			title: "Une légende vivante"
-			x: 8.0d
-			y: 0.0d
+			title: "{eternalcraft.q.boss.legende.title}"
+			x: 5.25d
+			y: 23.25d
 		}
 	]
 	subtitle: [
-		"Les boss du monde, à affronter de préférence en équipe. &7(optionnel)"
+		"{eternalcraft.ch.boss.sub}"
 	]
-	title: "&eLes grands ennemis"
+	title: "{eternalcraft.ch.boss.title}"
 }
