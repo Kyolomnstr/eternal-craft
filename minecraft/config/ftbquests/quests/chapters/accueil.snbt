@@ -1,0 +1,186 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "accueil"
+	group: "142961ACC79B33C5"
+	icon: "minecraft:clock"
+	id: "1C91DFB100F639D9"
+	images: [
+		{
+			height: 5.0d
+			image: "eternalcraft:textures/quests/banniere.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: -1.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.accueil.pack.l0}"
+				""
+				"{eternalcraft.q.accueil.pack.l2}"
+				""
+				"{eternalcraft.q.accueil.pack.l4}"
+				""
+				"{eternalcraft.q.accueil.pack.l6}"
+			]
+			icon: "minecraft:clock"
+			id: "10B58AEA645CF26E"
+			rewards: [
+				{
+					id: "1E4E25F7BFFFDD14"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7647B42DE735B355"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.accueil.pack.title}"
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.accueil.voies.l0}"
+				""
+				"{eternalcraft.q.accueil.voies.l2}"
+				"{eternalcraft.q.accueil.voies.l3}"
+				"{eternalcraft.q.accueil.voies.l4}"
+				""
+				"{eternalcraft.q.accueil.voies.l6}"
+			]
+			icon: "minecraft:compass"
+			id: "1219345F6D6512CC"
+			rewards: [
+				{
+					id: "27B7528E524C6967"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1D942C53041EC6B3"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.accueil.voies.title}"
+			x: -4.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.accueil.touches.l0}"
+				""
+				"{eternalcraft.q.accueil.touches.l2}"
+				"{eternalcraft.q.accueil.touches.l3}"
+				"{eternalcraft.q.accueil.touches.l4}"
+				"{eternalcraft.q.accueil.touches.l5}"
+				"{eternalcraft.q.accueil.touches.l6}"
+				"{eternalcraft.q.accueil.touches.l7}"
+				"{eternalcraft.q.accueil.touches.l8}"
+				"{eternalcraft.q.accueil.touches.l9}"
+				"{eternalcraft.q.accueil.touches.l10}"
+				""
+				"{eternalcraft.q.accueil.touches.l12}"
+			]
+			icon: "minecraft:tripwire_hook"
+			id: "2BB2A23D8F4E3D13"
+			rewards: [
+				{
+					id: "15D7C8EEED5F8C3F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1348E7C2722C2617"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.accueil.touches.title}"
+			x: 4.5d
+			y: 2.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.accueil.ensemble.l0}"
+				""
+				"{eternalcraft.q.accueil.ensemble.l2}"
+				"{eternalcraft.q.accueil.ensemble.l3}"
+				"{eternalcraft.q.accueil.ensemble.l4}"
+			]
+			icon: "minecraft:cake"
+			id: "16D164FE822D6424"
+			rewards: [
+				{
+					id: "125EF270B925C112"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1585273722B9915F"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.accueil.ensemble.title}"
+			x: -2.25d
+			y: 5.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.accueil.liens.l0}"
+				""
+				"{eternalcraft.q.accueil.liens.l2}"
+				"{eternalcraft.q.accueil.liens.l3}"
+				"{eternalcraft.q.accueil.liens.l4}"
+				""
+				"{eternalcraft.q.accueil.liens.l6}"
+			]
+			icon: "minecraft:writable_book"
+			id: "1ECB6AD39014B9E8"
+			rewards: [
+				{
+					id: "7DA0A3018509D4CA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "347B5049677F8EB7"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.accueil.liens.title}"
+			x: 2.25d
+			y: 5.5d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.accueil.sub}"
+	]
+	title: "{eternalcraft.ch.accueil.title}"
+}

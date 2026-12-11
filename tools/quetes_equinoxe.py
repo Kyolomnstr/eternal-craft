@@ -9,6 +9,85 @@ recompenses et les quetes cles s'inspirent des grands packs (ATM10, All the Mons
 
 
 # =================================================================== L'EQUINOXE : LES BASES
+def accueil(M):
+    """Chapitre d'accueil facon ATM : une grande banniere, puis quelques pages a lire (positions a la main)."""
+    c = M.chap("accueil", "equinoxe", "Bienvenue", "Welcome", "minecraft:clock",
+               "Le pack en un coup d'œil : les voies, les touches, jouer ensemble.",
+               "The pack at a glance: the paths, the keys, playing together.")
+    c.manual = True
+    E, S, L = M.EQ, M.SOL, M.LUNE
+    c.a("pack", f"{E}Eternal Craft", f"{E}Eternal Craft", M.t_check("J'ai lu", "I've read it"), (), 0, icon="minecraft:clock",
+        shape="hexagon", size=2.0, lines=[
+            ("&7&oUn monde fait pour durer des années, seul ou avec des amis.", "&7&oA world made to last for years, alone or with friends."), "",
+            ("Plus de 370 mods autour d'une idée : l'équinoxe, l'équilibre entre le jour et la nuit. "
+             "Le jour, la technologie ; la nuit, la magie. Entre les deux, l'aventure et la vie de tous les jours.",
+             "Over 370 mods around one idea: the equinox, the balance between day and night. "
+             "By day, technology; by night, magic. In between, adventure and everyday life."), "",
+            ("Ce livre compte des dizaines de chapitres. Rien n'est obligatoire et rien ne presse : "
+             "commence par &ePremiers pas&r, puis suis tes envies.",
+             "This book has dozens of chapters. Nothing is mandatory and there is no rush: "
+             "start with &eFirst Steps&r, then follow your wishes."), "",
+            ("Un chapitre fini passe en &avert&r dans la liste ; un chapitre commencé est en &bcyan&r.",
+             "A finished chapter turns &agreen&r in the list; a started chapter is &bcyan&r.")])
+    c.a("voies", "Les voies du livre", "The Paths of the Book", M.t_check("J'ai lu", "I've read it"), (), 0,
+        icon="minecraft:compass", lines=[
+            ("&7&oTrois couleurs, trois façons de jouer.", "&7&oThree colours, three ways to play."), "",
+            (f"{E}L'Équinoxe&r : les bases, la ferme, les autres mondes, les boss, et le grand recueil des collections.",
+             f"{E}The Equinox&r: the basics, farming, other worlds, bosses, and the great collection book."),
+            (f"{S}La voie du Soleil&r : Create, Mekanism, l'énergie, le stockage AE2, l'automatisation.",
+             f"{S}The Path of the Sun&r: Create, Mekanism, power, AE2 storage, automation."),
+            (f"{L}La voie de la Lune&r : Ars Nouveau, Botania, Malum, Hexerei, les enchantements.",
+             f"{L}The Path of the Moon&r: Ars Nouveau, Botania, Malum, Hexerei, enchanting."), "",
+            ("Les deux voies se croisent souvent : une machine a parfois besoin d'un peu de magie.",
+             "The two paths cross often: a machine sometimes needs a little magic.")])
+    c.a("touches", "Les touches utiles", "Useful Keys", M.t_check("J'ai lu", "I've read it"), (), 0,
+        icon="minecraft:tripwire_hook", lines=[
+            ("&7&oPersonne ne les retient toutes du premier coup.", "&7&oNobody remembers them all the first time."), "",
+            ("&eE&r : inventaire (le bouton du livre de quêtes est en haut à gauche).",
+             "&eE&r: inventory (the quest book button is at the top left)."),
+            ("&eR&r / &eU&r sur un objet : sa recette / à quoi il sert (JEI).",
+             "&eR&r / &eU&r on an item: its recipe / what it is used for (JEI)."),
+            ("&eM&r : grande carte. &eU&r : points de passage. &e+&r du pavé numérique : nouveau point de passage.",
+             "&eM&r: world map. &eU&r: waypoints. Keypad &e+&r: new waypoint."),
+            ("&eB&r : ouvrir le sac à dos porté.", "&eB&r: open the backpack you wear."),
+            ("&eV&r : réglages du chat vocal.", "&eV&r: voice chat settings."),
+            ("&eAlt&r : menu d'outils de Create.", "&eAlt&r: Create's tool menu."),
+            ("&eMaj + clic droit&r, main vide : porter un coffre ou un animal (Carry On).",
+             "&eShift + right-click&r, empty hand: carry a chest or an animal (Carry On)."),
+            ("&eSuppr&r : jeter l'objet tenu dans la corbeille.", "&eDelete&r: put the held item in the trash slot."),
+            ("&e'&r (apostrophe) : menu des groupes et des terres protégées.", "&e'&r (apostrophe): parties and claimed land menu."), "",
+            ("Tout se change dans Options > Commandes.", "Everything can be changed in Options > Controls.")])
+    c.a("ensemble", "Jouer à plusieurs", "Playing Together", M.t_check("J'ai lu", "I've read it"), (), 0,
+        icon="minecraft:cake", lines=[
+            ("&7&oUne aventure de plusieurs années se vit mieux à plusieurs.", "&7&oAn adventure of several years is better shared."), "",
+            ("Crée ton équipe avec &e/ftbteams party create&r, puis invite avec &e/ftbteams party invite <pseudo>&r : "
+             "les quêtes faites par l'un comptent pour toute l'équipe.",
+             "Create your team with &e/ftbteams party create&r, then invite with &e/ftbteams party invite <name>&r: "
+             "quests done by one count for the whole team."),
+            ("Sur la grande carte (&eM&r), clic droit sur les chunks pour protéger ta base.",
+             "On the world map (&eM&r), right-click chunks to protect your base."),
+            ("Le chat vocal marche par proximité : plus on est près, mieux on s'entend.",
+             "Voice chat works by proximity: the closer you are, the better you hear each other.")])
+    c.a("liens", "Mises à jour et liens", "Updates and Links", M.t_check("J'ai lu", "I've read it"), (), 0,
+        icon="minecraft:writable_book", lines=[
+            ("&7&oUn monde éternel évolue avec le temps.", "&7&oAn eternal world changes over time."), "",
+            ("Le pack se met à jour tout seul au lancement du jeu. Ta progression est gardée d'une version à l'autre.",
+             "The pack updates itself when the game starts. Your progress is kept from one version to the next."),
+            ("Les nouveautés de chaque version et les anciennes versions sont sur la page du projet :",
+             "Each version's changes and older versions are on the project page:"),
+            ("&9github.com/Kyolomnstr/eternal-craft", "&9github.com/Kyolomnstr/eternal-craft"), "",
+            ("Change la langue depuis le menu principal plutôt qu'en pleine partie : le jeu recharge tout et peut manquer de mémoire.",
+             "Change the language from the main menu rather than in-game: the game reloads everything and may run out of memory.")])
+    pos = {"pack": (0.0, 2.75), "voies": (-4.5, 2.75), "touches": (4.5, 2.75), "ensemble": (-2.25, 5.5), "liens": (2.25, 5.5)}
+    for q in c.quests:
+        for k, (x, y) in pos.items():
+            if q["id"] == M.qid("accueil", k):
+                q["x"], q["y"] = x, y
+    c.images.append({"x": 0.0, "y": -1.5, "width": 16.0, "height": 5.0, "rotation": 0.0,
+                     "image": f"{M.NS}:textures/quests/banniere.png"})
+    return c
+
+
 def premiers_pas(M):
     c = M.chap("premiers_pas", "equinoxe", "Premiers pas", "First Steps", "minecraft:oak_sapling",
                "Le début de tout. Deux voies s'ouvriront ensuite.", "Where it all begins. Two paths will open afterwards.")
@@ -37,8 +116,8 @@ def premiers_pas(M):
                 "&eU&r to see what it is used for. Type a name in the bar at the bottom to search.")])
     c.a("carte", "Ne jamais se perdre", "Never Get Lost", M.t_check("Compris", "Got it"), "bienvenue",
         rewards=[M.r_item("minecraft:compass"), M.r_xp(10)], icon="minecraft:filled_map",
-        dfr="Le monde est grand. Ta mémoire, un peu moins.|La mini-carte est en haut de l'écran. &eM&r ouvre la grande carte, &eB&r crée un point de passage (maison, mine, base d'un ami). Tes morts y sont marquées aussi.",
-        den="The world is big. Your memory, a bit less so.|The minimap sits at the top of the screen. &eM&r opens the world map, &eB&r creates a waypoint (home, mine, a friend's base). Your deaths are marked too.")
+        dfr="Le monde est grand. Ta mémoire, un peu moins.|La mini-carte est en haut de l'écran. &eM&r ouvre la grande carte, &e+&r du pavé numérique crée un point de passage (maison, mine, base d'un ami), &eU&r les liste. Tes morts y sont marquées aussi.",
+        den="The world is big. Your memory, a bit less so.|The minimap sits at the top of the screen. &eM&r opens the world map, keypad &e+&r creates a waypoint (home, mine, a friend's base), &eU&r lists them. Your deaths are marked too.")
     c.a("claims", "Tes terres", "Your Land", M.t_check("Compris", "Got it"), "bienvenue",
         rewards=[M.r_item("minecraft:oak_sign", 4), M.r_xp(10)], icon="minecraft:white_banner",
         dfr="Un coin de monde rien qu'à toi, que personne ne viendra creuser.|Sur la grande carte (&eM&r), clic droit sur les chunks pour les protéger. Les membres de ton groupe peuvent y construire, les autres non.",
@@ -385,7 +464,7 @@ from quetes_eq_aventure import armes, bestiaire, boss, equipement, eternite  # n
 from quetes_eq_recueil import CHAPITRES as RECUEIL  # noqa: E402
 from quetes_eq_complements import biomes, plus, _bestiaire, _deco, _ferme, _qualite  # noqa: E402
 
-CHAPITRES = [premiers_pas, stockage, plus(qualite_vie, _qualite), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
+CHAPITRES = [accueil, premiers_pas, stockage, plus(qualite_vie, _qualite), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
              abeilles, peche, elevage, colonies,
              exploration, biomes, nether, crepuscule, aether, undergarden, bumblezone, alexscaves, profondeurs, fin,
              plus(bestiaire, _bestiaire), boss, equipement, armes, eternite] + RECUEIL

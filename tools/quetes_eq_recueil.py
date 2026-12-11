@@ -327,4 +327,199 @@ def trophees(M):
     return c
 
 
-CHAPITRES = [armurerie, arsenal, herbier, poissons, table, discotheque, trophees]
+# ------------------------------------------------------------------ 0.8.1 : potager, arboretum, rucher
+def potager(M):
+    c = M.chap("potager", "equinoxe_recueil", "Le potager", "The Vegetable Garden", "minecraft:carrot",
+               "Toutes les cultures du monde, du blé de toujours aux fruits des autres mondes.",
+               "Every crop in the world, from good old wheat to fruit from other worlds.")
+    c.M = M
+    c.sec("Palier I : le potager de toujours", "Tier I: The Classic Garden")
+    intro(c, "intro", "Un potager à remplir", "A Garden to Fill", "minecraft:wooden_hoe",
+          "Une récolte par case. Beaucoup de graines se trouvent en cassant de l'herbe ou des plantes sauvages.|Les cultures sauvages (choux, tomates, oignons, orge...) poussent dans la nature : casse-les pour avoir leurs graines.",
+          "One harvest per square. Many seeds drop from grass or wild plants.|Wild crops (cabbages, tomatoes, onions, barley...) grow in the wild: break them to get their seeds.")
+    c.a("vanille", "Les récoltes de toujours", "Classic Harvests", "minecraft:wheat", "intro", 2,
+        "Blé, carottes, pommes de terre : le début de toute ferme.", "Wheat, carrots, potatoes: where every farm begins.")
+    c.grid("vanille", "c", ["minecraft:" + f for f in (
+        "wheat", "carrot", "potato", "beetroot", "pumpkin", "melon_slice", "sugar_cane", "cocoa_beans", "sweet_berries",
+        "glow_berries", "bamboo", "cactus", "kelp", "nether_wart", "chorus_fruit", "torchflower", "pitcher_plant", "apple")], cols=6)
+    c.sec("Palier II : les cultures de la ferme", "Tier II: Farm Crops")
+    c.a("ferme", "Les cultures de la ferme", "Farm Crops", "farmersdelight:tomato", "vanille", 2,
+        "Choux, tomates, riz, orge, salade, maïs : de quoi cuisiner pour une armée.",
+        "Cabbages, tomatoes, rice, barley, lettuce, corn: enough to cook for an army.")
+    c.grid("ferme", "c", [
+        "farmersdelight:cabbage", "farmersdelight:tomato", "farmersdelight:onion", "farmersdelight:rice",
+        "farm_and_charm:barley", "farm_and_charm:oat", "farm_and_charm:lettuce", "farm_and_charm:corn",
+        "farm_and_charm:strawberry", "farm_and_charm:tomato", "farm_and_charm:onion", "hauntedharvest:corn",
+        "supplementaries:flax", "brewery:hops", "neapolitan:strawberries", "neapolitan:white_strawberries",
+        "neapolitan:vanilla_pods", "neapolitan:banana_bunch", "neapolitan:mint_leaves", "neapolitan:adzuki_beans"], cols=6)
+    c.a("vignes", "Les vignes et les infusions", "Vines and Infusions", "vinery:red_grape", "ferme", 2,
+        "Un raisin par climat, des feuilles de thé et du café : la cave et la théière se remplissent.",
+        "One grape per climate, tea leaves and coffee: the cellar and the teapot fill up.")
+    c.grid("vignes", "c", [
+        "vinery:red_grape", "vinery:white_grape", "vinery:jungle_grapes_red", "vinery:jungle_grapes_white",
+        "vinery:savanna_grapes_red", "vinery:savanna_grapes_white", "vinery:taiga_grapes_red", "vinery:taiga_grapes_white",
+        "herbalbrews:coffee_beans", "herbalbrews:green_tea_leaf", "herbalbrews:rooibos_leaf", "herbalbrews:yerba_mate_leaf",
+        "herbalbrews:lavender", "herbalbrews:hibiscus"], cols=4)
+    c.sec("Palier III : les fruits des biomes", "Tier III: Biome Fruits")
+    c.a("biomes", "Les fruits des biomes", "Biome Fruits", "atmospheric:passion_fruit", "ferme", 2,
+        "Fruits de la passion, figues de barbarie, noix de coco : il faut voyager pour les goûter.",
+        "Passion fruit, prickly pears, coconuts: you have to travel to taste them.")
+    c.grid("biomes", "c", [
+        "atmospheric:passion_fruit", "atmospheric:yucca_fruit", "atmospheric:aloe_kernels", "atmospheric:currant",
+        "atmospheric:dragon_fruit", "ecologics:prickly_pear", "ecologics:coconut", "ecologics:walnut",
+        "upgrade_aquatic:mulberry", "alexscaves:pine_nuts", "hexerei:mandrake_root", "hexerei:belladonna_berries",
+        "hexerei:sage", "hexerei:mugwort_leaves", "hexerei:yellow_dock_leaves"], cols=5)
+    c.sec("Palier IV : les cultures des autres mondes", "Tier IV: Crops from Other Worlds")
+    c.a("mondes", "Les cultures des autres mondes", "Crops from Other Worlds", "undergarden:gloomgourd", "biomes", 3,
+        "Le Nether, l'Undergarden, l'Aether, la Forêt du Crépuscule : même là-bas, quelque chose pousse.",
+        "The Nether, the Undergarden, the Aether, the Twilight Forest: even there, something grows.")
+    c.grid("mondes", "c", [
+        "nethersdelight:propelplant_cane", "undergarden:gloomgourd", "undergarden:blisterberry", "undergarden:ditchbulb",
+        "aether:blue_berry", "deep_aether:green_squash", "deep_aether:blue_squash", "deep_aether:purple_squash",
+        "deep_aether:goldenleaf_berries", "twilightforest:torchberries", "atmospheric:ender_dragon_fruit",
+        "alexscaves:giant_sweetberry"], cols=4)
+    c.a("fin", "La main verte", "The Green Thumb", M.t_check("Mon potager est complet", "My garden is complete"),
+        ["vignes", "mondes"], 4,
+        "Tout pousse autour de toi. Les voisins viennent demander des conseils.",
+        "Everything grows around you. The neighbours come asking for advice.")
+    return c
+
+
+def _arbres(txt):
+    return txt.split()
+
+
+VERGER = _arbres("""apricot asai_palm avocado banana beliy_naliv_apple blackthorn black_cherry breadfruit buddhas_hand
+    cempedak cherry_plum citron copoazu cultivated_pear date_palm elderberry finger_lime flowering_crabapple
+    golden_delicious_apple grandidiers_baobab granny_smith_apple grapefruit hawthorn jackfruit key_lime kumquat lemon lime
+    mandarin mango nectarine orange osange_orange pandanus papaya peach persimmon plantain plum pomegranate pomelo
+    prairie_crabapple purple_blackthorn red_banana red_delicious_apple rowan salak sand_pear satsuma soursop sour_cherry
+    star_fruit sugar_apple sweet_crabapple sycamore_fig tangerine wild_cherry""")
+NOIX = _arbres("""allspice almond beech brazil_nut butternut cacao candlenut carob cashew cinnamon clove coconut coffea
+    copper_beech ginkgo hazel juniper nutmeg olive pecan pistachio star_anise sweet_chestnut walnut""")
+ETRANGES = _arbres("""black_ember blue_yonder brown_amber cave_dweller firecracker flickering_sun foggy_blast
+    moonlight_magic_crepe_myrtle night_fuchsia purple_spiral rainbow_gum rippling_willow slimy_delight soul_tree
+    sparkle_cherry thunder_bolt time_traveller water_wonder""")
+BOIS = _arbres("""alder aquilaria ash aspen balsa balsam_fir black_locust blue_mahoe boxwood brazilwood bull_pine cedar
+    ceylon_ebony cocobolo cork_oak dogwood douglas_fir elm european_larch great_sallow greenheart holly hornbeam ipe
+    white_ipe pink_ipe purple_ipe iroko kapok lawson_cypress loblolly_pine logwood mahogany monkey_puzzle myrtle_ebony
+    old_fustic padauk pink_ivory purpleheart purple_crepe_myrtle red_crepe_myrtle red_maple rosewood rose_gum rubber_tree
+    sandalwood sequoia silver_fir silver_lime socotra_dragon sugar_maple swamp_gum sweetgum teak tuscarora_crepe_myrtle
+    wenge western_hemlock whitebeam white_poplar white_willow yellow_meranti yew zebrano""")
+FRUITS = _arbres("""apricot asai_berry avocado banana beliy_naliv_apple sloe black_cherry breadfruit buddhas_hand cempedak
+    cherry_plum citron copoazu pear date elderberry finger_lime flowering_crabapple golden_delicious_apple baobab_fruit
+    granny_smith_apple grapefruit haw jackfruit key_lime kumquat lemon lime mandarin mango nectarine orange osange_orange
+    hala_fruit papaya peach persimmon plantain plum pomegranate pomelo prairie_crabapple red_banana rowan
+    snake_fruit sand_pear satsuma soursop sour_cherry star_fruit sweetsop sweet_crabapple fig tangerine wild_cherry
+    sparkling_cherry planet_peach""")
+NOIX_FRUITS = _arbres("""allspice almond beechnut brazil_nut butternut candlenut carob cashew clove coconut coffee_bean
+    ginkgo_nut hazelnut juniper_berry nutmeg olive pecan pistachio star_anise chestnut walnut""")
+
+
+def arboretum(M):
+    c = M.chap("arboretum", "equinoxe_recueil", "L'arboretum", "The Arboretum", "productivetrees:orange_sapling",
+               "Les arbres de Productive Trees : fruitiers, noyers, bois précieux et arbres étranges.",
+               "Productive Trees' trees: fruit trees, nut trees, precious woods and strange trees.")
+    c.M = M
+    sap = lambda ts: [f"productivetrees:{t}_sapling" for t in ts]
+    c.sec("Palier I : le verger", "Tier I: The Orchard")
+    intro(c, "intro", "Un arbre à la fois", "One Tree at a Time", "productivetrees:pollen",
+          "Les nouveaux arbres naissent du pollen : récolte-le sur des feuilles, puis pose-le sur les feuilles d'un autre arbre.|Les abeilles transportent aussi le pollen d'un arbre à l'autre. JEI montre quels croisements donnent quel arbre.",
+          "New trees are born from pollen: collect it from leaves, then place it on another tree's leaves.|Bees also carry pollen from tree to tree. JEI shows which crosses give which tree.")
+    c.a("verger", "Les arbres fruitiers", "Fruit Trees", "productivetrees:orange_sapling", "intro", 2,
+        "Pommiers, orangers, manguiers : un verger qui nourrit tout un village.",
+        "Apple, orange and mango trees: an orchard that feeds a whole village.")
+    c.grid("verger", "s", sap(VERGER), cols=10)
+    c.a("fruits", "Les fruits du verger", "Orchard Fruits", "productivetrees:mango", "verger", 2,
+        "Un panier qui déborde, de la pomme à la papaye.", "An overflowing basket, from apple to papaya.")
+    c.grid("fruits", "f", [f"productivetrees:{f}" for f in FRUITS], cols=10)
+    c.sec("Palier II : noix et épices", "Tier II: Nuts and Spices")
+    c.a("noix", "Les noyers et les épices", "Nut and Spice Trees", "productivetrees:walnut_sapling", "verger", 2,
+        "Noyers, caféiers, cannelliers : la réserve de la cuisine.", "Walnut, coffee and cinnamon trees: the kitchen's pantry.")
+    c.grid("noix", "s", sap(NOIX), cols=8)
+    c.a("noix_recolte", "Noix, graines et épices", "Nuts, Beans and Spices", "productivetrees:walnut", "noix", 2,
+        "Amandes, noix de cajou, clous de girofle : ça sent bon dans le grenier.",
+        "Almonds, cashews, cloves: the attic smells good.")
+    c.grid("noix_recolte", "f", [f"productivetrees:{f}" for f in NOIX_FRUITS], cols=7)
+    c.sec("Palier III : les bois du monde", "Tier III: Woods of the World")
+    c.a("bois", "Les bois précieux", "Precious Woods", "productivetrees:teak_sapling", "noix", 3,
+        "Teck, ébène, séquoia : chaque bois a sa couleur, pour des constructions uniques.",
+        "Teak, ebony, sequoia: every wood has its colour, for unique builds.")
+    c.grid("bois", "s", sap(BOIS), cols=10)
+    c.sec("Palier IV : les arbres étranges", "Tier IV: Strange Trees")
+    c.a("etranges", "Les arbres étranges", "Strange Trees", "productivetrees:time_traveller_sapling", "bois", 3,
+        "Des arbres qui brillent, qui crépitent ou qui semblent venir d'ailleurs.",
+        "Trees that glow, crackle or seem to come from elsewhere.")
+    c.grid("etranges", "s", sap(ETRANGES), cols=6)
+    c.a("fin", "Le grand arboretum", "The Great Arboretum", M.t_check("Tous mes arbres sont plantés", "All my trees are planted"),
+        ["fruits", "noix_recolte", "etranges"], 4,
+        "Une forêt entière, plantée arbre par arbre. Les écureuils te remercient.",
+        "A whole forest, planted tree by tree. The squirrels thank you.")
+    return c
+
+
+def rayons(*bees):
+    return [("productivebees:configurable_honeycomb", {"EntityTag": {"type": f"productivebees:{b}"}}, b) for b in bees]
+
+
+def rucher(M):
+    c = M.chap("rucher", "equinoxe_recueil", "Le rucher", "The Apiary", "productivebees:advanced_oak_beehive",
+               "Les rayons de toutes les abeilles de Productive Bees, des abeilles sauvages aux abeilles de métal.",
+               "Combs from every Productive Bees bee, from wild bees to metal bees.")
+    c.M = M
+    c.sec("Palier I : l'atelier de l'apiculteur", "Tier I: The Beekeeper's Workshop")
+    intro(c, "intro", "Une abeille, un rayon", "One Bee, One Comb", "productivebees:bee_cage",
+          "Chaque abeille produit son propre rayon de miel. On l'extrait à la centrifugeuse.|Les abeilles se croisent dans les ruches avancées (ou la chambre de reproduction) ; certaines naissent en nourrissant une abeille avec un bloc précis. JEI montre tous les croisements.",
+          "Every bee makes its own honeycomb. Spin it in a centrifuge.|Bees breed in advanced hives (or the breeding chamber); some are born by feeding a bee a specific block. JEI shows every cross.")
+    c.a("atelier", "Les outils de l'apiculteur", "The Beekeeper's Tools", "productivebees:centrifuge", "intro", 2,
+        "Ruches, centrifugeuses, couveuse : tout ce qu'il faut pour un vrai rucher.",
+        "Hives, centrifuges, incubator: everything a real apiary needs.")
+    c.grid("atelier", "o", ["productivebees:" + f for f in (
+        "advanced_oak_beehive", "expansion_box_oak", "bee_cage", "sturdy_bee_cage", "centrifuge", "powered_centrifuge",
+        "heated_centrifuge", "breeding_chamber", "incubator", "catcher", "feeder", "bottler", "gene_indexer",
+        "honey_generator", "upgrade_productivity", "upgrade_productivity_2", "upgrade_productivity_3",
+        "upgrade_productivity_4", "upgrade_time", "upgrade_breeding", "upgrade_range", "upgrade_filter",
+        "upgrade_simulator", "upgrade_comb_block")], cols=6)
+    c.a("sauvages", "Les rayons sauvages", "Wild Combs", "minecraft:honeycomb", "intro", 2,
+        "Les abeilles des nids sauvages, dans le bois, la neige, le sable ou le Nether.",
+        "Bees from wild nests, in wood, snow, sand or the Nether.")
+    c.grid("sauvages", "r", ["minecraft:honeycomb", "productivebees:sugarbag_honeycomb", "productivebees:honeycomb_ghostly",
+                             "productivebees:honeycomb_milky", "productivebees:honeycomb_powdery"], cols=5)
+    c.sec("Palier II : les rayons du monde", "Tier II: Combs of the World")
+    c.a("monde", "Les rayons du monde", "Combs of the World", "minecraft:honeycomb_block", "sauvages", 2,
+        "Charbon, fer, diamant, slime, ender : des abeilles pour presque tout ce qui se mine.",
+        "Coal, iron, diamond, slime, ender: bees for almost everything you can mine.")
+    c.grid("monde", "r", rayons(
+        "coal", "copper", "iron", "gold", "redstone", "lapis", "emerald", "diamond", "amethyst", "rose_quartz",
+        "crystalline", "obsidian", "glowing", "prismarine", "slimy", "magmatic", "frosty", "crimson", "warped",
+        "brown_shroom", "red_shroom", "silky", "chocolate", "oily", "tea", "zombie", "skeletal", "sculk",
+        "experience", "ender", "blazing", "withered", "netherite"), cols=8)
+    c.sec("Palier III : les rayons des machines", "Tier III: Machine Combs")
+    c.a("metaux", "Métaux et alliages", "Metals and Alloys", "productivebees:centrifuge", "monde", 2,
+        "Étain, plomb, osmium, bronze, acier : la voie du Soleil passe aussi par la ruche.",
+        "Tin, lead, osmium, bronze, steel: the Path of the Sun goes through the hive too.")
+    c.grid("metaux", "r", rayons(
+        "aluminum", "tin", "lead", "nickel", "silver", "zinc", "osmium", "radioactive", "uraninite", "brass", "bronze",
+        "constantan", "electrum", "steel", "compressed_iron", "refined_glowstone", "refined_obsidian",
+        "wasted_radioactive", "sulfur", "fluorite", "graphite", "hop_graphite", "scrapped"), cols=8)
+    c.a("energie", "Énergie, réseaux et étoiles", "Energy, Networks and Stars", "productivebees:powered_centrifuge", "metaux", 3,
+        "Cristaux de Powah, fluix d'AE2, réacteurs et métaux venus d'autres planètes.",
+        "Powah crystals, AE2 fluix, reactors and metals from other planets.")
+    c.grid("energie", "r", rayons(
+        "energized_steel", "blazing_crystal", "niotic_crystal", "spirited_crystal", "nitro_crystal", "fluix", "silicon",
+        "sky_steel", "spacial", "menril", "flux", "hyper_experience", "calorite", "desh", "ostrum", "cheese",
+        "blutonium", "cyanite", "magentite", "inanite", "insanite", "ludicrite", "ridiculite"), cols=8)
+    c.sec("Palier IV : les rayons de la magie", "Tier IV: Magic Combs")
+    c.a("magie", "Les rayons de la magie", "Magic Combs", "botania:manasteel_ingot", "monde", 3,
+        "Mana, runes, deorum, terrasteel : la voie de la Lune a aussi ses abeilles.",
+        "Mana, runes, deorum, terrasteel: the Path of the Moon has its bees too.")
+    c.grid("magie", "r", rayons("arcane", "arcane_crystal", "deorum", "rune", "stellarite", "elementium", "manasteel",
+                                "terrasteel", "draconic"), cols=5)
+    c.a("fin", "La reine des abeilles", "The Queen Bee", M.t_check("Mon rucher est complet", "My apiary is complete"),
+        ["atelier", "energie", "magie"], 4,
+        "Des centaines d'abeilles bourdonnent autour de toi. Elles semblent te reconnaître.",
+        "Hundreds of bees buzz around you. They seem to recognise you.")
+    return c
+
+
+CHAPITRES = [armurerie, arsenal, herbier, potager, arboretum, rucher, poissons, table, discotheque, trophees]

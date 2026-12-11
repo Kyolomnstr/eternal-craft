@@ -1,5 +1,38 @@
 # Changelog Eternal Craft
 
+## 0.8.1 (2026-12-11)
+
+### Livre de quêtes
+
+- **Nouveau chapitre d'accueil, « Bienvenue »**, en tête du livre : une grande bannière Eternal Craft, puis
+  quelques pages courtes : le pack en un coup d'œil, les trois voies (Équinoxe, Soleil, Lune), les touches
+  utiles, jouer à plusieurs, les mises à jour et la page du projet.
+- **Trois nouveaux chapitres dans « Le grand recueil »**, rangés par paliers comme les autres :
+  - **Le potager** : toutes les cultures, du blé aux fruits des autres mondes (Farmer's Delight, Let's Do,
+    Neapolitan, Atmospheric, Undergarden, Aether...).
+  - **L'arboretum** : les 162 arbres de Productive Trees (fruitiers, noyers et épices, bois précieux, arbres
+    étranges) et leurs fruits.
+  - **Le rucher** : les outils de l'apiculteur et les rayons de toutes les abeilles de Productive Bees, des
+    rayons sauvages aux métaux, aux machines et à la magie.
+- Le livre passe à **57 chapitres et 2814 quêtes**, en français et en anglais. Les petits carrés de collection
+  sont optionnels et se valident dès que l'objet est dans ton inventaire.
+- Correction : la quête « Ne jamais se perdre » indiquait la mauvaise touche pour créer un point de passage
+  (c'est + du pavé numérique, et U pour la liste).
+
+Ta progression est conservée : aucune quête existante n'a changé d'identifiant.
+
+### English
+
+- New **Welcome** chapter at the top of the book: a large Eternal Craft banner, then short pages about the
+  pack, the three paths, useful keys, playing together, updates and the project page.
+- Three new chapters in **The Great Collection**: **The Vegetable Garden** (every crop), **The Arboretum**
+  (all 162 Productive Trees trees and their fruits) and **The Apiary** (beekeeping tools and the combs of
+  every Productive Bees bee). The book now has 57 chapters and 2814 quests. Progress is kept.
+
+Aucun changement de mods ni de configs.
+
+374 mods actifs.
+
 ## 0.8.0 (2026-12-11)
 
 ### Refonte du livre de quêtes

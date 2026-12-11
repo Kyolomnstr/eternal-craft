@@ -313,6 +313,7 @@ class Chapter:
         self.images: list[dict] = []
         self.grids: dict[str, list[str]] = {}
         self.grid_cols: dict[str, int] = {}
+        self.manual = False  # positions et images posees a la main (chapitre d'accueil)
         self.free = False  # chapitre de quetes independantes (boss, bestiaire) : pas de rattachement  # quete centrale -> quetes de collection (petits carres)
 
     def sec(self, fr: str, en: str):
@@ -397,13 +398,20 @@ class Chapter:
         if cols:
             self.grid_cols[hub_id] = cols
         for it in items:
-            k = f"{key}.{it.replace(':', '.').replace('/', '_')}"
+            if isinstance(it, tuple):  # (id, nbt, nom) : objet distingue par son NBT (rayons de Productive Bees)
+                iid, nbt, name = it
+                k = f"{key}.{name}"
+                task = {"type": "item", "item": {"Count": Raw("1b"), "id": item(iid), "tag": nbt},
+                        "match_nbt": True, "weak_nbt_match": True}
+            else:
+                k = f"{key}.{it.replace(':', '.').replace('/', '_')}"
+                task = t_item(it)
             quest_id = qid(self.key, k)
             if quest_id in self.section_of:
                 raise SystemExit(f"quete en double : {self.key}/{k}")
             self.quests.append({
                 "id": quest_id, "x": 0.0, "y": 0.0,
-                "tasks": [dict(t_item(it), id=qid(self.key, k, "t", "0"))],
+                "tasks": [dict(task, id=qid(self.key, k, "t", "0"))],
                 "rewards": [dict(r_xp(xp), id=qid(self.key, k, "r", "0"))],
                 "dependencies": [hub_id], "hide_dependency_lines": True,
                 "optional": True, "shape": "rsquare", "size": 0.9,
@@ -686,6 +694,75 @@ def emblems(dest: Path):
             im.save(dest / f"{voie}_{n}.png")
 
 
+def banner(dest: Path, logo: Path):
+    """Grande banniere du chapitre d'accueil : ciel de l'equinoxe (soleil orange a gauche, nuit bleue
+    etoilee a droite), logo du pack au centre. Image dessinee ici, sans texte a traduire."""
+    import random
+    from PIL import Image, ImageDraw, ImageFilter
+
+    W, H = 1024, 320
+    im = Image.new("RGBA", (W, H))
+    px = im.load()
+    for x in range(W):
+        t = x / (W - 1)
+        for y in range(H):
+            v = y / (H - 1)
+            day = (int(250 - 40 * v), int(160 - 50 * v), int(60 - 20 * v))
+            night = (int(22 + 10 * v), int(36 + 14 * v), int(92 + 30 * v))
+            k = min(1.0, max(0.0, (t - 0.32) / 0.36))
+            k = k * k * (3 - 2 * k)
+            px[x, y] = tuple(int(day[i] * (1 - k) + night[i] * k) for i in range(3)) + (255,)
+    dr = ImageDraw.Draw(im)
+    rnd = random.Random(8)
+    for _ in range(140):  # etoiles cote nuit
+        x, y = rnd.randint(int(W * 0.58), W - 4), rnd.randint(4, H - 4)
+        r = rnd.choice((1, 1, 1, 2))
+        dr.ellipse((x - r, y - r, x + r, y + r), fill=(235, 240, 255, rnd.randint(140, 255)))
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    sx, sy = 150, 120  # soleil
+    for k in range(16):
+        a = k * math.pi / 8
+        gd.polygon([(sx + 105 * math.cos(a), sy + 105 * math.sin(a)), (sx + 62 * math.cos(a + 0.17), sy + 62 * math.sin(a + 0.17)),
+                    (sx + 62 * math.cos(a - 0.17), sy + 62 * math.sin(a - 0.17))], fill=(255, 214, 120, 200))
+    gd.ellipse((sx - 58, sy - 58, sx + 58, sy + 58), fill=(255, 180, 60, 255))
+    mx, my = 880, 110  # lune
+    gd.ellipse((mx - 52, my - 52, mx + 52, my + 52), fill=(214, 226, 255, 255))
+    gd.ellipse((mx - 26, my - 66, mx + 70, my + 30), fill=(0, 0, 0, 0))
+    halo = glow.filter(ImageFilter.GaussianBlur(14))
+    im = Image.alpha_composite(im, halo)
+    im = Image.alpha_composite(im, glow)
+    cut = Image.new("L", (W, H), 0)  # croissant : on retire la partie ombree de la lune
+    ImageDraw.Draw(cut).ellipse((mx - 24, my - 64, mx + 72, my + 32), fill=255)
+    night_px = Image.new("RGBA", (W, H))
+    npx = night_px.load()
+    for x in range(mx - 30, min(W, mx + 76)):
+        for y in range(max(0, my - 70), my + 36):
+            npx[x, y] = px[x, y]
+    im.paste(night_px, (0, 0), cut)
+    hills = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    hd = ImageDraw.Draw(hills)
+    pts = [(0, H)] + [(x, int(H * 0.80 + 18 * math.sin(x / 70) + 10 * math.sin(x / 23))) for x in range(0, W + 1, 8)] + [(W, H)]
+    hd.polygon(pts, fill=(24, 30, 48, 235))
+    im = Image.alpha_composite(im, hills)
+    if logo.exists():
+        lg = Image.open(logo).convert("RGBA")
+        lw = int(W * 0.78)
+        lg = lg.resize((lw, int(lg.height * lw / lg.width)), Image.LANCZOS)
+        shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        a = lg.split()[3].point(lambda v: v * 0.6)
+        shadow.paste((0, 0, 0, 255), ((W - lw) // 2 + 4, 124), a)
+        im = Image.alpha_composite(im, shadow.filter(ImageFilter.GaussianBlur(4)))
+        im.alpha_composite(lg, ((W - lw) // 2, 120))
+    frame = ImageDraw.Draw(im)
+    frame.rounded_rectangle((2, 2, W - 3, H - 3), radius=18, outline=(250, 232, 170, 255), width=4)
+    mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, W - 1, H - 1), radius=20, fill=255)
+    im.putalpha(mask)
+    dest.mkdir(parents=True, exist_ok=True)
+    im.save(dest / "banniere.png")
+
+
 # ------------------------------------------------------------------ sortie
 def main(argv: list[str]):
     if not argv:
@@ -708,8 +785,9 @@ def main(argv: list[str]):
         if missing:
             raise SystemExit(f"{len(missing)} introuvables dans le pack :\n  " + "\n  ".join(missing))
     for c in chaps:
-        c.attach()
-        c.layout()
+        if not c.manual:
+            c.attach()
+            c.layout()
         ids = {q["id"] for q in c.quests}
         for q in c.quests:
             for dep in q.get("dependencies", []):
@@ -759,6 +837,7 @@ def main(argv: list[str]):
         (assets / "lang" / f"{lang}.json").write_text(json.dumps(dict(sorted(d.items())), ensure_ascii=False, indent=1) + "\n",
                                                      encoding="utf-8", newline="\n")
     emblems(assets / "textures" / "quests")
+    banner(assets / "textures" / "quests", out.resolve().parents[2] / "config" / "fancymenu" / "assets" / "eternal_craft_logo.png")
     nq = sum(len(c.quests) for c in chaps)
     print(f"quetes : {len(chaps)} chapitres, {nq} quetes, {len(TABLES)} tables, {len(LANG['fr_fr'])} textes traduits")
     for c in chaps:
