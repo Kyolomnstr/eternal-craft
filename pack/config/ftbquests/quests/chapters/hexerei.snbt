@@ -5,13 +5,36 @@
 	group: "620FFB7AAF03AF9B"
 	icon: "hexerei:mixing_cauldron"
 	id: "2D557E138EE8E5B4"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.hexerei.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.hexerei.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 10.25d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oUne sorcière sans chaudron, ça n'existe pas."
+				"{eternalcraft.q.hexerei.chaudron.f}"
 			]
 			id: "110418021B1A1910"
 			rewards: [
@@ -33,13 +56,13 @@
 					type: "item"
 				}
 			]
-			title: "Le chaudron de mélange"
+			title: "{eternalcraft.q.hexerei.chaudron.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 0.75d
 		}
 		{
 			description: [
-				"&7&oMandragore et belladone poussent dans les marais et les forêts sombres."
+				"{eternalcraft.q.hexerei.herbes.f}"
 			]
 			id: "102F7512E528E506"
 			rewards: [
@@ -68,16 +91,112 @@
 					type: "item"
 				}
 			]
-			title: "Les herbes de sorcière"
+			title: "{eternalcraft.q.hexerei.herbes.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"102F7512E528E506"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.sechoir.f}"
+			]
+			id: "3E0160EBF2862BB0"
+			rewards: [
+				{
+					id: "2F596D7747ED93A5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1625B0126A1A4359"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DEF6B4C317175CC"
+					item: "hexerei:herb_drying_rack"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.sechoir.title}"
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"3E0160EBF2862BB0"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.sauge.f}"
+			]
+			id: "3A1DFB022A74F1CD"
+			rewards: [
+				{
+					id: "1B97B6C160534325"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4E011B2246EF6CB9"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "360D711865777DB7"
+					item: "hexerei:dried_sage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.sauge.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3E0160EBF2862BB0"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.bocal.f}"
+			]
+			id: "1938F87137276E48"
+			optional: true
+			rewards: [
+				{
+					id: "1FAC74FD62271DE2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1431F0CD98F7B5D6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "60026E3EEF19D683"
+					item: "hexerei:herb_jar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.bocal.title}"
+			x: 3.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"110418021B1A1910"
 			]
 			description: [
-				"&7&oTout le savoir de la sorcellerie."
+				"{eternalcraft.q.hexerei.livre.f}"
 			]
 			id: "18EEE863F8CB77CF"
 			rewards: [
@@ -99,9 +218,42 @@
 					type: "item"
 				}
 			]
-			title: "Le livre des ombres"
-			x: 2.0d
-			y: -0.75d
+			title: "{eternalcraft.q.hexerei.livre.title}"
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"18EEE863F8CB77CF"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.autel_livre.f}"
+			]
+			id: "11D0729E143DBA6F"
+			optional: true
+			rewards: [
+				{
+					id: "12E510751027C93D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C04A735B89A8625"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5253FA3CBF8C1C0E"
+					item: "hexerei:book_of_shadows_altar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.autel_livre.title}"
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -109,7 +261,7 @@
 				"102F7512E528E506"
 			]
 			description: [
-				"&7&oSous la pleine lune, un balai qui vole. Que demander de plus ?"
+				"{eternalcraft.q.hexerei.balai.f}"
 			]
 			id: "185432169AC4FE79"
 			rewards: [
@@ -133,13 +285,284 @@
 					type: "item"
 				}
 			]
-			title: "&9Le balai volant"
-			x: 2.0d
-			y: 0.75d
+			title: "{eternalcraft.q.hexerei.balai.title}"
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"185432169AC4FE79"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.brosse.f}"
+			]
+			id: "6F01FF1B548CCCE9"
+			rewards: [
+				{
+					id: "1557AB55E453D852"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12E1D6120218A2C1"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AADE92B5F500844"
+					item: "hexerei:broom_brush"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.brosse.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"6F01FF1B548CCCE9"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.embout.f}"
+			]
+			id: "1191CA0EE00445B6"
+			optional: true
+			rewards: [
+				{
+					id: "4BE0440AB2A8D0D3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E41CE6F35637E82"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6B9863D7FA349D1C"
+					item: "hexerei:broom_netherite_tip"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.embout.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"110418021B1A1910"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.corbeau.f}"
+				""
+				"{eternalcraft.q.hexerei.corbeau.i}"
+			]
+			id: "17370105223259E6"
+			rewards: [
+				{
+					id: "715F93CDE6E7233A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12A1AF84D04DADD5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10FC4CEE4C41F16A"
+					item: "hexerei:crow_flute"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.corbeau.title}"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"18EEE863F8CB77CF"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.boule.f}"
+			]
+			id: "12D8989CCD13CA15"
+			optional: true
+			rewards: [
+				{
+					id: "37C9FCC251ADEFF6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1440824EEADB4025"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1AD93DC917A22A4D"
+					item: "hexerei:crystal_ball"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.boule.title}"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"110418021B1A1910"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.bougies.f}"
+			]
+			id: "30792E4F5A5D17AB"
+			rewards: [
+				{
+					id: "160025ADD185F56D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5A35BF47672921B9"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5BE358DE0650E7E6"
+					item: "hexerei:candle_dipper"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1188A6631EFA6B27"
+					item: "hexerei:candle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.bougies.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"102F7512E528E506"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.baguette_sourcier.f}"
+			]
+			id: "6249C59EC64D055F"
+			optional: true
+			rewards: [
+				{
+					id: "1E54778683FECCB3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "58FC92DBC75FAC45"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "34AFACBA666E20BF"
+					item: "hexerei:dowsing_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.baguette_sourcier.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"18EEE863F8CB77CF"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.druide.f}"
+			]
+			id: "75D4AD3D7474F658"
+			optional: true
+			rewards: [
+				{
+					id: "185EB73E689B594D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1616853D3C025FCA"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10C1BFAB60EA52D7"
+					item: "hexerei:druid_helmet"
+					type: "item"
+				}
+				{
+					id: "1F5E4771AD75AF95"
+					item: "hexerei:druid_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.druide.title}"
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"18EEE863F8CB77CF"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.sang.f}"
+			]
+			id: "19215211B9B2199E"
+			rewards: [
+				{
+					id: "4DE75F238A066297"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1958F5108DFC1554"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7D6A14960D8EA3B2"
+					item: "hexerei:blood_sigil"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.sang.title}"
+			x: 0.0d
+			y: 14.75d
 		}
 	]
 	subtitle: [
-		"Sorcellerie des bois : chaudrons, herbes et balais volants. &7(optionnel)"
+		"{eternalcraft.ch.hexerei.sub}"
 	]
-	title: "&9Hexerei"
+	title: "{eternalcraft.ch.hexerei.title}"
 }

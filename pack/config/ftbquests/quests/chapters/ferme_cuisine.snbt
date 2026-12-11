@@ -2,18 +2,74 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ferme_cuisine"
-	group: "142961ACC79B33C5"
+	group: "14BA86B96F50ED8B"
 	icon: "farmersdelight:cooking_pot"
 	id: "1860097AFD5265F4"
-	images: [ ]
-	order_index: 1
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ferme_cuisine.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ferme_cuisine.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ferme_cuisine.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 22.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ferme_cuisine.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 30.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ferme_cuisine.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 35.75d
+		}
+	]
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oToute bonne cuisine commence par un bon couteau. Même en silex."
+				"{eternalcraft.q.ferme_cuisine.couteau.f}"
 				""
-				"Le couteau récolte la paille sur les herbes hautes et découpe les aliments."
+				"{eternalcraft.q.ferme_cuisine.couteau.i}"
 			]
 			id: "1ABD0C45C0320A65"
 			rewards: [
@@ -35,16 +91,16 @@
 					type: "item"
 				}
 			]
-			title: "Un couteau de cuisine"
+			title: "{eternalcraft.q.ferme_cuisine.couteau.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 3.75d
 		}
 		{
 			dependencies: [
 				"1ABD0C45C0320A65"
 			]
 			description: [
-				"&7&oLes graines sauvages poussent dans l'herbe des plaines et près de l'eau. Il suffit de regarder par terre."
+				"{eternalcraft.q.ferme_cuisine.potager.f}"
 			]
 			id: "1798E717B83DD2A9"
 			rewards: [
@@ -85,16 +141,16 @@
 					type: "item"
 				}
 			]
-			title: "Le potager"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.ferme_cuisine.potager.title}"
+			x: 1.75d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"1ABD0C45C0320A65"
 			]
 			description: [
-				"&7&oPose un aliment dessus, frappe avec le couteau. Simple, efficace."
+				"{eternalcraft.q.ferme_cuisine.planche.f}"
 			]
 			id: "19B304A63CE2DBE6"
 			rewards: [
@@ -116,18 +172,18 @@
 					type: "item"
 				}
 			]
-			title: "La planche à découper"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ferme_cuisine.planche.title}"
+			x: 1.75d
+			y: 3.75d
 		}
 		{
 			dependencies: [
 				"1ABD0C45C0320A65"
 			]
 			description: [
-				"&7&oUn feu dessous, des ingrédients dedans, et la magie opère."
+				"{eternalcraft.q.ferme_cuisine.marmite.f}"
 				""
-				"Place la marmite sur un feu de camp ou une cuisinière."
+				"{eternalcraft.q.ferme_cuisine.marmite.i}"
 			]
 			id: "1A5FF9CF687A6104"
 			rewards: [
@@ -149,16 +205,16 @@
 					type: "item"
 				}
 			]
-			title: "La marmite"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.ferme_cuisine.marmite.title}"
+			x: 1.75d
+			y: 5.25d
 		}
 		{
 			dependencies: [
 				"1A5FF9CF687A6104"
 			]
 			description: [
-				"&7&oUne cuisinière ne s'éteint jamais. Pratique pour les grandes tablées."
+				"{eternalcraft.q.ferme_cuisine.poele.f}"
 			]
 			id: "14FE23BCF5789E1E"
 			rewards: [
@@ -185,16 +241,16 @@
 					type: "item"
 				}
 			]
-			title: "Poêle et cuisinière"
-			x: 4.0d
-			y: -3.75d
+			title: "{eternalcraft.q.ferme_cuisine.poele.title}"
+			x: 3.5d
+			y: 6.0d
 		}
 		{
 			dependencies: [
 				"1798E717B83DD2A9"
 			]
 			description: [
-				"&7&oLe compost se transforme tout seul en terre riche. Les cultures y poussent plus vite, les champignons y deviennent géants."
+				"{eternalcraft.q.ferme_cuisine.compost.f}"
 			]
 			id: "22D46D3809E9500A"
 			rewards: [
@@ -209,6 +265,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1478D6949BCF2614"
@@ -222,9 +280,9 @@
 					type: "item"
 				}
 			]
-			title: "Une terre riche"
-			x: 4.0d
-			y: -2.25d
+			title: "{eternalcraft.q.ferme_cuisine.compost.title}"
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -232,7 +290,7 @@
 				"1798E717B83DD2A9"
 			]
 			description: [
-				"&7&oRien de tel après une longue nuit à miner."
+				"{eternalcraft.q.ferme_cuisine.ragout.f}"
 			]
 			id: "12A63CEEA33D48A7"
 			rewards: [
@@ -254,338 +312,104 @@
 					type: "item"
 				}
 			]
-			title: "Un ragoût réconfortant"
-			x: 4.0d
-			y: -0.75d
-		}
-		{
-			dependencies: [
-				"1798E717B83DD2A9"
-			]
-			description: [
-				"&7&oLes raisins sauvages se cachent dans les plaines et les jungles. La patience fait le reste."
-			]
-			id: "1DAF50E4E08B8CCF"
-			rewards: [
-				{
-					id: "79F067B4D4DFF20C"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "11A6B74F695D3DCF"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					count: 16L
-					id: "135777BEBB4D499B"
-					item: "vinery:red_grape"
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "1DAB35D68A220448"
-					item: "vinery:white_grape"
-					type: "item"
-				}
-			]
-			title: "La vigne"
-			x: 4.0d
-			y: 0.75d
-		}
-		{
-			dependencies: [
-				"1DAF50E4E08B8CCF"
-			]
-			description: [
-				"&7&oÉcraser des raisins, c'est un art. Ou un sport."
-			]
-			id: "1044F00F5B66E54E"
-			rewards: [
-				{
-					id: "1133A14EDCCDFD63"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "17C6913C756B7D14"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1FFE80CC40006502"
-					item: "vinery:apple_press"
-					type: "item"
-				}
-			]
-			title: "Le pressoir"
-			x: 6.0d
-			y: -3.0d
-		}
-		{
-			dependencies: [
-				"1044F00F5B66E54E"
-			]
-			description: [
-				"&7&oLe temps fait son œuvre dans le noir et le silence."
-			]
-			id: "11605B763A5100EF"
-			rewards: [
-				{
-					id: "2F242369486B43FE"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "104FAEEB2E6A02A5"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1A9FBA447E0C1D86"
-					item: "vinery:fermentation_barrel"
-					type: "item"
-				}
-			]
-			title: "Le tonneau de fermentation"
-			x: 8.0d
-			y: -0.75d
-		}
-		{
-			dependencies: [
-				"11605B763A5100EF"
-			]
-			description: [
-				"&7&oÀ boire avec modération, même pour un aventurier."
-			]
-			id: "3472B30C29CD6E5D"
-			rewards: [
-				{
-					id: "13D62139F77D81B9"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1DD9470F700FCB57"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "131AD357636BED08"
-					item: "vinery:red_wine"
-					type: "item"
-				}
-			]
-			title: "Un grand cru"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ferme_cuisine.ragout.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"19B304A63CE2DBE6"
 			]
 			description: [
-				"&7&oFarine, eau, et un peu d'amour."
+				"{eternalcraft.q.ferme_cuisine.tarte.f}"
 			]
-			id: "13EA4B6C4ED01780"
+			id: "1EB14C7B9CB4A8E8"
 			rewards: [
 				{
-					id: "1EBCE9D914FF9935"
+					id: "13401AC42F06C89E"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "1430C91574F24D06"
+					id: "1F38EDFBE28A6AA4"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "19172525AD1C3A87"
-					item: "bakery:baker_station"
+					id: "1FEE6F764E5924DE"
+					item: "farmersdelight:apple_pie"
 					type: "item"
 				}
 			]
-			title: "Le plan du boulanger"
-			x: 4.0d
-			y: 2.25d
+			title: "{eternalcraft.q.ferme_cuisine.tarte.title}"
+			x: 3.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
-				"13EA4B6C4ED01780"
+				"19B304A63CE2DBE6"
 			]
 			description: [
-				"&7&oIndispensable."
+				"{eternalcraft.q.ferme_cuisine.sandwich.f}"
 			]
-			id: "1DCBD6E1CD4CE617"
+			id: "170247E6582E9942"
 			rewards: [
 				{
-					id: "5653D73A3D566DDB"
+					id: "1AD08079BB2B4DCE"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "1D4BA69145EBF68E"
+					id: "15C76E1E0F85F304"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					count: 4L
-					id: "165186B8A453F34D"
-					item: "bakery:baguette"
+					id: "139733D6B3561945"
+					item: "farmersdelight:mutton_wrap"
 					type: "item"
 				}
 			]
-			title: "Une baguette bien croustillante"
-			x: 6.0d
-			y: -1.5d
+			title: "{eternalcraft.q.ferme_cuisine.sandwich.title}"
+			x: 3.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"1798E717B83DD2A9"
+				"1A5FF9CF687A6104"
 			]
 			description: [
-				"&7&oUne plante grimpante au parfum amer."
+				"{eternalcraft.q.ferme_cuisine.canard_chien.f}"
 			]
-			id: "6DBD788E5DB3565A"
+			id: "307F9BB6D99174A7"
+			optional: true
 			rewards: [
 				{
-					id: "5A40C9203B838C06"
+					id: "17635479156F7D9B"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "48CF46837AF2A6F9"
+					id: "1B6CA8347D9CCD5D"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
 			]
+			shape: "rsquare"
 			tasks: [
 				{
-					count: 16L
-					id: "19D9713913D6136B"
-					item: "brewery:hops"
+					id: "3993356DF9EF214C"
+					item: "farmersdelight:dog_food"
 					type: "item"
 				}
 			]
-			title: "Le houblon"
-			x: 4.0d
-			y: 3.75d
-		}
-		{
-			dependencies: [
-				"6DBD788E5DB3565A"
-			]
-			description: [
-				"&7&oUne chope bien fraîche après une journée de construction."
-			]
-			id: "56D8667FB208B163"
-			rewards: [
-				{
-					id: "1C760D8E0B74274E"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "13A747DBACD12731"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1164F5F7D2221F9B"
-					item: "brewery:wooden_brewingstation"
-					type: "item"
-				}
-				{
-					id: "14FDDC5B4061DE32"
-					item: "brewery:beer_mug"
-					type: "item"
-				}
-			]
-			title: "La brasserie"
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"22D46D3809E9500A"
-			]
-			description: [
-				"&7&oLes corbeaux n'ont qu'à bien se tenir."
-			]
-			id: "5EE8BCADFFEBC7CD"
-			rewards: [
-				{
-					id: "1FFDB908FAAA2CA6"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "20FBC0B6E03179CA"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "535FD0E1464E4818"
-					item: "farm_and_charm:scarecrow"
-					type: "item"
-				}
-				{
-					id: "1B48CC8C412B3D44"
-					item: "farm_and_charm:water_sprinkler"
-					type: "item"
-				}
-			]
-			title: "Épouvantail et arroseur"
-			x: 6.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"5EE8BCADFFEBC7CD"
-			]
-			description: [
-				"&7&oDes animaux bien nourris se reproduisent tout seuls."
-			]
-			id: "1271CA968AC11424"
-			rewards: [
-				{
-					id: "15DE96474753B659"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "38F2B210A1665E33"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "6B9CD08B5367C882"
-					item: "farm_and_charm:feeding_trough"
-					type: "item"
-				}
-			]
-			title: "La mangeoire"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ferme_cuisine.canard_chien.title}"
+			x: 3.5d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -593,9 +417,9 @@
 				"14FE23BCF5789E1E"
 			]
 			description: [
-				"&7&oLe jour et la nuit sont égaux, et la table est pleine. C'est ça, l'équinoxe."
+				"{eternalcraft.q.ferme_cuisine.festin.f}"
 				""
-				"Ces plats se posent au sol et se partagent à plusieurs."
+				"{eternalcraft.q.ferme_cuisine.festin.i}"
 			]
 			id: "10086CC3C437FDB1"
 			rewards: [
@@ -629,13 +453,920 @@
 					type: "item"
 				}
 			]
-			title: "Un festin pour l'équipe"
-			x: 6.0d
-			y: 3.0d
+			title: "{eternalcraft.q.ferme_cuisine.festin.title}"
+			x: 5.25d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1A5FF9CF687A6104"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.nether_delight.f}"
+			]
+			id: "1EDC9A07D91B5789"
+			rewards: [
+				{
+					id: "67CB2BA563A5B05A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "37675004A29C3829"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "417EC8B5E691DEA7"
+					item: "nethersdelight:blackstone_stove"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.nether_delight.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1A5FF9CF687A6104"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.ocean_delight.f}"
+			]
+			id: "1C994033A7BFAA31"
+			optional: true
+			rewards: [
+				{
+					id: "13D7BEBA2CB5E46E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3E75903306FBD3C6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "153525E678E70308"
+					item: "oceansdelight:guardian_soup"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.ocean_delight.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1A5FF9CF687A6104"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.crepuscule_delight.f}"
+			]
+			id: "2F4352D7DD24FA85"
+			optional: true
+			rewards: [
+				{
+					id: "45D584C4AC23840D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10073A2F3FAF3357"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "170150C01E10B100"
+					item: "twilightdelight:borer_tear_soup"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.crepuscule_delight.title}"
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.napolitain.f}"
+			]
+			id: "73D0781CE244A9D3"
+			rewards: [
+				{
+					id: "1A036D8480FCB09E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13A5754254F00176"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "48317FAD8269E596"
+					item: "neapolitan:neapolitan_ice_cream"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.napolitain.title}"
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.baies.f}"
+			]
+			id: "164446067CA8CCDA"
+			rewards: [
+				{
+					id: "6F13F27418D80471"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13322AB0657521CA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "11DB7CA5A5FAB7CB"
+					item: "minecraft:sweet_berries"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.baies.title}"
+			x: 0.0d
+			y: 16.25d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.vigne.f}"
+			]
+			id: "1DAF50E4E08B8CCF"
+			rewards: [
+				{
+					id: "79F067B4D4DFF20C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11A6B74F695D3DCF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "135777BEBB4D499B"
+					item: "vinery:red_grape"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1DAB35D68A220448"
+					item: "vinery:white_grape"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.vigne.title}"
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1DAF50E4E08B8CCF"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.pressoir.f}"
+			]
+			id: "1044F00F5B66E54E"
+			rewards: [
+				{
+					id: "1133A14EDCCDFD63"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17C6913C756B7D14"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FFE80CC40006502"
+					item: "vinery:apple_press"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.pressoir.title}"
+			x: 1.75d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"1044F00F5B66E54E"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.tonneau.f}"
+			]
+			id: "11605B763A5100EF"
+			rewards: [
+				{
+					id: "2F242369486B43FE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "104FAEEB2E6A02A5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A9FBA447E0C1D86"
+					item: "vinery:fermentation_barrel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.tonneau.title}"
+			x: 3.5d
+			y: 22.75d
+		}
+		{
+			dependencies: [
+				"11605B763A5100EF"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.vin.f}"
+			]
+			id: "3472B30C29CD6E5D"
+			rewards: [
+				{
+					id: "13D62139F77D81B9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1DD9470F700FCB57"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "131AD357636BED08"
+					item: "vinery:red_wine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.vin.title}"
+			x: 5.25d
+			y: 22.75d
+		}
+		{
+			dependencies: [
+				"19B304A63CE2DBE6"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.boulanger.f}"
+			]
+			id: "13EA4B6C4ED01780"
+			rewards: [
+				{
+					id: "1EBCE9D914FF9935"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1430C91574F24D06"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19172525AD1C3A87"
+					item: "bakery:baker_station"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.boulanger.title}"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"13EA4B6C4ED01780"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.baguette.f}"
+			]
+			id: "1DCBD6E1CD4CE617"
+			rewards: [
+				{
+					id: "5653D73A3D566DDB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D4BA69145EBF68E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "165186B8A453F34D"
+					item: "bakery:baguette"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.baguette.title}"
+			x: 1.75d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"13EA4B6C4ED01780"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.gateau.f}"
+			]
+			id: "1FB30A2276612388"
+			rewards: [
+				{
+					id: "19C3FF2D19301E11"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2ED53628C399E971"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "418516AF05F01A13"
+					item: "bakery:chocolate_cake"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.gateau.title}"
+			x: 1.75d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.houblon.f}"
+			]
+			id: "6DBD788E5DB3565A"
+			rewards: [
+				{
+					id: "5A40C9203B838C06"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "48CF46837AF2A6F9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "19D9713913D6136B"
+					item: "brewery:hops"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.houblon.title}"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"6DBD788E5DB3565A"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.brasserie.f}"
+			]
+			id: "56D8667FB208B163"
+			rewards: [
+				{
+					id: "1C760D8E0B74274E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13A747DBACD12731"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1164F5F7D2221F9B"
+					item: "brewery:wooden_brewingstation"
+					type: "item"
+				}
+				{
+					id: "14FDDC5B4061DE32"
+					item: "brewery:beer_mug"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.brasserie.title}"
+			x: 1.75d
+			y: 25.0d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.tisane.f}"
+			]
+			id: "14A96F06BA55970F"
+			rewards: [
+				{
+					id: "13046D1EA14502F2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1989106C19C92FF0"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "16D1B32DD36945F5"
+					item: "herbalbrews:green_tea"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.tisane.title}"
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.fromage.f}"
+			]
+			id: "19BCD79E2D391C4F"
+			optional: true
+			rewards: [
+				{
+					id: "13B137DB4D66F683"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "52158571F07E0921"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1931F070B4664CD3"
+					item: "meadow:cheese_form"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.fromage.title}"
+			x: 0.0d
+			y: 25.0d
+		}
+		{
+			dependencies: [
+				"14FE23BCF5789E1E"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.bougie_diner.f}"
+			]
+			id: "4213BDB1998454E2"
+			optional: true
+			rewards: [
+				{
+					id: "1F20CABE576EA184"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "324C39BFAFC4199B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1744D69A5BE511A8"
+					item: "candlelight:cooking_pan"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.bougie_diner.title}"
+			x: 0.0d
+			y: 26.5d
+		}
+		{
+			dependencies: [
+				"22D46D3809E9500A"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.ferme.f}"
+			]
+			id: "5EE8BCADFFEBC7CD"
+			rewards: [
+				{
+					id: "1FFDB908FAAA2CA6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "20FBC0B6E03179CA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "535FD0E1464E4818"
+					item: "farm_and_charm:scarecrow"
+					type: "item"
+				}
+				{
+					id: "1B48CC8C412B3D44"
+					item: "farm_and_charm:water_sprinkler"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.ferme.title}"
+			x: 0.0d
+			y: 29.25d
+		}
+		{
+			dependencies: [
+				"5EE8BCADFFEBC7CD"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.mangeoire.f}"
+			]
+			id: "1271CA968AC11424"
+			rewards: [
+				{
+					id: "15DE96474753B659"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "38F2B210A1665E33"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6B9CD08B5367C882"
+					item: "farm_and_charm:feeding_trough"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.mangeoire.title}"
+			x: 1.75d
+			y: 29.25d
+		}
+		{
+			dependencies: [
+				"5EE8BCADFFEBC7CD"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.moulin_farine.f}"
+			]
+			id: "10328AD76A0B07E1"
+			rewards: [
+				{
+					id: "18B4FD0B11A5B3D4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5D92AAD2B1292539"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "144D3D00FC8A081D"
+					item: "farm_and_charm:mincer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.moulin_farine.title}"
+			x: 1.75d
+			y: 30.75d
+		}
+		{
+			dependencies: [
+				"1798E717B83DD2A9"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.recolte_clic.f}"
+			]
+			id: "1F2020E189CFBD2D"
+			rewards: [
+				{
+					id: "75BE77907B9CBE24"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14074254B56364DD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "4F09459158981EEA"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.recolte_clic.title}"
+			x: 0.0d
+			y: 30.75d
+		}
+		{
+			dependencies: [
+				"10086CC3C437FDB1"
+				"3472B30C29CD6E5D"
+				"56D8667FB208B163"
+				"1FB30A2276612388"
+				"1271CA968AC11424"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.grand_chef.f}"
+			]
+			id: "2FDE552B6AAD5D94"
+			rewards: [
+				{
+					id: "1C96A3A0A2EE9A1C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "199285AC588619D7"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1C98B6602C4243DC"
+					title: "{eternalcraft.txt.7314a301f7}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.grand_chef.title}"
+			x: 3.5d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"19B304A63CE2DBE6"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.abnormals.f}"
+			]
+			id: "159F399D64BDB0F2"
+			optional: true
+			rewards: [
+				{
+					id: "7638C2C60A9F61EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "28C2BE92D85F2457"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1A29D91D3CAF7F12"
+					item: "abnormals_delight:maple_glazed_bacon"
+					type: "item"
+				}
+				{
+					id: "17EAEA6AE8C063B7"
+					item: "abnormals_delight:escargot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.abnormals.title}"
+			x: 0.0d
+			y: 33.5d
+		}
+		{
+			dependencies: [
+				"19B304A63CE2DBE6"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.alexs.f}"
+			]
+			id: "18AD2CB106BAE8C9"
+			optional: true
+			rewards: [
+				{
+					id: "30DA6320F6D3CEA8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D00A6539347E215"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1111CFABA14E68CD"
+					item: "alexsdelight:bison_burger"
+					type: "item"
+				}
+				{
+					id: "742CDC907B0B19E3"
+					item: "alexsdelight:kangaroo_stew"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.alexs.title}"
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"19B304A63CE2DBE6"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.slime.f}"
+			]
+			id: "17A623005747D04C"
+			optional: true
+			rewards: [
+				{
+					id: "13C7573FD242E105"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BFF3C22AB2DAA53"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "14A826615E9C3128"
+					item: "slime_delight:gelatin_candy"
+					type: "item"
+				}
+				{
+					id: "104CAB80B44251A1"
+					item: "slime_delight:magma_cream_pudding"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.slime.title}"
+			x: 0.0d
+			y: 36.5d
+		}
+		{
+			dependencies: [
+				"19B304A63CE2DBE6"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.mais.f}"
+			]
+			id: "12C0CC2D02CF9EAA"
+			optional: true
+			rewards: [
+				{
+					id: "134EC8CF14F24D54"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1318110BD66D7730"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 8L
+					id: "1E5D8151A7335B25"
+					item: "hauntedharvest:corn"
+					type: "item"
+				}
+				{
+					id: "28E2899879BD816F"
+					item: "hauntedharvest:popcorn"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.mais.title}"
+			x: 0.0d
+			y: 38.0d
+		}
+		{
+			dependencies: [
+				"12C0CC2D02CF9EAA"
+			]
+			description: [
+				"{eternalcraft.q.ferme_cuisine.bonbons.f}"
+			]
+			id: "31B1091B8A7F70C3"
+			optional: true
+			rewards: [
+				{
+					id: "1F25D67C09588C8A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5257D23B890BF930"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1F8877BB2D2EFE0C"
+					item: "hauntedharvest:candy_bag"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ferme_cuisine.bonbons.title}"
+			x: 1.75d
+			y: 35.75d
 		}
 	]
 	subtitle: [
-		"Cultiver, cuisiner, bien manger : Farmer's Delight et les mods Let's Do. &7(optionnel)"
+		"{eternalcraft.ch.ferme_cuisine.sub}"
 	]
-	title: "&eFerme et cuisine"
+	title: "{eternalcraft.ch.ferme_cuisine.title}"
 }

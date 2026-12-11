@@ -1,0 +1,948 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alexscaves"
+	group: "163C0F8531403265"
+	icon: "alexscaves:cave_codex"
+	id: "42A66BC2C90B2549"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 0.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 5.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 9.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 12.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 16.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec5}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_6.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 20.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.alexscaves.sec6}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_7.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 24.75d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.alexscaves.carte.f}"
+				""
+				"{eternalcraft.q.alexscaves.carte.i}"
+			]
+			id: "43B58C8DDB13CB25"
+			rewards: [
+				{
+					id: "33DDD5A4F7FFFEA6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18CAF415D5FE6147"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D0EC9D4E6A3B3A4"
+					item: "alexscaves:cave_map"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.carte.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.alexscaves.codex.f}"
+			]
+			id: "255977F34C4EF50D"
+			rewards: [
+				{
+					id: "569BAF29728C202E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11FCF87C31EC5E5F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1D68BABF4523FFE0"
+					item: "alexscaves:cave_codex"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.codex.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"43B58C8DDB13CB25"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.tablette.f}"
+			]
+			id: "13EE6479EF51D2E1"
+			rewards: [
+				{
+					id: "1DC7F877F1C5201E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6E021F2D2E440244"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "71CA2C5FEFFBC997"
+					item: "alexscaves:cave_tablet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.tablette.title}"
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"13EE6479EF51D2E1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.neodyme.f}"
+			]
+			id: "12C5A856CCB0B267"
+			rewards: [
+				{
+					id: "16EC4B6F3205AD0D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D55EC685E027969"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "12073F4662285F97"
+					item: "alexscaves:scarlet_neodymium_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.neodyme.title}"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"12C5A856CCB0B267"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.neodyme_azur.f}"
+			]
+			id: "1B528F91A99EAEA6"
+			rewards: [
+				{
+					id: "30C9962D97FDD18E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3877D8D3140DC9B6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2C123E39A488ED32"
+					item: "alexscaves:azure_neodymium_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.neodyme_azur.title}"
+			x: 1.75d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"12C5A856CCB0B267"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.gant.f}"
+			]
+			id: "1F150A602156B010"
+			rewards: [
+				{
+					id: "17D3E77B93E34FC3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15923239891DEFD7"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1209F4668DC8B572"
+					item: "alexscaves:galena_gauntlet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.gant.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1B528F91A99EAEA6"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.ferrourite.f}"
+			]
+			id: "19891F972B10A70B"
+			optional: true
+			rewards: [
+				{
+					id: "1F0B5138CFC82D07"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "488A3F4E44DC43A6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1DAAD4BCDECB6724"
+					item: "alexscaves:tesla_bulb"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.ferrourite.title}"
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"13EE6479EF51D2E1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.ambre.f}"
+			]
+			id: "15951C1D3C0FA533"
+			rewards: [
+				{
+					id: "1C8F7FE9B6D74D4D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13804AE7119D977E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "10EB1B8CAE8DBA9E"
+					item: "alexscaves:amber"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.ambre.title}"
+			x: 0.0d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"15951C1D3C0FA533"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.viande_dino.f}"
+			]
+			id: "173579B1C144B3E4"
+			rewards: [
+				{
+					id: "16E052B23CE2D31D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D796834EAE5F31D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B126789CCAAA338"
+					item: "alexscaves:cooked_dinosaur_chop"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.viande_dino.title}"
+			x: 1.75d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"173579B1C144B3E4"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.pepite_dino.f}"
+			]
+			id: "6E28B47C3D63B68B"
+			optional: true
+			rewards: [
+				{
+					id: "1164ABD0291603E6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E2AC66DDD040270"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "19A942662746610B"
+					item: "alexscaves:dinosaur_nugget"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.pepite_dino.title}"
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"15951C1D3C0FA533"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.os_primordial.f}"
+			]
+			id: "133EA67B66419143"
+			rewards: [
+				{
+					id: "1980BD2469F5CB88"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DA3856DB63DEB75"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "150E9606E5E7BB0C"
+					item: "alexscaves:heavy_bone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.os_primordial.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"173579B1C144B3E4"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.tremblement.f}"
+			]
+			id: "1BB4B76FCBFF18C8"
+			rewards: [
+				{
+					id: "13567364B234F584"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1741788B4402FE70"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1057F4EE2D6C7D29"
+					title: "{eternalcraft.txt.10397e8b38}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.tremblement.title}"
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"13EE6479EF51D2E1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.uranium.f}"
+			]
+			id: "57078C20907BE1F1"
+			rewards: [
+				{
+					id: "27E7A3505B64D8EE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "136F7603107FA8E6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "47DE45754601A74D"
+					item: "alexscaves:uranium"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.uranium.title}"
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			dependencies: [
+				"57078C20907BE1F1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.combinaison.f}"
+			]
+			id: "18AD82E82A45D9EE"
+			rewards: [
+				{
+					id: "1EBCA702074FEC94"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A2483F14954ADCC"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "180A9558171C2CE9"
+					item: "alexscaves:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "12ED341560293BC0"
+					item: "alexscaves:hazmat_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.combinaison.title}"
+			x: 1.75d
+			y: 12.75d
+		}
+		{
+			dependencies: [
+				"18AD82E82A45D9EE"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.fusil_rayon.f}"
+			]
+			id: "29230EDB224E45B5"
+			rewards: [
+				{
+					id: "458296A4B9563F53"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "45B2371AEDFE7634"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1BB17DE7D4ACEF48"
+					item: "alexscaves:raygun"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.fusil_rayon.title}"
+			x: 3.5d
+			y: 12.75d
+		}
+		{
+			dependencies: [
+				"13EE6479EF51D2E1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.scaphandre.f}"
+			]
+			id: "33BDA4FA1B13C130"
+			rewards: [
+				{
+					id: "1C3136BCF50B66C3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16725D9D1D8138DE"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1CDC171A0126E0E3"
+					item: "alexscaves:diving_helmet"
+					type: "item"
+				}
+				{
+					id: "1B68062FE06B1E44"
+					item: "alexscaves:diving_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.scaphandre.title}"
+			x: 0.0d
+			y: 16.25d
+		}
+		{
+			dependencies: [
+				"33BDA4FA1B13C130"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.sous_marin.f}"
+			]
+			id: "12B34936DADB2EC9"
+			rewards: [
+				{
+					id: "17B0049BB37B632C"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1D4A1F6CFBDBEF85"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3245F2206BBC1881"
+					item: "alexscaves:submarine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.sous_marin.title}"
+			x: 1.75d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"33BDA4FA1B13C130"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.sushi.f}"
+			]
+			id: "72BC4D4A1BA17656"
+			optional: true
+			rewards: [
+				{
+					id: "38761A0B61C0DCBB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1651D71C1520E472"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1D68995D5D93EE1A"
+					item: "alexscaves:deep_sea_sushi_roll"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.sushi.title}"
+			x: 1.75d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"13EE6479EF51D2E1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.galene.f}"
+			]
+			id: "520CCD2C266FC08B"
+			rewards: [
+				{
+					id: "79A80EAA21FEF958"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12C1C3A6C7BCA1CA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "7E81EDAF2137C25C"
+					item: "alexscaves:galena"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.galene.title}"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"520CCD2C266FC08B"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.lambeaux.f}"
+			]
+			id: "1BE537B0AE4A1749"
+			rewards: [
+				{
+					id: "1A2EF37E9B666EFB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17A6BABE7ADDEFCD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "21BE3BE5D916414E"
+					item: "alexscaves:dark_tatters"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.lambeaux.title}"
+			x: 1.75d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"1BE537B0AE4A1749"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.cape_ombre.f}"
+			]
+			id: "12C62F4DB765CF70"
+			rewards: [
+				{
+					id: "4E55567BEF441060"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "17F6CB7929094D0B"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B86F2B832E7EF53"
+					item: "alexscaves:cloak_of_darkness"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.cape_ombre.title}"
+			x: 3.5d
+			y: 19.75d
+		}
+		{
+			dependencies: [
+				"1BE537B0AE4A1749"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.arc_effroi.f}"
+			]
+			id: "1AA610B24896EA06"
+			rewards: [
+				{
+					id: "1381C92BEBC72F4B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15D1AEB6546F450C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "55AAD910B6F7AF6A"
+					item: "alexscaves:dreadbow"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.arc_effroi.title}"
+			x: 3.5d
+			y: 21.25d
+		}
+		{
+			dependencies: [
+				"13EE6479EF51D2E1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.chocolat.f}"
+			]
+			id: "12512FA4AD9B2A3A"
+			rewards: [
+				{
+					id: "127A2EFE94B6B7B0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2BD2D9F214D76812"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "14815E372FF79F12"
+					item: "alexscaves:block_of_chocolate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.chocolat.title}"
+			x: 0.0d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"12512FA4AD9B2A3A"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.caramel.f}"
+			]
+			id: "1B2CC140371F47A1"
+			rewards: [
+				{
+					id: "16BA9810279317D4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "256D50B6DFBADF0E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "345C4813F3330EDC"
+					item: "alexscaves:caramel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.caramel.title}"
+			x: 1.75d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"1B2CC140371F47A1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.four_confiserie.f}"
+			]
+			id: "195329AD36059AA0"
+			optional: true
+			rewards: [
+				{
+					id: "6B76AFD6E97638B9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C6C9076DDE2C73D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "55A6E339AF34C9E4"
+					item: "alexscaves:confection_oven"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.four_confiserie.title}"
+			x: 3.5d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"1F150A602156B010"
+				"1BB4B76FCBFF18C8"
+				"29230EDB224E45B5"
+				"12B34936DADB2EC9"
+				"12C62F4DB765CF70"
+				"1B2CC140371F47A1"
+			]
+			description: [
+				"{eternalcraft.q.alexscaves.speleologue.f}"
+			]
+			id: "18A5324C20C6C881"
+			rewards: [
+				{
+					id: "1CF07E1D649D2BEF"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "16E7445A7504FADF"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6B432B3D508BFA00"
+					title: "{eternalcraft.txt.bb8c995667}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.alexscaves.speleologue.title}"
+			x: 3.5d
+			y: 25.5d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.alexscaves.sub}"
+	]
+	title: "{eternalcraft.ch.alexscaves.title}"
+}

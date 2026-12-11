@@ -2,18 +2,96 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mekanism"
-	group: "2F7BA8F7F01B5866"
+	group: "4492AF370DBB4B4A"
 	icon: "mekanism:metallurgic_infuser"
 	id: "10138904D2605D92"
-	images: [ ]
-	order_index: 4
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 7.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 19.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 26.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec5}"
+			]
+			image: "eternalcraft:textures/quests/soleil_6.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 37.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.mekanism.sec6}"
+			]
+			image: "eternalcraft:textures/quests/soleil_7.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 47.25d
+		}
+	]
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oUn métal bleuté, la base de tout Mekanism."
+				"{eternalcraft.q.mekanism.osmium.f}"
 				""
-				"On le trouve sous terre, comme le fer."
+				"{eternalcraft.q.mekanism.osmium.i}"
 			]
 			id: "2FFB22C0A92AC872"
 			rewards: [
@@ -36,16 +114,16 @@
 					type: "item"
 				}
 			]
-			title: "L'osmium"
+			title: "{eternalcraft.q.mekanism.osmium.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 0.75d
 		}
 		{
 			dependencies: [
 				"2FFB22C0A92AC872"
 			]
 			description: [
-				"&7&oLa machine qui fabrique les alliages de Mekanism. Tout commence ici."
+				"{eternalcraft.q.mekanism.infuseur.f}"
 			]
 			id: "14C553E1A7DC697A"
 			rewards: [
@@ -60,6 +138,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "656C4EAE2CB0E738"
@@ -67,16 +147,16 @@
 					type: "item"
 				}
 			]
-			title: "L'infuseur métallurgique"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.mekanism.infuseur.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"14C553E1A7DC697A"
 			]
 			description: [
-				"&7&oDu fer et du charbon infusés ensemble."
+				"{eternalcraft.q.mekanism.acier.f}"
 			]
 			id: "6CA6685241A29091"
 			rewards: [
@@ -99,16 +179,16 @@
 					type: "item"
 				}
 			]
-			title: "L'acier"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.mekanism.acier.title}"
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"6CA6685241A29091"
 			]
 			description: [
-				"&7&oLe cœur de chaque machine de Mekanism."
+				"{eternalcraft.q.mekanism.boitier.f}"
 			]
 			id: "1C9332BF5C54D493"
 			rewards: [
@@ -130,16 +210,16 @@
 					type: "item"
 				}
 			]
-			title: "Le boîtier en acier"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.mekanism.boitier.title}"
+			x: 5.25d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"14C553E1A7DC697A"
 			]
 			description: [
-				"&7&oUn peu d'osmium, un peu de redstone."
+				"{eternalcraft.q.mekanism.circuit.f}"
 			]
 			id: "12F23FA6A14D5FAE"
 			rewards: [
@@ -162,16 +242,181 @@
 					type: "item"
 				}
 			]
-			title: "Le circuit de base"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.mekanism.circuit.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"14C553E1A7DC697A"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.alliages.f}"
+			]
+			id: "694388C0C8BD66AD"
+			rewards: [
+				{
+					id: "5B780FC0F8128765"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6DAACCADCA4A5C3D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2B198D617CD753E2"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7BE53B32A06DD520"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.alliages.title}"
+			x: 3.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"1C9332BF5C54D493"
 			]
 			description: [
-				"&7&oDe la lave ou du bois, et voilà de l'énergie."
+				"{eternalcraft.q.mekanism.configurateur.f}"
+				""
+				"{eternalcraft.q.mekanism.configurateur.i}"
+			]
+			id: "1EB5F70897384AF7"
+			rewards: [
+				{
+					id: "76AFFCD126600028"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "10FA68DBF312812B"
+					item: "mekanism:configurator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.configurateur.title}"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.concasseur.f}"
+			]
+			id: "1CAA3184AC387190"
+			rewards: [
+				{
+					id: "1162BBB94227881F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E2629BA0717CC5D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "108698620DAD70C3"
+					item: "mekanism:crusher"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.concasseur.title}"
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.four.f}"
+			]
+			id: "41BFC32E3235A7EF"
+			rewards: [
+				{
+					id: "18F020BD7A35E5CB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "35BBA2C914888FBC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DA4E35667BC5E2C"
+					item: "mekanism:energized_smelter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.four.title}"
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.ameliorations.f}"
+			]
+			id: "1DC2601726DF1765"
+			rewards: [
+				{
+					id: "39189366B513BC1B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4F4632076C636245"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "51436170287D9AE4"
+					item: "mekanism:upgrade_speed"
+					type: "item"
+				}
+				{
+					id: "25DDA078BA0E46EA"
+					item: "mekanism:upgrade_energy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.ameliorations.title}"
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.generateur.f}"
 			]
 			id: "157A02FCA5BF35B6"
 			rewards: [
@@ -193,16 +438,16 @@
 					type: "item"
 				}
 			]
-			title: "Le générateur de chaleur"
-			x: 8.0d
-			y: -3.75d
+			title: "{eternalcraft.q.mekanism.generateur.title}"
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: [
 				"157A02FCA5BF35B6"
 			]
 			description: [
-				"&7&oL'énergie voyage de machine en machine."
+				"{eternalcraft.q.mekanism.cable.f}"
 			]
 			id: "169AB3A52F20C8F9"
 			rewards: [
@@ -225,16 +470,16 @@
 					type: "item"
 				}
 			]
-			title: "Les câbles universels"
-			x: 10.0d
-			y: -2.25d
+			title: "{eternalcraft.q.mekanism.cable.title}"
+			x: 1.75d
+			y: 5.75d
 		}
 		{
 			dependencies: [
 				"169AB3A52F20C8F9"
 			]
 			description: [
-				"&7&oPour stocker l'énergie de la journée."
+				"{eternalcraft.q.mekanism.cube.f}"
 			]
 			id: "1363AC97CBD75F09"
 			rewards: [
@@ -256,79 +501,16 @@
 					type: "item"
 				}
 			]
-			title: "Le cube d'énergie"
-			x: 12.0d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"1C9332BF5C54D493"
-				"12F23FA6A14D5FAE"
-			]
-			description: [
-				"&7&oUn minerai, deux lingots. Le premier pas vers la multiplication."
-			]
-			id: "2623370BD2BBBC59"
-			rewards: [
-				{
-					id: "5FFC657C6492929C"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1397B50148464031"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "7C1BF00F46586B3A"
-					item: "mekanism:enrichment_chamber"
-					type: "item"
-				}
-			]
-			title: "La chambre d'enrichissement"
-			x: 8.0d
-			y: -2.25d
-		}
-		{
-			dependencies: [
-				"1C9332BF5C54D493"
-			]
-			description: [
-				"&7&oPour broyer, réduire, recycler."
-			]
-			id: "1CAA3184AC387190"
-			rewards: [
-				{
-					id: "1162BBB94227881F"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "1E2629BA0717CC5D"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "108698620DAD70C3"
-					item: "mekanism:crusher"
-					type: "item"
-				}
-			]
-			title: "Le concasseur"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.mekanism.cube.title}"
+			x: 3.5d
+			y: 6.5d
 		}
 		{
 			dependencies: [
 				"157A02FCA5BF35B6"
 			]
 			description: [
-				"&7&oL'énergie du Soleil, littéralement."
+				"{eternalcraft.q.mekanism.solaire.f}"
 			]
 			id: "1BEB45F42AD3C71F"
 			rewards: [
@@ -350,16 +532,198 @@
 					type: "item"
 				}
 			]
-			title: "Le panneau solaire"
-			x: 10.0d
-			y: -0.75d
+			title: "{eternalcraft.q.mekanism.solaire.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1BEB45F42AD3C71F"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.eolienne.f}"
+			]
+			id: "188BF4A80C5E7901"
+			rewards: [
+				{
+					id: "696E142ABD5C8B60"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "55AE910CBCCA11EB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15A92AA741A94ACE"
+					item: "mekanismgenerators:wind_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.eolienne.title}"
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"157A02FCA5BF35B6"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.bio.f}"
+			]
+			id: "46F85E527346D9DF"
+			optional: true
+			rewards: [
+				{
+					id: "176E09BA4FEBF5CB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15FEC609E773F0F9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "12F12734D34E0209"
+					item: "mekanismgenerators:bio_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.bio.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.gaz.f}"
+			]
+			id: "1925D4DD0D83A63A"
+			rewards: [
+				{
+					id: "178B25A6D5CCC588"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "136C7273BF8C668C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1FB5BA2353AF4956"
+					item: "mekanismgenerators:gas_burning_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.gaz.title}"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1363AC97CBD75F09"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.induction.f}"
+				""
+				"{eternalcraft.q.mekanism.induction.i}"
+			]
+			id: "1B7E4423F12FACFD"
+			rewards: [
+				{
+					id: "761319C37F2685A9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "18116F2110D77965"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 16L
+					id: "167AFA935C672F94"
+					item: "mekanism:induction_casing"
+					type: "item"
+				}
+				{
+					id: "416F3172704E83D0"
+					item: "mekanism:induction_port"
+					type: "item"
+				}
+				{
+					id: "1C7E0635470251D9"
+					item: "mekanism:basic_induction_cell"
+					type: "item"
+				}
+				{
+					id: "154B3B4F6E03D81B"
+					item: "mekanism:basic_induction_provider"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.induction.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+				"12F23FA6A14D5FAE"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.enrichissement.f}"
+			]
+			id: "2623370BD2BBBC59"
+			rewards: [
+				{
+					id: "5FFC657C6492929C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1397B50148464031"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7C1BF00F46586B3A"
+					item: "mekanism:enrichment_chamber"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.enrichissement.title}"
+			x: 0.0d
+			y: 11.5d
 		}
 		{
 			dependencies: [
 				"2623370BD2BBBC59"
 			]
 			description: [
-				"&7&oAvec de l'oxygène, un minerai donne trois lingots."
+				"{eternalcraft.q.mekanism.purification.f}"
 			]
 			id: "2161E4BA59946777"
 			rewards: [
@@ -374,6 +738,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1DE115C0D8817A71"
@@ -381,16 +747,16 @@
 					type: "item"
 				}
 			]
-			title: "La chambre de purification"
-			x: 10.0d
-			y: 0.75d
+			title: "{eternalcraft.q.mekanism.purification.title}"
+			x: 1.75d
+			y: 12.25d
 		}
 		{
 			dependencies: [
 				"12F23FA6A14D5FAE"
 			]
 			description: [
-				"&7&oLe palier suivant."
+				"{eternalcraft.q.mekanism.circuit_avance.f}"
 			]
 			id: "168F7BFD7047EF6B"
 			rewards: [
@@ -413,9 +779,9 @@
 					type: "item"
 				}
 			]
-			title: "Le circuit avancé"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.mekanism.circuit_avance.title}"
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			dependencies: [
@@ -423,7 +789,7 @@
 				"168F7BFD7047EF6B"
 			]
 			description: [
-				"&7&oQuatre lingots par minerai. Les mineurs pleurent de joie."
+				"{eternalcraft.q.mekanism.injection.f}"
 			]
 			id: "1A1D7E04A792CF08"
 			rewards: [
@@ -438,6 +804,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "2EB14BDE93EC0BF0"
@@ -445,16 +813,16 @@
 					type: "item"
 				}
 			]
-			title: "La chambre d'injection chimique"
-			x: 12.0d
-			y: 0.0d
+			title: "{eternalcraft.q.mekanism.injection.title}"
+			x: 3.5d
+			y: 13.0d
 		}
 		{
 			dependencies: [
 				"1A1D7E04A792CF08"
 			]
 			description: [
-				"&7&oCinq lingots par minerai. Le sommet du traitement des minerais."
+				"{eternalcraft.q.mekanism.dissolution.f}"
 			]
 			id: "1C282829E52262A0"
 			rewards: [
@@ -488,16 +856,541 @@
 					type: "item"
 				}
 			]
-			title: "La chaîne complète"
-			x: 14.0d
-			y: 0.0d
+			title: "{eternalcraft.q.mekanism.dissolution.title}"
+			x: 5.25d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"2623370BD2BBBC59"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.usine.f}"
+				""
+				"{eternalcraft.q.mekanism.usine.i}"
+			]
+			id: "1CDB6F1D7D68E01F"
+			rewards: [
+				{
+					id: "2F795A9736FCBAB1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "186A9279456CD4EC"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "422AA8895429425E"
+					item: "mekanism:basic_enriching_factory"
+					type: "item"
+				}
+				{
+					id: "1E023CCF24BA5E3D"
+					item: "mekanism:basic_tier_installer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.usine.title}"
+			x: 1.75d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"1C9332BF5C54D493"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.scie.f}"
+			]
+			id: "7CEDA582A2DAF6EA"
+			optional: true
+			rewards: [
+				{
+					id: "17EAADF770E36EC3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2E6AB6C48D4E15D0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1FC167AEA6A315A8"
+					item: "mekanism:precision_sawmill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.scie.title}"
+			x: 0.0d
+			y: 14.5d
 		}
 		{
 			dependencies: [
 				"168F7BFD7047EF6B"
 			]
 			description: [
-				"&7&oUne pioche, une hache, une pelle et une épée en un seul outil électrique."
+				"{eternalcraft.q.mekanism.separateur.f}"
+			]
+			id: "5E1C4EE89DE15810"
+			rewards: [
+				{
+					id: "198FC82AC7724291"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "428DF0B97EE8293E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1301DDCBC78EF594"
+					item: "mekanism:electrolytic_separator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.separateur.title}"
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.condensateur.f}"
+			]
+			id: "1A1D5CF6E5B03576"
+			rewards: [
+				{
+					id: "1CD1278B1EEA3781"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1907F8D856DFD2F5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A2C7A49B0AE1CCD"
+					item: "mekanism:rotary_condensentrator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.condensateur.title}"
+			x: 1.75d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.evaporation.f}"
+			]
+			id: "17D0656FAD6AEFB4"
+			rewards: [
+				{
+					id: "1476A323FFC7E02C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "119152BE68F30E2A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "18EA1A210C400768"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1DEFA7A21A3AB7F4"
+					item: "mekanism:thermal_evaporation_block"
+					type: "item"
+				}
+				{
+					id: "1DD503230685A955"
+					item: "mekanism:thermal_evaporation_valve"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.evaporation.title}"
+			x: 1.75d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.reaction.f}"
+			]
+			id: "30CBD83AA8D0E6B1"
+			rewards: [
+				{
+					id: "29D79B73C9E9867D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19F1C5640188A721"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "157A6B4363C0C6E3"
+					item: "mekanism:pressurized_reaction_chamber"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.reaction.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"30CBD83AA8D0E6B1"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.pehd.f}"
+			]
+			id: "562F1AF908C9E874"
+			rewards: [
+				{
+					id: "13A3DFF4615E520B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ABA6B536034A0CB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1BB02118F28E8140"
+					item: "mekanism:hdpe_sheet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.pehd.title}"
+			x: 3.5d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.infuseur_chimique.f}"
+			]
+			id: "1D1F6FA6922EC8D1"
+			rewards: [
+				{
+					id: "24ED69BD31C32520"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3DC744BC86D024C9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "51211B8A962FD0A9"
+					item: "mekanism:chemical_infuser"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.infuseur_chimique.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"12F23FA6A14D5FAE"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.transporteur.f}"
+			]
+			id: "1655BB961244CC22"
+			rewards: [
+				{
+					id: "7E21D8AB35B3DC52"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16C346C9322DCC24"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1AF14A4B03F4F0FF"
+					item: "mekanism:basic_logistical_transporter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.transporteur.title}"
+			x: 0.0d
+			y: 25.25d
+		}
+		{
+			dependencies: [
+				"1655BB961244CC22"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.tuyaux.f}"
+			]
+			id: "19F9A65819208724"
+			rewards: [
+				{
+					id: "1481DE1F2A256FB1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6352DC05F58B510B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "12B43900E3A881D2"
+					item: "mekanism:basic_mechanical_pipe"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1E5F98D4327665B9"
+					item: "mekanism:basic_pressurized_tube"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.tuyaux.title}"
+			x: 1.75d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"1655BB961244CC22"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.trieur.f}"
+			]
+			id: "16ACF7F4F462121A"
+			rewards: [
+				{
+					id: "318B7621D7D96ACF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19AECF612085464A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14B7FA60997F4422"
+					item: "mekanism:logistical_sorter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.trieur.title}"
+			x: 1.75d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"29C4542BC1BC9B74"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.teleporteur.f}"
+			]
+			id: "5B59B6A719305B87"
+			rewards: [
+				{
+					id: "7E3110F34D922D2B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7504B6195FC54FBC"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "176478FAA1C10E01"
+					item: "mekanism:teleporter"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "170D403BC533CBC7"
+					item: "mekanism:teleporter_frame"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.teleporteur.title}"
+			x: 0.0d
+			y: 26.75d
+		}
+		{
+			dependencies: [
+				"5B59B6A719305B87"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.teleporteur_portable.f}"
+			]
+			id: "1A9B0FB591875DB8"
+			rewards: [
+				{
+					id: "4E92194BF02A0308"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4D72EF5329BE0B8C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14C2B3DC133A9EC2"
+					item: "mekanism:portable_teleporter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.teleporteur_portable.title}"
+			x: 1.75d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"5B59B6A719305B87"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.enchevetreur.f}"
+			]
+			id: "3A8D6B991E70B523"
+			rewards: [
+				{
+					id: "7242D3228AD48572"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "202F19E9927C67D8"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7C92A219FB52AE65"
+					item: "mekanism:quantum_entangloporter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.enchevetreur.title}"
+			x: 1.75d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"562F1AF908C9E874"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.qio.f}"
+			]
+			id: "178B34D3803D3C16"
+			rewards: [
+				{
+					id: "1B1A264CF564D656"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7264C67F08027AC7"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1294EEFD7D4AFBDF"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1AF2ADA87E938CA8"
+					item: "mekanism:qio_drive_base"
+					type: "item"
+				}
+				{
+					id: "167331C348AC53B0"
+					item: "mekanism:qio_dashboard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.qio.title}"
+			x: 0.0d
+			y: 28.25d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.disassembleur.f}"
 			]
 			id: "266A44C6852C24AB"
 			rewards: [
@@ -512,6 +1405,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1831D8CC7856EBB6"
@@ -519,16 +1414,16 @@
 					type: "item"
 				}
 			]
-			title: "Le désassembleur atomique"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.mekanism.disassembleur.title}"
+			x: 0.0d
+			y: 31.75d
 		}
 		{
 			dependencies: [
 				"168F7BFD7047EF6B"
 			]
 			description: [
-				"&7&oRempli d'hydrogène, il t'emmène dans les airs."
+				"{eternalcraft.q.mekanism.jetpack.f}"
 			]
 			id: "1834D7EFBA5EBAD1"
 			rewards: [
@@ -543,6 +1438,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1E39AF867EF78357"
@@ -550,9 +1447,234 @@
 					type: "item"
 				}
 			]
-			title: "Le jetpack"
-			x: 8.0d
-			y: 2.25d
+			title: "{eternalcraft.q.mekanism.jetpack.title}"
+			x: 0.0d
+			y: 33.25d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.course.f}"
+			]
+			id: "1584CB3393FBE24F"
+			rewards: [
+				{
+					id: "1BDB1E2920345372"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15C26BC15ED5F4F0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11CD774E42754DAE"
+					item: "mekanism:free_runners"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.course.title}"
+			x: 0.0d
+			y: 34.75d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.plongee.f}"
+			]
+			id: "1CD55330791BBA98"
+			optional: true
+			rewards: [
+				{
+					id: "10BAAD348988C2B8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5E61FEF950B10107"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1F7DC430A7F8FC10"
+					item: "mekanism:scuba_mask"
+					type: "item"
+				}
+				{
+					id: "157F1488FB346813"
+					item: "mekanism:scuba_tank"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.plongee.title}"
+			x: 0.0d
+			y: 36.25d
+		}
+		{
+			dependencies: [
+				"29C4542BC1BC9B74"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.hazmat.f}"
+			]
+			id: "3CC55B6261BE7AB1"
+			rewards: [
+				{
+					id: "10985A557E21DD03"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "48ED1DFA81B00812"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19E53DB4A1B0D3BD"
+					item: "mekanism:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "1E36A01EA7B33BAE"
+					item: "mekanism:hazmat_gown"
+					type: "item"
+				}
+				{
+					id: "75C2CFD80B4E5F73"
+					item: "mekanism:hazmat_pants"
+					type: "item"
+				}
+				{
+					id: "54CEF241D9B0F731"
+					item: "mekanism:hazmat_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.hazmat.title}"
+			x: 1.75d
+			y: 37.0d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.robit.f}"
+			]
+			id: "22D88C84ABE56C6E"
+			optional: true
+			rewards: [
+				{
+					id: "251AF8CA74E2CD51"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "26A4F70185C30B9D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "102319F9B2BAD8FA"
+					item: "mekanism:robit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.robit.title}"
+			x: 0.0d
+			y: 37.75d
+		}
+		{
+			dependencies: [
+				"6CA6685241A29091"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.outils_osmium.f}"
+			]
+			id: "1441A0053C48993E"
+			optional: true
+			rewards: [
+				{
+					id: "11854BB1727A6341"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14BB931D1278C3C2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6B607634234C69B5"
+					item: "mekanismtools:osmium_paxel"
+					type: "item"
+				}
+				{
+					id: "12B174B28A409A63"
+					item: "mekanismtools:refined_obsidian_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.outils_osmium.title}"
+			x: 0.0d
+			y: 39.25d
+		}
+		{
+			dependencies: [
+				"12F23FA6A14D5FAE"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.additions.f}"
+			]
+			id: "1ADBA0D950DDB3D2"
+			optional: true
+			rewards: [
+				{
+					id: "194F1358124960AD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1959095D2664378B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1C095B2CBA43B0DC"
+					item: "mekanismadditions:walkie_talkie"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "303AB320101C377C"
+					item: "mekanismadditions:glow_panel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.additions.title}"
+			x: 0.0d
+			y: 40.75d
 		}
 		{
 			dependencies: [
@@ -560,7 +1682,7 @@
 				"1363AC97CBD75F09"
 			]
 			description: [
-				"&7&oIl creuse un immense trou à ta place, et ne garde que ce que tu veux."
+				"{eternalcraft.q.mekanism.mineur.f}"
 			]
 			id: "1CA9C3D347C80AEB"
 			rewards: [
@@ -584,16 +1706,16 @@
 					type: "item"
 				}
 			]
-			title: "Le mineur numérique"
-			x: 16.0d
-			y: 0.0d
+			title: "{eternalcraft.q.mekanism.mineur.title}"
+			x: 0.0d
+			y: 42.25d
 		}
 		{
 			dependencies: [
 				"168F7BFD7047EF6B"
 			]
 			description: [
-				"&7&oToujours plus haut."
+				"{eternalcraft.q.mekanism.circuit_elite.f}"
 			]
 			id: "29C4542BC1BC9B74"
 			rewards: [
@@ -608,6 +1730,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					count: 2L
@@ -616,16 +1740,16 @@
 					type: "item"
 				}
 			]
-			title: "Le circuit d'élite"
-			x: 8.0d
-			y: 3.75d
+			title: "{eternalcraft.q.mekanism.circuit_elite.title}"
+			x: 0.0d
+			y: 43.75d
 		}
 		{
 			dependencies: [
 				"29C4542BC1BC9B74"
 			]
 			description: [
-				"&7&oLe cerveau des machines les plus puissantes."
+				"{eternalcraft.q.mekanism.circuit_ultime.f}"
 			]
 			id: "20C173F19070C14C"
 			rewards: [
@@ -649,9 +1773,80 @@
 					type: "item"
 				}
 			]
-			title: "&6Le circuit ultime"
-			x: 10.0d
-			y: 2.25d
+			title: "{eternalcraft.q.mekanism.circuit_ultime.title}"
+			x: 1.75d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"20C173F19070C14C"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.station.f}"
+			]
+			id: "1DFEEB1C6812E3AE"
+			rewards: [
+				{
+					id: "1FF8BDA2BDDBC9C3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3207744A89EDB51C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "16BF36764D575DEE"
+					item: "mekanism:modification_station"
+					type: "item"
+				}
+				{
+					id: "6220872DEA998644"
+					item: "mekanism:module_base"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.station.title}"
+			x: 3.5d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"1DFEEB1C6812E3AE"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.meka_outil.f}"
+			]
+			id: "1E85D1EB6471AC49"
+			rewards: [
+				{
+					id: "1D9D679DBE9B28E9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1192F91B0B08BEAA"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1BD2A437556C80EA"
+					item: "mekanism:meka_tool"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.meka_outil.title}"
+			x: 5.25d
+			y: 37.75d
 		}
 		{
 			dependencies: [
@@ -659,7 +1854,7 @@
 				"1834D7EFBA5EBAD1"
 			]
 			description: [
-				"&7&oL'armure la plus avancée de Mekanism. Avec elle, plus rien ne t'arrête."
+				"{eternalcraft.q.mekanism.mekasuit.f}"
 			]
 			id: "1D3FCF5342B7F7D8"
 			rewards: [
@@ -698,13 +1893,340 @@
 					type: "item"
 				}
 			]
-			title: "&6La MekaSuit"
-			x: 12.0d
-			y: 1.5d
+			title: "{eternalcraft.q.mekanism.mekasuit.title}"
+			x: 3.5d
+			y: 37.0d
+		}
+		{
+			dependencies: [
+				"1B7E4423F12FACFD"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.turbine.f}"
+			]
+			id: "213057252DB3BB90"
+			rewards: [
+				{
+					id: "110A77245C17D340"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "108BC7CEF98329F7"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 16L
+					id: "6AEB4B5CFE3DE7F5"
+					item: "mekanismgenerators:turbine_casing"
+					type: "item"
+				}
+				{
+					id: "1A1466CB6A909905"
+					item: "mekanismgenerators:turbine_rotor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1E341D77BF61C13C"
+					item: "mekanismgenerators:turbine_blade"
+					type: "item"
+				}
+				{
+					id: "33E8C9CA284EA8E4"
+					item: "mekanismgenerators:rotational_complex"
+					type: "item"
+				}
+				{
+					id: "63F130D5453C4DD7"
+					item: "mekanismgenerators:electromagnetic_coil"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.turbine.title}"
+			x: 0.0d
+			y: 47.25d
+		}
+		{
+			dependencies: [
+				"213057252DB3BB90"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.chaudiere.f}"
+			]
+			id: "35BE7AB1B91AB97D"
+			optional: true
+			rewards: [
+				{
+					id: "58FDE1FFC2C20AD0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "110550683641C6DE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 16L
+					id: "185D8785B7D13CF3"
+					item: "mekanism:boiler_casing"
+					type: "item"
+				}
+				{
+					id: "4712F1A7B9C4DA21"
+					item: "mekanism:boiler_valve"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.chaudiere.title}"
+			x: 1.75d
+			y: 46.5d
+		}
+		{
+			dependencies: [
+				"3CC55B6261BE7AB1"
+				"213057252DB3BB90"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.fission.f}"
+				""
+				"{eternalcraft.q.mekanism.fission.i}"
+			]
+			id: "450FD4F2B4192C24"
+			rewards: [
+				{
+					id: "7809CDE1AECE37FF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1886A5593765EC18"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "1E6A0382D482369D"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					id: "14DB2C5CF1AACC06"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					id: "1665B9FF1F3FC390"
+					item: "mekanismgenerators:control_rod_assembly"
+					type: "item"
+				}
+				{
+					id: "5D9A18DAE2296443"
+					item: "mekanismgenerators:fission_reactor_port"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.fission.title}"
+			x: 1.75d
+			y: 48.0d
+		}
+		{
+			dependencies: [
+				"450FD4F2B4192C24"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.centrifugeuse.f}"
+			]
+			id: "48B8D95E01F88E25"
+			rewards: [
+				{
+					id: "1311B6170A83F9BB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11BFAE89E051DA45"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13DEFC8C0D2C20C9"
+					item: "mekanism:isotopic_centrifuge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.centrifugeuse.title}"
+			x: 3.5d
+			y: 46.5d
+		}
+		{
+			dependencies: [
+				"48B8D95E01F88E25"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.sps.f}"
+			]
+			id: "7962AB82AD302E11"
+			rewards: [
+				{
+					id: "3E03A2EF7B26CB22"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "11BF9C8978D4A266"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 16L
+					id: "24EBBD0A351CA248"
+					item: "mekanism:sps_casing"
+					type: "item"
+				}
+				{
+					id: "295E6DC1DE05CAA5"
+					item: "mekanism:sps_port"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.sps.title}"
+			x: 5.25d
+			y: 47.25d
+		}
+		{
+			dependencies: [
+				"7962AB82AD302E11"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.antimatiere.f}"
+			]
+			id: "2FC4316404FD035B"
+			rewards: [
+				{
+					id: "427DA64ACB723216"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "32EAE3781F0D83A2"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C9DE3E39590298A"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.antimatiere.title}"
+			x: 7.0d
+			y: 47.25d
+		}
+		{
+			dependencies: [
+				"450FD4F2B4192C24"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.fusion.f}"
+			]
+			id: "118978ACFC21C8F0"
+			rewards: [
+				{
+					id: "1A0D78DF0D7A43D0"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1D7526FAF6D43AA6"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "11E46911400E5F90"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "533912C4A0B1E593"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					type: "item"
+				}
+				{
+					id: "5D2E944B5BA2087D"
+					item: "mekanismgenerators:laser_focus_matrix"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.fusion.title}"
+			x: 3.5d
+			y: 48.0d
+		}
+		{
+			dependencies: [
+				"2FC4316404FD035B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.nucleosynthetiseur.f}"
+			]
+			id: "13DB62C05215CAB5"
+			optional: true
+			rewards: [
+				{
+					id: "17406A3E636144A2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "102C1E5FCA21F734"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "120DD326E00301FF"
+					item: "mekanism:antiprotonic_nucleosynthesizer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.nucleosynthetiseur.title}"
+			x: 8.75d
+			y: 47.25d
 		}
 	]
 	subtitle: [
-		"Minerais multipliés, énergie, et machines de plus en plus folles."
+		"{eternalcraft.ch.mekanism.sub}"
 	]
-	title: "&6Mekanism"
+	title: "{eternalcraft.ch.mekanism.title}"
 }

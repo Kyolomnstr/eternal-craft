@@ -5,13 +5,71 @@
 	group: "620FFB7AAF03AF9B"
 	icon: "embers:ember_crystal"
 	id: "104E84B2CD013B65"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.embers.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.embers.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.embers.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 15.25d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oDe petits cristaux chauds, trouvés dans les ruines et dans le minerai de braise."
+				"{eternalcraft.q.embers.codex.f}"
+			]
+			id: "1F5981D6CE846DAA"
+			rewards: [
+				{
+					id: "1762F0CB1EA117D9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "14A17505A3BA2263"
+					item: "embers:ancient_codex"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.codex.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.embers.eclat.f}"
 			]
 			id: "1B1E0D05ABC95721"
 			rewards: [
@@ -34,13 +92,13 @@
 					type: "item"
 				}
 			]
-			title: "Les éclats de braise"
+			title: "{eternalcraft.q.embers.eclat.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oL'argile qui résiste à la chaleur des braises."
+				"{eternalcraft.q.embers.caminite.f}"
 			]
 			id: "4A56AF7370CB5370"
 			rewards: [
@@ -63,9 +121,38 @@
 					type: "item"
 				}
 			]
-			title: "La caminite"
+			title: "{eternalcraft.q.embers.caminite.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.embers.plomb.f}"
+			]
+			id: "118ADC845FD4D5B9"
+			rewards: [
+				{
+					id: "4434770A54AE7322"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1780CDE32325F8DE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "125A5F206B07B383"
+					item: "embers:lead_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.plomb.title}"
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -73,7 +160,7 @@
 				"4A56AF7370CB5370"
 			]
 			description: [
-				"&7&oIl libère l'énergie des cristaux."
+				"{eternalcraft.q.embers.activateur.f}"
 			]
 			id: "1960A7E0201C7225"
 			rewards: [
@@ -88,6 +175,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1A9448E6DE66949E"
@@ -95,16 +184,114 @@
 					type: "item"
 				}
 			]
-			title: "L'activateur de braises"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.embers.activateur.title}"
+			x: 1.75d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"1960A7E0201C7225"
 			]
 			description: [
-				"&7&oLes minerais deviennent du métal liquide."
+				"{eternalcraft.q.embers.emetteur.f}"
+			]
+			id: "4DDD9B0C3158D3B3"
+			rewards: [
+				{
+					id: "75393ABC07366C91"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BABAB03627A5DC0"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "16EFE9016840ACE7"
+					item: "embers:ember_emitter"
+					type: "item"
+				}
+				{
+					id: "740DE9EA7F74DC0A"
+					item: "embers:ember_receiver"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.emetteur.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1960A7E0201C7225"
+			]
+			description: [
+				"{eternalcraft.q.embers.foreuse.f}"
+			]
+			id: "760C489B9C08B338"
+			rewards: [
+				{
+					id: "11020A6516761C27"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BFDE6648CEF118B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7F76159F54ECC195"
+					item: "embers:ember_bore"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.foreuse.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4DDD9B0C3158D3B3"
+			]
+			description: [
+				"{eternalcraft.q.embers.cellule.f}"
+			]
+			id: "12829A48862ABF82"
+			rewards: [
+				{
+					id: "58CF77D4F4385CF2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "115277EB31451735"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "35057B451B45F627"
+					item: "embers:copper_cell"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.cellule.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1960A7E0201C7225"
+			]
+			description: [
+				"{eternalcraft.q.embers.fondoir.f}"
 			]
 			id: "1A7926762B950098"
 			rewards: [
@@ -126,16 +313,16 @@
 					type: "item"
 				}
 			]
-			title: "Le fondoir"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.embers.fondoir.title}"
+			x: 0.0d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"1A7926762B950098"
 			]
 			description: [
-				"&7&oLe métal liquide prend forme."
+				"{eternalcraft.q.embers.emboutisseuse.f}"
 			]
 			id: "486061EF846BDCAE"
 			rewards: [
@@ -157,16 +344,47 @@
 					type: "item"
 				}
 			]
-			title: "L'emboutisseuse"
-			x: 6.0d
-			y: 0.0d
+			title: "{eternalcraft.q.embers.emboutisseuse.title}"
+			x: 1.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1A7926762B950098"
+			]
+			description: [
+				"{eternalcraft.q.embers.melangeur.f}"
+			]
+			id: "1CA43FFE6DAEF580"
+			rewards: [
+				{
+					id: "1CE9B135DEC4F81E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FC6CDFCDF343A4D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1CA2C1D96F220C19"
+					item: "embers:mixer_centrifuge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.melangeur.title}"
+			x: 1.75d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"486061EF846BDCAE"
 			]
 			description: [
-				"&7&oUn alliage couleur de lever du jour. Même la Lune a besoin d'un peu d'aube."
+				"{eternalcraft.q.embers.dawnstone.f}"
 			]
 			id: "1D766899E5FF89D0"
 			rewards: [
@@ -181,6 +399,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					count: 8L
@@ -189,16 +409,16 @@
 					type: "item"
 				}
 			]
-			title: "La pierre d'aube"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.embers.dawnstone.title}"
+			x: 3.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
 				"486061EF846BDCAE"
 			]
 			description: [
-				"&7&oPour améliorer les outils avec des braises."
+				"{eternalcraft.q.embers.marteau.f}"
 			]
 			id: "353A9879D20432C7"
 			rewards: [
@@ -220,16 +440,85 @@
 					type: "item"
 				}
 			]
-			title: "Le marteau du bricoleur"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.embers.marteau.title}"
+			x: 3.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"1D766899E5FF89D0"
 			]
 			description: [
-				"&7&oUn cristal plein de chaleur ancienne."
+				"{eternalcraft.q.embers.enclume.f}"
+			]
+			id: "17AB101399948315"
+			rewards: [
+				{
+					id: "1DE7BEA21FC3FF76"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12FADCB9BDA82348"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19FAE2500922E103"
+					item: "embers:dawnstone_anvil"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.enclume.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1D766899E5FF89D0"
+			]
+			description: [
+				"{eternalcraft.q.embers.outils_aube.f}"
+			]
+			id: "411D47713355C04C"
+			optional: true
+			rewards: [
+				{
+					id: "169EB87743D41EDD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "43290FEABEC413DE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "19CD55425C732943"
+					item: "embers:dawnstone_pickaxe"
+					type: "item"
+				}
+				{
+					id: "18DFA79FE58E3A65"
+					item: "embers:dawnstone_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.outils_aube.title}"
+			x: 5.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1D766899E5FF89D0"
+			]
+			description: [
+				"{eternalcraft.q.embers.cristal.f}"
 			]
 			id: "1E48ECB3876A095A"
 			rewards: [
@@ -254,13 +543,325 @@
 					type: "item"
 				}
 			]
-			title: "&9Le cristal de braise"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.embers.cristal.title}"
+			x: 5.25d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1B1E0D05ABC95721"
+			]
+			description: [
+				"{eternalcraft.q.embers.golem.f}"
+			]
+			id: "1328DE6965472E2D"
+			rewards: [
+				{
+					id: "328CBA3F788760F8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "236505D318836416"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "embers:ancient_golem"
+					id: "11863D232DBD87A2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.embers.golem.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1328DE6965472E2D"
+			]
+			description: [
+				"{eternalcraft.q.embers.coeur.f}"
+			]
+			id: "1AE8DCDD5165240D"
+			rewards: [
+				{
+					id: "14DF0567CBCF01C0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2095035476C85DE0"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "136D098A1809D8FF"
+					item: "embers:ancient_motive_core"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.coeur.title}"
+			x: 1.75d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"1D766899E5FF89D0"
+			]
+			description: [
+				"{eternalcraft.q.embers.alchimie.f}"
+			]
+			id: "1AB9A116AD405F8E"
+			rewards: [
+				{
+					id: "1E39D9C7EECE0930"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2DE928E0814EEE3A"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "12118D90BC997EF1"
+					item: "embers:alchemy_tablet"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "79FAFF4B95113604"
+					item: "embers:alchemy_pedestal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.alchimie.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1AB9A116AD405F8E"
+			]
+			description: [
+				"{eternalcraft.q.embers.forge_infernale.f}"
+			]
+			id: "161B5D80035C0259"
+			rewards: [
+				{
+					id: "1C9B2FAC402432C2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "126E0F052820B352"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7DE7668AEDE394EE"
+					item: "embers:inferno_forge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.forge_infernale.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1AB9A116AD405F8E"
+			]
+			description: [
+				"{eternalcraft.q.embers.cape.f}"
+			]
+			id: "15D0410CA2C62DE2"
+			optional: true
+			rewards: [
+				{
+					id: "1FDBAC6DD6BD5CA4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15B34187B929D94E"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1F846457CBFD25D1"
+					item: "embers:ashen_cloak"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.cape.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1AB9A116AD405F8E"
+			]
+			description: [
+				"{eternalcraft.q.embers.baton.f}"
+			]
+			id: "158323D81B6DA294"
+			optional: true
+			rewards: [
+				{
+					id: "4854E5A368F852B3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2006E7B72ABE5B58"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1387F6495D5DFBB5"
+					item: "embers:cinder_staff"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.baton.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"161B5D80035C0259"
+			]
+			description: [
+				"{eternalcraft.q.embers.rayon.f}"
+			]
+			id: "11B794761EC3BA3F"
+			optional: true
+			rewards: [
+				{
+					id: "5EE37FDADD5E1B3F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "122C9C81DAE2FD26"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "13A1F9CC7B1F7353"
+					item: "embers:blazing_ray"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.rayon.title}"
+			x: 3.5d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"161B5D80035C0259"
+			]
+			description: [
+				"{eternalcraft.q.embers.pioche.f}"
+			]
+			id: "1457F7AF6A50DD1C"
+			optional: true
+			rewards: [
+				{
+					id: "3574854674733254"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13BB071171596514"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1850B70F2175F315"
+					item: "embers:clockwork_pickaxe"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.pioche.title}"
+			x: 3.5d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"161B5D80035C0259"
+			]
+			description: [
+				"{eternalcraft.q.embers.reacteur.f}"
+			]
+			id: "1FD8EF3A7ED1D687"
+			rewards: [
+				{
+					id: "1265FD9722F841A8"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3C798AAB03C2F46D"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "124E0EF1DE4BD8E7"
+					item: "embers:ignem_reactor"
+					type: "item"
+				}
+				{
+					id: "14C7068E46D535B1"
+					item: "embers:catalysis_chamber"
+					type: "item"
+				}
+				{
+					id: "2EFED60E4E198CBF"
+					item: "embers:combustion_chamber"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.embers.reacteur.title}"
+			x: 3.5d
+			y: 16.75d
 		}
 	]
 	subtitle: [
-		"L'énergie des braises anciennes, héritée d'une civilisation disparue. &7(optionnel)"
+		"{eternalcraft.ch.embers.sub}"
 	]
-	title: "&9Embers"
+	title: "{eternalcraft.ch.embers.title}"
 }

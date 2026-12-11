@@ -2,18 +2,63 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "pneumaticcraft"
-	group: "2F7BA8F7F01B5866"
+	group: "4492AF370DBB4B4A"
 	icon: "pneumaticcraft:pressure_tube"
 	id: "156BF6F681F7E14E"
-	images: [ ]
-	order_index: 7
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.pneumaticcraft.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.pneumaticcraft.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 6.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.pneumaticcraft.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.pneumaticcraft.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 19.5d
+		}
+	]
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oFais exploser du fer avec de la TNT. Oui, vraiment."
+				"{eternalcraft.q.pneumaticcraft.fer_comprime.f}"
 				""
-				"Jette des lingots au sol et fais exploser de la TNT à côté."
+				"{eternalcraft.q.pneumaticcraft.fer_comprime.i}"
 			]
 			id: "5FBBC087D685DA56"
 			rewards: [
@@ -36,16 +81,16 @@
 					type: "item"
 				}
 			]
-			title: "Le fer comprimé"
+			title: "{eternalcraft.q.pneumaticcraft.fer_comprime.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"5FBBC087D685DA56"
 			]
 			description: [
-				"&7&oIl brûle du combustible et comprime l'air."
+				"{eternalcraft.q.pneumaticcraft.compresseur.f}"
 			]
 			id: "1356FDE6118F8BB6"
 			rewards: [
@@ -67,16 +112,16 @@
 					type: "item"
 				}
 			]
-			title: "Le compresseur à air"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.pneumaticcraft.compresseur.title}"
+			x: 1.75d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"1356FDE6118F8BB6"
 			]
 			description: [
-				"&7&oL'air circule, la pression monte."
+				"{eternalcraft.q.pneumaticcraft.tube.f}"
 			]
 			id: "57D21E63B26E57C8"
 			rewards: [
@@ -99,16 +144,16 @@
 					type: "item"
 				}
 			]
-			title: "Les tubes de pression"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.pneumaticcraft.tube.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"57D21E63B26E57C8"
 			]
 			description: [
-				"&7&oPour ne jamais dépasser la pression de rupture."
+				"{eternalcraft.q.pneumaticcraft.jauge.f}"
 			]
 			id: "1329D68ABAA0D11F"
 			rewards: [
@@ -130,16 +175,148 @@
 					type: "item"
 				}
 			]
-			title: "Le manomètre"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.pneumaticcraft.jauge.title}"
+			x: 5.25d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"57D21E63B26E57C8"
 			]
 			description: [
-				"&7&oSous pression, les objets se transforment."
+				"{eternalcraft.q.pneumaticcraft.cle.f}"
+			]
+			id: "16D87A91677F485A"
+			rewards: [
+				{
+					id: "11F074724393D707"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "130FE31F138AC21E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19996661DD5E0ACE"
+					item: "pneumaticcraft:pneumatic_wrench"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.cle.title}"
+			x: 5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"57D21E63B26E57C8"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.tube_avance.f}"
+			]
+			id: "580E97575DAA611A"
+			rewards: [
+				{
+					id: "310E02DF39C8FF2C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "195BB568DA1A70E4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1C711DC723CB621C"
+					item: "pneumaticcraft:reinforced_pressure_tube"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.tube_avance.title}"
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"580E97575DAA611A"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.compresseur_avance.f}"
+			]
+			id: "1A81407D2D20DB90"
+			rewards: [
+				{
+					id: "10FD62D751BE60D4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A9904D7C2690CD1"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1B549FF8F5FD8453"
+					item: "pneumaticcraft:advanced_air_compressor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.compresseur_avance.title}"
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1A81407D2D20DB90"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.chaleur.f}"
+			]
+			id: "1F6FF006BB7E6A28"
+			rewards: [
+				{
+					id: "1086B978E7440876"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "179D4B9C995E7C5A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1183DC3FDC4BF261"
+					item: "pneumaticcraft:heat_sink"
+					type: "item"
+				}
+				{
+					id: "11CB028814113651"
+					item: "pneumaticcraft:vortex_tube"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.chaleur.title}"
+			x: 8.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"57D21E63B26E57C8"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.chambre.f}"
 			]
 			id: "15E7E61DECEA3021"
 			rewards: [
@@ -154,6 +331,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					count: 20L
@@ -167,16 +346,48 @@
 					type: "item"
 				}
 			]
-			title: "La chambre de pression"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.pneumaticcraft.chambre.title}"
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: [
 				"15E7E61DECEA3021"
 			]
 			description: [
-				"&7&oLe matériau de toute l'électronique."
+				"{eternalcraft.q.pneumaticcraft.interface.f}"
+			]
+			id: "10454E90093D0A02"
+			rewards: [
+				{
+					id: "125A6DBD89F9AB5A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1493CDEE5A754595"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1F1DB8E565DCEEEE"
+					item: "pneumaticcraft:pressure_chamber_interface"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.interface.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"15E7E61DECEA3021"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.plastique.f}"
 			]
 			id: "5DA5E3E6A641BDCB"
 			rewards: [
@@ -199,16 +410,52 @@
 					type: "item"
 				}
 			]
-			title: "Le plastique"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.pneumaticcraft.plastique.title}"
+			x: 1.75d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"5DA5E3E6A641BDCB"
 			]
 			description: [
-				"&7&oGravé à l'acide, assemblé avec soin. La base des drones."
+				"{eternalcraft.q.pneumaticcraft.gravure.f}"
+			]
+			id: "63FDE30F2EA08501"
+			rewards: [
+				{
+					id: "1199D0A6CCEF2964"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6702C0884C873CF3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "148BA7E2F76A31A8"
+					item: "pneumaticcraft:uv_light_box"
+					type: "item"
+				}
+				{
+					id: "19A2794E4819D904"
+					item: "pneumaticcraft:etching_tank"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.gravure.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"5DA5E3E6A641BDCB"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.circuit.f}"
 			]
 			id: "17BA65D123967C65"
 			rewards: [
@@ -223,6 +470,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1396E106D3790C94"
@@ -230,16 +479,135 @@
 					type: "item"
 				}
 			]
-			title: "Le circuit imprimé"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.pneumaticcraft.circuit.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"63FDE30F2EA08501"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.transistor.f}"
+			]
+			id: "107FC3FCACF40D3F"
+			rewards: [
+				{
+					id: "582D03D7D3EB7914"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "439B3DC6BA60CDEC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "16125E1DD730D319"
+					item: "pneumaticcraft:transistor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3077055F44004FA0"
+					item: "pneumaticcraft:capacitor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.transistor.title}"
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"17BA65D123967C65"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.assemblage.f}"
+			]
+			id: "244C6598ECE41610"
+			rewards: [
+				{
+					id: "17C6A70BEFC94389"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1ABF91D0C904936A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F13CEA310963DD7"
+					item: "pneumaticcraft:assembly_controller"
+					type: "item"
+				}
+				{
+					id: "1791DAA4CBC22637"
+					item: "pneumaticcraft:assembly_platform"
+					type: "item"
+				}
+				{
+					id: "7D4834E895D9D174"
+					item: "pneumaticcraft:assembly_drill"
+					type: "item"
+				}
+				{
+					id: "12DBD5D72BA4D47C"
+					item: "pneumaticcraft:assembly_laser"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.assemblage.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1356FDE6118F8BB6"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.petrole.f}"
+				""
+				"{eternalcraft.q.pneumaticcraft.petrole.i}"
+			]
+			id: "1C22C707CB232E2B"
+			rewards: [
+				{
+					id: "2C9B61719452ABAF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13A67D6EACFF4ECD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18918A6E1940E27C"
+					item: "pneumaticcraft:oil_bucket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.petrole.title}"
+			x: 0.0d
+			y: 10.75d
 		}
 		{
 			dependencies: [
 				"15E7E61DECEA3021"
 			]
 			description: [
-				"&7&oLe pétrole devient diesel, kérosène, essence."
+				"{eternalcraft.q.pneumaticcraft.raffinerie.f}"
 			]
 			id: "119858F55EEFAEDC"
 			rewards: [
@@ -254,6 +622,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "12F9F457D7FEEE0D"
@@ -261,16 +631,111 @@
 					type: "item"
 				}
 			]
-			title: "La raffinerie"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.pneumaticcraft.raffinerie.title}"
+			x: 0.0d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"119858F55EEFAEDC"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.usine_thermo.f}"
+			]
+			id: "1E25202E576169BF"
+			rewards: [
+				{
+					id: "16A6C604D4F40618"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DD8513BDFE49910"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "721E4B8EB14BB4C6"
+					item: "pneumaticcraft:thermopneumatic_processing_plant"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.usine_thermo.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"119858F55EEFAEDC"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.compresseur_liquide.f}"
+			]
+			id: "18DFDDF0A03553AE"
+			rewards: [
+				{
+					id: "10CC6210D071997B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19DA145BB650EEF8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12EAF1730D683784"
+					item: "pneumaticcraft:liquid_compressor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.compresseur_liquide.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"119858F55EEFAEDC"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.lampe.f}"
+			]
+			id: "1C038758EB4CCE2D"
+			optional: true
+			rewards: [
+				{
+					id: "1CFC36E6DC5E2EA9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11F775C9052C72FA"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1105B6C206926853"
+					item: "pneumaticcraft:kerosene_lamp"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.lampe.title}"
+			x: 1.75d
+			y: 13.0d
 		}
 		{
 			dependencies: [
 				"17BA65D123967C65"
 			]
 			description: [
-				"&7&oUn petit robot volant que tu programmes toi-même. Il travaille pendant que tu dors."
+				"{eternalcraft.q.pneumaticcraft.drone.f}"
 			]
 			id: "105820D1D071D831"
 			rewards: [
@@ -299,16 +764,16 @@
 					type: "item"
 				}
 			]
-			title: "&6Le drone"
-			x: 12.0d
-			y: -0.75d
+			title: "{eternalcraft.q.pneumaticcraft.drone.title}"
+			x: 0.0d
+			y: 18.0d
 		}
 		{
 			dependencies: [
 				"17BA65D123967C65"
 			]
 			description: [
-				"&7&oIl voit les minerais, les monstres et les objets à travers les murs."
+				"{eternalcraft.q.pneumaticcraft.casque.f}"
 			]
 			id: "1B74EF7FF403A992"
 			optional: true
@@ -324,6 +789,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "69834A1D318E2F86"
@@ -331,13 +798,372 @@
 					type: "item"
 				}
 			]
-			title: "Le casque pneumatique"
-			x: 12.0d
-			y: 0.75d
+			title: "{eternalcraft.q.pneumaticcraft.casque.title}"
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"1356FDE6118F8BB6"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.station_charge.f}"
+			]
+			id: "49C9BBF9CF8EF990"
+			rewards: [
+				{
+					id: "3C5D42B6D8BAF54F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "390BCFC3B13E144A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "532B6172AD6C60D6"
+					item: "pneumaticcraft:charging_station"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.station_charge.title}"
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"1B74EF7FF403A992"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.armure.f}"
+			]
+			id: "586ECC4057D9BE78"
+			rewards: [
+				{
+					id: "59FF16C46DF85BC1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A6EF0C3AC3E69E2"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C8C66604CDA2323"
+					item: "pneumaticcraft:pneumatic_chestplate"
+					type: "item"
+				}
+				{
+					id: "1D1B552F5D188707"
+					item: "pneumaticcraft:pneumatic_leggings"
+					type: "item"
+				}
+				{
+					id: "1415379433E379C7"
+					item: "pneumaticcraft:pneumatic_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.armure.title}"
+			x: 1.75d
+			y: 18.75d
+		}
+		{
+			dependencies: [
+				"586ECC4057D9BE78"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.bottes.f}"
+			]
+			id: "16E46C53683A8D00"
+			rewards: [
+				{
+					id: "25BB4E9DC72DE140"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15C23E6C9453F573"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "101C0159E1CBCAD6"
+					item: "pneumaticcraft:jet_boots_upgrade_1"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.bottes.title}"
+			x: 3.5d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"49C9BBF9CF8EF990"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.marteau_piqueur.f}"
+			]
+			id: "442D4CFF3329064B"
+			rewards: [
+				{
+					id: "4A4CFC117E085178"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "112D46D9D3EAC7D2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B62B4AB76E9785A"
+					item: "pneumaticcraft:jackhammer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.marteau_piqueur.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"105820D1D071D831"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.logistique.f}"
+			]
+			id: "186D3788BFAE1720"
+			rewards: [
+				{
+					id: "1A21BE824D3AC86F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "61F52967173E1DAB"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "50765A9EA09A6645"
+					item: "pneumaticcraft:logistics_drone"
+					type: "item"
+				}
+				{
+					id: "21946CC416905C94"
+					item: "pneumaticcraft:logistics_frame_requester"
+					type: "item"
+				}
+				{
+					id: "18A3B34DF552F2DE"
+					item: "pneumaticcraft:logistics_frame_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.logistique.title}"
+			x: 1.75d
+			y: 15.75d
+		}
+		{
+			dependencies: [
+				"105820D1D071D831"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.controleur.f}"
+			]
+			id: "1F5D97389108FDAD"
+			optional: true
+			rewards: [
+				{
+					id: "100AC56EF39E3D1B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10EC19BDD2610836"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4DCF4BECE3ECA335"
+					item: "pneumaticcraft:programmable_controller"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.controleur.title}"
+			x: 1.75d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"49C9BBF9CF8EF990"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.ascenseur.f}"
+			]
+			id: "1B627853154D4E82"
+			optional: true
+			rewards: [
+				{
+					id: "5902CF0E8F996FBF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7577A76C5E1E16D8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "1873C87368A55462"
+					item: "pneumaticcraft:elevator_base"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "14EAA3EA95BCFFBA"
+					item: "pneumaticcraft:elevator_frame"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.ascenseur.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"49C9BBF9CF8EF990"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.minigun.f}"
+			]
+			id: "1D16E9D7F9136DE9"
+			optional: true
+			rewards: [
+				{
+					id: "140878861FE00106"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "41BF97C53A47FF77"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5B0C962945EFBF73"
+					item: "pneumaticcraft:minigun"
+					type: "item"
+				}
+				{
+					id: "1BCED63E935808E2"
+					item: "pneumaticcraft:gun_ammo"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.minigun.title}"
+			x: 1.75d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"1D16E9D7F9136DE9"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.tourelle.f}"
+			]
+			id: "1B99ECCEB0D3EA53"
+			optional: true
+			rewards: [
+				{
+					id: "1500F77E0CA428AC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "187C7F1BA0803614"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1E8EAA08136E6396"
+					item: "pneumaticcraft:sentry_turret"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.tourelle.title}"
+			x: 3.5d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"186D3788BFAE1720"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.amadron.f}"
+			]
+			id: "191E5FFAC8E9A8FF"
+			optional: true
+			rewards: [
+				{
+					id: "1C9F27A347205B51"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C1F09FE5B76915D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B87A5BF9E38D727"
+					item: "pneumaticcraft:amadron_tablet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.amadron.title}"
+			x: 3.5d
+			y: 18.0d
 		}
 	]
 	subtitle: [
-		"La puissance de l'air comprimé : tubes, chambres de pression et drones. &7(optionnel)"
+		"{eternalcraft.ch.pneumaticcraft.sub}"
 	]
-	title: "&6PneumaticCraft"
+	title: "{eternalcraft.ch.pneumaticcraft.title}"
 }

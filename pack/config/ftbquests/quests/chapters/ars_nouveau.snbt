@@ -5,15 +5,71 @@
 	group: "620FFB7AAF03AF9B"
 	icon: "ars_nouveau:novice_spell_book"
 	id: "156D4C94B07E4CBE"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ars_nouveau.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ars_nouveau.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 6.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ars_nouveau.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ars_nouveau.sec3}"
+			]
+			image: "eternalcraft:textures/quests/lune_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 23.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ars_nouveau.sec4}"
+			]
+			image: "eternalcraft:textures/quests/lune_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 30.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oTon premier livre de sorts. Les pages sont encore presque vides."
+				"{eternalcraft.q.ars_nouveau.grimoire.f}"
 				""
-				"Le livre « Worn Notebook » explique tout le mod."
+				"{eternalcraft.q.ars_nouveau.grimoire.i}"
 			]
 			id: "1CB3D68D909C14FE"
 			rewards: [
@@ -35,15 +91,75 @@
 					type: "item"
 				}
 			]
-			title: "Le grimoire du novice"
+			title: "{eternalcraft.q.ars_nouveau.grimoire.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 0.0d
 		}
 		{
 			description: [
-				"&7&oDe l'améthyste imprégnée de magie."
+				"{eternalcraft.q.ars_nouveau.carnet.f}"
 				""
-				"L'imprégnation se fait dans la chambre d'imprégnation."
+				"{eternalcraft.q.ars_nouveau.carnet.i}"
+			]
+			id: "1DFB68AEE5C84F3A"
+			rewards: [
+				{
+					id: "1D43F6A6124DF1F7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6F2415245954B1C6"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.carnet.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1CB3D68D909C14FE"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.premier_sort.f}"
+				""
+				"{eternalcraft.q.ars_nouveau.premier_sort.i}"
+			]
+			icon: "ars_nouveau:glyph_projectile"
+			id: "731568C28E466DA4"
+			rewards: [
+				{
+					id: "1CA86391ECAFAA47"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "715759779E90A674"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C3A4C8F9D65320F"
+					title: "{eternalcraft.txt.e8563ad2a7}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.premier_sort.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.ars_nouveau.gemme.f}"
+				""
+				"{eternalcraft.q.ars_nouveau.gemme.i}"
 			]
 			id: "321884826C6F6EDF"
 			rewards: [
@@ -66,16 +182,16 @@
 					type: "item"
 				}
 			]
-			title: "Les gemmes de source"
+			title: "{eternalcraft.q.ars_nouveau.gemme.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"321884826C6F6EDF"
 			]
 			description: [
-				"&7&oElle charge les objets de source."
+				"{eternalcraft.q.ars_nouveau.chambre.f}"
 			]
 			id: "11943D30ED8E52B6"
 			rewards: [
@@ -97,16 +213,16 @@
 					type: "item"
 				}
 			]
-			title: "La chambre d'imprégnation"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.ars_nouveau.chambre.title}"
+			x: 1.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"1CB3D68D909C14FE"
 			]
 			description: [
-				"&7&oPour fabriquer de nouveaux glyphes et enrichir tes sorts."
+				"{eternalcraft.q.ars_nouveau.table.f}"
 			]
 			id: "27BAEA722026E1C7"
 			rewards: [
@@ -128,16 +244,57 @@
 					type: "item"
 				}
 			]
-			title: "La table du scribe"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ars_nouveau.table.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"27BAEA722026E1C7"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.glyphes.f}"
+			]
+			id: "46573DA758C94FE4"
+			rewards: [
+				{
+					id: "16D7771B6DB60560"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14D0E75233E8D3E5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19FC878864C4E34A"
+					item: "ars_nouveau:glyph_break"
+					type: "item"
+				}
+				{
+					id: "17854EACA79A8939"
+					item: "ars_nouveau:glyph_touch"
+					type: "item"
+				}
+				{
+					id: "12E8C7D87E8E083F"
+					item: "ars_nouveau:glyph_self"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.glyphes.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"321884826C6F6EDF"
 			]
 			description: [
-				"&7&oLa source se stocke ici, prête à servir."
+				"{eternalcraft.q.ars_nouveau.jarre.f}"
 			]
 			id: "4A27AD4BE73D6D25"
 			rewards: [
@@ -159,16 +316,16 @@
 					type: "item"
 				}
 			]
-			title: "La jarre de source"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.ars_nouveau.jarre.title}"
+			x: 0.0d
+			y: 5.75d
 		}
 		{
 			dependencies: [
 				"4A27AD4BE73D6D25"
 			]
 			description: [
-				"&7&oLes plantes qui poussent autour produisent de la source."
+				"{eternalcraft.q.ars_nouveau.sourcelink.f}"
 			]
 			id: "5B375A13116141AA"
 			rewards: [
@@ -190,9 +347,141 @@
 					type: "item"
 				}
 			]
-			title: "Un lien de source"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ars_nouveau.sourcelink.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"5B375A13116141AA"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.volcanique.f}"
+			]
+			id: "2001E450815333B0"
+			rewards: [
+				{
+					id: "18FD451DB56CFA5A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6BAA4C2A83848690"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3CDA4E59127B8DBF"
+					item: "ars_nouveau:volcanic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.volcanique.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"5B375A13116141AA"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.autres_liens.f}"
+			]
+			id: "1C426EBA0599BBD6"
+			optional: true
+			rewards: [
+				{
+					id: "355C0B8EC6D7A693"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4524ADDFDF25ED3B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1EAB98373794B404"
+					item: "ars_nouveau:mycelial_sourcelink"
+					type: "item"
+				}
+				{
+					id: "1AFB43F2B7C9AC67"
+					item: "ars_nouveau:alchemical_sourcelink"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.autres_liens.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"4A27AD4BE73D6D25"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.relais.f}"
+			]
+			id: "17352E8DF03C27B0"
+			rewards: [
+				{
+					id: "125084E1E632D2C2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12962BED3C1858CE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1A64830034984ED2"
+					item: "ars_nouveau:relay"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.relais.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.ars_nouveau.baies.f}"
+			]
+			id: "10EB9B2A6A3AAD71"
+			optional: true
+			rewards: [
+				{
+					id: "44BDAB988244B39F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "600C7981F5DB08BD"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "121DD8EF01B9F1A7"
+					item: "ars_nouveau:sourceberry_bush"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.baies.title}"
+			x: 0.0d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -200,7 +489,7 @@
 				"4A27AD4BE73D6D25"
 			]
 			description: [
-				"&7&oDes socles autour, un objet au centre : la grande magie commence."
+				"{eternalcraft.q.ars_nouveau.appareil.f}"
 			]
 			id: "1F78E9B61024A232"
 			rewards: [
@@ -215,6 +504,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1280F3340843671D"
@@ -228,16 +519,16 @@
 					type: "item"
 				}
 			]
-			title: "L'appareil d'enchantement"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ars_nouveau.appareil.title}"
+			x: 0.0d
+			y: 13.75d
 		}
 		{
 			dependencies: [
 				"1F78E9B61024A232"
 			]
 			description: [
-				"&7&oDes sorts plus longs, plus puissants."
+				"{eternalcraft.q.ars_nouveau.grimoire2.f}"
 			]
 			id: "51D24AC4BD3BD939"
 			rewards: [
@@ -252,6 +543,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "331191C9C18D3B90"
@@ -259,16 +552,16 @@
 					type: "item"
 				}
 			]
-			title: "Le grimoire de l'apprenti"
-			x: 6.0d
-			y: -2.25d
+			title: "{eternalcraft.q.ars_nouveau.grimoire2.title}"
+			x: 1.75d
+			y: 10.0d
 		}
 		{
 			dependencies: [
 				"1F78E9B61024A232"
 			]
 			description: [
-				"&7&oPlus de source, plus vite rechargée. Et c'est élégant."
+				"{eternalcraft.q.ars_nouveau.robe.f}"
 			]
 			id: "1BD663D8850EAB47"
 			rewards: [
@@ -295,109 +588,182 @@
 					type: "item"
 				}
 			]
-			title: "La tenue du sorcier"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ars_nouveau.robe.title}"
+			x: 1.75d
+			y: 11.5d
 		}
 		{
 			dependencies: [
 				"1F78E9B61024A232"
 			]
 			description: [
-				"&7&oUn petit être tout doux qui transporte les objets d'un coffre à l'autre."
+				"{eternalcraft.q.ars_nouveau.anneaux.f}"
 			]
-			id: "139E258D6B600148"
+			id: "7B38D894E1CCE907"
 			rewards: [
 				{
-					id: "1AB066104D408C27"
+					id: "1868CCC1E5888C62"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "111F84B57388BF68"
+					id: "15A3BBF86C079B82"
 					table_id: 1725206299581434786L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "17208762351831CA"
-					item: "ars_nouveau:starbuncle_charm"
+					id: "10CECD7D0A774FB7"
+					item: "ars_nouveau:ring_of_lesser_discount"
+					type: "item"
+				}
+				{
+					id: "308309F112E0C857"
+					item: "ars_nouveau:amulet_of_mana_boost"
 					type: "item"
 				}
 			]
-			title: "Un compagnon : le Starbuncle"
-			x: 6.0d
-			y: 0.75d
-		}
-		{
-			dependencies: [
-				"139E258D6B600148"
-			]
-			description: [
-				"&7&oElle fabrique des objets et des potions toute seule."
-			]
-			id: "1970EE61195CA2B4"
-			rewards: [
-				{
-					id: "106BE57D6307608E"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "6EABCB038DD854D8"
-					table_id: 1725206299581434786L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1FEB3B8DA0570542"
-					item: "ars_nouveau:wixie_charm"
-					type: "item"
-				}
-			]
-			title: "Un compagnon : la Wixie"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ars_nouveau.anneaux.title}"
+			x: 1.75d
+			y: 13.0d
 		}
 		{
 			dependencies: [
 				"1F78E9B61024A232"
 			]
 			description: [
-				"&7&oLes rituels changent le temps, la nuit, les saisons."
+				"{eternalcraft.q.ars_nouveau.epee.f}"
 			]
-			id: "45DC1D91929A8290"
+			id: "1035AAF11C1DDFD8"
+			optional: true
 			rewards: [
 				{
-					id: "1B27B5ABF0AF76F8"
+					id: "3A8209C3BBA05DA4"
 					type: "xp"
-					xp: 60
+					xp: 25
 				}
 				{
-					id: "1E81997E4D366CB4"
-					table_id: 1251988094966341825L
+					id: "1A383FF7A43D4C24"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1322D46FAEFC671D"
+					item: "ars_nouveau:enchanters_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.epee.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.miroir.f}"
+			]
+			id: "134B4D04D9A6B77E"
+			optional: true
+			rewards: [
+				{
+					id: "4DE6381EFCD1949D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "524354D9032A5EA8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1E178B5D5FFAF54A"
+					item: "ars_nouveau:enchanters_mirror"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.miroir.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"7B38D894E1CCE907"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.ceinture.f}"
+			]
+			id: "304ED66E6E33D18D"
+			optional: true
+			rewards: [
+				{
+					id: "65CCE1F01F7A0FCB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14A318B18FDA0332"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "653DE38ED09DB3C1"
+					item: "ars_nouveau:belt_of_levitation"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.ceinture.title}"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.tourelle.f}"
+			]
+			id: "16C84DCB3B6F3FAB"
+			rewards: [
+				{
+					id: "1FBC40C46B8DE911"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19EB703A76DC333F"
+					table_id: 1725206299581434786L
 					type: "random"
 				}
 			]
 			tasks: [
 				{
-					id: "1680B45CD1227EB8"
-					item: "ars_nouveau:ritual_brazier"
+					id: "1C90E3C376816149"
+					item: "ars_nouveau:basic_spell_turret"
 					type: "item"
 				}
 			]
-			title: "Le brasero rituel"
-			x: 6.0d
-			y: 2.25d
+			title: "{eternalcraft.q.ars_nouveau.tourelle.title}"
+			x: 1.75d
+			y: 17.5d
 		}
 		{
 			dependencies: [
 				"51D24AC4BD3BD939"
 			]
 			description: [
-				"&7&oLe livre des plus grands mages. La lune elle-même t'écoute."
+				"{eternalcraft.q.ars_nouveau.grimoire3.f}"
 			]
 			id: "13B99A5F29C080A3"
 			rewards: [
@@ -421,13 +787,423 @@
 					type: "item"
 				}
 			]
-			title: "&9Le grimoire de l'archimage"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ars_nouveau.grimoire3.title}"
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.familier.f}"
+			]
+			id: "139E258D6B600148"
+			rewards: [
+				{
+					id: "1AB066104D408C27"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "111F84B57388BF68"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17208762351831CA"
+					item: "ars_nouveau:starbuncle_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.familier.title}"
+			x: 0.0d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"139E258D6B600148"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.wixie.f}"
+			]
+			id: "1970EE61195CA2B4"
+			rewards: [
+				{
+					id: "106BE57D6307608E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6EABCB038DD854D8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FEB3B8DA0570542"
+					item: "ars_nouveau:wixie_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.wixie.title}"
+			x: 1.75d
+			y: 20.25d
+		}
+		{
+			dependencies: [
+				"139E258D6B600148"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.drygmy.f}"
+			]
+			id: "5CC2FFCA701041C5"
+			rewards: [
+				{
+					id: "14251E4609B31845"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "164B437FF2929C39"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "648EA50FE17F26C1"
+					item: "ars_nouveau:drygmy_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.drygmy.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"139E258D6B600148"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.whirlisprig.f}"
+			]
+			id: "14D8784C947C9DC8"
+			rewards: [
+				{
+					id: "42C6570762EC593F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C4B4EDE543ACB42"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1399632651632FFD"
+					item: "ars_nouveau:whirlisprig_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.whirlisprig.title}"
+			x: 1.75d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"139E258D6B600148"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.golem.f}"
+			]
+			id: "1591AD0B5430C9C9"
+			optional: true
+			rewards: [
+				{
+					id: "1C65D316A3FFD662"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1155A78A6E421DBD"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "592D457503DE5E05"
+					item: "ars_nouveau:amethyst_golem_charm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.golem.title}"
+			x: 1.75d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"139E258D6B600148"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.bookwyrm.f}"
+			]
+			id: "6E551F3AD100AA93"
+			optional: true
+			rewards: [
+				{
+					id: "1E9B8E75C300B475"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E5F639173C6895E"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "452B67C4A71F4B9E"
+					item: "ars_nouveau:bookwyrm_charm"
+					type: "item"
+				}
+				{
+					id: "18A9C17EEE61D387"
+					item: "ars_nouveau:storage_lectern"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.bookwyrm.title}"
+			x: 1.75d
+			y: 26.25d
+		}
+		{
+			dependencies: [
+				"1F78E9B61024A232"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.brasero.f}"
+			]
+			id: "45DC1D91929A8290"
+			rewards: [
+				{
+					id: "1B27B5ABF0AF76F8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E81997E4D366CB4"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1680B45CD1227EB8"
+					item: "ars_nouveau:ritual_brazier"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.brasero.title}"
+			x: 0.0d
+			y: 29.75d
+		}
+		{
+			dependencies: [
+				"45DC1D91929A8290"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.rituel_lune.f}"
+			]
+			id: "632F8F2F12867DF3"
+			rewards: [
+				{
+					id: "1AB40D34BFF2FF5D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DAFE6346174E786"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "70AE6417394DD498"
+					item: "ars_nouveau:ritual_moonfall"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.rituel_lune.title}"
+			x: 1.75d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"45DC1D91929A8290"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.rituel_vol.f}"
+			]
+			id: "3662813C405BF7F5"
+			optional: true
+			rewards: [
+				{
+					id: "1097BA3BBF569381"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16032005F52C2ED4"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "11EFAB6CF0DDBD43"
+					item: "ars_nouveau:ritual_flight"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.rituel_vol.title}"
+			x: 1.75d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"45DC1D91929A8290"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.wildens.f}"
+			]
+			id: "2C0A5C2B5B80B18E"
+			rewards: [
+				{
+					id: "105BC9B419F80AD2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CEA7063C4E584FB"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1727F791BB710015"
+					item: "ars_nouveau:wilden_horn"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1972893C313D84C9"
+					item: "ars_nouveau:wilden_spike"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "149B87B29952BC5C"
+					item: "ars_nouveau:wilden_wing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.wildens.title}"
+			x: 1.75d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"2C0A5C2B5B80B18E"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.chimere.f}"
+			]
+			id: "1330D0D86CF2738C"
+			rewards: [
+				{
+					id: "6CB130FEB352664D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "34D7090B81692C50"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "ars_nouveau:wilden_boss"
+					icon: "ars_nouveau:wilden_tribute"
+					id: "27C97DEFE606B3F3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.chimere.title}"
+			x: 3.5d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"13B99A5F29C080A3"
+			]
+			description: [
+				"{eternalcraft.q.ars_nouveau.elemental.f}"
+			]
+			id: "13DE5E81A4BEC9AF"
+			optional: true
+			rewards: [
+				{
+					id: "1F50C186BB5221EF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "54DB139C79E8CC58"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "724EE98F9B926C78"
+					item: "ars_elemental:fire_focus"
+					type: "item"
+				}
+				{
+					id: "2DE34F2FFC133BFC"
+					item: "ars_elemental:mark_of_mastery"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ars_nouveau.elemental.title}"
+			x: 0.0d
+			y: 31.25d
 		}
 	]
 	subtitle: [
-		"Sorts, glyphes, familiers : la magie qu'on écrit soi-même."
+		"{eternalcraft.ch.ars_nouveau.sub}"
 	]
-	title: "&9Ars Nouveau"
+	title: "{eternalcraft.ch.ars_nouveau.title}"
 }

@@ -1,0 +1,907 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aether"
+	group: "163C0F8531403265"
+	icon: "aether:aether_portal_frame"
+	id: "1F776931D0304949"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.aether.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.aether.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 6.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.aether.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 10.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.aether.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 15.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.aether.bois_ciel.f}"
+			]
+			id: "129403BA51FA781B"
+			rewards: [
+				{
+					id: "45C166C66B997B75"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5780327CC753E3EA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1707C92FFF499B94"
+					item: "aether:skyroot_planks"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.bois_ciel.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"129403BA51FA781B"
+			]
+			description: [
+				"{eternalcraft.q.aether.pierre_sainte.f}"
+			]
+			id: "1ABA758FD9F25871"
+			rewards: [
+				{
+					id: "11DD6E9E97578D3E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C9AF89211E11E9E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6C2075FD6D647344"
+					item: "aether:holystone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.pierre_sainte.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1ABA758FD9F25871"
+			]
+			description: [
+				"{eternalcraft.q.aether.ambrosium.f}"
+			]
+			id: "50237B83E9E5452D"
+			rewards: [
+				{
+					id: "1533993F975ACBB0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AE4A4EE786441FB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "15B61FDD3F858A8C"
+					item: "aether:ambrosium_shard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.ambrosium.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"129403BA51FA781B"
+			]
+			description: [
+				"{eternalcraft.q.aether.seau_bois.f}"
+			]
+			id: "63936C78E3A2954D"
+			rewards: [
+				{
+					id: "14271C6A1709D2FB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4106DE7A04691C6D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13D2E8DD74703B42"
+					item: "aether:skyroot_bucket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.seau_bois.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"50237B83E9E5452D"
+			]
+			description: [
+				"{eternalcraft.q.aether.autel.f}"
+			]
+			id: "1E09E0C78254ED64"
+			rewards: [
+				{
+					id: "17CBD7BF38582444"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "140C960D12D5C9DA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14DAD8E4EFA3A2A0"
+					item: "aether:altar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.autel.title}"
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"50237B83E9E5452D"
+			]
+			description: [
+				"{eternalcraft.q.aether.congelateur.f}"
+			]
+			id: "672F342A2E6005F4"
+			rewards: [
+				{
+					id: "2D548489B13B99E4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C306E9B3FA6ECA9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "378658C152EA8570"
+					item: "aether:freezer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.congelateur.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1ABA758FD9F25871"
+			]
+			description: [
+				"{eternalcraft.q.aether.zanite.f}"
+			]
+			id: "10FD96A52903969E"
+			rewards: [
+				{
+					id: "12E7A67915445A83"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1216F50934170CCE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "40BADA4468F9A2CB"
+					item: "aether:zanite_gemstone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.zanite.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"129403BA51FA781B"
+			]
+			description: [
+				"{eternalcraft.q.aether.nuage_or.f}"
+			]
+			id: "4CD64CCC3F75E8AE"
+			rewards: [
+				{
+					id: "5DD1ABA248D88F99"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "52646208BB7047E8"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "15DFE855D3DA835D"
+					item: "aether:golden_aercloud"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.nuage_or.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4CD64CCC3F75E8AE"
+			]
+			description: [
+				"{eternalcraft.q.aether.parachute.f}"
+			]
+			id: "116B60A51B0F027B"
+			rewards: [
+				{
+					id: "455C87795C32247A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "174C0A8178D6F09C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AA2983D61FE14FD"
+					item: "aether:cold_parachute"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.parachute.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1E09E0C78254ED64"
+			]
+			description: [
+				"{eternalcraft.q.aether.moa.f}"
+			]
+			id: "160AA71586F06BBE"
+			optional: true
+			rewards: [
+				{
+					id: "18BA806BC4ABA076"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BD15EEB9AAB5CA1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "162331C0F31617B1"
+					title: "{eternalcraft.txt.74a1fbaff2}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.aether.moa.title}"
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"10FD96A52903969E"
+			]
+			description: [
+				"{eternalcraft.q.aether.cle_bronze.f}"
+			]
+			id: "1516F3FF748724FE"
+			rewards: [
+				{
+					id: "15A3A9170B886259"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "168657ADF71EAA81"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "45E23FF032F56CE9"
+					item: "aether:bronze_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.cle_bronze.title}"
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1516F3FF748724FE"
+			]
+			description: [
+				"{eternalcraft.q.aether.cle_argent.f}"
+			]
+			id: "65BF17E829FAF0A0"
+			rewards: [
+				{
+					id: "144EF0BF6A86438E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B28944BE814F501"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "100F94A9D487F0D0"
+					item: "aether:silver_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.cle_argent.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"65BF17E829FAF0A0"
+			]
+			description: [
+				"{eternalcraft.q.aether.cle_or.f}"
+			]
+			id: "4D1422F2B11848BF"
+			rewards: [
+				{
+					id: "12152D075C24088B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "129FC9AFA861A4AB"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C7E3EFB97EAE056"
+					item: "aether:gold_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.cle_or.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"65BF17E829FAF0A0"
+			]
+			description: [
+				"{eternalcraft.q.aether.gravitite.f}"
+			]
+			id: "62AA5506A726F646"
+			rewards: [
+				{
+					id: "68A7FF2E1C5A8DEF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19EE55D70636888C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "161A3B39166F05CE"
+					item: "aether:enchanted_gravitite"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.gravitite.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"62AA5506A726F646"
+			]
+			description: [
+				"{eternalcraft.q.aether.armure_gravitite.f}"
+			]
+			id: "7BEF5DF7AFA2718C"
+			rewards: [
+				{
+					id: "5419AF5A654E14F3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1DD8BC19DAE8FBD0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1523347D39C641B8"
+					item: "aether:gravitite_chestplate"
+					type: "item"
+				}
+				{
+					id: "10D66CA21651303F"
+					item: "aether:gravitite_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.armure_gravitite.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"4D1422F2B11848BF"
+			]
+			description: [
+				"{eternalcraft.q.aether.armure_phenix.f}"
+			]
+			id: "121163C59BA1F18F"
+			rewards: [
+				{
+					id: "15EF11E39A9BF846"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "78DBB34086778D30"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "111BA418C495ACFD"
+					item: "aether:phoenix_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.armure_phenix.title}"
+			x: 5.25d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"10FD96A52903969E"
+			]
+			description: [
+				"{eternalcraft.q.aether.gants.f}"
+			]
+			id: "11E5D4421ABDD2FE"
+			rewards: [
+				{
+					id: "193487B2CF6308C1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18C55A46F04B4238"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12386C0E0EC82EA0"
+					item: "aether:iron_gloves"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.gants.title}"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"11E5D4421ABDD2FE"
+			]
+			description: [
+				"{eternalcraft.q.aether.cape.f}"
+			]
+			id: "12F93C719A8ED10B"
+			optional: true
+			rewards: [
+				{
+					id: "1E39E1437201AD10"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "32329A3E2B1BB404"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1D9CB207B5C7390D"
+					item: "aether:agility_cape"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.cape.title}"
+			x: 1.75d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"1ABA758FD9F25871"
+			]
+			description: [
+				"{eternalcraft.q.aether.skyjade.f}"
+			]
+			id: "144C88834C4F90AE"
+			rewards: [
+				{
+					id: "16D98B68A1D541F4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1500F34624B28ABB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1424F52DDA431731"
+					item: "deep_aether:skyjade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.skyjade.title}"
+			x: 0.0d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"144C88834C4F90AE"
+			]
+			description: [
+				"{eternalcraft.q.aether.oratie.f}"
+			]
+			id: "10AEE731611BCE22"
+			rewards: [
+				{
+					id: "4400639006582644"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7ECF64FDD3A31F1B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "774E5E5C3A44D099"
+					item: "deep_aether:oratie_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.oratie.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"10AEE731611BCE22"
+			]
+			description: [
+				"{eternalcraft.q.aether.cle_laiton.f}"
+			]
+			id: "1CD41C8B81EE7F9F"
+			rewards: [
+				{
+					id: "198EB95FA19FE083"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2B27882662B35F32"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "172AD812A7BE9755"
+					item: "deep_aether:brass_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.cle_laiton.title}"
+			x: 3.5d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"1CD41C8B81EE7F9F"
+			]
+			description: [
+				"{eternalcraft.q.aether.tempete.f}"
+			]
+			id: "19AD83CF2EC8482C"
+			rewards: [
+				{
+					id: "135E640977934524"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1CAA8D7D58C3C87F"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1FD2061E34969B08"
+					item: "deep_aether:storm_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.tempete.title}"
+			x: 5.25d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"144C88834C4F90AE"
+			]
+			description: [
+				"{eternalcraft.q.aether.caille.f}"
+			]
+			id: "37350535661DA51C"
+			optional: true
+			rewards: [
+				{
+					id: "16EC2DF9D1EFC172"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D333B60B393CBA7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "312A7418E3CB00B3"
+					item: "deep_aether:cooked_quail"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.caille.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"10FD96A52903969E"
+			]
+			description: [
+				"{eternalcraft.q.aether.bouclier_zanite.f}"
+			]
+			id: "11BC6394E2B9C228"
+			rewards: [
+				{
+					id: "196DE87A0E22D7BD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "34E3875D52CF287F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B8390C35E40F4FB"
+					item: "lost_aether_content:zanite_shield"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.bouclier_zanite.title}"
+			x: 0.0d
+			y: 14.25d
+		}
+		{
+			dependencies: [
+				"4D1422F2B11848BF"
+			]
+			description: [
+				"{eternalcraft.q.aether.cle_platine.f}"
+			]
+			id: "13A763F1DEC29C6F"
+			rewards: [
+				{
+					id: "14748ACA1853407D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3FE2F6BB00F8FF4D"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5F6FCB801AECC284"
+					item: "lost_aether_content:platinum_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aether.cle_platine.title}"
+			x: 0.0d
+			y: 15.75d
+		}
+		{
+			dependencies: [
+				"121163C59BA1F18F"
+				"7BEF5DF7AFA2718C"
+				"19AD83CF2EC8482C"
+				"13A763F1DEC29C6F"
+			]
+			description: [
+				"{eternalcraft.q.aether.maitre_ciel.f}"
+			]
+			id: "178AFFA3AF9AA689"
+			rewards: [
+				{
+					id: "1F62F357C89F384A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3172E417FDC48BE1"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "139D8C7080D4397D"
+					title: "{eternalcraft.txt.881712fd67}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.aether.maitre_ciel.title}"
+			x: 1.75d
+			y: 15.0d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.aether.sub}"
+	]
+	title: "{eternalcraft.ch.aether.title}"
+}

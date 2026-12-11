@@ -5,13 +5,47 @@
 	group: "620FFB7AAF03AF9B"
 	icon: "forbidden_arcanus:hephaestus_forge"
 	id: "6428CE3A4F971EB7"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.forbidden.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.forbidden.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 9.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.forbidden.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 19.75d
+		}
+	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oUn cristal qui pulse doucement, caché dans la roche."
+				"{eternalcraft.q.forbidden.cristal.f}"
 			]
 			id: "15AB722D28474B1A"
 			rewards: [
@@ -34,16 +68,40 @@
 					type: "item"
 				}
 			]
-			title: "Le cristal arcanique"
+			title: "{eternalcraft.q.forbidden.cristal.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.forbidden.livre.f}"
+			]
+			id: "427B75549CB1928E"
+			rewards: [
+				{
+					id: "1982D445C791844F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1A0F8C2E05B0243D"
+					item: "forbidden_arcanus:forbiddenmicon"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.livre.title}"
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"15AB722D28474B1A"
 			]
 			description: [
-				"&7&oBroyé, le cristal devient poudre de magie."
+				"{eternalcraft.q.forbidden.poussiere.f}"
 			]
 			id: "1F249F601D6F32B8"
 			rewards: [
@@ -66,13 +124,13 @@
 					type: "item"
 				}
 			]
-			title: "La poussière arcanique"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.forbidden.poussiere.title}"
+			x: 1.75d
+			y: 2.25d
 		}
 		{
 			description: [
-				"&7&oDes pierres gravées qui se trouvent dans les profondeurs."
+				"{eternalcraft.q.forbidden.runes.f}"
 			]
 			id: "1AF5FB4A62C9BA03"
 			rewards: [
@@ -95,9 +153,70 @@
 					type: "item"
 				}
 			]
-			title: "Les runes"
+			title: "{eternalcraft.q.forbidden.runes.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1F249F601D6F32B8"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.mundabitur.f}"
+			]
+			id: "1BC50636047E6148"
+			rewards: [
+				{
+					id: "412675AB08F8DA3C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "37D2E377680C9870"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6E3C5CA7CD9B69CF"
+					item: "forbidden_arcanus:mundabitur_dust"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.mundabitur.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.forbidden.pierre_noire.f}"
+			]
+			id: "7EB4905324D50021"
+			rewards: [
+				{
+					id: "13C5C3B3E63AC945"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "182D1BD8E8D8C0A5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5FF75EB50744AFD6"
+					item: "forbidden_arcanus:darkstone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.pierre_noire.title}"
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -105,9 +224,9 @@
 				"1AF5FB4A62C9BA03"
 			]
 			description: [
-				"&7&oUne forge où les dieux eux-mêmes auraient travaillé."
+				"{eternalcraft.q.forbidden.forge.f}"
 				""
-				"Elle sert aux rituels de transformation."
+				"{eternalcraft.q.forbidden.forge.i}"
 			]
 			id: "1D3C7EFF2AFE5440"
 			rewards: [
@@ -122,6 +241,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "136A0B2C94DCF9E5"
@@ -129,16 +250,16 @@
 					type: "item"
 				}
 			]
-			title: "La forge d'Héphaïstos"
-			x: 4.0d
-			y: 0.0d
+			title: "{eternalcraft.q.forbidden.forge.title}"
+			x: 0.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"1D3C7EFF2AFE5440"
 			]
 			description: [
-				"&7&oUn or divin, forgé dans les rituels."
+				"{eternalcraft.q.forbidden.deorum.f}"
 			]
 			id: "5274777CAA5F5E1B"
 			rewards: [
@@ -161,16 +282,16 @@
 					type: "item"
 				}
 			]
-			title: "Le deorum"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.forbidden.deorum.title}"
+			x: 1.75d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"5274777CAA5F5E1B"
 			]
 			description: [
-				"&7&oUn four alimenté aux âmes."
+				"{eternalcraft.q.forbidden.clibano.f}"
 			]
 			id: "1D95EDCD1F68B3A0"
 			rewards: [
@@ -192,16 +313,150 @@
 					type: "item"
 				}
 			]
-			title: "Le four de Clibano"
-			x: 8.0d
-			y: 0.0d
+			title: "{eternalcraft.q.forbidden.clibano.title}"
+			x: 3.5d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"1D3C7EFF2AFE5440"
 			]
 			description: [
-				"&7&oUn éclat d'étoile, tombé il y a très longtemps."
+				"{eternalcraft.q.forbidden.piedestal.f}"
+			]
+			id: "3C2C2CEB5E3A49F9"
+			rewards: [
+				{
+					id: "718153B80EC1C784"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16929C4585806338"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "191F010D0D88B62D"
+					item: "forbidden_arcanus:magnetized_darkstone_pedestal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.piedestal.title}"
+			x: 1.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"1D3C7EFF2AFE5440"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.forge2.f}"
+			]
+			id: "1E1B24D04E13B338"
+			rewards: [
+				{
+					id: "7D8F167491C5624A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14B31D5F25401D11"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "50332DFEB62DC3C4"
+					item: "forbidden_arcanus:hephaestus_forge_tier_2"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.forge2.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"5274777CAA5F5E1B"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.marteau.f}"
+			]
+			id: "16E348D6DE0091DE"
+			rewards: [
+				{
+					id: "14BE7D1A47F48787"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CB471170DD3ECF5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1A00E385CFAB8830"
+					item: "forbidden_arcanus:deorum_blacksmith_gavel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.marteau.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"16E348D6DE0091DE"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.outils_deorum.f}"
+			]
+			id: "1047551ACE0D0E2A"
+			optional: true
+			rewards: [
+				{
+					id: "61375ECA9134066D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12BA9F6FD169FC4C"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1BBF3D900E83D500"
+					item: "forbidden_arcanus:reinforced_deorum_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1A95E882CD3326BC"
+					item: "forbidden_arcanus:reinforced_deorum_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.outils_deorum.title}"
+			x: 5.25d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"1D3C7EFF2AFE5440"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.stellarite.f}"
 			]
 			id: "19F6A08A139CE110"
 			rewards: [
@@ -225,13 +480,447 @@
 					type: "item"
 				}
 			]
-			title: "&9La stellarite"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.forbidden.stellarite.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"15AB722D28474B1A"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.ame.f}"
+			]
+			id: "7E9F2B810AC6501D"
+			rewards: [
+				{
+					id: "174ACFD942A98CCA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16162A7DDA8A399C"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "145C14DC894AAA99"
+					item: "forbidden_arcanus:soul"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.ame.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"7E9F2B810AC6501D"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.extracteur.f}"
+			]
+			id: "140D026508C38829"
+			rewards: [
+				{
+					id: "1874FCE6FDB7A1C0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13DFB04DCD7DB43B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1766937F2462BC0B"
+					item: "forbidden_arcanus:soul_extractor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.extracteur.title}"
+			x: 1.75d
+			y: 18.25d
+		}
+		{
+			dependencies: [
+				"140D026508C38829"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.ame_enchantee.f}"
+			]
+			id: "15E7A469BDADC243"
+			rewards: [
+				{
+					id: "16D08CA04FD710A7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C054F27DDC683F1"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F15C6CB8A6BE2A1"
+					item: "forbidden_arcanus:enchanted_soul"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.ame_enchantee.title}"
+			x: 3.5d
+			y: 19.75d
+		}
+		{
+			dependencies: [
+				"15E7A469BDADC243"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.bouteille.f}"
+			]
+			id: "15CDD182CBA20EDE"
+			optional: true
+			rewards: [
+				{
+					id: "116AC5B64E3C7CBF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D9EF9F00BE7C619"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1C235C9325CCC1E8"
+					item: "forbidden_arcanus:aureal_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.bouteille.title}"
+			x: 5.25d
+			y: 19.75d
+		}
+		{
+			dependencies: [
+				"7EB4905324D50021"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.crane.f}"
+			]
+			id: "1C0C3F3A1F3564AE"
+			rewards: [
+				{
+					id: "114996C9ACD08C51"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5CF2994CD4EC0865"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1ABE8D6BDD7B5D83"
+					item: "forbidden_arcanus:obsidian_skull"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.crane.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"1C0C3F3A1F3564AE"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.crane_eternel.f}"
+			]
+			id: "41E203BF3C8337C3"
+			optional: true
+			rewards: [
+				{
+					id: "694E2CFB57DD2BCB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16476ABE70DC98E2"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1CC2E379E8C69E4B"
+					item: "forbidden_arcanus:eternal_obsidian_skull"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.crane_eternel.title}"
+			x: 1.75d
+			y: 19.75d
+		}
+		{
+			dependencies: [
+				"1E1B24D04E13B338"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.orbe_vol.f}"
+			]
+			id: "1B05A56311625E29"
+			rewards: [
+				{
+					id: "10B62A081CD2F55A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11A3EA05C216F706"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5DFA067AB41CBDF5"
+					item: "forbidden_arcanus:orb_of_temporary_flight"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.orbe_vol.title}"
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1E1B24D04E13B338"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.attrapeur.f}"
+			]
+			id: "19874E534611ED52"
+			rewards: [
+				{
+					id: "15D7ED73A77C3EAC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14A523DEC7E2F9F6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5BF44C35B2EE6ABC"
+					item: "forbidden_arcanus:quantum_catcher"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.attrapeur.title}"
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1E1B24D04E13B338"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.utrem.f}"
+			]
+			id: "197230E3BAE20CC9"
+			optional: true
+			rewards: [
+				{
+					id: "6D7E156D0D856E50"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F167FC6CFD4E48E"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1BD4723ADAAF2469"
+					item: "forbidden_arcanus:utrem_jar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.utrem.title}"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"19F6A08A139CE110"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.etoile_noire.f}"
+			]
+			id: "60946FF426706D3B"
+			rewards: [
+				{
+					id: "1B0F4B37D288A20C"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "17A9FD982E2C5E99"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "168D2D54B5721944"
+					item: "forbidden_arcanus:dark_nether_star"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.etoile_noire.title}"
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"60946FF426706D3B"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.draco.f}"
+			]
+			id: "3FB1366CEBDD2F7D"
+			rewards: [
+				{
+					id: "17CBBE4B00376119"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1123C58A704A54BA"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "117EF60C2DB90B6E"
+					item: "forbidden_arcanus:draco_arcanus_helmet"
+					type: "item"
+				}
+				{
+					id: "30E6C64EDC280F87"
+					item: "forbidden_arcanus:draco_arcanus_chestplate"
+					type: "item"
+				}
+				{
+					id: "16740C6898F2F9D7"
+					item: "forbidden_arcanus:draco_arcanus_leggings"
+					type: "item"
+				}
+				{
+					id: "102A704087D5943D"
+					item: "forbidden_arcanus:draco_arcanus_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.draco.title}"
+			x: 1.75d
+			y: 21.25d
+		}
+		{
+			dependencies: [
+				"1D3C7EFF2AFE5440"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.orchidee.f}"
+			]
+			id: "1E63D0970CD7304A"
+			optional: true
+			rewards: [
+				{
+					id: "13A65B1420CD9D3A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18201B3BF7A3DAF9"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "13712109331D56B6"
+					item: "forbidden_arcanus:golden_orchid_seeds"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.orchidee.title}"
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"15AB722D28474B1A"
+			]
+			description: [
+				"{eternalcraft.q.forbidden.edelwood.f}"
+			]
+			id: "623851A3645B3C0E"
+			optional: true
+			rewards: [
+				{
+					id: "1B588F4ADBF320E3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "559ABC374ED3F947"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 8L
+					id: "1EF63B0AA1BEAEF7"
+					item: "forbidden_arcanus:edelwood_log"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.forbidden.edelwood.title}"
+			x: 0.0d
+			y: 25.0d
 		}
 	]
 	subtitle: [
-		"Forges anciennes, reliques et métaux interdits. &7(optionnel)"
+		"{eternalcraft.ch.forbidden.sub}"
 	]
-	title: "&9Forbidden & Arcanus"
+	title: "{eternalcraft.ch.forbidden.title}"
 }

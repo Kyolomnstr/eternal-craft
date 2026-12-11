@@ -1,0 +1,711 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "elevage"
+	group: "14BA86B96F50ED8B"
+	icon: "minecraft:lead"
+	id: "1B4136AEE169BEC9"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.elevage.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.elevage.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 5.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.elevage.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 12.25d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.elevage.laisse.f}"
+			]
+			id: "3CA0EC9CCD28FD08"
+			rewards: [
+				{
+					id: "10F6225E40EC7A92"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "66B90E5CFCFCD83D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "38ADC12825A82B31"
+					item: "minecraft:lead"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.laisse.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3CA0EC9CCD28FD08"
+			]
+			description: [
+				"{eternalcraft.q.elevage.enclos.f}"
+			]
+			id: "14F6A671D1616FFB"
+			rewards: [
+				{
+					id: "49D31DE82742F8C5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "538319D192A4A4EC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1BECD81F9EA946B5"
+					item: "minecraft:oak_fence"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.enclos.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"14F6A671D1616FFB"
+			]
+			description: [
+				"{eternalcraft.q.elevage.nid.f}"
+			]
+			id: "26F41BB5D2CB21E7"
+			rewards: [
+				{
+					id: "3A05DFB71FFA0A40"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "71FAE7DAB58D2CFE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1ED8321A3D80B7BE"
+					item: "incubation:hay_nest"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.nid.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26F41BB5D2CB21E7"
+			]
+			description: [
+				"{eternalcraft.q.elevage.caisse_oeufs.f}"
+			]
+			id: "293F510D6930ADF3"
+			rewards: [
+				{
+					id: "66F4A45B45E66265"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5ABEFEDCA4390B34"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1774240FFB32A691"
+					item: "incubation:chicken_egg_crate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.caisse_oeufs.title}"
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"26F41BB5D2CB21E7"
+			]
+			description: [
+				"{eternalcraft.q.elevage.oeufs_brouilles.f}"
+			]
+			id: "197870ADA4847C18"
+			rewards: [
+				{
+					id: "3DA3051F4DDAE9A7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4C3A7F097368D3A3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B8CD65288EA4EA0"
+					item: "incubation:scrambled_eggs"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.oeufs_brouilles.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"14F6A671D1616FFB"
+			]
+			description: [
+				"{eternalcraft.q.elevage.cuir.f}"
+			]
+			id: "3DB4442689B4CBD9"
+			rewards: [
+				{
+					id: "1B3CF0F6385C88B7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3A10BCAE9BF0344E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "61DBA260A08E8614"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.cuir.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"14F6A671D1616FFB"
+			]
+			description: [
+				"{eternalcraft.q.elevage.laine.f}"
+			]
+			id: "17B3A1A90B2D9563"
+			rewards: [
+				{
+					id: "14721F282D89150E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D04A2BC769D1920"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					icon: "minecraft:white_wool"
+					id: "3ABA2D0761193781"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:wool"
+						}
+					}
+					title: "{eternalcraft.txt.932c856550}"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.laine.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.selle.f}"
+			]
+			id: "1BEBFCEC806F1D66"
+			rewards: [
+				{
+					id: "1C1E60578618649A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1853BE2F7916BF6C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12E5E1593954A16D"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.selle.title}"
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"1BEBFCEC806F1D66"
+			]
+			description: [
+				"{eternalcraft.q.elevage.armure_cheval.f}"
+			]
+			id: "5FFE37CA01F20841"
+			rewards: [
+				{
+					id: "1433996AB22C869F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "19E181DBF904B8A0"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5D889764BDF4644E"
+					item: "minecraft:iron_horse_armor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.armure_cheval.title}"
+			x: 1.75d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"5FFE37CA01F20841"
+			]
+			description: [
+				"{eternalcraft.q.elevage.jade_cheval.f}"
+			]
+			id: "1100F79264A152B1"
+			optional: true
+			rewards: [
+				{
+					id: "191FFE4961E6F97F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "186B74BE531D1E10"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3C0AF6417863C8DB"
+					item: "sullysmod:jade_horse_armor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.jade_cheval.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.loup.f}"
+			]
+			id: "2DF8A73B6DF2E814"
+			rewards: [
+				{
+					id: "169D74D9A8812FF5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EE1A941D5EADDD5"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2B4218CB7ADEDFC9"
+					item: "minecraft:bone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.loup.title}"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.chat.f}"
+			]
+			id: "1F83E7952EE8823D"
+			rewards: [
+				{
+					id: "16A810BE9B9D159A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "146C9A239DA41646"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "12E6A58AB25B94FD"
+					item: "minecraft:cod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.chat.title}"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2DF8A73B6DF2E814"
+			]
+			description: [
+				"{eternalcraft.q.elevage.libellule.f}"
+			]
+			id: "41F7FD20F1B463C3"
+			optional: true
+			rewards: [
+				{
+					id: "173DC74503738EB5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "741C7C6AAB5863C7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1CA9301C084BCCAF"
+					item: "crittersandcompanions:iron_dragonfly_armor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.libellule.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.soie.f}"
+			]
+			id: "6971D29CD6318CE1"
+			rewards: [
+				{
+					id: "1549F872A75292DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F8C8DC559140D33"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19355AD2CF62288B"
+					item: "crittersandcompanions:silk"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.soie.title}"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"6971D29CD6318CE1"
+			]
+			description: [
+				"{eternalcraft.q.elevage.grappin.f}"
+			]
+			id: "1055111EC8579648"
+			rewards: [
+				{
+					id: "1EA1D7558E8513AE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "120EA9DB41B69575"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "469BE7D33138AFF2"
+					item: "crittersandcompanions:grappling_hook"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.grappin.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"6971D29CD6318CE1"
+			]
+			description: [
+				"{eternalcraft.q.elevage.gland_chapeau.f}"
+			]
+			id: "1E03F899E0E2CA3B"
+			optional: true
+			rewards: [
+				{
+					id: "13C307A260D1F866"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1686018D5BE30754"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "129B435A75A8A2F2"
+					item: "crittersandcompanions:acorn_hat"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.gland_chapeau.title}"
+			x: 1.75d
+			y: 13.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.crabe.f}"
+			]
+			id: "5A6FBAB97EAF5A77"
+			rewards: [
+				{
+					id: "59ACAF777C8297D8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CDC1B189502B436"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10FD9A1860317964"
+					item: "ecologics:crab_claw"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.crabe.title}"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.noix_coco.f}"
+			]
+			id: "2BAA29D2356C095E"
+			rewards: [
+				{
+					id: "1F20D1383CFF417F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D67682726F6DC18"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1AC40FF1539AEFBF"
+					item: "ecologics:coconut"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.noix_coco.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.champignon.f}"
+			]
+			id: "3115605989F888DE"
+			optional: true
+			rewards: [
+				{
+					id: "10BD4204722E97E6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12088738C7886BF7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "147930F54E8D9EA7"
+					item: "ribbits:toadstool"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.champignon.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"3115605989F888DE"
+			]
+			description: [
+				"{eternalcraft.q.elevage.maraca.f}"
+			]
+			id: "1BE0EBBFBB266AD8"
+			optional: true
+			rewards: [
+				{
+					id: "11B4D1826E98B51B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3A892ACF04413C6B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6D1D4DA7D9D002BA"
+					item: "ribbits:maraca"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.maraca.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"293F510D6930ADF3"
+				"17B3A1A90B2D9563"
+				"5FFE37CA01F20841"
+				"2DF8A73B6DF2E814"
+				"1F83E7952EE8823D"
+				"1055111EC8579648"
+			]
+			description: [
+				"{eternalcraft.q.elevage.ami_animaux.f}"
+			]
+			id: "38653CDB382CA32C"
+			rewards: [
+				{
+					id: "4A09C59E0E7D7728"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "23161B9321D8AC57"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1BDC003865B5AAB0"
+					title: "{eternalcraft.txt.bb98b8f203}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.elevage.ami_animaux.title}"
+			x: 3.5d
+			y: 12.25d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.elevage.sub}"
+	]
+	title: "{eternalcraft.ch.elevage.title}"
+}

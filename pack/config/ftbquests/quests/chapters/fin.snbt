@@ -1,0 +1,749 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fin"
+	group: "163C0F8531403265"
+	icon: "minecraft:end_stone"
+	id: "118C82F3B193DABC"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.fin.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 0.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.fin.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.fin.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.fin.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 13.5d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.fin.yeux.f}"
+			]
+			id: "1FEA44193951C51B"
+			rewards: [
+				{
+					id: "1A2D0426623C88BE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13F9AA102355974E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 12L
+					id: "1246FB3C61394B6E"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.yeux.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1FEA44193951C51B"
+			]
+			description: [
+				"{eternalcraft.q.fin.pierre_end.f}"
+			]
+			id: "16573D306F9522FA"
+			rewards: [
+				{
+					id: "6A9F31669443ECCB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4A3C517622F76E63"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "1D1C0ECEE3C84A98"
+					item: "minecraft:end_stone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.pierre_end.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16573D306F9522FA"
+			]
+			description: [
+				"{eternalcraft.q.fin.oeuf.f}"
+				""
+				"{eternalcraft.q.fin.oeuf.i}"
+			]
+			id: "17BE3B29356F4B81"
+			rewards: [
+				{
+					id: "2F2488406598E0F3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1A80907AC81B236C"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3911749A3D233D95"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.oeuf.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17BE3B29356F4B81"
+			]
+			description: [
+				"{eternalcraft.q.fin.souffle.f}"
+			]
+			id: "7B2919399D72B968"
+			optional: true
+			rewards: [
+				{
+					id: "1D14AE2BB2C824F2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "57FCC693DE8D83FD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "356D482D3DAC13FB"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.souffle.title}"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17BE3B29356F4B81"
+			]
+			description: [
+				"{eternalcraft.q.fin.passerelle.f}"
+			]
+			id: "14B161E427FCC763"
+			rewards: [
+				{
+					id: "17615722213FC14E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "213A9E14A425FDC4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "64849C8FE7C73F25"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.passerelle.title}"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"14B161E427FCC763"
+			]
+			description: [
+				"{eternalcraft.q.fin.chorus.f}"
+			]
+			id: "584CB1A7346284AD"
+			rewards: [
+				{
+					id: "114D1BEA3BECC600"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4EAD05DF519D3057"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1E614D6F241423D1"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.chorus.title}"
+			x: 1.75d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"14B161E427FCC763"
+			]
+			description: [
+				"{eternalcraft.q.fin.shulker.f}"
+			]
+			id: "7748C909AE2904CB"
+			rewards: [
+				{
+					id: "10DB9CE92578D1D6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "72D76BE02B00B5D3"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "1E8D71BF522F9D62"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.shulker.title}"
+			x: 1.75d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"7748C909AE2904CB"
+			]
+			description: [
+				"{eternalcraft.q.fin.elytres.f}"
+			]
+			id: "125DB484D236C202"
+			rewards: [
+				{
+					id: "1812AC7991C640BC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "14D07ED3D38D77BB"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "56CDF1599C7D9893"
+					item: "minecraft:elytra"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.elytres.title}"
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"125DB484D236C202"
+			]
+			description: [
+				"{eternalcraft.q.fin.fusees.f}"
+			]
+			id: "6D33A6CB720AAADC"
+			rewards: [
+				{
+					id: "4EC4BF34AD2D0425"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CEBC708FB4BA1C1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "1E87737755C4E5AD"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.fusees.title}"
+			x: 5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"16573D306F9522FA"
+			]
+			description: [
+				"{eternalcraft.q.fin.corrock.f}"
+			]
+			id: "1154D1CAF9CC0890"
+			rewards: [
+				{
+					id: "165F6A03CD8703A9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "160B061CCF8FF03E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "10DC56050B5C5C0B"
+					item: "endergetic:end_corrock"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.corrock.title}"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"1154D1CAF9CC0890"
+			]
+			description: [
+				"{eternalcraft.q.fin.bolloom.f}"
+			]
+			id: "7A79E5AF38298AA0"
+			rewards: [
+				{
+					id: "1B1831F18015960B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3A0AF5CB80B57E98"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1267CB25AE36EE17"
+					item: "endergetic:bolloom_fruit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.bolloom.title}"
+			x: 1.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1154D1CAF9CC0890"
+			]
+			description: [
+				"{eternalcraft.q.fin.booflo.f}"
+			]
+			id: "529CA27AE8B39554"
+			rewards: [
+				{
+					id: "118FF7D58619F783"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D40C42B2859491F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "275CA8FF0F4BB1F9"
+					item: "endergetic:booflo_hide"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.booflo.title}"
+			x: 1.75d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"529CA27AE8B39554"
+			]
+			description: [
+				"{eternalcraft.q.fin.gilet.f}"
+			]
+			id: "13DE8E3CF80A8296"
+			rewards: [
+				{
+					id: "57F02B3E4C2227CA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B05F322212FBB53"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C620A7FD900049F"
+					item: "endergetic:booflo_vest"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.gilet.title}"
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"1154D1CAF9CC0890"
+			]
+			description: [
+				"{eternalcraft.q.fin.feu_ender.f}"
+			]
+			id: "12995E15E3F797D4"
+			optional: true
+			rewards: [
+				{
+					id: "16EBE04278D78BB6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BE1ECE16F5B0C77"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "25294FEF296EEC3B"
+					item: "endergetic:ender_campfire"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.feu_ender.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"16573D306F9522FA"
+			]
+			description: [
+				"{eternalcraft.q.fin.bismuth.f}"
+			]
+			id: "3A8A6422D1163215"
+			rewards: [
+				{
+					id: "11A5988851E8F4C4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1459A467352197E2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "19D9CD24A692232E"
+					item: "enlightened_end:bismuth_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.bismuth.title}"
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"3A8A6422D1163215"
+			]
+			description: [
+				"{eternalcraft.q.fin.irradium.f}"
+			]
+			id: "12B68A16F81688FF"
+			rewards: [
+				{
+					id: "1FCD89525DADC5F9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "375F1CAEE78EB1B9"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "1428F53E8CB90D4D"
+					item: "enlightened_end:irradium_bar"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.irradium.title}"
+			x: 1.75d
+			y: 12.75d
+		}
+		{
+			dependencies: [
+				"12B68A16F81688FF"
+			]
+			description: [
+				"{eternalcraft.q.fin.four_nucleaire.f}"
+			]
+			id: "22E0FA81BFE51648"
+			rewards: [
+				{
+					id: "1228D8548D471365"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3F6F068EDF43E32F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "54EC96790DA24D8E"
+					item: "enlightened_end:nuclear_furnace"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.four_nucleaire.title}"
+			x: 3.5d
+			y: 12.75d
+		}
+		{
+			dependencies: [
+				"12B68A16F81688FF"
+			]
+			description: [
+				"{eternalcraft.q.fin.adamantite.f}"
+			]
+			id: "54FC6CE890130E15"
+			rewards: [
+				{
+					id: "129E216AD1C22AC0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1EE774D2428F3C5C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "10D0A2178DE54E7D"
+					item: "enlightened_end:adamantite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.adamantite.title}"
+			x: 3.5d
+			y: 14.25d
+		}
+		{
+			dependencies: [
+				"54FC6CE890130E15"
+			]
+			description: [
+				"{eternalcraft.q.fin.armure_adamantite.f}"
+			]
+			id: "1430E69CF020F139"
+			rewards: [
+				{
+					id: "425BA826840E263A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1B29C8ECBE075648"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1DFFFBA4B9348A94"
+					item: "enlightened_end:adamantite_armor_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.armure_adamantite.title}"
+			x: 5.25d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"3A8A6422D1163215"
+			]
+			description: [
+				"{eternalcraft.q.fin.malachite.f}"
+			]
+			id: "10803101A1679D13"
+			optional: true
+			rewards: [
+				{
+					id: "7B206EA44DF02C57"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1975421C0CDC7636"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "523B5D5E399F8BED"
+					item: "enlightened_end:malachite"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.fin.malachite.title}"
+			x: 1.75d
+			y: 14.25d
+		}
+		{
+			dependencies: [
+				"125DB484D236C202"
+				"13DE8E3CF80A8296"
+				"1430E69CF020F139"
+				"6D33A6CB720AAADC"
+			]
+			description: [
+				"{eternalcraft.q.fin.maitre_end.f}"
+			]
+			id: "4406A7CCC7DEF497"
+			rewards: [
+				{
+					id: "2CEB5DF6680C74BF"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1ED49A635A9F02C2"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "171BD47A9394D096"
+					title: "{eternalcraft.txt.359c8789f5}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.fin.maitre_end.title}"
+			x: 7.0d
+			y: 13.5d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.fin.sub}"
+	]
+	title: "{eternalcraft.ch.fin.title}"
+}

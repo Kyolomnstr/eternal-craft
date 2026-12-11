@@ -1,0 +1,771 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "integrated"
+	group: "17EBD54683A76C48"
+	icon: "integrateddynamics:logic_programmer"
+	id: "1F8639F242F59398"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.integrated.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 0.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.integrated.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 5.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.integrated.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.integrated.menril.f}"
+				""
+				"{eternalcraft.q.integrated.menril.i}"
+			]
+			id: "2B2BC316A73425BD"
+			rewards: [
+				{
+					id: "4FB4665D5CB00270"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "11FCEA60F40AD2C7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "181017C7B6FDB57C"
+					item: "integrateddynamics:menril_log"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.menril.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2B2BC316A73425BD"
+			]
+			description: [
+				"{eternalcraft.q.integrated.presse.f}"
+			]
+			id: "16A41DC311B1D07E"
+			rewards: [
+				{
+					id: "135263F5E3C65780"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C88B8572517A18C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "77B4CA5A7B7D55B1"
+					item: "integrateddynamics:squeezer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.presse.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16A41DC311B1D07E"
+			]
+			description: [
+				"{eternalcraft.q.integrated.bassin.f}"
+			]
+			id: "5EB3E2FF2EF1AC70"
+			rewards: [
+				{
+					id: "1FD3E81B3A14A25F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C99D31F7A58266C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1CECF158FAE5E063"
+					item: "integrateddynamics:drying_basin"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.bassin.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5EB3E2FF2EF1AC70"
+			]
+			description: [
+				"{eternalcraft.q.integrated.cristal.f}"
+			]
+			id: "117B055BFDC87E4D"
+			rewards: [
+				{
+					id: "6DB7C3D5F09502C5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EA6C941D7DAB018"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "65F241788E1D585F"
+					item: "integrateddynamics:crystalized_menril_chunk"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.cristal.title}"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"117B055BFDC87E4D"
+			]
+			description: [
+				"{eternalcraft.q.integrated.mecanique.f}"
+			]
+			id: "4E1EB45DA82122A7"
+			optional: true
+			rewards: [
+				{
+					id: "14F609F51F853B66"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "189C134674469AAC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "62AF59ECEB4B52E7"
+					item: "integrateddynamics:mechanical_squeezer"
+					type: "item"
+				}
+				{
+					id: "1CA82F04FC180352"
+					item: "integrateddynamics:mechanical_drying_basin"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.mecanique.title}"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"117B055BFDC87E4D"
+			]
+			description: [
+				"{eternalcraft.q.integrated.cable.f}"
+			]
+			id: "2CA696750D69D53A"
+			rewards: [
+				{
+					id: "7B0257BD7CF86A25"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10D87F432DEB87BB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "50F6FD18F8DCCEE4"
+					item: "integrateddynamics:cable"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.cable.title}"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"2CA696750D69D53A"
+			]
+			description: [
+				"{eternalcraft.q.integrated.programmeur.f}"
+			]
+			id: "3E0B6B15094F1DD8"
+			rewards: [
+				{
+					id: "348223F1DFDE70D8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4317D9315D2BF726"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "46B52DBB0BC074F8"
+					item: "integrateddynamics:logic_programmer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.programmeur.title}"
+			x: 1.75d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E0B6B15094F1DD8"
+			]
+			description: [
+				"{eternalcraft.q.integrated.variables.f}"
+			]
+			id: "1AA9C7BF3E0AB4DC"
+			rewards: [
+				{
+					id: "12143A965259C26F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D1E8C436646C6C3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "173713C944243929"
+					item: "integrateddynamics:variable"
+					type: "item"
+				}
+				{
+					id: "1C3546901D772088"
+					item: "integrateddynamics:variablestore"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.variables.title}"
+			x: 3.5d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"2CA696750D69D53A"
+			]
+			description: [
+				"{eternalcraft.q.integrated.lecteur.f}"
+			]
+			id: "2B55A9B16D6548EC"
+			rewards: [
+				{
+					id: "1959240F881A8A58"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5D9A8B9D1E8372A0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1E8E9877FD86005B"
+					item: "integrateddynamics:part_inventory_reader"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.lecteur.title}"
+			x: 1.75d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"2B55A9B16D6548EC"
+			]
+			description: [
+				"{eternalcraft.q.integrated.ecran.f}"
+			]
+			id: "1E9A78FD94DDF98E"
+			rewards: [
+				{
+					id: "7FD3AB8A38541EFF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B42B06F09F2AEAA"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "183AADCBA0E80C91"
+					item: "integrateddynamics:part_display_panel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.ecran.title}"
+			x: 3.5d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"2B55A9B16D6548EC"
+			]
+			description: [
+				"{eternalcraft.q.integrated.redstone.f}"
+			]
+			id: "1DF358476EE18516"
+			rewards: [
+				{
+					id: "6CA1D3D4B378BFC8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16278E492D359055"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2BA8093974628CAC"
+					item: "integrateddynamics:part_redstone_reader"
+					type: "item"
+				}
+				{
+					id: "1B9202697C3AF836"
+					item: "integrateddynamics:part_redstone_writer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.redstone.title}"
+			x: 3.5d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"2B55A9B16D6548EC"
+			]
+			description: [
+				"{eternalcraft.q.integrated.lecteurs.f}"
+			]
+			id: "1375703E0B5420F0"
+			optional: true
+			rewards: [
+				{
+					id: "4E1717B99735FD9F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4C7D954150967968"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6252F8776078C681"
+					item: "integrateddynamics:part_world_reader"
+					type: "item"
+				}
+				{
+					id: "1BF98FA1F779837E"
+					item: "integrateddynamics:part_entity_reader"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.lecteurs.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"2CA696750D69D53A"
+			]
+			description: [
+				"{eternalcraft.q.integrated.batterie.f}"
+			]
+			id: "734CC7DDAFFE4553"
+			rewards: [
+				{
+					id: "4F843241E2575E20"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16CDCBF800F83C8A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1EB0391421EA93FD"
+					item: "integrateddynamics:coal_generator"
+					type: "item"
+				}
+				{
+					id: "10A462A6DA3C4F7D"
+					item: "integrateddynamics:energy_battery"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.batterie.title}"
+			x: 1.75d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"1AA9C7BF3E0AB4DC"
+				"1DF358476EE18516"
+			]
+			description: [
+				"{eternalcraft.q.integrated.logique.f}"
+			]
+			id: "1D85405E2C8F391A"
+			rewards: [
+				{
+					id: "16E37CB76C1832BC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C8163DD88DAF5B5"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1D79420C5A2F590B"
+					title: "{eternalcraft.txt.565c1b11c5}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.integrated.logique.title}"
+			x: 5.25d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1D85405E2C8F391A"
+			]
+			description: [
+				"{eternalcraft.q.integrated.tunnels.f}"
+			]
+			id: "1E9FE4667323ABDF"
+			rewards: [
+				{
+					id: "108A266626F648CE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2407D2366698B7A1"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "79BFD367005A012B"
+					item: "integratedtunnels:part_importer_item"
+					type: "item"
+				}
+				{
+					id: "11DC651F6F2F7EE7"
+					item: "integratedtunnels:part_exporter_item"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.tunnels.title}"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"1E9FE4667323ABDF"
+			]
+			description: [
+				"{eternalcraft.q.integrated.interface.f}"
+			]
+			id: "54A87C94FC3CBAB1"
+			rewards: [
+				{
+					id: "1CE5EE44982133AE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "31C87E81F9E0A028"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "19BC8C1DAFB42DAB"
+					item: "integratedtunnels:part_interface_item"
+					type: "item"
+				}
+				{
+					id: "13DC127000FDA85D"
+					item: "integratedtunnels:part_interface_fluid"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.interface.title}"
+			x: 1.75d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"54A87C94FC3CBAB1"
+			]
+			description: [
+				"{eternalcraft.q.integrated.terminal.f}"
+			]
+			id: "33C7E0E4A614D597"
+			rewards: [
+				{
+					id: "14F90A28CC4FC260"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "74943932A4E4741E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "11AE1BF5D279DBB7"
+					item: "integratedterminals:part_terminal_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.terminal.title}"
+			x: 3.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"33C7E0E4A614D597"
+			]
+			description: [
+				"{eternalcraft.q.integrated.portable.f}"
+			]
+			id: "1C4835355805AB63"
+			optional: true
+			rewards: [
+				{
+					id: "109B62489F17AC48"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D08452C6AF5CD01"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "121D7BD00DD627AC"
+					item: "integratedterminals:terminal_storage_portable"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.portable.title}"
+			x: 5.25d
+			y: 10.75d
+		}
+		{
+			dependencies: [
+				"33C7E0E4A614D597"
+			]
+			description: [
+				"{eternalcraft.q.integrated.artisanat.f}"
+			]
+			id: "4F459751C92E0349"
+			optional: true
+			rewards: [
+				{
+					id: "1F5258DD9343F26D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1EC36925468403D5"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "18A4069001F4365F"
+					item: "integratedcrafting:part_interface_crafting"
+					type: "item"
+				}
+				{
+					id: "467EA44B38A7BBA2"
+					item: "integratedcrafting:part_crafting_writer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.artisanat.title}"
+			x: 5.25d
+			y: 12.25d
+		}
+		{
+			dependencies: [
+				"1E9FE4667323ABDF"
+			]
+			description: [
+				"{eternalcraft.q.integrated.simulateur.f}"
+			]
+			id: "1B912A1EEC70FD0A"
+			optional: true
+			rewards: [
+				{
+					id: "1F27FC884599C0EE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1F56FBC872BC5619"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E0E8F839BE535BF"
+					item: "integratedtunnels:part_player_simulator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.simulateur.title}"
+			x: 1.75d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"1E9FE4667323ABDF"
+			]
+			description: [
+				"{eternalcraft.q.integrated.monde.f}"
+			]
+			id: "158819313DCF018C"
+			optional: true
+			rewards: [
+				{
+					id: "55725D005E9F3259"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "750E2A64983131CD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B5E489951E506F9"
+					item: "integratedtunnels:part_importer_world_block"
+					type: "item"
+				}
+				{
+					id: "1C860703BCD769B2"
+					item: "integratedtunnels:part_exporter_world_block"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.monde.title}"
+			x: 1.75d
+			y: 13.0d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.integrated.sub}"
+	]
+	title: "{eternalcraft.ch.integrated.title}"
+}

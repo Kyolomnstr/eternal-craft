@@ -5,15 +5,49 @@
 	group: "142961ACC79B33C5"
 	icon: "sophisticatedbackpacks:backpack"
 	id: "688BB78FCF6FB46C"
-	images: [ ]
-	order_index: 2
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.stockage.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.stockage.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 11.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.stockage.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 17.5d
+		}
+	]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oLe meilleur ami de l'explorateur."
+				"{eternalcraft.q.stockage.sac.f}"
 				""
-				"Clic droit en le tenant pour l'ouvrir, ou pose-le au sol."
+				"{eternalcraft.q.stockage.sac.i}"
 			]
 			id: "12CF49A1D31B46D6"
 			rewards: [
@@ -35,16 +69,47 @@
 					type: "item"
 				}
 			]
-			title: "Un sac à dos"
+			title: "{eternalcraft.q.stockage.sac.title}"
 			x: 0.0d
-			y: -1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: [
 				"12CF49A1D31B46D6"
 			]
 			description: [
-				"&7&oLes objets filent dans le sac tout seuls."
+				"{eternalcraft.q.stockage.base_amelio.f}"
+			]
+			id: "10076F9876A1BFE0"
+			rewards: [
+				{
+					id: "1FF436CA11368B3F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1598AEF8F5ADB382"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1EFE63DC0492E92E"
+					item: "sophisticatedbackpacks:upgrade_base"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.base_amelio.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"10076F9876A1BFE0"
+			]
+			description: [
+				"{eternalcraft.q.stockage.ramassage.f}"
 			]
 			id: "1F17F7F02D94F9AF"
 			rewards: [
@@ -66,16 +131,16 @@
 					type: "item"
 				}
 			]
-			title: "Ramassage automatique"
-			x: 2.0d
-			y: -3.0d
+			title: "{eternalcraft.q.stockage.ramassage.title}"
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
 				"1F17F7F02D94F9AF"
 			]
 			description: [
-				"&7&oPlus besoin de courir après les objets."
+				"{eternalcraft.q.stockage.aimant.f}"
 			]
 			id: "5ED86EA282BBCC65"
 			rewards: [
@@ -97,16 +162,116 @@
 					type: "item"
 				}
 			]
-			title: "L'aimant"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.stockage.aimant.title}"
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"10076F9876A1BFE0"
+			]
+			description: [
+				"{eternalcraft.q.stockage.refill.f}"
+			]
+			id: "109EA567566C0F92"
+			rewards: [
+				{
+					id: "197E21796BE87F1E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3F0232D3B7FD1B3A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C21A793E5B287CA"
+					item: "sophisticatedbackpacks:refill_upgrade"
+					type: "item"
+				}
+				{
+					id: "17F646ED4F61DB54"
+					item: "sophisticatedbackpacks:restock_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.refill.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"10076F9876A1BFE0"
+			]
+			description: [
+				"{eternalcraft.q.stockage.outils_sac.f}"
+			]
+			id: "1F7F448CCB5B880A"
+			rewards: [
+				{
+					id: "25957FE360272458"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4CFE9FA0490C23CB"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4822B1038E01AD63"
+					item: "sophisticatedbackpacks:tool_swapper_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.outils_sac.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"10076F9876A1BFE0"
+			]
+			description: [
+				"{eternalcraft.q.stockage.four_sac.f}"
+			]
+			id: "185A98FFEC90F148"
+			optional: true
+			rewards: [
+				{
+					id: "12B6AAA4B24C0F8B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E5062BC4BA87DA6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4AE46E5AE2A4F612"
+					item: "sophisticatedbackpacks:smelting_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.four_sac.title}"
+			x: 3.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"12CF49A1D31B46D6"
 			]
 			description: [
-				"&7&oPlus de place, plus d'emplacements d'amélioration."
+				"{eternalcraft.q.stockage.sac_fer.f}"
 			]
 			id: "4D3CF1ABBF2974AB"
 			rewards: [
@@ -128,16 +293,16 @@
 					type: "item"
 				}
 			]
-			title: "Un sac en fer"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.stockage.sac_fer.title}"
+			x: 1.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"4D3CF1ABBF2974AB"
 			]
 			description: [
-				"&7&oÇa brille, et ça contient beaucoup."
+				"{eternalcraft.q.stockage.sac_or.f}"
 			]
 			id: "5F1B643368A43565"
 			rewards: [
@@ -152,6 +317,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1BE47AE2662AAA44"
@@ -159,16 +326,16 @@
 					type: "item"
 				}
 			]
-			title: "Un sac en or"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.stockage.sac_or.title}"
+			x: 3.5d
+			y: 6.0d
 		}
 		{
 			dependencies: [
 				"5F1B643368A43565"
 			]
 			description: [
-				"&7&oUne petite maison sur le dos."
+				"{eternalcraft.q.stockage.sac_diamant.f}"
 			]
 			id: "17F4983C14D8CC34"
 			rewards: [
@@ -192,15 +359,80 @@
 					type: "item"
 				}
 			]
-			title: "Un sac en diamant"
-			x: 6.0d
-			y: 0.0d
+			title: "{eternalcraft.q.stockage.sac_diamant.title}"
+			x: 5.25d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"17F4983C14D8CC34"
+			]
+			description: [
+				"{eternalcraft.q.stockage.sac_netherite.f}"
+			]
+			id: "1E36797C7546CE59"
+			optional: true
+			rewards: [
+				{
+					id: "6C3B54A0896EFCF7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D2E923DA980747A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2199A96B35032644"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.sac_netherite.title}"
+			x: 7.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"4D3CF1ABBF2974AB"
+			]
+			description: [
+				"{eternalcraft.q.stockage.pile.f}"
+			]
+			id: "1190E5BFBB0E6A84"
+			rewards: [
+				{
+					id: "527B4C9A00F6ECDB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6A471A870FA90145"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "52134F72250666A7"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.pile.title}"
+			x: 3.5d
+			y: 7.5d
 		}
 		{
 			description: [
-				"&7&oUn coffre qui grandit avec toi."
+				"{eternalcraft.q.stockage.coffre.f}"
 				""
-				"Les améliorations de palier le transforment sans rien vider."
+				"{eternalcraft.q.stockage.coffre.i}"
 			]
 			id: "143836B3CF49EB02"
 			rewards: [
@@ -222,16 +454,16 @@
 					type: "item"
 				}
 			]
-			title: "Coffres améliorables"
+			title: "{eternalcraft.q.stockage.coffre.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 11.75d
 		}
 		{
 			dependencies: [
 				"143836B3CF49EB02"
 			]
 			description: [
-				"&7&oUn clic droit et c'est fait."
+				"{eternalcraft.q.stockage.coffre_fer.f}"
 			]
 			id: "119939D5E3616C90"
 			rewards: [
@@ -253,13 +485,176 @@
 					type: "item"
 				}
 			]
-			title: "Un coffre en fer"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.stockage.coffre_fer.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"143836B3CF49EB02"
+			]
+			description: [
+				"{eternalcraft.q.stockage.tonneau.f}"
+			]
+			id: "1B31C4916EAB830F"
+			rewards: [
+				{
+					id: "1E6447324F5618DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17E7FAF9E07A8C15"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "122CF7F5572F9573"
+					item: "sophisticatedstorage:barrel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.tonneau.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"1B31C4916EAB830F"
+			]
+			description: [
+				"{eternalcraft.q.stockage.tonneau_limite.f}"
+			]
+			id: "152928A07DC3328A"
+			rewards: [
+				{
+					id: "142FC5C2F3C08AD6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5145BDBD60C588EA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17474876A533F169"
+					item: "sophisticatedstorage:limited_barrel_4"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.tonneau_limite.title}"
+			x: 3.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"119939D5E3616C90"
+			]
+			description: [
+				"{eternalcraft.q.stockage.coffre_or.f}"
+			]
+			id: "118614A636514401"
+			rewards: [
+				{
+					id: "6B2B4EA6CF15D7C6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6683B6439B89A662"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10E57D0B9E24ABDF"
+					item: "sophisticatedstorage:iron_to_gold_tier_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.coffre_or.title}"
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"143836B3CF49EB02"
+			]
+			description: [
+				"{eternalcraft.q.stockage.ruban.f}"
+			]
+			id: "3961EBE6CB84C382"
+			rewards: [
+				{
+					id: "12D9405EC9310C18"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13463163E031A4EF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1ACD1D13051862C6"
+					item: "sophisticatedstorage:packing_tape"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.ruban.title}"
+			x: 1.75d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"118614A636514401"
+			]
+			description: [
+				"{eternalcraft.q.stockage.controleur_coffres.f}"
+			]
+			id: "1427051CD4EDD132"
+			rewards: [
+				{
+					id: "424549A947DF6A82"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "140B59C311CD3197"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "14ACE1929755CE7D"
+					item: "sophisticatedstorage:controller"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "208B776F58FECD91"
+					item: "sophisticatedstorage:storage_link"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.controleur_coffres.title}"
+			x: 5.25d
+			y: 11.75d
 		}
 		{
 			description: [
-				"&7&oUn seul type d'objet par tiroir, mais énormément de place."
+				"{eternalcraft.q.stockage.tiroirs.f}"
 			]
 			id: "1EAA91A14C16752B"
 			rewards: [
@@ -282,16 +677,16 @@
 					type: "item"
 				}
 			]
-			title: "Les tiroirs"
+			title: "{eternalcraft.q.stockage.tiroirs.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 16.75d
 		}
 		{
 			dependencies: [
 				"1EAA91A14C16752B"
 			]
 			description: [
-				"&7&oMets des pépites, récupère des lingots. Et inversement."
+				"{eternalcraft.q.stockage.compacteur.f}"
 			]
 			id: "14D6AAC09F9417D1"
 			rewards: [
@@ -313,16 +708,16 @@
 					type: "item"
 				}
 			]
-			title: "Le tiroir compacteur"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.stockage.compacteur.title}"
+			x: 1.75d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"1EAA91A14C16752B"
 			]
 			description: [
-				"&7&oUn seul point d'entrée pour tout un mur de tiroirs."
+				"{eternalcraft.q.stockage.controleur.f}"
 			]
 			id: "759E41067194CD2B"
 			rewards: [
@@ -337,6 +732,8 @@
 					type: "random"
 				}
 			]
+			shape: "octagon"
+			size: 1.25d
 			tasks: [
 				{
 					id: "14C531EFA38E0DE0"
@@ -344,13 +741,173 @@
 					type: "item"
 				}
 			]
-			title: "Le contrôleur de tiroirs"
-			x: 2.0d
-			y: 3.0d
+			title: "{eternalcraft.q.stockage.controleur.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"1EAA91A14C16752B"
+			]
+			description: [
+				"{eternalcraft.q.stockage.amelio_tiroir.f}"
+			]
+			id: "10536874798BF275"
+			rewards: [
+				{
+					id: "157199866F72A884"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F7D7F6B08FC6E9B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1090E89131FDDEAB"
+					item: "storagedrawers:iron_storage_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.amelio_tiroir.title}"
+			x: 1.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"10536874798BF275"
+			]
+			description: [
+				"{eternalcraft.q.stockage.tiroir_diamant.f}"
+			]
+			id: "122A4C6B6FC6EA0F"
+			rewards: [
+				{
+					id: "1B76F1AC39C79496"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1810E8226CDC3816"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "124FCCCB0959282B"
+					item: "storagedrawers:diamond_storage_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.tiroir_diamant.title}"
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"10536874798BF275"
+			]
+			description: [
+				"{eternalcraft.q.stockage.vide.f}"
+			]
+			id: "1F5A33D83CFE8B71"
+			optional: true
+			rewards: [
+				{
+					id: "16CE415B0E6F5C4C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "433585B07FB9332C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "204501E95831DBE4"
+					item: "storagedrawers:void_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.vide.title}"
+			x: 3.5d
+			y: 19.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.stockage.etagere.f}"
+			]
+			id: "61AF649DE2770D56"
+			rewards: [
+				{
+					id: "109A6E7CF4C33C8E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1933C229AD421EF1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BE66AA68FADE800"
+					item: "storageracks:oak_wood_rack"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.etagere.title}"
+			x: 0.0d
+			y: 18.25d
+		}
+		{
+			dependencies: [
+				"759E41067194CD2B"
+				"1427051CD4EDD132"
+				"17F4983C14D8CC34"
+			]
+			description: [
+				"{eternalcraft.q.stockage.rangement_parfait.f}"
+			]
+			id: "1040303B4350D097"
+			rewards: [
+				{
+					id: "6361210B5139CB46"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1B4170A62D0C360C"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1EF632330F5D640B"
+					title: "{eternalcraft.txt.06a7f75e8a}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.stockage.rangement_parfait.title}"
+			x: 3.5d
+			y: 16.0d
 		}
 	]
 	subtitle: [
-		"Sacs, coffres et tiroirs : ne plus jamais chercher ses affaires. &7(optionnel)"
+		"{eternalcraft.ch.stockage.sub}"
 	]
-	title: "&eRangement"
+	title: "{eternalcraft.ch.stockage.title}"
 }

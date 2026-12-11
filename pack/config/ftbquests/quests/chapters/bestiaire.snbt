@@ -1,0 +1,1116 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bestiaire"
+	group: "29C43DE79CC6E1F5"
+	icon: "alexsmobs:animal_dictionary"
+	id: "70DD98FF0A87D272"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.bestiaire.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 3.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.bestiaire.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 12.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.bestiaire.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 18.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.bestiaire.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 23.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.bestiaire.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 28.25d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.dictionnaire.f}"
+			]
+			id: "1D0E4F8656F01567"
+			rewards: [
+				{
+					id: "1EC55260E52924B7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10E50513D5BCE716"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "103FA9B6A862F4F4"
+					item: "alexsmobs:animal_dictionary"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.dictionnaire.title}"
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1D0E4F8656F01567"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.plume_emeu.f}"
+			]
+			id: "7500FD050E6FD352"
+			rewards: [
+				{
+					id: "5DEA8AA0489B7B87"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6A80C57205357378"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "29D3116B763379A0"
+					item: "alexsmobs:emu_feather"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.plume_emeu.title}"
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D0E4F8656F01567"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.fourrure_ours.f}"
+			]
+			id: "1419EF1A1B299A2F"
+			rewards: [
+				{
+					id: "111947B4E0537812"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CF0AC1C4727A632"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6E0D1E24B9C556A8"
+					item: "alexsmobs:bear_fur"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.fourrure_ours.title}"
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1D0E4F8656F01567"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.ecaille_croco.f}"
+			]
+			id: "39F6E9509F39DB07"
+			rewards: [
+				{
+					id: "1E1FE813977B2C07"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18E5B1B4893E2D13"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4C9B24102E77CC87"
+					item: "alexsmobs:crocodile_scute"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.ecaille_croco.title}"
+			x: 1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39F6E9509F39DB07"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.plastron_croco.f}"
+			]
+			id: "237F1AB00B735742"
+			rewards: [
+				{
+					id: "1BE87792F5035BCF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2B7B135A9BEFEA1E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1028B7538821E03A"
+					item: "alexsmobs:crocodile_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.plastron_croco.title}"
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1D0E4F8656F01567"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.bois_elan.f}"
+			]
+			id: "1960521F5CDC7410"
+			rewards: [
+				{
+					id: "69AA13B86697AF99"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D8AAECF9BF9D927"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "442B3FFCB921E9E5"
+					item: "alexsmobs:moose_antler"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.bois_elan.title}"
+			x: 1.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1D0E4F8656F01567"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.dent_requin.f}"
+			]
+			id: "493901F87658D811"
+			rewards: [
+				{
+					id: "1A9103E0739746FD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4B4397A2919E6ADD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DA2BA592917CE18"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.dent_requin.title}"
+			x: 1.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"7500FD050E6FD352"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.plumes_roadrunner.f}"
+			]
+			id: "79084CD5DCDED22E"
+			rewards: [
+				{
+					id: "13D20005D480B5B7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "61862D97EA840F96"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E8354775C44952E"
+					item: "alexsmobs:roadrunner_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.plumes_roadrunner.title}"
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1D0E4F8656F01567"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.gant_fauconnerie.f}"
+			]
+			id: "11F7E3FBCB575571"
+			optional: true
+			rewards: [
+				{
+					id: "1093CB67FCB7541C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D4A7F490B4CC724"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "327E1D98CDC53496"
+					item: "alexsmobs:falconry_glove"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.gant_fauconnerie.title}"
+			x: 1.75d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"493901F87658D811"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.ambre_gris.f}"
+			]
+			id: "279426ACE3B18DC7"
+			rewards: [
+				{
+					id: "41E099AED4880DEE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "100153A7540A1D5E"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E0851A2815EB5D4"
+					item: "alexsmobs:ambergris"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.ambre_gris.title}"
+			x: 3.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"279426ACE3B18DC7"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.ver_vide.f}"
+			]
+			id: "2D0BAD3F360FD09B"
+			rewards: [
+				{
+					id: "1A5464E4D9DD5491"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1A7DC5AB16C46851"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "72328DF7CC086B78"
+					item: "alexsmobs:void_worm_beak"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.ver_vide.title}"
+			x: 5.25d
+			y: 3.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.lance_tribale.f}"
+			]
+			id: "414703E43CFFD4C6"
+			rewards: [
+				{
+					id: "4346D416D96FD933"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "288A39DF49585EC2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "356BDD0D7E863465"
+					item: "mowziesmobs:spear"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.lance_tribale.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"414703E43CFFD4C6"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.masque.f}"
+			]
+			id: "14A9200E5F097D64"
+			rewards: [
+				{
+					id: "16E94CBB620FCDC8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "180E9D0F066B4E0E"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3437208845DA8AC9"
+					item: "mowziesmobs:umvuthana_mask"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.masque.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"14A9200E5F097D64"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.sol_visage.f}"
+			]
+			id: "1428439F35805207"
+			rewards: [
+				{
+					id: "1F951329BE9B7052"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "68186B2524473B4E"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "18B9CB306AA1BA8F"
+					item: "mowziesmobs:sol_visage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.sol_visage.title}"
+			x: 3.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"414703E43CFFD4C6"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.sarbacane.f}"
+			]
+			id: "1F17C8B13564E7B6"
+			rewards: [
+				{
+					id: "1BAC60F975C8338B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FA452A083415EF1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "106916D751B66977"
+					item: "mowziesmobs:blowgun"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.sarbacane.title}"
+			x: 1.75d
+			y: 13.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.gantelet.f}"
+			]
+			id: "7364E0A2A9B38E82"
+			rewards: [
+				{
+					id: "155178E45EEEDCD1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "15E5DD0F722FFF88"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "58880B650A9A234A"
+					item: "mowziesmobs:earthrend_gauntlet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.gantelet.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.croc_naga.f}"
+			]
+			id: "320575E58DE8A5B5"
+			rewards: [
+				{
+					id: "1BA834552FA73A7D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1100CC61B5FBB5B4"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1AAB2D3E9A3C4707"
+					item: "mowziesmobs:naga_fang"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.croc_naga.title}"
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.gelee.f}"
+			]
+			id: "14734ED4115DEF58"
+			optional: true
+			rewards: [
+				{
+					id: "1DDFA450D5341B01"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A91EDE363623DC3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1A8F1406506DBE7E"
+					item: "mowziesmobs:glowing_jelly"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.gelee.title}"
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.coffre_gele.f}"
+				""
+				"{eternalcraft.q.bestiaire.coffre_gele.i}"
+			]
+			id: "6E4BA1EF5265BB67"
+			rewards: [
+				{
+					id: "196B665AF3E30B79"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "689E9F484B7A88CA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5285A9E37547DFAE"
+					item: "aquamirae:frozen_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.coffre_gele.title}"
+			x: 0.0d
+			y: 18.25d
+		}
+		{
+			dependencies: [
+				"6E4BA1EF5265BB67"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.spinefish.f}"
+			]
+			id: "6EC688C7BED90890"
+			rewards: [
+				{
+					id: "1473DF384F7192E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10AC7393A0177FA6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "154E1EB0DDF30AD6"
+					item: "aquamirae:cooked_spinefish"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.spinefish.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"6E4BA1EF5265BB67"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.rose_labyrinthe.f}"
+			]
+			id: "37EDBFE3C97160BF"
+			rewards: [
+				{
+					id: "3A021554A86BD9D7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "217C21E108EF81D4"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "10E431E13BD1B73B"
+					item: "aquamirae:maze_rose"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.rose_labyrinthe.title}"
+			x: 1.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"37EDBFE3C97160BF"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.terrible.f}"
+			]
+			id: "212833011B11C051"
+			rewards: [
+				{
+					id: "1C3CE38CC0F3FE58"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "190FC7D6EA1EA21B"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "146FA15BD74D0767"
+					item: "aquamirae:terrible_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.terrible.title}"
+			x: 3.5d
+			y: 18.25d
+		}
+		{
+			dependencies: [
+				"212833011B11C051"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.abyssale.f}"
+			]
+			id: "73223CDE3EE2DFF0"
+			rewards: [
+				{
+					id: "2AC92267EE2837AF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1A7B1025868841BC"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "30C2A21F6E81D584"
+					item: "aquamirae:abyssal_brigantine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.abyssale.title}"
+			x: 5.25d
+			y: 18.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.ravageur.f}"
+			]
+			id: "15891C8CBC44689C"
+			rewards: [
+				{
+					id: "162A9C7607ADB973"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "154B038B818083B0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "15B8635531BB43BF"
+					item: "savage_and_ravage:cleaver_of_beheading"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.ravageur.title}"
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"15891C8CBC44689C"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.griefer.f}"
+			]
+			id: "1CCFCE5F4F97CA07"
+			rewards: [
+				{
+					id: "1A52A0BA990B34B4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10EE59E0A2F711DD"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1CCCB8E4F6FA8164"
+					item: "savage_and_ravage:griefer_chestplate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.griefer.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"15891C8CBC44689C"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.baguette_gel.f}"
+			]
+			id: "3049C8EBDBA08B0B"
+			optional: true
+			rewards: [
+				{
+					id: "1E0691BCCB9F89C8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6C24DD4F157CC693"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4DAE7F1D0E712803"
+					item: "savage_and_ravage:wand_of_freezing"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.baguette_gel.title}"
+			x: 1.75d
+			y: 23.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.ame_acier.f}"
+			]
+			id: "5285F733555E8C22"
+			rewards: [
+				{
+					id: "1958C3F845095EC9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "511ED551A8236B5C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "15BDDCB3CB3E1D46"
+					item: "sons_of_sins:soul_steel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.ame_acier.title}"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"5285F733555E8C22"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.ether.f}"
+			]
+			id: "15D7B3E385F333BD"
+			rewards: [
+				{
+					id: "3281ACB599A908C5"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "12B1C2A1F1758EA6"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C42A9CB1DC80DEF"
+					item: "sons_of_sins:ether_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.ether.title}"
+			x: 1.75d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"2D0BAD3F360FD09B"
+				"1428439F35805207"
+				"7364E0A2A9B38E82"
+				"73223CDE3EE2DFF0"
+				"15D7B3E385F333BD"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.chasseur.f}"
+			]
+			id: "1B146AC02D437BED"
+			rewards: [
+				{
+					id: "28683A6542D61760"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1036B3660671709F"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4FD5D0EF0839FEA3"
+					title: "{eternalcraft.txt.ef57b63f5e}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.chasseur.title}"
+			x: 3.5d
+			y: 23.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.creepers.f}"
+			]
+			id: "4BBB237EDAA1F33E"
+			rewards: [
+				{
+					id: "7A174AB39CB34B87"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DDE7ED95EBCFBCF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "creeperoverhaul:desert_creeper"
+					id: "1DA72FDF2D4C87A7"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.creepers.title}"
+			x: 0.0d
+			y: 27.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.bestiaire.endermen.f}"
+			]
+			id: "3CBF05815A550F7E"
+			rewards: [
+				{
+					id: "11D2ED739A9835A4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EB83F7B30E27427"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "endermanoverhaul:cave_enderman"
+					id: "2158F16C84C5EDAF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.endermen.title}"
+			x: 0.0d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"3CBF05815A550F7E"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.perles.f}"
+			]
+			id: "1233250526C34B65"
+			optional: true
+			rewards: [
+				{
+					id: "15BEF61FCEA36BBD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DB2140D378A8FBA"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1CF15FED2F4A56F6"
+					item: "endermanoverhaul:soul_pearl"
+					type: "item"
+				}
+				{
+					id: "11CEAA2C08F78570"
+					item: "endermanoverhaul:icy_pearl"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.perles.title}"
+			x: 1.75d
+			y: 28.25d
+		}
+		{
+			dependencies: [
+				"1233250526C34B65"
+			]
+			description: [
+				"{eternalcraft.q.bestiaire.lame_corrompue.f}"
+			]
+			id: "191D584C4E51B36F"
+			optional: true
+			rewards: [
+				{
+					id: "12429378DB64D1C6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13E7918B90A27CC2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "67EEA55467A14A0E"
+					item: "endermanoverhaul:corrupted_blade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.bestiaire.lame_corrompue.title}"
+			x: 3.5d
+			y: 28.25d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.bestiaire.sub}"
+	]
+	title: "{eternalcraft.ch.bestiaire.title}"
+}

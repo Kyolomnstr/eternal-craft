@@ -2,18 +2,74 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ae2"
-	group: "2F7BA8F7F01B5866"
+	group: "17EBD54683A76C48"
 	icon: "ae2:controller"
 	id: "32F4545024F13413"
-	images: [ ]
-	order_index: 5
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ae2.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ae2.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 10.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ae2.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 17.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ae2.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 24.0d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.ae2.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 32.75d
+		}
+	]
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oUn cristal qui pousse... si on l'aide un peu."
+				"{eternalcraft.q.ae2.certus.f}"
 				""
-				"Les géodes de certus se trouvent sous terre, comme les géodes d'améthyste."
+				"{eternalcraft.q.ae2.certus.i}"
 			]
 			id: "33F8E054F5C30742"
 			rewards: [
@@ -36,8 +92,75 @@
 					type: "item"
 				}
 			]
-			title: "Le quartz certus"
+			title: "{eternalcraft.q.ae2.certus.title}"
 			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"33F8E054F5C30742"
+			]
+			description: [
+				"{eternalcraft.q.ae2.meteorite.f}"
+				""
+				"{eternalcraft.q.ae2.meteorite.i}"
+			]
+			icon: "ae2:sky_stone_block"
+			id: "4CA6BD9C2E0FFA73"
+			rewards: [
+				{
+					id: "10339FFBBD6FE1E9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16D04F98304CC656"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "31829E28E8507463"
+					title: "{eternalcraft.txt.a0acca0a97}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.ae2.meteorite.title}"
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"33798B2C7914691D"
+			]
+			description: [
+				"{eternalcraft.q.ae2.accelerateur.f}"
+				""
+				"{eternalcraft.q.ae2.accelerateur.i}"
+			]
+			id: "580945E1E04182EB"
+			rewards: [
+				{
+					id: "13511EAD349C3FF4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2FE06FF2E3F2489F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1ADD752B6F1B5636"
+					item: "ae2:growth_accelerator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.accelerateur.title}"
+			x: 3.5d
 			y: 0.0d
 		}
 		{
@@ -45,7 +168,7 @@
 				"33F8E054F5C30742"
 			]
 			description: [
-				"&7&oUn peu d'énergie, et le certus se charge."
+				"{eternalcraft.q.ae2.chargeur.f}"
 			]
 			id: "33798B2C7914691D"
 			rewards: [
@@ -67,16 +190,16 @@
 					type: "item"
 				}
 			]
-			title: "Le chargeur"
-			x: 2.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ae2.chargeur.title}"
+			x: 1.75d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"33798B2C7914691D"
 			]
 			description: [
-				"&7&oCertus chargé, redstone et quartz du Nether, jetés dans l'eau."
+				"{eternalcraft.q.ae2.fluix.f}"
 			]
 			id: "2B0CE1F24865E907"
 			rewards: [
@@ -99,18 +222,18 @@
 					type: "item"
 				}
 			]
-			title: "Le cristal de fluix"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ae2.fluix.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"33F8E054F5C30742"
 			]
 			description: [
-				"&7&oLa machine qui grave les circuits."
+				"{eternalcraft.q.ae2.inscripteur.f}"
 				""
-				"Les presses d'inscription se trouvent dans les météorites."
+				"{eternalcraft.q.ae2.inscripteur.i}"
 			]
 			id: "19BB3172AE6A05E8"
 			rewards: [
@@ -125,6 +248,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "166866E109759F68"
@@ -132,16 +257,48 @@
 					type: "item"
 				}
 			]
-			title: "L'inscripteur"
-			x: 2.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ae2.inscripteur.title}"
+			x: 1.75d
+			y: 3.75d
 		}
 		{
 			dependencies: [
 				"19BB3172AE6A05E8"
 			]
 			description: [
-				"&7&oLogique, calcul, ingénierie : les cerveaux de ton réseau."
+				"{eternalcraft.q.ae2.silicium.f}"
+			]
+			id: "13CD668E42DC25C8"
+			rewards: [
+				{
+					id: "1A64F9294F652DE1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2F299B3D89EC2446"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1C4DF35AE4B41EBD"
+					item: "ae2:silicon"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.silicium.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"19BB3172AE6A05E8"
+			]
+			description: [
+				"{eternalcraft.q.ae2.processeurs.f}"
 			]
 			id: "1BE5E4EFD3DFF2EA"
 			rewards: [
@@ -156,6 +313,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1999A437A6909DC9"
@@ -173,16 +332,16 @@
 					type: "item"
 				}
 			]
-			title: "Les trois processeurs"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ae2.processeurs.title}"
+			x: 3.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
 				"2B0CE1F24865E907"
 			]
 			description: [
-				"&7&oLe système nerveux du réseau."
+				"{eternalcraft.q.ae2.cable.f}"
 			]
 			id: "15768A81EFC1E3AD"
 			rewards: [
@@ -205,9 +364,45 @@
 					type: "item"
 				}
 			]
-			title: "Les câbles de fluix"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ae2.cable.title}"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"15768A81EFC1E3AD"
+			]
+			description: [
+				"{eternalcraft.q.ae2.energie_ae.f}"
+			]
+			id: "13380F1EB3E13E5C"
+			rewards: [
+				{
+					id: "160E0C236CC12738"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15A7C0671AB89925"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "295A4135A8E07C46"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+				{
+					id: "2D182400629B8861"
+					item: "ae2:energy_cell"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.energie_ae.title}"
+			x: 1.75d
+			y: 8.75d
 		}
 		{
 			dependencies: [
@@ -215,7 +410,7 @@
 				"15768A81EFC1E3AD"
 			]
 			description: [
-				"&7&oLa fenêtre sur tout ton stockage."
+				"{eternalcraft.q.ae2.terminal.f}"
 			]
 			id: "12967E589692A5C0"
 			rewards: [
@@ -237,16 +432,16 @@
 					type: "item"
 				}
 			]
-			title: "Le terminal"
-			x: 8.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ae2.terminal.title}"
+			x: 1.75d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"1BE5E4EFD3DFF2EA"
 			]
 			description: [
-				"&7&oIl accueille les cellules de stockage."
+				"{eternalcraft.q.ae2.lecteur.f}"
 			]
 			id: "119A9D9037125C6C"
 			rewards: [
@@ -268,16 +463,16 @@
 					type: "item"
 				}
 			]
-			title: "Le lecteur ME"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ae2.lecteur.title}"
+			x: 0.0d
+			y: 11.0d
 		}
 		{
 			dependencies: [
 				"119A9D9037125C6C"
 			]
 			description: [
-				"&7&oPetite, mais c'est un début."
+				"{eternalcraft.q.ae2.cellule.f}"
 			]
 			id: "1A536F9C8CA1263A"
 			rewards: [
@@ -299,9 +494,9 @@
 					type: "item"
 				}
 			]
-			title: "Une cellule de 1k"
-			x: 8.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ae2.cellule.title}"
+			x: 1.75d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -309,7 +504,7 @@
 				"1A536F9C8CA1263A"
 			]
 			description: [
-				"&7&oUn lecteur, une cellule, un terminal, de l'énergie : tous tes objets au même endroit."
+				"{eternalcraft.q.ae2.reseau.f}"
 			]
 			id: "11FAB497B095EA0C"
 			rewards: [
@@ -329,20 +524,50 @@
 			tasks: [
 				{
 					id: "1D2B48B0D7294009"
-					title: "Mon réseau marche"
+					title: "{eternalcraft.txt.61dea6d3bc}"
 					type: "checkmark"
 				}
 			]
-			title: "&6Ton premier réseau"
-			x: 10.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ae2.reseau.title}"
+			x: 3.5d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"11FAB497B095EA0C"
 			]
 			description: [
-				"&7&oPour les grands réseaux, avec beaucoup de canaux."
+				"{eternalcraft.q.ae2.canaux.f}"
+				""
+				"{eternalcraft.q.ae2.canaux.i}"
+			]
+			icon: "ae2:fluix_smart_cable"
+			id: "11F499ED991CAF7C"
+			rewards: [
+				{
+					id: "19A410BA3D063B49"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "64DA42729571A7DB"
+					title: "{eternalcraft.txt.14a0c9856a}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.ae2.canaux.title}"
+			x: 5.25d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"11FAB497B095EA0C"
+			]
+			description: [
+				"{eternalcraft.q.ae2.controleur.f}"
 			]
 			id: "331A34086B9DBBFB"
 			rewards: [
@@ -357,6 +582,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "34BEB866110A7B97"
@@ -364,16 +591,48 @@
 					type: "item"
 				}
 			]
-			title: "Le contrôleur"
-			x: 12.0d
-			y: -1.5d
+			title: "{eternalcraft.q.ae2.controleur.title}"
+			x: 5.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"331A34086B9DBBFB"
+			]
+			description: [
+				"{eternalcraft.q.ae2.dense.f}"
+			]
+			id: "1567916AAF9833EC"
+			rewards: [
+				{
+					id: "1995A77469E6A69F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15D4E0EEFE2F5619"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1948DA8B8FEF9280"
+					item: "ae2:fluix_covered_dense_cable"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.dense.title}"
+			x: 7.0d
+			y: 8.0d
 		}
 		{
 			dependencies: [
 				"11FAB497B095EA0C"
 			]
 			description: [
-				"&7&oFabrique directement avec ce qui est stocké."
+				"{eternalcraft.q.ae2.terminal_craft.f}"
 			]
 			id: "66A863FCC9C8F9F8"
 			rewards: [
@@ -395,16 +654,16 @@
 					type: "item"
 				}
 			]
-			title: "Le terminal d'artisanat"
-			x: 12.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ae2.terminal_craft.title}"
+			x: 5.25d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"11FAB497B095EA0C"
 			]
 			description: [
-				"&7&oLe réseau aspire et recrache les objets."
+				"{eternalcraft.q.ae2.bus.f}"
 			]
 			id: "581FB90CC5F06978"
 			rewards: [
@@ -431,16 +690,147 @@
 					type: "item"
 				}
 			]
-			title: "Bus d'import et d'export"
-			x: 12.0d
-			y: 1.5d
+			title: "{eternalcraft.q.ae2.bus.title}"
+			x: 5.25d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"581FB90CC5F06978"
+			]
+			description: [
+				"{eternalcraft.q.ae2.bus_stockage.f}"
+			]
+			id: "17EE8F152F108061"
+			rewards: [
+				{
+					id: "370A6860DBC6D887"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E0FF4D61C1978D5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "17634B6048BAE2E8"
+					item: "ae2:storage_bus"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.bus_stockage.title}"
+			x: 7.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"581FB90CC5F06978"
+			]
+			description: [
+				"{eternalcraft.q.ae2.cartes.f}"
+			]
+			id: "1BB2D365D686E26A"
+			rewards: [
+				{
+					id: "142DB128088ACA06"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "150042FE4EAD904B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12205349E1FA623C"
+					item: "ae2:capacity_card"
+					type: "item"
+				}
+				{
+					id: "1CB6804FDAA7894A"
+					item: "ae2:speed_card"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.cartes.title}"
+			x: 7.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"581FB90CC5F06978"
+			]
+			description: [
+				"{eternalcraft.q.ae2.emetteur.f}"
+			]
+			id: "18C7CDCD0E3880E5"
+			optional: true
+			rewards: [
+				{
+					id: "2219EFC4F45EC26F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6CF39FA5722517CF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "157A494190061EEA"
+					item: "ae2:level_emitter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.emetteur.title}"
+			x: 7.0d
+			y: 12.5d
 		}
 		{
 			dependencies: [
 				"1A536F9C8CA1263A"
 			]
 			description: [
-				"&7&oBeaucoup, beaucoup de place."
+				"{eternalcraft.q.ae2.fluides_ae.f}"
+			]
+			id: "763565B718229DCD"
+			rewards: [
+				{
+					id: "103C90BF68D916D8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "146C9BC97B903616"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "536A7B20E9D3E701"
+					item: "ae2:fluid_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.fluides_ae.title}"
+			x: 3.5d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1A536F9C8CA1263A"
+			]
+			description: [
+				"{eternalcraft.q.ae2.cellule_64k.f}"
 			]
 			id: "598DF0E8CF9D6F1B"
 			rewards: [
@@ -455,6 +845,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "47C51DA5901A7663"
@@ -462,16 +854,49 @@
 					type: "item"
 				}
 			]
-			title: "Une cellule de 64k"
-			x: 10.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ae2.cellule_64k.title}"
+			x: 3.5d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"598DF0E8CF9D6F1B"
+			]
+			description: [
+				"{eternalcraft.q.ae2.cellule_256k.f}"
+			]
+			id: "2186892615ED4C16"
+			rewards: [
+				{
+					id: "1E5386E0CF249724"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FF5149AC5111E08"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F52255AF4BBFB86"
+					item: "ae2:item_storage_cell_256k"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.cellule_256k.title}"
+			x: 5.25d
+			y: 13.25d
 		}
 		{
 			dependencies: [
 				"66A863FCC9C8F9F8"
 			]
 			description: [
-				"&7&oIl fabrique tout seul, selon tes schémas."
+				"{eternalcraft.q.ae2.assembleur.f}"
 			]
 			id: "71CFCAD4AA35739E"
 			rewards: [
@@ -486,6 +911,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1E43D37D1B9A5C17"
@@ -504,16 +931,78 @@
 					type: "item"
 				}
 			]
-			title: "L'assembleur moléculaire"
-			x: 14.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ae2.assembleur.title}"
+			x: 0.0d
+			y: 17.5d
 		}
 		{
 			dependencies: [
 				"71CFCAD4AA35739E"
 			]
 			description: [
-				"&7&oIl organise les grandes commandes, étape par étape."
+				"{eternalcraft.q.ae2.encodage.f}"
+			]
+			id: "2F75151591B33881"
+			rewards: [
+				{
+					id: "72D5917C11DF2974"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2A131744629F0C10"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11109E03368C75A3"
+					item: "ae2:pattern_encoding_terminal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.encodage.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"71CFCAD4AA35739E"
+			]
+			description: [
+				"{eternalcraft.q.ae2.interface.f}"
+			]
+			id: "1BBEFD6F367CD20C"
+			rewards: [
+				{
+					id: "1F2570D1D465D76A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1686FE28BF15775A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "131AA176DA562686"
+					item: "ae2:interface"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.interface.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"71CFCAD4AA35739E"
+			]
+			description: [
+				"{eternalcraft.q.ae2.cpu.f}"
 			]
 			id: "141DCC208DADA2C5"
 			rewards: [
@@ -528,6 +1017,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "4659103220663288"
@@ -540,16 +1031,47 @@
 					type: "item"
 				}
 			]
-			title: "Le processeur d'artisanat"
-			x: 16.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ae2.cpu.title}"
+			x: 1.75d
+			y: 19.0d
 		}
 		{
 			dependencies: [
 				"141DCC208DADA2C5"
 			]
 			description: [
-				"&7&oTu demandes 64 circuits, le réseau s'occupe de tout. Le rêve."
+				"{eternalcraft.q.ae2.stockage_cpu.f}"
+			]
+			id: "1ED5254531B21CE0"
+			rewards: [
+				{
+					id: "1D7D0ABED15A4179"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BA171BAB820DB8A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11D1573286ACA627"
+					item: "ae2:4k_crafting_storage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.stockage_cpu.title}"
+			x: 3.5d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"141DCC208DADA2C5"
+			]
+			description: [
+				"{eternalcraft.q.ae2.autocraft.f}"
 			]
 			id: "5A58857FD0D63BB0"
 			rewards: [
@@ -569,20 +1091,51 @@
 			tasks: [
 				{
 					id: "220285D2FD4AB253"
-					title: "Je demande, il fabrique"
+					title: "{eternalcraft.txt.743410c8d5}"
 					type: "checkmark"
 				}
 			]
-			title: "&6L'autocraft"
-			x: 18.0d
-			y: 0.0d
+			title: "{eternalcraft.q.ae2.autocraft.title}"
+			x: 3.5d
+			y: 18.25d
 		}
 		{
 			dependencies: [
 				"5A58857FD0D63BB0"
 			]
 			description: [
-				"&7&oTon réseau dans ta poche."
+				"{eternalcraft.q.ae2.acces_schemas.f}"
+			]
+			id: "23093F2FF7BC9256"
+			rewards: [
+				{
+					id: "17B7B4FFA9B3584B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6F00F27C3C4DF6C6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "131F0458A0AC81C3"
+					item: "ae2:pattern_access_terminal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.acces_schemas.title}"
+			x: 5.25d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"5A58857FD0D63BB0"
+			]
+			description: [
+				"{eternalcraft.q.ae2.sans_fil.f}"
 			]
 			id: "343A181347E39798"
 			rewards: [
@@ -597,6 +1150,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "13646E957F8E8E7F"
@@ -604,16 +1159,81 @@
 					type: "item"
 				}
 			]
-			title: "Le terminal sans fil"
-			x: 20.0d
-			y: -0.75d
+			title: "{eternalcraft.q.ae2.sans_fil.title}"
+			x: 5.25d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"343A181347E39798"
+			]
+			description: [
+				"{eternalcraft.q.ae2.point_acces.f}"
+			]
+			id: "334100227C2921D4"
+			rewards: [
+				{
+					id: "1E1E770F2F84B52B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7007EFF17092FCE8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1C26E6A39DE56B62"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.point_acces.title}"
+			x: 7.0d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"343A181347E39798"
+			]
+			description: [
+				"{eternalcraft.q.ae2.universel.f}"
+			]
+			id: "1ED8A6077416C522"
+			optional: true
+			rewards: [
+				{
+					id: "46B26F49098BCA17"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B9211BC0BED806B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A0EF26B3B8D942F"
+					item: "ae2wtlib:wireless_universal_terminal"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.universel.title}"
+			x: 7.0d
+			y: 18.25d
 		}
 		{
 			dependencies: [
 				"5A58857FD0D63BB0"
 			]
 			description: [
-				"&7&oDe la matière si compressée qu'elle tord l'espace. Elle servira pour l'Éternité."
+				"{eternalcraft.q.ae2.singularite.f}"
 			]
 			id: "379EADD4E65034CA"
 			rewards: [
@@ -637,13 +1257,548 @@
 					type: "item"
 				}
 			]
-			title: "La singularité"
-			x: 20.0d
-			y: 0.75d
+			title: "{eternalcraft.q.ae2.singularite.title}"
+			x: 5.25d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"379EADD4E65034CA"
+			]
+			description: [
+				"{eternalcraft.q.ae2.quantique.f}"
+			]
+			id: "69068735946A5C44"
+			rewards: [
+				{
+					id: "57E2976110E831CA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "403AC3ADF8368990"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "1838A52A42960F4F"
+					item: "ae2:quantum_ring"
+					type: "item"
+				}
+				{
+					id: "16F8F12C93E50499"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "176892104F7B4547"
+					item: "ae2:quantum_entangled_singularity"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.quantique.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"331A34086B9DBBFB"
+			]
+			description: [
+				"{eternalcraft.q.ae2.tunnel.f}"
+			]
+			id: "1E7084296954D062"
+			rewards: [
+				{
+					id: "1304B8E28CDD6F0F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1558DF1ABE5DFB92"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "16DD12F9CF5A359B"
+					item: "ae2:me_p2p_tunnel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.tunnel.title}"
+			x: 0.0d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"69068735946A5C44"
+			]
+			description: [
+				"{eternalcraft.q.ae2.spatial.f}"
+			]
+			id: "19DFDD1CF5325BCB"
+			optional: true
+			rewards: [
+				{
+					id: "1AF87A67C01AD8D3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "326878F843B56EB1"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DA98C775A4E7C61"
+					item: "ae2:spatial_io_port"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "11C285C838E6EB0F"
+					item: "ae2:spatial_pylon"
+					type: "item"
+				}
+				{
+					id: "34EAA26CEAE08A90"
+					item: "ae2:spatial_storage_cell_2"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.spatial.title}"
+			x: 1.75d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"581FB90CC5F06978"
+			]
+			description: [
+				"{eternalcraft.q.ae2.plans.f}"
+			]
+			id: "3249A93BF11A2DEC"
+			optional: true
+			rewards: [
+				{
+					id: "1210429F2B7FCAB6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "57D1736F6BA4CBA5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "13CC68F1E1A12F24"
+					item: "ae2:formation_plane"
+					type: "item"
+				}
+				{
+					id: "152C7B2A0067F9E9"
+					item: "ae2:annihilation_plane"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.plans.title}"
+			x: 0.0d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"1BE5E4EFD3DFF2EA"
+			]
+			description: [
+				"{eternalcraft.q.ae2.canon_matiere.f}"
+			]
+			id: "157135A99668CE93"
+			optional: true
+			rewards: [
+				{
+					id: "11383E62D6AAFB73"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FFF53FBEB228CE3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1EC0C962C383ED16"
+					item: "ae2:matter_cannon"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.canon_matiere.title}"
+			x: 0.0d
+			y: 26.25d
+		}
+		{
+			dependencies: [
+				"2186892615ED4C16"
+			]
+			description: [
+				"{eternalcraft.q.ae2.mega.f}"
+			]
+			id: "16DBC0D3B8316416"
+			rewards: [
+				{
+					id: "15CC326DDEC19390"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "10CB1B807FE852ED"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "39A858FF50D989F0"
+					item: "megacells:item_storage_cell_1m"
+					type: "item"
+				}
+				{
+					id: "15C56637B4369012"
+					item: "megacells:accumulation_processor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.mega.title}"
+			x: 0.0d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"16DBC0D3B8316416"
+			]
+			description: [
+				"{eternalcraft.q.ae2.mega_cpu.f}"
+			]
+			id: "17ABEA87CA6E172B"
+			optional: true
+			rewards: [
+				{
+					id: "1C81BF9C61FEC90A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1D37C0195BE94EFF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "217678A97353931D"
+					item: "megacells:mega_crafting_unit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.mega_cpu.title}"
+			x: 1.75d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"5A58857FD0D63BB0"
+			]
+			description: [
+				"{eternalcraft.q.ae2.ex_fournisseur.f}"
+			]
+			id: "1FCEAB2EE441635C"
+			rewards: [
+				{
+					id: "139D3537DE327D35"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15933C4E3107F561"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "12FEA4FFA32E361E"
+					item: "expatternprovider:ex_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "18FDFB9693B8BDDF"
+					item: "expatternprovider:ex_interface"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.ex_fournisseur.title}"
+			x: 0.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"1FCEAB2EE441635C"
+			]
+			description: [
+				"{eternalcraft.q.ae2.connecteur.f}"
+			]
+			id: "17DFD83FF09C3E2D"
+			optional: true
+			rewards: [
+				{
+					id: "2C92DB503A99304E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3E6079DE7763C773"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "4AD8EEF41406E4A0"
+					item: "expatternprovider:wireless_connect"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.connecteur.title}"
+			x: 1.75d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"1FCEAB2EE441635C"
+			]
+			description: [
+				"{eternalcraft.q.ae2.matrice.f}"
+			]
+			id: "431D3DE8B9C806A3"
+			optional: true
+			rewards: [
+				{
+					id: "509CBB0B3D77B6D0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "304474F15CF4AB5A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "158F01D0C1A7121D"
+					item: "expatternprovider:assembler_matrix_frame"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.matrice.title}"
+			x: 1.75d
+			y: 33.5d
+		}
+		{
+			dependencies: [
+				"1A536F9C8CA1263A"
+			]
+			description: [
+				"{eternalcraft.q.ae2.disques.f}"
+			]
+			id: "10C81C6CD979499F"
+			optional: true
+			rewards: [
+				{
+					id: "3A4943BC2662EB55"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6287332BA41D39AC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "128BB2581FECEEBB"
+					item: "ae2things:disk_drive_1k"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.disques.title}"
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"10C81C6CD979499F"
+				"16DBC0D3B8316416"
+			]
+			description: [
+				"{eternalcraft.q.ae2.mega_disques.f}"
+			]
+			id: "43465C9CD2F70334"
+			optional: true
+			rewards: [
+				{
+					id: "1746DF08203D84C4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "49A86C0CF5C3BDFE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "64D64595CA1D7434"
+					item: "ae2_mega_things:item_disk_drive_1m"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.mega_disques.title}"
+			x: 1.75d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"763565B718229DCD"
+			]
+			description: [
+				"{eternalcraft.q.ae2.chimique.f}"
+			]
+			id: "18F9C1C46774F7BA"
+			optional: true
+			rewards: [
+				{
+					id: "198FCC28DDEBDE2D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18BF0FD9E01142C2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3BAA649278088785"
+					item: "appmek:chemical_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.chimique.title}"
+			x: 0.0d
+			y: 33.5d
+		}
+		{
+			dependencies: [
+				"763565B718229DCD"
+			]
+			description: [
+				"{eternalcraft.q.ae2.source_ae.f}"
+			]
+			id: "16909248A029E1B2"
+			optional: true
+			rewards: [
+				{
+					id: "146FD2225DCA454D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "56D470CADCBC12D6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "13A1CEB4DFCBBE1A"
+					item: "arseng:source_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.source_ae.title}"
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"763565B718229DCD"
+			]
+			description: [
+				"{eternalcraft.q.ae2.mana_ae.f}"
+			]
+			id: "2658C2EE923DBB3D"
+			optional: true
+			rewards: [
+				{
+					id: "1E8D07CC010C5048"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "35264DE3721454E4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "445567B6EE0AF8D7"
+					item: "appbot:mana_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ae2.mana_ae.title}"
+			x: 0.0d
+			y: 36.5d
 		}
 	]
 	subtitle: [
-		"Le stockage numérique : tous tes objets dans un seul terminal."
+		"{eternalcraft.ch.ae2.sub}"
 	]
-	title: "&6Applied Energistics 2"
+	title: "{eternalcraft.ch.ae2.title}"
 }

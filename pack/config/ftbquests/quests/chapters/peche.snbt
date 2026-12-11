@@ -1,0 +1,958 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "peche"
+	group: "14BA86B96F50ED8B"
+	icon: "aquaculture:iron_fishing_rod"
+	id: "1CB024CFCD97065F"
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.peche.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.peche.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.peche.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 15.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.peche.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 21.75d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.peche.canne.f}"
+			]
+			id: "16EF127EC5EBEB77"
+			rewards: [
+				{
+					id: "1E0B026F4C0E4964"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "301B053E3E95A2C0"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "362A6797480CB51E"
+					item: "minecraft:fishing_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.canne.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"16EF127EC5EBEB77"
+			]
+			description: [
+				"{eternalcraft.q.peche.ver.f}"
+				""
+				"{eternalcraft.q.peche.ver.i}"
+			]
+			id: "1CA207182FEB00FA"
+			rewards: [
+				{
+					id: "172DAF5054D1B6C0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "116DDBAE5658E8ED"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "130750CCB23B477C"
+					item: "aquaculture:worm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.ver.title}"
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"1CA207182FEB00FA"
+			]
+			description: [
+				"{eternalcraft.q.peche.ferme_vers.f}"
+			]
+			id: "1C3324C8F097DB6A"
+			rewards: [
+				{
+					id: "4720E1D3F37E520A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "68586C660998636C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10909CE597E3B256"
+					item: "aquaculture:worm_farm"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.ferme_vers.title}"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16EF127EC5EBEB77"
+			]
+			description: [
+				"{eternalcraft.q.peche.canne_fer.f}"
+			]
+			id: "30101A84089F1124"
+			rewards: [
+				{
+					id: "629283DDAFB44C82"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6735284BF5C7AE06"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "14BE85625939CEE2"
+					item: "aquaculture:iron_fishing_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.canne_fer.title}"
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"30101A84089F1124"
+			]
+			description: [
+				"{eternalcraft.q.peche.boite.f}"
+			]
+			id: "1742662F98B45B5A"
+			rewards: [
+				{
+					id: "1FE457B4FA762027"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C9923468108450A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3C80A8DA5B6AC62F"
+					item: "aquaculture:tackle_box"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.boite.title}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1742662F98B45B5A"
+			]
+			description: [
+				"{eternalcraft.q.peche.hamecon.f}"
+			]
+			id: "3F8A5FED24042E5B"
+			rewards: [
+				{
+					id: "429F04150168A676"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5EC7C878B8A461D1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BEE7300EF6BDDB8"
+					item: "aquaculture:double_hook"
+					type: "item"
+				}
+				{
+					id: "3C03D28DD6878A0D"
+					item: "aquaculture:heavy_hook"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.hamecon.title}"
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"3F8A5FED24042E5B"
+			]
+			description: [
+				"{eternalcraft.q.peche.hamecon_lumineux.f}"
+			]
+			id: "1B129B1FBBA2A80C"
+			optional: true
+			rewards: [
+				{
+					id: "10AE429105D46B74"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16FEA96BCCA46C18"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1007951C09C06CF6"
+					item: "aquaculture:glowstone_hook"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.hamecon_lumineux.title}"
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"30101A84089F1124"
+			]
+			description: [
+				"{eternalcraft.q.peche.canne_or.f}"
+			]
+			id: "1FF08B75565DE136"
+			rewards: [
+				{
+					id: "190465D27B3632CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D9C4280127EF697"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4C1D7CBBC3FA1B29"
+					item: "aquaculture:gold_fishing_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.canne_or.title}"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1FF08B75565DE136"
+			]
+			description: [
+				"{eternalcraft.q.peche.canne_diamant.f}"
+			]
+			id: "16B5A63354FA6CA6"
+			rewards: [
+				{
+					id: "1D63768D2D62E0CD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5FBF2B6FA9BE25E6"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "11F0750E9E600BEC"
+					item: "aquaculture:diamond_fishing_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.canne_diamant.title}"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"16EF127EC5EBEB77"
+			]
+			description: [
+				"{eternalcraft.q.peche.couteau_filet.f}"
+			]
+			id: "192E64BDB3A30BFB"
+			rewards: [
+				{
+					id: "59FDC897825539C8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4DD7C35903794C9B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "459FF30CB3DBD836"
+					item: "aquaculture:iron_fillet_knife"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.couteau_filet.title}"
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: [
+				"192E64BDB3A30BFB"
+			]
+			description: [
+				"{eternalcraft.q.peche.filet.f}"
+			]
+			id: "51B85BC3400A337B"
+			rewards: [
+				{
+					id: "31B3CCAD4930A1B1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "35D3E76663F32E4F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1B6E3FD9D9B3863D"
+					item: "aquaculture:fish_fillet_cooked"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.filet.title}"
+			x: 1.75d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"16EF127EC5EBEB77"
+			]
+			description: [
+				"{eternalcraft.q.peche.truite.f}"
+			]
+			id: "1FB164C601C3A31E"
+			rewards: [
+				{
+					id: "16FD1B272BCA532A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3CBEEE7CC913D6F4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "11E4D1BC46003BBB"
+					item: "aquaculture:rainbow_trout"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.truite.title}"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"30101A84089F1124"
+			]
+			description: [
+				"{eternalcraft.q.peche.thon.f}"
+			]
+			id: "16D2383F0FC9AE4A"
+			rewards: [
+				{
+					id: "1C11BAFEEF617EFD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "161E459813879F29"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3D432600448E4032"
+					item: "aquaculture:tuna"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.thon.title}"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"30101A84089F1124"
+			]
+			description: [
+				"{eternalcraft.q.peche.piranha.f}"
+			]
+			id: "6A9ADD118D21618D"
+			rewards: [
+				{
+					id: "1791856AC6FF4A4D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "214B5EBF258EA2D1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10DC2B6E0E14C5E5"
+					item: "aquaculture:piranha"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.piranha.title}"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"1FF08B75565DE136"
+			]
+			description: [
+				"{eternalcraft.q.peche.arapaima.f}"
+			]
+			id: "7286A085137FF0F4"
+			rewards: [
+				{
+					id: "1155FFF1D0654BFC"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14297ED6CBC131F2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1BCC9BCA32858B76"
+					item: "aquaculture:arapaima"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.arapaima.title}"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"51B85BC3400A337B"
+			]
+			description: [
+				"{eternalcraft.q.peche.sushi.f}"
+			]
+			id: "16BDF2DE58DE56E9"
+			rewards: [
+				{
+					id: "10225ABDB975FD61"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10D52A4A37420A51"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F6AE2620C7AE795"
+					item: "aquaculture:sushi"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.sushi.title}"
+			x: 3.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"7286A085137FF0F4"
+			]
+			description: [
+				"{eternalcraft.q.peche.trophee.f}"
+			]
+			id: "112B67BE0633272A"
+			rewards: [
+				{
+					id: "3757C0598685B3F9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "124F4D00B0CD2F13"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DD02ED3651D0340"
+					item: "aquaculture:oak_fish_mount"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.trophee.title}"
+			x: 1.75d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"30101A84089F1124"
+			]
+			description: [
+				"{eternalcraft.q.peche.bouteille.f}"
+			]
+			id: "169E800CDED3DBAF"
+			optional: true
+			rewards: [
+				{
+					id: "2EDD07958C897C5F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1225B02646D33800"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "59ED133BE84C1D59"
+					item: "aquaculture:message_in_a_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.bouteille.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"1FF08B75565DE136"
+			]
+			description: [
+				"{eternalcraft.q.peche.coffre_tresor.f}"
+			]
+			id: "3E1F5C802EF934DA"
+			rewards: [
+				{
+					id: "195EF5459607EF9B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "15BD54E3704F68B3"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1224837337A3A247"
+					item: "aquaculture:treasure_chest"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.coffre_tresor.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"3E1F5C802EF934DA"
+			]
+			description: [
+				"{eternalcraft.q.peche.neptunium.f}"
+			]
+			id: "1EA5F63DFEEE70FC"
+			rewards: [
+				{
+					id: "1D794B94E75ED595"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4A093F960F8C4F14"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "13210BDF30F5C9D7"
+					item: "aquaculture:neptunium_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.neptunium.title}"
+			x: 1.75d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"1EA5F63DFEEE70FC"
+			]
+			description: [
+				"{eternalcraft.q.peche.equip_neptune.f}"
+			]
+			id: "409C9C8B6C8BCCB0"
+			rewards: [
+				{
+					id: "14362E3B1732EA12"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1F376FC6F4C7DAAA"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "43B666ED22ABE766"
+					item: "aquaculture:neptunium_chestplate"
+					type: "item"
+				}
+				{
+					id: "2EEB45CA9334BF5F"
+					item: "aquaculture:neptunium_fishing_rod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.equip_neptune.title}"
+			x: 3.5d
+			y: 15.25d
+		}
+		{
+			dependencies: [
+				"16EF127EC5EBEB77"
+			]
+			description: [
+				"{eternalcraft.q.peche.brochet.f}"
+			]
+			id: "1D11801B54E3C649"
+			rewards: [
+				{
+					id: "24BF4AE4E7AE0AC0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CDCCD97E4EDC28F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2BB21AB21352223A"
+					item: "upgrade_aquatic:pike"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.brochet.title}"
+			x: 0.0d
+			y: 18.75d
+		}
+		{
+			description: [
+				"{eternalcraft.q.peche.meduse.f}"
+			]
+			id: "10061C31B1465D46"
+			optional: true
+			rewards: [
+				{
+					id: "1A93BEB51E122465"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220C6D6D9E940923"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "403C15B742125121"
+					item: "upgrade_aquatic:jellyfish_bucket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.meduse.title}"
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.peche.dent.f}"
+			]
+			id: "128B94D50AED7F8A"
+			rewards: [
+				{
+					id: "3684E0B20FE91206"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4894A4ECEE932E3C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F3B3A0D78A3F1C4"
+					item: "upgrade_aquatic:thrasher_tooth"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.dent.title}"
+			x: 0.0d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"128B94D50AED7F8A"
+			]
+			description: [
+				"{eternalcraft.q.peche.prismarine.f}"
+			]
+			id: "19E5174731031EB8"
+			rewards: [
+				{
+					id: "10CD14D5FADA5D35"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B9CBED8BA52DA22"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1FEEDB33796F33C2"
+					item: "upgrade_aquatic:luminous_prismarine"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.prismarine.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"16EF127EC5EBEB77"
+			]
+			description: [
+				"{eternalcraft.q.peche.koi.f}"
+			]
+			id: "10CE7AB87416BAC2"
+			rewards: [
+				{
+					id: "129FC95908834EB6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10122A241AB6EF94"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "20A024BF1CE700BF"
+					item: "crittersandcompanions:koi_fish"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.koi.title}"
+			x: 0.0d
+			y: 23.25d
+		}
+		{
+			description: [
+				"{eternalcraft.q.peche.perle.f}"
+			]
+			id: "1252435641AA480B"
+			optional: true
+			rewards: [
+				{
+					id: "56D68FD05645A3E5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "32C273FD4E4774F6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1CBFFEC373692BF8"
+					item: "crittersandcompanions:pearl"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.peche.perle.title}"
+			x: 0.0d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"409C9C8B6C8BCCB0"
+				"112B67BE0633272A"
+				"16BDF2DE58DE56E9"
+				"19E5174731031EB8"
+			]
+			description: [
+				"{eternalcraft.q.peche.grand_pecheur.f}"
+			]
+			id: "285B77E95F532207"
+			rewards: [
+				{
+					id: "1CC9BC644D334F57"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "11314C9D22E3B6CF"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "18A673E5D935BC8C"
+					title: "{eternalcraft.txt.65d4aad0b3}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.peche.grand_pecheur.title}"
+			x: 3.5d
+			y: 21.75d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.peche.sub}"
+	]
+	title: "{eternalcraft.ch.peche.title}"
+}

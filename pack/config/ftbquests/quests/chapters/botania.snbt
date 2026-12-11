@@ -5,13 +5,69 @@
 	group: "620FFB7AAF03AF9B"
 	icon: "botania:lexicon"
 	id: "2EE3D32B8FC983B7"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.botania.sec0}"
+			]
+			image: "eternalcraft:textures/quests/lune_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 2.25d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.botania.sec1}"
+			]
+			image: "eternalcraft:textures/quests/lune_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 9.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.botania.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 17.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.botania.sec3}"
+			]
+			image: "eternalcraft:textures/quests/lune_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 24.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.botania.sec4}"
+			]
+			image: "eternalcraft:textures/quests/lune_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 30.5d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oLe livre qui explique tout Botania. Lis-le, vraiment."
+				"{eternalcraft.q.botania.lexique.f}"
 			]
 			id: "109DC2FDBCEC7A3B"
 			rewards: [
@@ -33,13 +89,13 @@
 					type: "item"
 				}
 			]
-			title: "Le Lexica Botania"
+			title: "{eternalcraft.q.botania.lexique.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oLes fleurs mystiques poussent partout. Avec de la poudre d'os, elles donnent des pétales."
+				"{eternalcraft.q.botania.petales.f}"
 			]
 			id: "148F35E2444AE71C"
 			rewards: [
@@ -66,20 +122,20 @@
 							value: "botania:petals"
 						}
 					}
-					title: "16 pétales mystiques"
+					title: "{eternalcraft.txt.29fba701dd}"
 					type: "item"
 				}
 			]
-			title: "Des pétales"
+			title: "{eternalcraft.q.botania.petales.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"148F35E2444AE71C"
 			]
 			description: [
-				"&7&oRempli d'eau, il transforme les pétales en fleurs fonctionnelles."
+				"{eternalcraft.q.botania.apothicaire.f}"
 			]
 			id: "17263DC09845487E"
 			rewards: [
@@ -101,16 +157,47 @@
 					type: "item"
 				}
 			]
-			title: "L'apothicaire à pétales"
-			x: 2.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.apothicaire.title}"
+			x: 1.75d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"17263DC09845487E"
 			]
 			description: [
-				"&7&oPose de la pierre et du bois autour : ils deviennent de la roche et du bois vivants."
+				"{eternalcraft.q.botania.baguette.f}"
+			]
+			id: "1AB2A63DD0D5661C"
+			rewards: [
+				{
+					id: "6418B8DD5026BECF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1248467BD8882F7D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "156A43426F0C74FC"
+					item: "botania:twig_wand"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.baguette.title}"
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"17263DC09845487E"
+			]
+			description: [
+				"{eternalcraft.q.botania.marguerite.f}"
 			]
 			id: "50D724903C6C54AF"
 			rewards: [
@@ -132,16 +219,16 @@
 					type: "item"
 				}
 			]
-			title: "La marguerite pure"
-			x: 4.0d
-			y: -0.75d
+			title: "{eternalcraft.q.botania.marguerite.title}"
+			x: 3.5d
+			y: 2.25d
 		}
 		{
 			dependencies: [
 				"50D724903C6C54AF"
 			]
 			description: [
-				"&7&oLes matériaux de base de Botania."
+				"{eternalcraft.q.botania.vivant.f}"
 			]
 			id: "4E8E0BCF05F240BB"
 			rewards: [
@@ -170,78 +257,16 @@
 					type: "item"
 				}
 			]
-			title: "Roche et bois vivants"
-			x: 6.0d
+			title: "{eternalcraft.q.botania.vivant.title}"
+			x: 5.25d
 			y: 0.0d
-		}
-		{
-			dependencies: [
-				"4E8E0BCF05F240BB"
-			]
-			description: [
-				"&7&oIl envoie le mana en rayons."
-			]
-			id: "1233BBBB57FD2842"
-			rewards: [
-				{
-					id: "1C5F30CCF09C1DE5"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "156F8655CD817DE6"
-					table_id: 1725206299581434786L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "69A0547018A7C969"
-					item: "botania:mana_spreader"
-					type: "item"
-				}
-			]
-			title: "Le diffuseur de mana"
-			x: 8.0d
-			y: -0.75d
-		}
-		{
-			dependencies: [
-				"4E8E0BCF05F240BB"
-			]
-			description: [
-				"&7&oLe cœur de toute installation de Botania."
-			]
-			id: "5A5F7ACFE9289AB9"
-			rewards: [
-				{
-					id: "1C1EC37220105380"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1FB4A5B5D81DA183"
-					table_id: 1251988094966341825L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "1DB972FDA762EC14"
-					item: "botania:mana_pool"
-					type: "item"
-				}
-			]
-			title: "Le bassin de mana"
-			x: 8.0d
-			y: 0.75d
 		}
 		{
 			dependencies: [
 				"17263DC09845487E"
 			]
 			description: [
-				"&7&oL'endoflamme brûle du combustible pour faire du mana."
+				"{eternalcraft.q.botania.fleur.f}"
 			]
 			id: "4880010C8A9EB30F"
 			rewards: [
@@ -263,16 +288,177 @@
 					type: "item"
 				}
 			]
-			title: "Une fleur qui produit du mana"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.botania.fleur.title}"
+			x: 3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"4880010C8A9EB30F"
+			]
+			description: [
+				"{eternalcraft.q.botania.hydroangeas.f}"
+			]
+			id: "11A6FFBAFBFC9822"
+			optional: true
+			rewards: [
+				{
+					id: "661E85647A0D730B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F3EBC61F7CACDDB"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1218918FA6F6DA8F"
+					item: "botania:hydroangeas"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.hydroangeas.title}"
+			x: 5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4880010C8A9EB30F"
+			]
+			description: [
+				"{eternalcraft.q.botania.gourmaryllis.f}"
+			]
+			id: "186808614CE232F9"
+			rewards: [
+				{
+					id: "7F92A398CF629F16"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "152A3F9554909D39"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "74F9DD168ADC8427"
+					item: "botania:gourmaryllis"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.gourmaryllis.title}"
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4880010C8A9EB30F"
+			]
+			description: [
+				"{eternalcraft.q.botania.rosa.f}"
+			]
+			id: "1A353773C50768BB"
+			optional: true
+			rewards: [
+				{
+					id: "1EA194AFB7E22BD3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1E1D4CE79F356EE6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "65083D9B7AA22901"
+					item: "botania:rosa_arcana"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.rosa.title}"
+			x: 5.25d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4E8E0BCF05F240BB"
+			]
+			description: [
+				"{eternalcraft.q.botania.diffuseur.f}"
+			]
+			id: "1233BBBB57FD2842"
+			rewards: [
+				{
+					id: "1C5F30CCF09C1DE5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "156F8655CD817DE6"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "69A0547018A7C969"
+					item: "botania:mana_spreader"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.diffuseur.title}"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"4E8E0BCF05F240BB"
+			]
+			description: [
+				"{eternalcraft.q.botania.bassin.f}"
+			]
+			id: "5A5F7ACFE9289AB9"
+			rewards: [
+				{
+					id: "1C1EC37220105380"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FB4A5B5D81DA183"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DB972FDA762EC14"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.bassin.title}"
+			x: 0.0d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"5A5F7ACFE9289AB9"
 			]
 			description: [
-				"&7&oDu fer trempé dans le mana."
+				"{eternalcraft.q.botania.manasteel.f}"
 			]
 			id: "107636A027680589"
 			rewards: [
@@ -295,16 +481,83 @@
 					type: "item"
 				}
 			]
-			title: "L'acier de mana"
-			x: 10.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.manasteel.title}"
+			x: 1.75d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"107636A027680589"
 			]
 			description: [
-				"&7&oDes pierres chargées de magie."
+				"{eternalcraft.q.botania.outils_mana.f}"
+			]
+			id: "4193D7B165944C86"
+			rewards: [
+				{
+					id: "143B0FAA208991F3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6F0F3B99FF2EF877"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1607A9463FAC9523"
+					item: "botania:manasteel_pick"
+					type: "item"
+				}
+				{
+					id: "1D1B06B3A75C4346"
+					item: "botania:manasteel_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.outils_mana.title}"
+			x: 3.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"107636A027680589"
+			]
+			description: [
+				"{eternalcraft.q.botania.tablette.f}"
+			]
+			id: "18C6CA0209AB68DD"
+			rewards: [
+				{
+					id: "1DE83B9DD03F17EC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10B009AE709945B2"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10DEF0D9AA73DFC5"
+					item: "botania:mana_tablet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.tablette.title}"
+			x: 3.5d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"107636A027680589"
+			]
+			description: [
+				"{eternalcraft.q.botania.perle.f}"
 			]
 			id: "1AD72360EA97B5D4"
 			rewards: [
@@ -331,16 +584,243 @@
 					type: "item"
 				}
 			]
-			title: "Perle et diamant de mana"
-			x: 12.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.perle.title}"
+			x: 3.5d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"1AD72360EA97B5D4"
 			]
 			description: [
-				"&7&oPour graver les runes des éléments."
+				"{eternalcraft.q.botania.etincelles.f}"
+			]
+			id: "12DB101D1CC74288"
+			rewards: [
+				{
+					id: "6CD3BEB948FB3ADE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3D60B7973FD418F7"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3EA2EC21DCC98296"
+					item: "botania:spark"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.etincelles.title}"
+			x: 5.25d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"107636A027680589"
+			]
+			description: [
+				"{eternalcraft.q.botania.tissu.f}"
+			]
+			id: "110E812B21331658"
+			optional: true
+			rewards: [
+				{
+					id: "101C163BC02D757E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16BBAD03CD8A2599"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "6AD03839983AB098"
+					item: "botania:manaweave_cloth"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.tissu.title}"
+			x: 3.5d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"5A5F7ACFE9289AB9"
+			]
+			description: [
+				"{eternalcraft.q.botania.amarante.f}"
+			]
+			id: "1F276125C642B89C"
+			optional: true
+			rewards: [
+				{
+					id: "19ED19FAD3DB29AE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4E90DADB0F610138"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "186711577FA2B063"
+					item: "botania:jaded_amaranthus"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.amarante.title}"
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"110A8EB462D0A252"
+			]
+			description: [
+				"{eternalcraft.q.botania.orechid.f}"
+			]
+			id: "38C07C0F43927839"
+			rewards: [
+				{
+					id: "2DE3BBCA21EB31CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "18A614E3D8F2F3F5"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BA2F53BC881A2CE"
+					item: "botania:orechid"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.orechid.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"5A5F7ACFE9289AB9"
+			]
+			description: [
+				"{eternalcraft.q.botania.agricarnation.f}"
+			]
+			id: "16CFFFADC3074CCF"
+			rewards: [
+				{
+					id: "17D924AD2C0745B9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "15BEF5A062ACFA1F"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "34BF6D2D8A9FB103"
+					item: "botania:agricarnation"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.agricarnation.title}"
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"5A5F7ACFE9289AB9"
+			]
+			description: [
+				"{eternalcraft.q.botania.hopperhock.f}"
+			]
+			id: "19FB904962ADFB5A"
+			optional: true
+			rewards: [
+				{
+					id: "51BB19CABE523C62"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B5B8B6272443825"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1FFB9C43E3882166"
+					item: "botania:hopperhock"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.hopperhock.title}"
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"5A5F7ACFE9289AB9"
+			]
+			description: [
+				"{eternalcraft.q.botania.clayconia.f}"
+			]
+			id: "173AAC73D9B63F3A"
+			optional: true
+			rewards: [
+				{
+					id: "1F0E5DC2BF229BE8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "25931F1817010116"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "18F29D8D02AA05FA"
+					item: "botania:clayconia"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.clayconia.title}"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"1AD72360EA97B5D4"
+			]
+			description: [
+				"{eternalcraft.q.botania.autel.f}"
 			]
 			id: "7143FE44C4CDA9F5"
 			rewards: [
@@ -355,6 +835,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "129B1856AC6AF2C6"
@@ -362,16 +844,16 @@
 					type: "item"
 				}
 			]
-			title: "L'autel runique"
-			x: 14.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.autel.title}"
+			x: 0.0d
+			y: 24.75d
 		}
 		{
 			dependencies: [
 				"7143FE44C4CDA9F5"
 			]
 			description: [
-				"&7&oEau, feu, terre, air. La base de toute la magie runique."
+				"{eternalcraft.q.botania.runes.f}"
 			]
 			id: "135CAC2684C9797B"
 			rewards: [
@@ -386,6 +868,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "191337188E180433"
@@ -408,16 +892,124 @@
 					type: "item"
 				}
 			]
-			title: "Les quatre éléments"
-			x: 16.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.runes.title}"
+			x: 1.75d
+			y: 24.75d
 		}
 		{
 			dependencies: [
 				"135CAC2684C9797B"
 			]
 			description: [
-				"&7&oSur la plaque d'agglomération terrestre, trois matériaux fusionnent sous un torrent de mana."
+				"{eternalcraft.q.botania.saisons.f}"
+			]
+			id: "28A87CC05374A285"
+			rewards: [
+				{
+					id: "6C3A69D25C2C6AC2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "288E5227AD3ABF5B"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "58CC2B9934A0A946"
+					item: "botania:rune_spring"
+					type: "item"
+				}
+				{
+					id: "71953C48DA7F1E80"
+					item: "botania:rune_summer"
+					type: "item"
+				}
+				{
+					id: "10706AE5B6A5BFF5"
+					item: "botania:rune_autumn"
+					type: "item"
+				}
+				{
+					id: "760CE63268F5072B"
+					item: "botania:rune_winter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.saisons.title}"
+			x: 3.5d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"135CAC2684C9797B"
+			]
+			description: [
+				"{eternalcraft.q.botania.rune_mana.f}"
+			]
+			id: "2B4366962FFB9BCD"
+			rewards: [
+				{
+					id: "5185A4A0BA852AD0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1ECAAC548582182E"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1B328379EAB87DA4"
+					item: "botania:rune_mana"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.rune_mana.title}"
+			x: 3.5d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"2B4366962FFB9BCD"
+			]
+			description: [
+				"{eternalcraft.q.botania.plaque.f}"
+			]
+			id: "3475BBCC7816B5BF"
+			rewards: [
+				{
+					id: "1C1B2D1403BA1D4E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B990756ED5808F3"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2F55F6935EEF8495"
+					item: "botania:terra_plate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.plaque.title}"
+			x: 5.25d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"135CAC2684C9797B"
+			]
+			description: [
+				"{eternalcraft.q.botania.terrasteel.f}"
 			]
 			id: "110A8EB462D0A252"
 			rewards: [
@@ -441,16 +1033,82 @@
 					type: "item"
 				}
 			]
-			title: "&9L'acier de terre"
-			x: 18.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.terrasteel.title}"
+			x: 3.5d
+			y: 26.25d
 		}
 		{
 			dependencies: [
 				"110A8EB462D0A252"
 			]
 			description: [
-				"&7&oLes elfes acceptent les échanges... à leurs conditions."
+				"{eternalcraft.q.botania.lame_terre.f}"
+			]
+			id: "1B8EC5F75B2EDDB5"
+			rewards: [
+				{
+					id: "17A8B46C8789476F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4A73BD5C058E4616"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DECD8B512C3BC11"
+					item: "botania:terra_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.lame_terre.title}"
+			x: 5.25d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"110A8EB462D0A252"
+			]
+			description: [
+				"{eternalcraft.q.botania.pioche_terre.f}"
+			]
+			id: "1E3E24648CA6BB72"
+			rewards: [
+				{
+					id: "5A76C1DDE8E06600"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "119FF52F3B3B74EA"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "63866916DC33414A"
+					item: "botania:terra_pick"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.pioche_terre.title}"
+			x: 5.25d
+			y: 26.25d
+		}
+		{
+			dependencies: [
+				"110A8EB462D0A252"
+			]
+			description: [
+				"{eternalcraft.q.botania.alfheim.f}"
 			]
 			id: "13D3706BC295A3A9"
 			rewards: [
@@ -465,6 +1123,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "11A6F0E9DD0098B0"
@@ -472,16 +1132,48 @@
 					type: "item"
 				}
 			]
-			title: "Le portail d'Alfheim"
-			x: 20.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.alfheim.title}"
+			x: 0.0d
+			y: 30.5d
 		}
 		{
 			dependencies: [
 				"13D3706BC295A3A9"
 			]
 			description: [
-				"&7&oLe métal des elfes."
+				"{eternalcraft.q.botania.reverie.f}"
+			]
+			id: "681BFDC2B8ACBD91"
+			rewards: [
+				{
+					id: "4C5311E4BE42D795"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FB7E5873EA142D9"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "215B24AFD39100EB"
+					item: "botania:dreamwood"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.reverie.title}"
+			x: 1.75d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"13D3706BC295A3A9"
+			]
+			description: [
+				"{eternalcraft.q.botania.elementium.f}"
 			]
 			id: "17CBDE6C93AC69CC"
 			rewards: [
@@ -504,16 +1196,133 @@
 					type: "item"
 				}
 			]
-			title: "L'elementium"
-			x: 22.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.elementium.title}"
+			x: 1.75d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"13D3706BC295A3A9"
+			]
+			description: [
+				"{eternalcraft.q.botania.poussiere_fee.f}"
+			]
+			id: "1E1E4F9CDE3E242D"
+			rewards: [
+				{
+					id: "14A6503464B91134"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17D18745DE6F53D3"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "54A034ADC5749B03"
+					item: "botania:pixie_dust"
+					type: "item"
+				}
+				{
+					id: "19C28A62E2935B0C"
+					item: "botania:dragonstone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.poussiere_fee.title}"
+			x: 1.75d
+			y: 32.0d
 		}
 		{
 			dependencies: [
 				"17CBDE6C93AC69CC"
 			]
 			description: [
-				"&7&oL'épreuve ultime de Botania : affronter ton propre reflet. Viens bien préparé."
+				"{eternalcraft.q.botania.armure_elfe.f}"
+			]
+			id: "353C30D784860D8E"
+			optional: true
+			rewards: [
+				{
+					id: "1F8FF680B0BE59C6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "57357B42344921D3"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "643DFE89F2135BED"
+					item: "botania:elementium_helmet"
+					type: "item"
+				}
+				{
+					id: "1E412EC12DBC6716"
+					item: "botania:elementium_chestplate"
+					type: "item"
+				}
+				{
+					id: "4798AE0C83C1533E"
+					item: "botania:elementium_leggings"
+					type: "item"
+				}
+				{
+					id: "1B1CC7F7F0B9B174"
+					item: "botania:elementium_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.armure_elfe.title}"
+			x: 3.5d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"1E1E4F9CDE3E242D"
+			]
+			description: [
+				"{eternalcraft.q.botania.diademe.f}"
+			]
+			id: "1D4D9E6EC2C8C586"
+			rewards: [
+				{
+					id: "3940276CBDB4AD54"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "20A26307EA28B285"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1127593936EC2321"
+					item: "botania:flight_tiara"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.botania.diademe.title}"
+			x: 3.5d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"17CBDE6C93AC69CC"
+			]
+			description: [
+				"{eternalcraft.q.botania.gaia.f}"
 			]
 			id: "1892B4779E7E121D"
 			rewards: [
@@ -539,13 +1348,13 @@
 					value: 1L
 				}
 			]
-			title: "&9Le gardien de Gaïa"
-			x: 24.0d
-			y: 0.0d
+			title: "{eternalcraft.q.botania.gaia.title}"
+			x: 3.5d
+			y: 30.5d
 		}
 	]
 	subtitle: [
-		"La magie des fleurs : le mana, les fleurs fonctionnelles et le chemin vers Alfheim."
+		"{eternalcraft.ch.botania.sub}"
 	]
-	title: "&9Botania"
+	title: "{eternalcraft.ch.botania.title}"
 }

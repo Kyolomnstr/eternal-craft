@@ -5,15 +5,71 @@
 	group: "2F7BA8F7F01B5866"
 	icon: "create:mechanical_crafter"
 	id: "60F966B747FB135A"
-	images: [ ]
+	images: [
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.usines.sec0}"
+			]
+			image: "eternalcraft:textures/quests/soleil_1.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 1.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.usines.sec1}"
+			]
+			image: "eternalcraft:textures/quests/soleil_2.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 8.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.usines.sec2}"
+			]
+			image: "eternalcraft:textures/quests/soleil_3.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 16.75d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.usines.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 22.5d
+		}
+		{
+			height: 1.25d
+			hover: [
+				"{eternalcraft.ch.usines.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.25d
+			x: -1.75d
+			y: 29.75d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"&7&oUn blaze en cage, nourri au charbon. Il chauffe tes bassins pour le laiton et plus encore."
+				"{eternalcraft.q.usines.bruleur.f}"
 				""
-				"Capture un blaze avec une cage vide (clic droit)."
+				"{eternalcraft.q.usines.bruleur.i}"
 			]
 			id: "1B923F8706CD01DB"
 			rewards: [
@@ -35,13 +91,44 @@
 					type: "item"
 				}
 			]
-			title: "Le brûleur à blaze"
+			title: "{eternalcraft.q.usines.bruleur.title}"
 			x: 0.0d
-			y: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1B923F8706CD01DB"
+			]
+			description: [
+				"{eternalcraft.q.usines.gateau.f}"
+			]
+			id: "1F88E40CC21A6240"
+			rewards: [
+				{
+					id: "1934C2BE699437FE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F105DEBF78C4A0F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "138464C16B6517EC"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.gateau.title}"
+			x: 1.75d
+			y: 0.75d
 		}
 		{
 			description: [
-				"&7&oRemplir et vider des récipients sans les mains."
+				"{eternalcraft.q.usines.remplisseur.f}"
 			]
 			id: "49EC5847C1B5D719"
 			rewards: [
@@ -68,13 +155,13 @@
 					type: "item"
 				}
 			]
-			title: "Bec verseur et vidangeur"
+			title: "{eternalcraft.q.usines.remplisseur.title}"
 			x: 0.0d
-			y: -0.75d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oDeux roues qui tournent face à face : un minerai entre, deux en sortent (ou presque)."
+				"{eternalcraft.q.usines.broyeur.f}"
 			]
 			id: "1B33CEB8080D1C7C"
 			rewards: [
@@ -89,6 +176,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					count: 2L
@@ -97,13 +186,87 @@
 					type: "item"
 				}
 			]
-			title: "Les roues de broyage"
+			title: "{eternalcraft.q.usines.broyeur.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1B923F8706CD01DB"
+			]
+			description: [
+				"{eternalcraft.q.usines.vapeur.f}"
+				""
+				"{eternalcraft.q.usines.vapeur.i}"
+			]
+			id: "19698C5ECECBAF94"
+			rewards: [
+				{
+					id: "1F635DE3AFE7BA62"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19548E12DC110EB8"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "117F9348E6551E85"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2166DC2FAB0975BC"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.vapeur.title}"
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"19698C5ECECBAF94"
+			]
+			description: [
+				"{eternalcraft.q.usines.sifflet.f}"
+			]
+			id: "1F80E00CC0E54048"
+			optional: true
+			rewards: [
+				{
+					id: "150FD27CE36E356C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "76DAC81B91768E35"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "18428B3D46B62F09"
+					item: "create:steam_whistle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.sifflet.title}"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			description: [
-				"&7&oUne main mécanique qui fait tout ce que tu ferais : poser, frapper, utiliser."
+				"{eternalcraft.q.usines.deployeur.f}"
 			]
 			id: "7662B41594B4A1A8"
 			rewards: [
@@ -125,16 +288,16 @@
 					type: "item"
 				}
 			]
-			title: "Le déployeur"
+			title: "{eternalcraft.q.usines.deployeur.title}"
 			x: 0.0d
-			y: 2.25d
+			y: 8.0d
 		}
 		{
 			dependencies: [
 				"7662B41594B4A1A8"
 			]
 			description: [
-				"&7&oIl prend ici, il pose là. Infatigable."
+				"{eternalcraft.q.usines.bras.f}"
 			]
 			id: "1D83AE9190AE3D72"
 			rewards: [
@@ -149,6 +312,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1C54CE9489EA8974"
@@ -156,16 +321,16 @@
 					type: "item"
 				}
 			]
-			title: "Le bras mécanique"
-			x: 2.0d
-			y: -3.0d
+			title: "{eternalcraft.q.usines.bras.title}"
+			x: 1.75d
+			y: 5.75d
 		}
 		{
 			dependencies: [
 				"7662B41594B4A1A8"
 			]
 			description: [
-				"&7&oPour les recettes trop grandes pour un établi."
+				"{eternalcraft.q.usines.assembleur.f}"
 			]
 			id: "1613CCF4FDD07B75"
 			rewards: [
@@ -180,6 +345,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					count: 9L
@@ -188,9 +355,9 @@
 					type: "item"
 				}
 			]
-			title: "L'assembleur mécanique"
-			x: 2.0d
-			y: -1.5d
+			title: "{eternalcraft.q.usines.assembleur.title}"
+			x: 1.75d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -198,7 +365,7 @@
 				"49EC5847C1B5D719"
 			]
 			description: [
-				"&7&oPlusieurs étapes, dans l'ordre, sur un tapis. C'est ainsi que naît la précision."
+				"{eternalcraft.q.usines.sequence.f}"
 			]
 			id: "58BAF184302D0ED1"
 			rewards: [
@@ -220,83 +387,47 @@
 					type: "item"
 				}
 			]
-			title: "Assemblage séquencé"
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"58BAF184302D0ED1"
-			]
-			description: [
-				"&7&oCreate Crafts & Additions transforme la rotation en électricité, et inversement."
-			]
-			id: "179568E2FF6D1007"
-			rewards: [
-				{
-					id: "63037D81972A038F"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1C64B2DF8A06DB43"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "3345AB9D13ED1BAB"
-					item: "createaddition:electric_motor"
-					type: "item"
-				}
-				{
-					id: "61C712FFC65652AD"
-					item: "createaddition:alternator"
-					type: "item"
-				}
-			]
-			title: "Le moteur électrique"
-			x: 4.0d
-			y: -0.75d
-		}
-		{
-			dependencies: [
-				"179568E2FF6D1007"
-			]
-			description: [
-				"&7&oDes plaques, des tiges, des fils."
-			]
-			id: "6DDD0CA7FB98AE59"
-			rewards: [
-				{
-					id: "1F61111771C3FD60"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "14B201B10C00DCD6"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "18816E26377DFCCC"
-					item: "createaddition:rolling_mill"
-					type: "item"
-				}
-			]
-			title: "Le laminoir"
-			x: 6.0d
-			y: -0.75d
+			title: "{eternalcraft.q.usines.sequence.title}"
+			x: 1.75d
+			y: 8.75d
 		}
 		{
 			dependencies: [
 				"7662B41594B4A1A8"
 			]
 			description: [
-				"&7&oPour automatiser la cuisine de Farmer's Delight."
+				"{eternalcraft.q.usines.ejecteur.f}"
+			]
+			id: "1AB372765AF7AE68"
+			rewards: [
+				{
+					id: "4159F08343A3EEA9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10669CF5313A63E4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15D878A6D6EA5D5E"
+					item: "create:weighted_ejector"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.ejecteur.title}"
+			x: 1.75d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"7662B41594B4A1A8"
+			]
+			description: [
+				"{eternalcraft.q.usines.trancheur.f}"
 			]
 			id: "42AA110E3B8FB240"
 			rewards: [
@@ -318,16 +449,49 @@
 					type: "item"
 				}
 			]
-			title: "Le trancheur"
-			x: 2.0d
-			y: 1.5d
+			title: "{eternalcraft.q.usines.trancheur.title}"
+			x: 1.75d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"42AA110E3B8FB240"
+			]
+			description: [
+				"{eternalcraft.q.usines.arroseur.f}"
+			]
+			id: "181FF2AF1A04657C"
+			optional: true
+			rewards: [
+				{
+					id: "108EFDE9D7A50878"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AA7FAD156E81AB4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10B20E56C0E81E40"
+					item: "sliceanddice:sprinkler"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.arroseur.title}"
+			x: 3.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"49EC5847C1B5D719"
 			]
 			description: [
-				"&7&oL'expérience devient un liquide. Elle se stocke, se transporte, se verse."
+				"{eternalcraft.q.usines.enchantement.f}"
 			]
 			id: "1669956164156C7F"
 			rewards: [
@@ -342,6 +506,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1427E28B649834CD"
@@ -349,16 +515,16 @@
 					type: "item"
 				}
 			]
-			title: "Enchanter à la chaîne"
-			x: 2.0d
-			y: 3.0d
+			title: "{eternalcraft.q.usines.enchantement.title}"
+			x: 0.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
 				"1613CCF4FDD07B75"
 			]
 			description: [
-				"&7&oCreate Big Cannons : pour défendre la base... ou faire de très gros trous."
+				"{eternalcraft.q.usines.canon.f}"
 			]
 			id: "1094F266AD66A6E1"
 			optional: true
@@ -374,6 +540,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.25d
 			tasks: [
 				{
 					id: "460DCD5AEDE2319C"
@@ -386,9 +554,803 @@
 					type: "item"
 				}
 			]
-			title: "Le canon"
-			x: 4.0d
-			y: 0.75d
+			title: "{eternalcraft.q.usines.canon.title}"
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"58BAF184302D0ED1"
+			]
+			description: [
+				"{eternalcraft.q.usines.entonnoir_laiton.f}"
+				""
+				"{eternalcraft.q.usines.entonnoir_laiton.i}"
+			]
+			id: "4C0CB5D139C668A9"
+			rewards: [
+				{
+					id: "16A75FB6EC705F4D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16471F77A6891D7A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "19C5351B6493289F"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "15842B3E3639307C"
+					item: "create:brass_tunnel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.entonnoir_laiton.title}"
+			x: 0.0d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"4C0CB5D139C668A9"
+			]
+			description: [
+				"{eternalcraft.q.usines.filtres.f}"
+			]
+			id: "5BE7ABEAE4555F79"
+			rewards: [
+				{
+					id: "34BCF018471412DA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17153A573482E931"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "58C87A1B853F5300"
+					item: "create:filter"
+					type: "item"
+				}
+				{
+					id: "199AF3A700B19B38"
+					item: "create:attribute_filter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.filtres.title}"
+			x: 1.75d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"4C0CB5D139C668A9"
+			]
+			description: [
+				"{eternalcraft.q.usines.goulotte.f}"
+			]
+			id: "5F8444A6E9BBDB97"
+			rewards: [
+				{
+					id: "1D3DAF1319A76E9F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EABFC64757FDFFB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1323D91B6A255659"
+					item: "create:chute"
+					type: "item"
+				}
+				{
+					id: "17789DAB1AB35FB8"
+					item: "create:smart_chute"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.goulotte.title}"
+			x: 1.75d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4C0CB5D139C668A9"
+			]
+			description: [
+				"{eternalcraft.q.usines.lien.f}"
+			]
+			id: "39D7E853AC85DBF1"
+			rewards: [
+				{
+					id: "164A1D3A5274909D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13C0F87CA34AAEF5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1F00F2FCB7BB147C"
+					item: "create:redstone_link"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.lien.title}"
+			x: 1.75d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"39D7E853AC85DBF1"
+			]
+			description: [
+				"{eternalcraft.q.usines.affichage.f}"
+			]
+			id: "1466BFCDA722F13D"
+			rewards: [
+				{
+					id: "1EB7451DC2316C30"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1B7461BC0544E89D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DA07EDC844D6687"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1B0A3429FC0B9B21"
+					item: "create:display_board"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.affichage.title}"
+			x: 3.5d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"4C0CB5D139C668A9"
+			]
+			description: [
+				"{eternalcraft.q.usines.coffre_fort.f}"
+			]
+			id: "1D3DFEF5D7FF6DFD"
+			rewards: [
+				{
+					id: "18C22A7013AEAD6A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13AF9E1D45DFD1A0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4526E4853CE33ABD"
+					item: "create:item_vault"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.coffre_fort.title}"
+			x: 1.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1D3DFEF5D7FF6DFD"
+			]
+			description: [
+				"{eternalcraft.q.usines.colis.f}"
+				""
+				"{eternalcraft.q.usines.colis.i}"
+			]
+			id: "10B11FBB0D75D22B"
+			rewards: [
+				{
+					id: "1B50E0DEC69C4593"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D943EACD5872688"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "166E26B47B4B9BE1"
+					item: "create:packager"
+					type: "item"
+				}
+				{
+					id: "7BA0398ADBA658A2"
+					item: "create:package_frogport"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.colis.title}"
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"10B11FBB0D75D22B"
+			]
+			description: [
+				"{eternalcraft.q.usines.convoyeur.f}"
+			]
+			id: "65AE7CFE9B8EB5DB"
+			rewards: [
+				{
+					id: "4797DC509DBD2F2B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17CF0684DF9BA06F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "17BC5B79496874C4"
+					item: "create:chain_conveyor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.convoyeur.title}"
+			x: 5.25d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"10B11FBB0D75D22B"
+			]
+			description: [
+				"{eternalcraft.q.usines.stock.f}"
+			]
+			id: "5F56908C359D41FE"
+			rewards: [
+				{
+					id: "1D4301DB7788F524"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A81225950822915"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1BA88990608F13D5"
+					item: "create:stock_ticker"
+					type: "item"
+				}
+				{
+					id: "1CA01FECA1EE7896"
+					item: "create:stock_link"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.stock.title}"
+			x: 5.25d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"5F56908C359D41FE"
+			]
+			description: [
+				"{eternalcraft.q.usines.jauge_usine.f}"
+			]
+			id: "1016763A4DD76A0C"
+			optional: true
+			rewards: [
+				{
+					id: "184829BF917E0EFD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "53582472F4DCECBF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "12136C346758CA6F"
+					item: "create:factory_gauge"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.jauge_usine.title}"
+			x: 7.0d
+			y: 16.75d
+		}
+		{
+			dependencies: [
+				"58BAF184302D0ED1"
+			]
+			description: [
+				"{eternalcraft.q.usines.moteur.f}"
+			]
+			id: "179568E2FF6D1007"
+			rewards: [
+				{
+					id: "63037D81972A038F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1C64B2DF8A06DB43"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3345AB9D13ED1BAB"
+					item: "createaddition:electric_motor"
+					type: "item"
+				}
+				{
+					id: "61C712FFC65652AD"
+					item: "createaddition:alternator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.moteur.title}"
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"179568E2FF6D1007"
+			]
+			description: [
+				"{eternalcraft.q.usines.laminoir.f}"
+			]
+			id: "6DDD0CA7FB98AE59"
+			rewards: [
+				{
+					id: "1F61111771C3FD60"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14B201B10C00DCD6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18816E26377DFCCC"
+					item: "createaddition:rolling_mill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.laminoir.title}"
+			x: 1.75d
+			y: 21.75d
+		}
+		{
+			dependencies: [
+				"6DDD0CA7FB98AE59"
+			]
+			description: [
+				"{eternalcraft.q.usines.fils.f}"
+			]
+			id: "157FF085E895B23E"
+			rewards: [
+				{
+					id: "149E58D1C510EC4C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5114ACF0B37EA098"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "52A06934FF909461"
+					item: "createaddition:copper_spool"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "43C90079F3CB2A37"
+					item: "createaddition:connector"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.fils.title}"
+			x: 3.5d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"157FF085E895B23E"
+			]
+			description: [
+				"{eternalcraft.q.usines.accumulateur.f}"
+			]
+			id: "12A5A8CD838D6F24"
+			rewards: [
+				{
+					id: "1DE3AFB78FED294C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "133E6DD663732399"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15F6C52B2CB309FF"
+					item: "createaddition:modular_accumulator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.accumulateur.title}"
+			x: 5.25d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"12A5A8CD838D6F24"
+			]
+			description: [
+				"{eternalcraft.q.usines.tesla.f}"
+			]
+			id: "597CEC8BEA67FDB3"
+			rewards: [
+				{
+					id: "585BAFF083B7763D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1EA091B5DF8B8CCE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "13A9FCD8193D3881"
+					item: "createaddition:tesla_coil"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.tesla.title}"
+			x: 7.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"179568E2FF6D1007"
+			]
+			description: [
+				"{eternalcraft.q.usines.bioethanol.f}"
+			]
+			id: "2E23696CE2EE3C9E"
+			optional: true
+			rewards: [
+				{
+					id: "2889A803A6E4917F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1FE1FD105591B241"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "31F5D6A9DDB76523"
+					item: "createaddition:bioethanol_bucket"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.bioethanol.title}"
+			x: 1.75d
+			y: 23.25d
+		}
+		{
+			dependencies: [
+				"58BAF184302D0ED1"
+			]
+			description: [
+				"{eternalcraft.q.usines.schema.f}"
+			]
+			id: "4BF3BBC8B8F6651D"
+			rewards: [
+				{
+					id: "11F49C11ABD1040F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "12FBBAEAFEA03070"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5948240750FACD02"
+					item: "create:schematic_and_quill"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.schema.title}"
+			x: 0.0d
+			y: 28.25d
+		}
+		{
+			dependencies: [
+				"4BF3BBC8B8F6651D"
+			]
+			description: [
+				"{eternalcraft.q.usines.schematicannon.f}"
+			]
+			id: "1CC40713431541A1"
+			rewards: [
+				{
+					id: "1D6E20DC15AFAE64"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A538DB75B7B85BD"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "183B68D7B1D0886C"
+					item: "create:schematic_table"
+					type: "item"
+				}
+				{
+					id: "1C1A9F98377F5228"
+					item: "create:schematicannon"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.schematicannon.title}"
+			x: 1.75d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"58BAF184302D0ED1"
+			]
+			description: [
+				"{eternalcraft.q.usines.scaphandre.f}"
+			]
+			id: "1E7E9293625D98B8"
+			rewards: [
+				{
+					id: "1E3BC031E78D4D66"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6685BB7A98CD7938"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1472C81BC97A0819"
+					item: "create:copper_backtank"
+					type: "item"
+				}
+				{
+					id: "117FD153B18E12C0"
+					item: "create:copper_diving_helmet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.scaphandre.title}"
+			x: 0.0d
+			y: 29.75d
+		}
+		{
+			dependencies: [
+				"1E7E9293625D98B8"
+			]
+			description: [
+				"{eternalcraft.q.usines.grappin.f}"
+			]
+			id: "477D04125B3CF429"
+			rewards: [
+				{
+					id: "126DC18D61136079"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3A6F3E61848A2BEC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2E9B0C059D82B8FF"
+					item: "create:extendo_grip"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.grappin.title}"
+			x: 1.75d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"1E7E9293625D98B8"
+			]
+			description: [
+				"{eternalcraft.q.usines.patates.f}"
+			]
+			id: "1817BE9631298002"
+			optional: true
+			rewards: [
+				{
+					id: "11E45A95F8F492E9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2C8CF30DD18083DD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "10024356770C98CE"
+					item: "create:potato_cannon"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.patates.title}"
+			x: 1.75d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"4BF3BBC8B8F6651D"
+			]
+			description: [
+				"{eternalcraft.q.usines.symetrie.f}"
+			]
+			id: "1BE12DE1EAB71FDB"
+			optional: true
+			rewards: [
+				{
+					id: "615DB496AEF2B267"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "33E4893C58DC1A7B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2C3CE851BCD81823"
+					item: "create:wand_of_symmetry"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.symetrie.title}"
+			x: 1.75d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"1E7E9293625D98B8"
+			]
+			description: [
+				"{eternalcraft.q.usines.dos_netherite.f}"
+			]
+			id: "1C5C092EA0529173"
+			rewards: [
+				{
+					id: "14BD54C8EB160AD3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "18D534C54EC3E64F"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4A2E5D414823CEEA"
+					item: "create:netherite_backtank"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.dos_netherite.title}"
+			x: 1.75d
+			y: 32.0d
 		}
 		{
 			dependencies: [
@@ -397,7 +1359,7 @@
 				"179568E2FF6D1007"
 			]
 			description: [
-				"&7&oLe bruit des engrenages, le cliquetis des tapis : la musique du Soleil."
+				"{eternalcraft.q.usines.usine.f}"
 			]
 			id: "1C1F7D7C8310DFB9"
 			rewards: [
@@ -417,17 +1379,57 @@
 			tasks: [
 				{
 					id: "1F8A6367F0FA5046"
-					title: "Mon usine tourne toute seule"
+					title: "{eternalcraft.txt.abab9216b8}"
 					type: "checkmark"
 				}
 			]
-			title: "&6Une vraie usine"
-			x: 6.0d
-			y: 0.75d
+			title: "{eternalcraft.q.usines.usine.title}"
+			x: 0.0d
+			y: 31.25d
+		}
+		{
+			dependencies: [
+				"1C1F7D7C8310DFB9"
+			]
+			description: [
+				"{eternalcraft.q.usines.radiance.f}"
+				""
+				"{eternalcraft.q.usines.radiance.i}"
+			]
+			id: "11AB66C2576F2640"
+			rewards: [
+				{
+					id: "1B340A590828B1AA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "252F5B0F474C7BE8"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "148FC4257CAFF1DF"
+					item: "create:refined_radiance"
+					type: "item"
+				}
+				{
+					id: "159F218A153EB922"
+					item: "create:shadow_steel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.usines.radiance.title}"
+			x: 1.75d
+			y: 33.5d
 		}
 	]
 	subtitle: [
-		"Après les bases : automatiser, assembler, électrifier. À faire après « Les engrenages »."
+		"{eternalcraft.ch.usines.sub}"
 	]
-	title: "&6Create : usines"
+	title: "{eternalcraft.ch.usines.title}"
 }
