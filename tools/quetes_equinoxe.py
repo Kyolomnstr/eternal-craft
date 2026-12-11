@@ -378,5 +378,10 @@ def ferme_cuisine(M):
 
 
 from quetes_eq_terre import abeilles, colonies, elevage, peche  # noqa: E402
+from quetes_eq_mondes import (aether, alexscaves, bumblezone, crepuscule, exploration, fin, nether,  # noqa: E402
+                              profondeurs, undergarden)
+from quetes_eq_aventure import armes, bestiaire, boss, equipement, eternite  # noqa: E402
 
-CHAPITRES = [premiers_pas, stockage, qualite_vie, decoration, ferme_cuisine, abeilles, peche, elevage, colonies]
+CHAPITRES = [premiers_pas, stockage, qualite_vie, decoration, ferme_cuisine, abeilles, peche, elevage, colonies,
+             exploration, nether, crepuscule, aether, undergarden, bumblezone, alexscaves, profondeurs, fin,
+             bestiaire, boss, equipement, armes, eternite]
