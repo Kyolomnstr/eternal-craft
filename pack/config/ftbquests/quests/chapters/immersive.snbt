@@ -7,48 +7,48 @@
 	id: "1D6D168994F5F61E"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.immersive.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 3.638d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.immersive.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 6.5d
+			width: 1.1d
+			x: 10.9d
+			y: 3.638d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.immersive.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 14.5d
+			width: 1.1d
+			x: 21.65d
+			y: 3.638d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.immersive.sec3}"
 			]
 			image: "eternalcraft:textures/quests/soleil_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 26.25d
+			width: 1.1d
+			x: -1.45d
+			y: 12.788d
 		}
 	]
 	order_index: 1
@@ -82,9 +82,12 @@
 			]
 			title: "{eternalcraft.q.immersive.marteau.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.638d
 		}
 		{
+			dependencies: [
+				"53D394ECC1FEA0B6"
+			]
 			description: [
 				"{eternalcraft.q.immersive.manuel.f}"
 			]
@@ -109,8 +112,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.manuel.title}"
-			x: 0.0d
-			y: 2.25d
+			x: 1.6d
+			y: 1.612d
 		}
 		{
 			dependencies: [
@@ -141,8 +144,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.four_coke.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 3.638d
 		}
 		{
 			dependencies: [
@@ -173,8 +176,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.coke.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 3.638d
 		}
 		{
 			dependencies: [
@@ -205,8 +208,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.bois_traite.title}"
-			x: 5.25d
-			y: 0.75d
+			x: 4.8d
+			y: 2.962d
 		}
 		{
 			dependencies: [
@@ -237,8 +240,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.haut_fourneau.title}"
-			x: 5.25d
-			y: 2.25d
+			x: 4.8d
+			y: 4.312d
 		}
 		{
 			dependencies: [
@@ -271,8 +274,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.acier.title}"
-			x: 7.0d
-			y: 1.5d
+			x: 6.4d
+			y: 4.312d
 		}
 		{
 			dependencies: [
@@ -303,8 +306,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.fondeur.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 5.663d
 		}
 		{
 			dependencies: [
@@ -337,8 +340,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.chanvre.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 3.2d
+			y: 1.612d
 		}
 		{
 			dependencies: [
@@ -368,8 +371,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.etabli.title}"
-			x: 8.75d
-			y: 1.5d
+			x: 8.0d
+			y: 4.312d
 		}
 		{
 			dependencies: [
@@ -401,8 +404,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.etabli_circuits.title}"
-			x: 10.5d
-			y: 1.5d
+			x: 9.6d
+			y: 4.312d
 		}
 		{
 			dependencies: [
@@ -411,6 +414,7 @@
 			description: [
 				"{eternalcraft.q.immersive.moulin.f}"
 			]
+			hide_dependency_lines: true
 			id: "15E7BDD56171BEA9"
 			rewards: [
 				{
@@ -437,8 +441,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.moulin.title}"
-			x: 0.0d
-			y: 6.5d
+			x: 12.35d
+			y: 3.638d
 		}
 		{
 			dependencies: [
@@ -468,8 +472,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.dynamo.title}"
-			x: 1.75d
-			y: 6.5d
+			x: 13.95d
+			y: 3.638d
 		}
 		{
 			dependencies: [
@@ -500,8 +504,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.fils.title}"
-			x: 3.5d
-			y: 5.75d
+			x: 15.55d
+			y: 2.594d
 		}
 		{
 			dependencies: [
@@ -531,8 +535,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.condensateur.title}"
-			x: 5.25d
-			y: 5.75d
+			x: 17.15d
+			y: 1.856d
 		}
 		{
 			dependencies: [
@@ -568,8 +572,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.electrum.title}"
-			x: 7.0d
-			y: 6.5d
+			x: 18.75d
+			y: 1.856d
 		}
 		{
 			dependencies: [
@@ -607,8 +611,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.haute_tension.title}"
-			x: 8.75d
-			y: 6.5d
+			x: 20.35d
+			y: 1.856d
 		}
 		{
 			dependencies: [
@@ -640,8 +644,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.thermo.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 15.55d
+			y: 4.681d
 		}
 		{
 			dependencies: [
@@ -678,8 +682,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.lumiere.title}"
-			x: 5.25d
-			y: 7.25d
+			x: 17.15d
+			y: 3.331d
 		}
 		{
 			dependencies: [
@@ -688,6 +692,7 @@
 			description: [
 				"{eternalcraft.q.immersive.ingenierie.f}"
 			]
+			hide_dependency_lines: true
 			id: "1D40767F9AE80F99"
 			rewards: [
 				{
@@ -716,8 +721,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.ingenierie.title}"
-			x: 0.0d
-			y: 11.5d
+			x: 23.1d
+			y: 3.638d
 		}
 		{
 			dependencies: [
@@ -752,8 +757,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.presse.title}"
-			x: 1.75d
-			y: 10.0d
+			x: 24.7d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -783,16 +788,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.broyeur.title}"
-			x: 1.75d
-			y: 11.5d
+			x: 26.06d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"1D40767F9AE80F99"
 				"6170710F7939485D"
 			]
 			description: [
 				"{eternalcraft.q.immersive.haut_fourneau_avance.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E53DEFB8DA76E77"
 			rewards: [
 				{
@@ -820,8 +827,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.haut_fourneau_avance.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 27.42d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -853,8 +860,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.scierie.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 24.7d
+			y: 1.3d
 		}
 		{
 			dependencies: [
@@ -896,8 +903,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.diesel.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 24.7d
+			y: 5.325d
 		}
 		{
 			dependencies: [
@@ -929,16 +936,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.generateur_diesel.title}"
-			x: 3.5d
-			y: 14.5d
+			x: 26.3d
+			y: 5.325d
 		}
 		{
 			dependencies: [
+				"1D40767F9AE80F99"
 				"10B15A523A77FEA0"
 			]
 			description: [
 				"{eternalcraft.q.immersive.arc.f}"
 			]
+			hide_dependency_lines: true
 			id: "17FC7EED0B8AA777"
 			rewards: [
 				{
@@ -968,11 +977,12 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.arc.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 26.06d
+			y: 1.3d
 		}
 		{
 			dependencies: [
+				"1D40767F9AE80F99"
 				"10B15A523A77FEA0"
 			]
 			description: [
@@ -980,6 +990,7 @@
 				""
 				"{eternalcraft.q.immersive.excavatrice.i}"
 			]
+			hide_dependency_lines: true
 			id: "19CE3797DF6F871B"
 			rewards: [
 				{
@@ -1008,8 +1019,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.excavatrice.title}"
-			x: 0.0d
-			y: 16.0d
+			x: 27.42d
+			y: 1.3d
 		}
 		{
 			dependencies: [
@@ -1039,16 +1050,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.echantillon.title}"
-			x: 1.75d
-			y: 16.0d
+			x: 24.7d
+			y: 2.6d
 		}
 		{
 			dependencies: [
+				"1D40767F9AE80F99"
 				"1C7D7366CF909BCE"
 			]
 			description: [
 				"{eternalcraft.q.immersive.cloche.f}"
 			]
+			hide_dependency_lines: true
 			id: "170FF7DC3B566E6B"
 			rewards: [
 				{
@@ -1070,8 +1083,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.cloche.title}"
-			x: 0.0d
-			y: 17.5d
+			x: 26.06d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -1103,8 +1116,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.embouteilleuse.title}"
-			x: 1.75d
-			y: 17.5d
+			x: 27.42d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -1114,6 +1127,7 @@
 			description: [
 				"{eternalcraft.q.immersive.grande_machine.f}"
 			]
+			hide_dependency_lines: true
 			id: "18C06BD64D57AB2A"
 			rewards: [
 				{
@@ -1137,8 +1151,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.grande_machine.title}"
-			x: 1.75d
-			y: 19.0d
+			x: 24.7d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -1147,6 +1161,7 @@
 			description: [
 				"{eternalcraft.q.immersive.convoyeur.f}"
 			]
+			hide_dependency_lines: true
 			id: "242F1022DDA78D50"
 			rewards: [
 				{
@@ -1170,15 +1185,17 @@
 			]
 			title: "{eternalcraft.q.immersive.convoyeur.title}"
 			x: 0.0d
-			y: 21.75d
+			y: 12.788d
 		}
 		{
 			dependencies: [
+				"242F1022DDA78D50"
 				"1EDE6B74BFBC6FAB"
 			]
 			description: [
 				"{eternalcraft.q.immersive.foreuse.f}"
 			]
+			hide_dependency_lines: true
 			id: "53E207B24D74D7A6"
 			rewards: [
 				{
@@ -1207,8 +1224,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.foreuse.title}"
-			x: 0.0d
-			y: 23.25d
+			x: 1.6d
+			y: 8.913d
 		}
 		{
 			dependencies: [
@@ -1240,16 +1257,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.scie_circulaire.title}"
-			x: 1.75d
-			y: 25.5d
+			x: 3.2d
+			y: 8.913d
 		}
 		{
 			dependencies: [
+				"242F1022DDA78D50"
 				"1EDE6B74BFBC6FAB"
 			]
 			description: [
 				"{eternalcraft.q.immersive.revolver.f}"
 			]
+			hide_dependency_lines: true
 			id: "16A915753B38445C"
 			optional: true
 			rewards: [
@@ -1274,16 +1293,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.revolver.title}"
-			x: 0.0d
-			y: 24.75d
+			x: 1.6d
+			y: 10.388d
 		}
 		{
 			dependencies: [
+				"242F1022DDA78D50"
 				"10B15A523A77FEA0"
 			]
 			description: [
 				"{eternalcraft.q.immersive.grappin.f}"
 			]
+			hide_dependency_lines: true
 			id: "1EA7F503F9928EFF"
 			rewards: [
 				{
@@ -1305,16 +1326,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.grappin.title}"
-			x: 0.0d
-			y: 26.25d
+			x: 1.6d
+			y: 11.863d
 		}
 		{
 			dependencies: [
+				"242F1022DDA78D50"
 				"10B15A523A77FEA0"
 			]
 			description: [
 				"{eternalcraft.q.immersive.tesla.f}"
 			]
+			hide_dependency_lines: true
 			id: "10D4F936D5C5111C"
 			rewards: [
 				{
@@ -1338,8 +1361,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.tesla.title}"
-			x: 0.0d
-			y: 27.75d
+			x: 1.6d
+			y: 13.338d
 		}
 		{
 			dependencies: [
@@ -1372,16 +1395,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.tourelle.title}"
-			x: 1.75d
-			y: 27.0d
+			x: 3.2d
+			y: 10.388d
 		}
 		{
 			dependencies: [
+				"242F1022DDA78D50"
 				"10B15A523A77FEA0"
 			]
 			description: [
 				"{eternalcraft.q.immersive.railgun.f}"
 			]
+			hide_dependency_lines: true
 			id: "2CFB69ACE763C87C"
 			rewards: [
 				{
@@ -1405,16 +1430,18 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.railgun.title}"
-			x: 0.0d
-			y: 29.25d
+			x: 1.6d
+			y: 15.063d
 		}
 		{
 			dependencies: [
+				"242F1022DDA78D50"
 				"1EDE6B74BFBC6FAB"
 			]
 			description: [
 				"{eternalcraft.q.immersive.armure_acier.f}"
 			]
+			hide_dependency_lines: true
 			id: "1F470463B583B942"
 			optional: true
 			rewards: [
@@ -1453,8 +1480,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.armure_acier.title}"
-			x: 0.0d
-			y: 30.75d
+			x: 1.6d
+			y: 16.663d
 		}
 	]
 	subtitle: [

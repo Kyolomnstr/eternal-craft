@@ -7,37 +7,37 @@
 	id: "3C513C55ADCFD24E"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 3.138d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.0d
+			width: 1.1d
+			x: 6.1d
+			y: 3.138d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.0d
+			width: 1.1d
+			x: 12.05d
+			y: 3.138d
 		}
 	]
 	order_index: 6
@@ -72,7 +72,7 @@
 			]
 			title: "{eternalcraft.q.bumblezone.miel_pur.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -103,8 +103,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.cire.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 1.788d
 		}
 		{
 			dependencies: [
@@ -135,8 +135,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.pollen.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -166,8 +166,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.pain_abeille.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -199,8 +199,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.soupe.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -230,8 +230,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.sceau.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 1.6d
+			y: 4.488d
 		}
 		{
 			dependencies: [
@@ -240,6 +240,7 @@
 			description: [
 				"{eternalcraft.q.bumblezone.dard.f}"
 			]
+			hide_dependency_lines: true
 			id: "1C998997039487C7"
 			rewards: [
 				{
@@ -262,8 +263,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.dard.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 7.55d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -293,8 +294,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.lance.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 9.15d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -326,8 +327,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.plastron.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 9.15d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -359,8 +360,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.bottes.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -392,8 +393,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.jambieres.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 9.15d
+			y: 4.8d
 		}
 		{
 			dependencies: [
@@ -425,16 +426,18 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.canon.title}"
-			x: 3.5d
-			y: 8.0d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"1C998997039487C7"
 				"4F768FEB1EF4567F"
 			]
 			description: [
 				"{eternalcraft.q.bumblezone.boussole_miel.f}"
 			]
+			hide_dependency_lines: true
 			id: "1A925E16450930DA"
 			rewards: [
 				{
@@ -456,8 +459,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.boussole_miel.title}"
-			x: 0.0d
-			y: 8.75d
+			x: 9.15d
+			y: 6.275d
 		}
 		{
 			dependencies: [
@@ -466,6 +469,7 @@
 			description: [
 				"{eternalcraft.q.bumblezone.gelee_royale.f}"
 			]
+			hide_dependency_lines: true
 			id: "11CEB6659152C529"
 			rewards: [
 				{
@@ -489,8 +493,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.gelee_royale.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 13.5d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -522,8 +526,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.essence.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 15.1d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -535,6 +539,7 @@
 			description: [
 				"{eternalcraft.q.bumblezone.ami_abeilles.f}"
 			]
+			hide_dependency_lines: true
 			id: "57A3A30B6B31ACF0"
 			rewards: [
 				{
@@ -558,8 +563,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.ami_abeilles.title}"
-			x: 3.5d
-			y: 13.0d
+			x: 16.7d
+			y: 3.138d
 		}
 	]
 	subtitle: [

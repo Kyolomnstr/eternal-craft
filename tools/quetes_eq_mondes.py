@@ -167,17 +167,18 @@ def crepuscule(M):
         "Teinte-la comme du cuir, et ne crains plus le froid.", "Dye it like leather and never fear the cold.")
     c.a("fourrure_alpha", "La fourrure du Yéti Alpha", "Alpha Yeti Fur", "twilightforest:alpha_yeti_fur", "fourrure", 2,
         "Le grand Yéti des grottes de glace. Il lance des blocs de glace.", "The great Yeti of the ice caves. It hurls blocks of ice.")
-    c.a("bombe_glace", "La bombe de glace", "The Ice Bomb", "twilightforest:ice_bomb", "fourrure_alpha", 2,
+    c.a("bombe_glace", "La bombe de glace", "The Ice Bomb", [M.kill("twilightforest:snow_queen", 1, "twilightforest:ice_bomb"), "twilightforest:ice_bomb"], "fourrure_alpha", 3,
         "La Reine des neiges ne cède jamais facilement.", "The Snow Queen never gives in easily.")
     c.sec("Les hautes terres", "The Highlands")
     c.a("feuille_acier", "La feuille d'acier", "Steeleaf", ("twilightforest:steeleaf_ingot", 8), "racine", 1,
         "Des feuilles aussi dures que l'acier. Avec elles, des outils et une armure.", "Leaves as hard as steel. They make tools and armor.")
-    c.a("carminite", "La carminite", "Carminite", ("twilightforest:carminite", 4), "sceptre_vie", 1,
-        "Les tours sombres en sont pleines, gardées par des créatures de carminite.", "The dark towers are full of it, guarded by carminite creatures.")
-    c.a("larmes_feu", "Les larmes de feu", "Fiery Tears", "twilightforest:fiery_tears", "carminite", 2,
-        "L'Ur-Ghast pleure des larmes brûlantes au sommet de sa tour.", "The Ur-Ghast weeps burning tears at the top of its tower.")
     c.a("metal_chevalier", "Le métal des chevaliers", "Knightmetal", ("twilightforest:knightmetal_ingot", 8), "lingot_feu", 2,
         "Des chevaliers fantômes gardent le tombeau. Leur armure se fond en lingots.", "Phantom knights guard the tomb. Their armor melts into ingots.")
+    c.a("carminite", "La carminite", "Carminite", ("twilightforest:carminite", 4), "metal_chevalier", 1,
+        "Les tours sombres en sont pleines, gardées par des créatures de carminite.|Elles ne s'ouvrent qu'une fois les chevaliers fantômes vaincus.",
+        "The dark towers are full of it, guarded by carminite creatures.|They only open once the Knight Phantoms are defeated.")
+    c.a("larmes_feu", "Les larmes de feu", "Fiery Tears", "twilightforest:fiery_tears", "carminite", 2,
+        "L'Ur-Ghast pleure des larmes brûlantes au sommet de sa tour.", "The Ur-Ghast weeps burning tears at the top of its tower.")
     c.a("bloc_chaine", "Le bloc et chaîne", "The Block and Chain", "twilightforest:block_and_chain", "metal_chevalier", 1,
         "Une arme brutale qui brise même les blocs.", "A brutal weapon that even breaks blocks.")
     c.a("trophee_hydre", "Le trophée de l'Hydre", "The Hydra Trophy", "twilightforest:hydra_trophy", "sang_feu", 1,
@@ -235,8 +236,8 @@ def aether(M):
     c.sec("Deep Aether", "Deep Aether")
     c.a("skyjade", "Le jade céleste", "Skyjade", ("deep_aether:skyjade", 8), "pierre_sainte", 1,
         "Deep Aether ajoute de nouveaux biomes et minerais. Le skyjade fait de bons outils.", "Deep Aether adds new biomes and ores. Skyjade makes good tools.")
-    c.a("oratie", "L'oratie", "Oratie", ("deep_aether:oratie_ingot", 4), "skyjade", 1,
-        "Un métal doré caché dans les profondeurs des îles.", "A golden metal hidden deep in the islands.")
+    c.a("oratie", "Le lingot de stratus", "Stratus Ingot", ("deep_aether:stratus_ingot", 4), "skyjade", 1,
+        "Un métal léger forgé avec les nuages des îles.", "A light metal forged with the islands' clouds.")
     c.a("cle_laiton", "La clé de laiton", "The Brass Key", "deep_aether:brass_dungeon_key", "oratie", 2,
         "Un donjon de laiton, et un gardien des tempêtes.", "A brass dungeon, and a guardian of storms.")
     c.a("tempete", "L'épée des tempêtes", "The Storm Sword", "deep_aether:storm_sword", "cle_laiton", 2,

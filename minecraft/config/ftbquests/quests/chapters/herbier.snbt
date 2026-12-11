@@ -1,0 +1,1754 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "herbier"
+	group: "1633EFBEBD05FBDF"
+	icon: "minecraft:poppy"
+	id: "19756794B9437D92"
+	images: [
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.herbier.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 1.05d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.herbier.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 10.8d
+			y: 1.05d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.herbier.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 5.875d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.herbier.intro.f}"
+				""
+				"{eternalcraft.q.herbier.intro.i}"
+			]
+			icon: "minecraft:book"
+			id: "10CAFC37237F2E9B"
+			rewards: [
+				{
+					id: "1A94F8C6F7C3DC10"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "11B084C1DCC82AA7"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.herbier.intro.title}"
+			x: 0.0d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"10CAFC37237F2E9B"
+			]
+			description: [
+				"{eternalcraft.q.herbier.vanille.f}"
+			]
+			id: "174094EA99B36163"
+			rewards: [
+				{
+					id: "15B3C1F992F7FAE3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2005327393DB004D"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "19753F185DF92B0F"
+					item: "minecraft:cornflower"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.herbier.vanille.title}"
+			x: 1.6d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1760DDEC1301A2B7"
+			optional: true
+			rewards: [
+				{
+					id: "519EC9250A04DF61"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "301B473DDEC7F3EF"
+					item: "minecraft:dandelion"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "174C00BBA0F7DFBF"
+			optional: true
+			rewards: [
+				{
+					id: "23B7C58BFED3DE90"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15DF46D72F2F43EE"
+					item: "minecraft:poppy"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "79E55516A5DC7565"
+			optional: true
+			rewards: [
+				{
+					id: "175508D6C4832048"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2A68FC0B9E95494F"
+					item: "minecraft:blue_orchid"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12852651F3A73898"
+			optional: true
+			rewards: [
+				{
+					id: "41675E8CDA95DBC4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5FB659AB18F71759"
+					item: "minecraft:allium"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "49CF86031A547383"
+			optional: true
+			rewards: [
+				{
+					id: "57F64F785ED72119"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7B6BE98FC40081B5"
+					item: "minecraft:azure_bluet"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "70CBC97DE5CC10D2"
+			optional: true
+			rewards: [
+				{
+					id: "4798DE9179A8599A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F700545E083A72C"
+					item: "minecraft:red_tulip"
+					type: "item"
+				}
+			]
+			x: 8.45d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6BD0FD8813A7FBFC"
+			optional: true
+			rewards: [
+				{
+					id: "38616E9E3A737B3B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EFF62F718F82BA2"
+					item: "minecraft:orange_tulip"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19A6F53BA04C4F64"
+			optional: true
+			rewards: [
+				{
+					id: "11F3B6D9ADD22C10"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "344B4C37BAE42AA3"
+					item: "minecraft:white_tulip"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2EB7DFD824BB49F0"
+			optional: true
+			rewards: [
+				{
+					id: "14D0C2E30B07C112"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3845B08071019F5E"
+					item: "minecraft:pink_tulip"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FD99F07E0CEA11E"
+			optional: true
+			rewards: [
+				{
+					id: "10B9B44F675C80C3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3E31EB90210E1335"
+					item: "minecraft:oxeye_daisy"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C450FCE10F67651"
+			optional: true
+			rewards: [
+				{
+					id: "1D05C9F2D61DCDE7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15C947918F4769F5"
+					item: "minecraft:cornflower"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3988BEDC33165E7A"
+			optional: true
+			rewards: [
+				{
+					id: "1EF33DCD4C98F316"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17D54604D16B37E7"
+					item: "minecraft:lily_of_the_valley"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "49DD83D5FFB844BB"
+			optional: true
+			rewards: [
+				{
+					id: "1597AA22B94C8502"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15E86DF951B9864A"
+					item: "minecraft:sunflower"
+					type: "item"
+				}
+			]
+			x: 8.45d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10DF8507BEB18585"
+			optional: true
+			rewards: [
+				{
+					id: "10492007E9FDEE0D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DE9FFA57856E5A4"
+					item: "minecraft:lilac"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13B366F45A24F735"
+			optional: true
+			rewards: [
+				{
+					id: "1076AAD50CB2F5D4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BD1680DF797D17F"
+					item: "minecraft:rose_bush"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16358FE5463B1E2C"
+			optional: true
+			rewards: [
+				{
+					id: "15AFC82940D3EEE8"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14DE42D8C8CAA493"
+					item: "minecraft:peony"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D640BE43B496766"
+			optional: true
+			rewards: [
+				{
+					id: "68C43211B732F1A8"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1602A0CD46C198E9"
+					item: "minecraft:pink_petals"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CB73E2F8D529B5F"
+			optional: true
+			rewards: [
+				{
+					id: "4FD6711CBBEA3948"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1331123D173D240B"
+					item: "minecraft:spore_blossom"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3F0721A5BB69ECEE"
+			optional: true
+			rewards: [
+				{
+					id: "17BDFD295BDCC256"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "192DE758CBE21298"
+					item: "minecraft:torchflower"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7B57F3C5B79824F7"
+			optional: true
+			rewards: [
+				{
+					id: "1C7E0ADC8443C3A3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AE27DF8CD9E771D"
+					item: "minecraft:pitcher_plant"
+					type: "item"
+				}
+			]
+			x: 8.45d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13AFFBAD01C80C69"
+			optional: true
+			rewards: [
+				{
+					id: "172F657D2FBBD39C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10AA072B8E88D150"
+					item: "minecraft:wither_rose"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			description: [
+				"{eternalcraft.q.herbier.bop.f}"
+			]
+			hide_dependency_lines: true
+			id: "14839CDFA7615388"
+			rewards: [
+				{
+					id: "16486374D8D4710A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5FD96DD092855F72"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "120764F25431EFB5"
+					item: "biomesoplenty:pink_hibiscus"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.herbier.bop.title}"
+			x: 12.25d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "135FBE3F1C2B8A12"
+			optional: true
+			rewards: [
+				{
+					id: "63D4EFAF362D9D61"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CA0476FE14E0527"
+					item: "biomesoplenty:rose"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "500D22D2EFBDE558"
+			optional: true
+			rewards: [
+				{
+					id: "5CA2A5BD6DDF37EA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3493389C96C60D37"
+					item: "biomesoplenty:violet"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "189A96BEACF9AE1F"
+			optional: true
+			rewards: [
+				{
+					id: "64D3EADF26A727B5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6C8137A9A561179E"
+					item: "biomesoplenty:lavender"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3F0932C426896C2E"
+			optional: true
+			rewards: [
+				{
+					id: "3A3804AACF1A724F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12C314B8732B2243"
+					item: "biomesoplenty:white_lavender"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "30046D34F0A9B45F"
+			optional: true
+			rewards: [
+				{
+					id: "2345D5B7EEF833D4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6C71D8D8F9B57FF8"
+					item: "biomesoplenty:tall_lavender"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12B6EF79B96D47AA"
+			optional: true
+			rewards: [
+				{
+					id: "194660E689209C7D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A8D5D20869829EA"
+					item: "biomesoplenty:tall_white_lavender"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A30C819888FFCEF"
+			optional: true
+			rewards: [
+				{
+					id: "1E80346BFC1359DC"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17D65453C5004658"
+					item: "biomesoplenty:pink_daffodil"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1EC20C547AF8DC86"
+			optional: true
+			rewards: [
+				{
+					id: "1E2603D7371B5C19"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4320ED5DF37E4099"
+					item: "biomesoplenty:pink_hibiscus"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1337AD89BCDE48A3"
+			optional: true
+			rewards: [
+				{
+					id: "133DD380E801D620"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FEBE721F2E62501"
+					item: "biomesoplenty:orange_cosmos"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "48A6C8F1F3F8EC79"
+			optional: true
+			rewards: [
+				{
+					id: "5D4090860E3FEA1A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15FF1636A78C9AE0"
+					item: "biomesoplenty:blue_hydrangea"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12383EC5DD0E8FB8"
+			optional: true
+			rewards: [
+				{
+					id: "1F01600EF029F461"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D0238F57E42B2F9"
+					item: "biomesoplenty:goldenrod"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7E7D34FC1A3560F1"
+			optional: true
+			rewards: [
+				{
+					id: "1D9BBBF95992F80C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2801BB7E60F74E0D"
+					item: "biomesoplenty:wildflower"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13DF1F9F3CE402EF"
+			optional: true
+			rewards: [
+				{
+					id: "12EBA57968F49C90"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C23096ED2A1B930"
+					item: "biomesoplenty:icy_iris"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A78511F19664E71"
+			optional: true
+			rewards: [
+				{
+					id: "12E57E0EDCDCD9F5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17AEDD3169474DAD"
+					item: "biomesoplenty:glowflower"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7F4B7131A47E4AD4"
+			optional: true
+			rewards: [
+				{
+					id: "104F8B890F0FB806"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "478B9991C3A18973"
+					item: "biomesoplenty:wilted_lily"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16D394F193DC32E8"
+			optional: true
+			rewards: [
+				{
+					id: "1BE93BDE4E093093"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "67525E2742A158F9"
+					item: "biomesoplenty:waterlily"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "760A685ACB2678ED"
+			optional: true
+			rewards: [
+				{
+					id: "1ABB7CCB724BF592"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7BED739224B010E1"
+					item: "biomesoplenty:burning_blossom"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "561C81FA395CDF89"
+			optional: true
+			rewards: [
+				{
+					id: "5CD1A945F4F99A4D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10B89FD129D8DCAE"
+					item: "biomesoplenty:endbloom"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"174094EA99B36163"
+			]
+			description: [
+				"{eternalcraft.q.herbier.mystiques.f}"
+			]
+			hide_dependency_lines: true
+			id: "5BCF0F4B47145558"
+			rewards: [
+				{
+					id: "260142DD3A34BA6A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "12AD7B5820D245AB"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A9A154C29DE8E26"
+					item: "botania:purple_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.herbier.mystiques.title}"
+			x: 0.0d
+			y: 5.875d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1101751E42952A1C"
+			optional: true
+			rewards: [
+				{
+					id: "24367C10939CBE21"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11E9DFA59B48FACB"
+					item: "botania:white_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7F61672BE8CC1B3F"
+			optional: true
+			rewards: [
+				{
+					id: "11E5387C0F95EE8B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1418A2C6206D4C67"
+					item: "botania:orange_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "124C98EAF5B42EDE"
+			optional: true
+			rewards: [
+				{
+					id: "1600AEA6F2B57BC7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "393FCF638379AF46"
+					item: "botania:magenta_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "23CA8F92E48977C2"
+			optional: true
+			rewards: [
+				{
+					id: "199BC829282BDF0C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DB4B6EF9B4F0672"
+					item: "botania:light_blue_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DED40C93B507786"
+			optional: true
+			rewards: [
+				{
+					id: "188F58F5880B8072"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FF4C6F6ACE0F434"
+					item: "botania:yellow_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C8BED3E82D550DC"
+			optional: true
+			rewards: [
+				{
+					id: "16F47DA1CA0EA170"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16183D5F236B2B35"
+					item: "botania:lime_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 6.85d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "166A6C2BC12AB857"
+			optional: true
+			rewards: [
+				{
+					id: "1823A5AD4F1C7AEA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14C98776441BE201"
+					item: "botania:pink_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 7.9d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19CF8D95CB018A8F"
+			optional: true
+			rewards: [
+				{
+					id: "10F62882494914B1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CE4481C907D7A32"
+					item: "botania:gray_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 8.95d
+			y: 5.35d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "27EC94AA3F8F5245"
+			optional: true
+			rewards: [
+				{
+					id: "10C6800BAC121415"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6E28A316FCAAF121"
+					item: "botania:light_gray_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1456CC9995506895"
+			optional: true
+			rewards: [
+				{
+					id: "1A7E6EBE25386464"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "193C2C0B30AE53E2"
+					item: "botania:cyan_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15A111D667128633"
+			optional: true
+			rewards: [
+				{
+					id: "16D457D3830A1277"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D355BBF95DBC294"
+					item: "botania:purple_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1337A459F5EBF1CE"
+			optional: true
+			rewards: [
+				{
+					id: "1BFC1D48165D9962"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "21C3E814B183608D"
+					item: "botania:blue_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D69BD158A1BB280"
+			optional: true
+			rewards: [
+				{
+					id: "548305CE660929F1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16F3F1FB1F7B9F16"
+					item: "botania:brown_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14BDFA0C237606A7"
+			optional: true
+			rewards: [
+				{
+					id: "6E731708AD2B6569"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "234E2B12EA165532"
+					item: "botania:green_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 6.85d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "67BDA426E3D65C01"
+			optional: true
+			rewards: [
+				{
+					id: "4ED49AC16A349702"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "52E068D37E3B6317"
+					item: "botania:red_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 7.9d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"5BCF0F4B47145558"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3BFA41E9CB0EBF94"
+			optional: true
+			rewards: [
+				{
+					id: "595EB78B1A0AAFF7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CEC61B394B4B717"
+					item: "botania:black_mystical_flower"
+					type: "item"
+				}
+			]
+			x: 8.95d
+			y: 6.4d
+		}
+		{
+			dependencies: [
+				"14839CDFA7615388"
+				"5BCF0F4B47145558"
+			]
+			description: [
+				"{eternalcraft.q.herbier.fin.f}"
+			]
+			hide_dependency_lines: true
+			id: "14AE0BAD946B6A50"
+			rewards: [
+				{
+					id: "129AF47B0E9ABB7E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1CA3FD29AB493B1C"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4D2999DA1EE06B66"
+					title: "{eternalcraft.txt.2962c945d2}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.herbier.fin.title}"
+			x: 1.6d
+			y: 8.6d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.herbier.sub}"
+	]
+	title: "{eternalcraft.ch.herbier.title}"
+}

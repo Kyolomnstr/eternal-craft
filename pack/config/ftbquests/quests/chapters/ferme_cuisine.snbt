@@ -7,59 +7,59 @@
 	id: "1860097AFD5265F4"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 3.75d
+			width: 1.1d
+			x: -1.45d
+			y: 4.237d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.25d
+			width: 1.1d
+			x: 6.1d
+			y: 4.237d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 22.75d
+			width: 1.1d
+			x: 10.45d
+			y: 4.237d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 30.0d
+			width: 1.1d
+			x: 18.0d
+			y: 4.237d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec4}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 35.75d
+			width: 1.1d
+			x: 23.95d
+			y: 4.237d
 		}
 	]
 	order_index: 0
@@ -93,7 +93,7 @@
 			]
 			title: "{eternalcraft.q.ferme_cuisine.couteau.title}"
 			x: 0.0d
-			y: 3.75d
+			y: 4.237d
 		}
 		{
 			dependencies: [
@@ -142,8 +142,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.potager.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 1.6d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -173,8 +173,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.planche.title}"
-			x: 1.75d
-			y: 3.75d
+			x: 1.6d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -206,8 +206,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.marmite.title}"
-			x: 1.75d
-			y: 5.25d
+			x: 1.6d
+			y: 7.125d
 		}
 		{
 			dependencies: [
@@ -242,8 +242,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.poele.title}"
-			x: 3.5d
-			y: 6.0d
+			x: 3.2d
+			y: 5.525d
 		}
 		{
 			dependencies: [
@@ -281,8 +281,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.compost.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -313,8 +313,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.ragout.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 7.125d
 		}
 		{
 			dependencies: [
@@ -344,8 +344,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.tarte.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 3.2d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -375,8 +375,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.sandwich.title}"
-			x: 3.5d
-			y: 4.5d
+			x: 3.2d
+			y: 4.175d
 		}
 		{
 			dependencies: [
@@ -408,8 +408,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.canard_chien.title}"
-			x: 3.5d
-			y: 7.5d
+			x: 3.2d
+			y: 8.725d
 		}
 		{
 			dependencies: [
@@ -454,8 +454,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.festin.title}"
-			x: 5.25d
-			y: 3.75d
+			x: 4.8d
+			y: 7.125d
 		}
 		{
 			dependencies: [
@@ -464,6 +464,7 @@
 			description: [
 				"{eternalcraft.q.ferme_cuisine.nether_delight.f}"
 			]
+			hide_dependency_lines: true
 			id: "1EDC9A07D91B5789"
 			rewards: [
 				{
@@ -485,16 +486,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.nether_delight.title}"
-			x: 0.0d
-			y: 10.25d
+			x: 7.55d
+			y: 4.237d
 		}
 		{
 			dependencies: [
+				"1EDC9A07D91B5789"
 				"1A5FF9CF687A6104"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.ocean_delight.f}"
 			]
+			hide_dependency_lines: true
 			id: "1C994033A7BFAA31"
 			optional: true
 			rewards: [
@@ -518,16 +521,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.ocean_delight.title}"
-			x: 0.0d
-			y: 11.75d
+			x: 9.15d
+			y: 2.212d
 		}
 		{
 			dependencies: [
+				"1EDC9A07D91B5789"
 				"1A5FF9CF687A6104"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.crepuscule_delight.f}"
 			]
+			hide_dependency_lines: true
 			id: "2F4352D7DD24FA85"
 			optional: true
 			rewards: [
@@ -551,16 +556,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.crepuscule_delight.title}"
-			x: 0.0d
-			y: 13.25d
+			x: 9.15d
+			y: 3.562d
 		}
 		{
 			dependencies: [
+				"1EDC9A07D91B5789"
 				"1798E717B83DD2A9"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.napolitain.f}"
 			]
+			hide_dependency_lines: true
 			id: "73D0781CE244A9D3"
 			rewards: [
 				{
@@ -582,16 +589,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.napolitain.title}"
-			x: 0.0d
-			y: 14.75d
+			x: 9.15d
+			y: 4.912d
 		}
 		{
 			dependencies: [
+				"1EDC9A07D91B5789"
 				"1798E717B83DD2A9"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.baies.f}"
 			]
+			hide_dependency_lines: true
 			id: "164446067CA8CCDA"
 			rewards: [
 				{
@@ -614,8 +623,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.baies.title}"
-			x: 0.0d
-			y: 16.25d
+			x: 9.15d
+			y: 6.263d
 		}
 		{
 			dependencies: [
@@ -624,6 +633,7 @@
 			description: [
 				"{eternalcraft.q.ferme_cuisine.vigne.f}"
 			]
+			hide_dependency_lines: true
 			id: "1DAF50E4E08B8CCF"
 			rewards: [
 				{
@@ -652,8 +662,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.vigne.title}"
-			x: 0.0d
-			y: 19.0d
+			x: 11.9d
+			y: 4.237d
 		}
 		{
 			dependencies: [
@@ -683,8 +693,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.pressoir.title}"
-			x: 1.75d
-			y: 20.5d
+			x: 13.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -714,8 +724,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.tonneau.title}"
-			x: 3.5d
-			y: 22.75d
+			x: 15.1d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -747,16 +757,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.vin.title}"
-			x: 5.25d
-			y: 22.75d
+			x: 16.7d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"1DAF50E4E08B8CCF"
 				"19B304A63CE2DBE6"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.boulanger.f}"
 			]
+			hide_dependency_lines: true
 			id: "13EA4B6C4ED01780"
 			rewards: [
 				{
@@ -778,8 +790,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.boulanger.title}"
-			x: 0.0d
-			y: 20.5d
+			x: 13.5d
+			y: 2.15d
 		}
 		{
 			dependencies: [
@@ -810,8 +822,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.baguette.title}"
-			x: 1.75d
-			y: 22.0d
+			x: 15.1d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -841,16 +853,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.gateau.title}"
-			x: 1.75d
-			y: 23.5d
+			x: 15.1d
+			y: 2.825d
 		}
 		{
 			dependencies: [
+				"1DAF50E4E08B8CCF"
 				"1798E717B83DD2A9"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.houblon.f}"
 			]
+			hide_dependency_lines: true
 			id: "6DBD788E5DB3565A"
 			rewards: [
 				{
@@ -873,8 +887,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.houblon.title}"
-			x: 0.0d
-			y: 22.0d
+			x: 13.5d
+			y: 4.3d
 		}
 		{
 			dependencies: [
@@ -911,16 +925,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.brasserie.title}"
-			x: 1.75d
-			y: 25.0d
+			x: 15.1d
+			y: 4.3d
 		}
 		{
 			dependencies: [
+				"1DAF50E4E08B8CCF"
 				"1798E717B83DD2A9"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.tisane.f}"
 			]
+			hide_dependency_lines: true
 			id: "14A96F06BA55970F"
 			rewards: [
 				{
@@ -942,16 +958,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.tisane.title}"
-			x: 0.0d
-			y: 23.5d
+			x: 13.5d
+			y: 5.775d
 		}
 		{
 			dependencies: [
+				"1DAF50E4E08B8CCF"
 				"1798E717B83DD2A9"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.fromage.f}"
 			]
+			hide_dependency_lines: true
 			id: "19BCD79E2D391C4F"
 			optional: true
 			rewards: [
@@ -975,16 +993,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.fromage.title}"
-			x: 0.0d
-			y: 25.0d
+			x: 13.5d
+			y: 7.125d
 		}
 		{
 			dependencies: [
+				"1DAF50E4E08B8CCF"
 				"14FE23BCF5789E1E"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.bougie_diner.f}"
 			]
+			hide_dependency_lines: true
 			id: "4213BDB1998454E2"
 			optional: true
 			rewards: [
@@ -1008,8 +1028,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.bougie_diner.title}"
-			x: 0.0d
-			y: 26.5d
+			x: 13.5d
+			y: 8.475d
 		}
 		{
 			dependencies: [
@@ -1018,6 +1038,7 @@
 			description: [
 				"{eternalcraft.q.ferme_cuisine.ferme.f}"
 			]
+			hide_dependency_lines: true
 			id: "5EE8BCADFFEBC7CD"
 			rewards: [
 				{
@@ -1044,8 +1065,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.ferme.title}"
-			x: 0.0d
-			y: 29.25d
+			x: 19.45d
+			y: 4.237d
 		}
 		{
 			dependencies: [
@@ -1075,8 +1096,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.mangeoire.title}"
-			x: 1.75d
-			y: 29.25d
+			x: 21.05d
+			y: 2.637d
 		}
 		{
 			dependencies: [
@@ -1106,16 +1127,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.moulin_farine.title}"
-			x: 1.75d
-			y: 30.75d
+			x: 21.05d
+			y: 4.487d
 		}
 		{
 			dependencies: [
+				"5EE8BCADFFEBC7CD"
 				"1798E717B83DD2A9"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.recolte_clic.f}"
 			]
+			hide_dependency_lines: true
 			id: "1F2020E189CFBD2D"
 			rewards: [
 				{
@@ -1138,8 +1161,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.recolte_clic.title}"
-			x: 0.0d
-			y: 30.75d
+			x: 21.05d
+			y: 5.838d
 		}
 		{
 			dependencies: [
@@ -1152,6 +1175,7 @@
 			description: [
 				"{eternalcraft.q.ferme_cuisine.grand_chef.f}"
 			]
+			hide_dependency_lines: true
 			id: "2FDE552B6AAD5D94"
 			rewards: [
 				{
@@ -1175,8 +1199,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.grand_chef.title}"
-			x: 3.5d
-			y: 30.0d
+			x: 22.65d
+			y: 2.637d
 		}
 		{
 			dependencies: [
@@ -1185,6 +1209,7 @@
 			description: [
 				"{eternalcraft.q.ferme_cuisine.abnormals.f}"
 			]
+			hide_dependency_lines: true
 			id: "159F399D64BDB0F2"
 			optional: true
 			rewards: [
@@ -1213,16 +1238,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.abnormals.title}"
-			x: 0.0d
-			y: 33.5d
+			x: 25.4d
+			y: 4.237d
 		}
 		{
 			dependencies: [
+				"159F399D64BDB0F2"
 				"19B304A63CE2DBE6"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.alexs.f}"
 			]
+			hide_dependency_lines: true
 			id: "18AD2CB106BAE8C9"
 			optional: true
 			rewards: [
@@ -1251,16 +1278,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.alexs.title}"
-			x: 0.0d
-			y: 35.0d
+			x: 27.0d
+			y: 2.887d
 		}
 		{
 			dependencies: [
+				"159F399D64BDB0F2"
 				"19B304A63CE2DBE6"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.slime.f}"
 			]
+			hide_dependency_lines: true
 			id: "17A623005747D04C"
 			optional: true
 			rewards: [
@@ -1289,16 +1318,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.slime.title}"
-			x: 0.0d
-			y: 36.5d
+			x: 27.0d
+			y: 4.237d
 		}
 		{
 			dependencies: [
+				"159F399D64BDB0F2"
 				"19B304A63CE2DBE6"
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.mais.f}"
 			]
+			hide_dependency_lines: true
 			id: "12C0CC2D02CF9EAA"
 			optional: true
 			rewards: [
@@ -1328,8 +1359,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.mais.title}"
-			x: 0.0d
-			y: 38.0d
+			x: 27.0d
+			y: 5.588d
 		}
 		{
 			dependencies: [
@@ -1356,13 +1387,13 @@
 			tasks: [
 				{
 					id: "1F8877BB2D2EFE0C"
-					item: "hauntedharvest:candy_bag"
+					item: "hauntedharvest:paper_bag"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.bonbons.title}"
-			x: 1.75d
-			y: 35.75d
+			x: 28.6d
+			y: 5.588d
 		}
 	]
 	subtitle: [

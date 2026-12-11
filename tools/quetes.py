@@ -283,6 +283,7 @@ GROUPS = [
     ("equinoxe_terre", "equinoxe", "L'Équinoxe : terre et table", "The Equinox: Land and Table"),
     ("equinoxe_mondes", "equinoxe", "L'Équinoxe : les autres mondes", "The Equinox: Other Worlds"),
     ("equinoxe_aventure", "equinoxe", "L'Équinoxe : aventure et combat", "The Equinox: Adventure and Combat"),
+    ("equinoxe_recueil", "equinoxe", "L'Équinoxe : le grand recueil", "The Equinox: The Great Collection"),
     ("soleil", "soleil", "Voie du Soleil : Create", "Path of the Sun: Create"),
     ("soleil_industrie", "soleil", "Voie du Soleil : industrie", "Path of the Sun: Industry"),
     ("soleil_reseaux", "soleil", "Voie du Soleil : énergie et réseaux", "Path of the Sun: Power and Networks"),
@@ -301,8 +302,7 @@ class Chapter:
                  sub_fr: str = "", sub_en: str = "", optional: bool = False):
         self.key, self.group, self.icon = key, group, item(icon)
         self.voie = GROUP_VOIE[group]
-        col = COLOR[self.voie]
-        self.title = tr(f"ch.{key}.title", col + fr, col + en)
+        self.title = tr(f"ch.{key}.title", fr, en)  # sans couleur forcee : FTB colore les chapitres finis en vert
         self.subtitle = ""
         if sub_fr:
             self.subtitle = tr(f"ch.{key}.sub", sub_fr + (" &7(optionnel)" if optional else ""),
@@ -311,6 +311,9 @@ class Chapter:
         self.section_of: dict[str, int] = {}
         self.sections: list[str] = []  # texte de survol de l'embleme de chaque section
         self.images: list[dict] = []
+        self.grids: dict[str, list[str]] = {}
+        self.grid_cols: dict[str, int] = {}
+        self.free = False  # chapitre de quetes independantes (boss, bestiaire) : pas de rattachement  # quete centrale -> quetes de collection (petits carres)
 
     def sec(self, fr: str, en: str):
         """Commence une section du chapitre : une bande horizontale, avec un embleme numerote a gauche."""
@@ -384,7 +387,181 @@ class Chapter:
         self.section_of[quest_id] = len(self.sections) - 1
         return key
 
-    def layout(self, dx: float = 1.75, dy: float = 1.5, gap: float = 1.25):
+    def grid(self, hub: str, key: str, items: list[str], xp: int = 5, cols: int | None = None):
+        """Collection facon ATM : un petit carre par objet, sans titre (le jeu affiche le nom de l'objet
+        dans la langue du joueur), optionnel, lie a la quete hub sans trait (pour garder le dessin lisible)."""
+        hub_id = qid(self.key, hub)
+        if hub_id not in self.section_of:
+            raise SystemExit(f"grille {self.key}/{key} : quete centrale inconnue {hub}")
+        lst = self.grids.setdefault(hub_id, [])
+        if cols:
+            self.grid_cols[hub_id] = cols
+        for it in items:
+            k = f"{key}.{it.replace(':', '.').replace('/', '_')}"
+            quest_id = qid(self.key, k)
+            if quest_id in self.section_of:
+                raise SystemExit(f"quete en double : {self.key}/{k}")
+            self.quests.append({
+                "id": quest_id, "x": 0.0, "y": 0.0,
+                "tasks": [dict(t_item(it), id=qid(self.key, k, "t", "0"))],
+                "rewards": [dict(r_xp(xp), id=qid(self.key, k, "r", "0"))],
+                "dependencies": [hub_id], "hide_dependency_lines": True,
+                "optional": True, "shape": "rsquare", "size": 0.9,
+                "hide_details_until_startable": False, "hide_lock_icon": True,
+            })
+            self.section_of[quest_id] = self.section_of[hub_id]
+            lst.append(quest_id)
+
+    def attach(self):
+        """Une seule entree par section (facon ATM). Dans chaque section, la premiere quete sans prerequis
+        dans la section sert d'entree ; une quete dont aucun prerequis n'est dans sa section y est
+        rattachee. Ses liens vers les autres sections restent des prerequis, mais leurs traits sont caches
+        pour garder le dessin lisible. En section I, l'entree est la premiere quete du chapitre."""
+        if not self.quests:
+            return
+        # un trait qui traverse une autre section rend le dessin illisible : le prerequis reste, le trait est cache
+        for q in self.quests:
+            if any(self.section_of.get(d, -1) != self.section_of[q["id"]] for d in q.get("dependencies", [])):
+                q["hide_dependency_lines"] = True
+        if self.free:
+            return
+        in_grid = {g for lst in self.grids.values() for g in lst}
+        by_sec: dict[int, list] = {}
+        for q in self.quests:
+            if q["id"] not in in_grid:
+                by_sec.setdefault(self.section_of[q["id"]], []).append(q)
+        for s, qs in by_sec.items():
+            ids = {q["id"] for q in qs}
+            by_id = {q["id"]: q for q in qs}
+            inner = lambda q: [x for x in q.get("dependencies", []) if x in ids]
+            hub = next((q for q in qs if not inner(q)), qs[0])
+
+            def needs(a, b, seen=None) -> bool:  # a depend-il (dans la section) de b ?
+                seen = seen if seen is not None else set()
+                for x in inner(a):
+                    if x == b or (x not in seen and not seen.add(x) and needs(by_id[x], b, seen)):
+                        return True
+                return False
+
+            if hub.get("dependencies"):  # entree de section reliee a une autre section : l'embleme suffit
+                hub["hide_dependency_lines"] = True
+            for q in qs:
+                if q is hub or inner(q) or needs(hub, q["id"]):
+                    continue
+                outer = q.get("dependencies", [])
+                q["dependencies"] = [hub["id"]] + list(outer)
+                if outer:
+                    q["hide_dependency_lines"] = True
+
+    def layout(self, dx: float = 1.6, dy: float = 1.3, cell: float = 1.05, gap: float = 2.75,
+               band_width: float = 30.0):
+        """Disposition facon ATM : chaque section est un arbre qui pousse vers la droite (une colonne par
+        etape, les branches s'ecartent en eventail), les sections se suivent de gauche a droite le long
+        d'une ligne centrale et passent a la ligne quand le chapitre devient trop large. Les grilles de
+        collection se placent en bloc a droite de leur quete centrale."""
+        by_id = {q["id"]: q for q in self.quests}
+        in_grid = {g for lst in self.grids.values() for g in lst}
+        blocks = []  # (section, largeur, hauteur, positions relatives, centre y relatif)
+        for s, hover in enumerate(self.sections):
+            qs = [q for q in self.quests if self.section_of[q["id"]] == s and q["id"] not in in_grid]
+            if not qs:
+                continue
+            ids = {q["id"] for q in qs}
+            depth: dict[str, int] = {}
+
+            def d(q) -> int:
+                if q["id"] not in depth:
+                    deps = [by_id[x] for x in q.get("dependencies", []) if x in ids]
+                    depth[q["id"]] = 1 + max((d(p) for p in deps), default=-1)
+                return depth[q["id"]]
+
+            for q in qs:
+                d(q)
+            kids: dict[str, list] = {}
+            roots = []
+            for q in qs:
+                deps = [x for x in q.get("dependencies", []) if x in ids]
+                if deps:
+                    parent = max(deps, key=lambda x: depth[x])
+                    kids.setdefault(parent, []).append(q)
+                else:
+                    roots.append(q)
+            pos: dict[str, tuple[float, float]] = {}
+            cursor = [0.0]
+
+            def place(q) -> float:
+                x = depth[q["id"]] * dx
+                ks = kids.get(q["id"], [])
+                leaves = [k for k in ks if not kids.get(k["id"]) and not self.grids.get(k["id"])]
+                ys = []
+                if len(leaves) > 4:  # beaucoup de feuilles : un bloc compact plutot qu'une colonne
+                    cols = math.ceil(len(leaves) / 4)
+                    rows = math.ceil(len(leaves) / cols)
+                    top = cursor[0]
+                    for n, k in enumerate(leaves):
+                        pos[k["id"]] = ((depth[q["id"]] + 1) * dx + (n % cols) * dx * 0.85, top + (n // cols) * dy)
+                    ys.append(top + (rows - 1) * dy / 2)
+                    cursor[0] = top + rows * dy
+                    ks = [k for k in ks if k not in leaves]
+                g = self.grids.get(q["id"], [])
+                grid_y = None
+                if g:  # grille a droite de la quete, avant ses autres branches
+                    cols = self.grid_cols.get(q["id"]) or min(8, max(3, math.ceil(math.sqrt(len(g) * 2))))
+                    rows = math.ceil(len(g) / cols)
+                    top = cursor[0]
+                    for n, gid in enumerate(g):
+                        pos[gid] = (x + dx + (n % cols) * cell, top + (n // cols) * cell)
+                    grid_y = top + (rows - 1) * cell / 2
+                    cursor[0] = top + rows * cell + (dy - cell) + 0.4
+                ys += [place(k) for k in ks]
+                if grid_y is not None:
+                    pos[q["id"]] = (x, grid_y)
+                    return grid_y
+                if ys:
+                    y = (min(ys) + max(ys)) / 2
+                else:
+                    size = q.get("size", 1.0)
+                    y = cursor[0] + max(0.0, size - 1.0) / 2
+                    cursor[0] += max(dy, size + 0.35)
+                pos[q["id"]] = (x, y)
+                return y
+
+            for r in roots:
+                place(r)
+                cursor[0] += dy * 0.35
+            xs = [p[0] for p in pos.values()]
+            ys = [p[1] for p in pos.values()]
+            hub_y = pos[roots[0]["id"]][1] if roots else (min(ys) + max(ys)) / 2
+            blocks.append((s, hover, max(xs) - min(xs), min(ys), max(ys), pos, hub_y))
+        # enchainement des sections de gauche a droite, retour a la ligne si trop large
+        x0, band_top, band_bottom, line = 0.0, 0.0, 0.0, []
+        bands = []
+        for b in blocks:
+            if line and x0 + b[2] > band_width:
+                bands.append(line)
+                line, x0 = [], 0.0
+            line.append((x0, b))
+            x0 += b[2] + gap
+        if line:
+            bands.append(line)
+        y_off = 0.0
+        for line in bands:
+            up = max(b[6] - b[3] for _, b in line)      # place au-dessus de la ligne centrale
+            down = max(b[4] - b[6] for _, b in line)    # place en dessous
+            spine = y_off + up
+            for bx, (s, hover, w, ymin, ymax, pos, hub_y) in line:
+                for qid_, (x, y) in pos.items():
+                    by_id[qid_]["x"] = round(bx + x, 3)
+                    by_id[qid_]["y"] = round(spine + (y - hub_y), 3)
+                if hover:
+                    self.images.append({
+                        "x": round(bx - 1.45, 3), "y": round(spine, 3), "width": 1.1, "height": 1.1, "rotation": 0.0,
+                        "image": f"{NS}:textures/quests/{self.voie}_{min(s + 1, len(ROMAN))}.png",
+                        "hover": [hover],
+                    })
+            y_off = spine + down + gap + 0.5
+
+    def layout_old(self, dx: float = 1.75, dy: float = 1.5, gap: float = 1.25):
         """Place les quetes : chaque section est un arbre (une colonne par profondeur de dependances dans
         la section, rangee pour limiter les croisements), les sections sont empilees de haut en bas."""
         by_id = {q["id"]: q for q in self.quests}
@@ -531,6 +708,7 @@ def main(argv: list[str]):
         if missing:
             raise SystemExit(f"{len(missing)} introuvables dans le pack :\n  " + "\n  ".join(missing))
     for c in chaps:
+        c.attach()
         c.layout()
         ids = {q["id"] for q in c.quests}
         for q in c.quests:

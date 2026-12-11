@@ -7,48 +7,48 @@
 	id: "17D04DE298D43A74"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.decoration.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 2.25d
+			width: 1.1d
+			x: -1.45d
+			y: 2.7d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.decoration.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 11.0d
+			width: 1.1d
+			x: 4.5d
+			y: 2.7d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.decoration.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 19.75d
+			width: 1.1d
+			x: 10.45d
+			y: 2.7d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.decoration.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 29.25d
+			width: 1.1d
+			x: 16.4d
+			y: 2.7d
 		}
 	]
 	order_index: 3
@@ -80,9 +80,12 @@
 			]
 			title: "{eternalcraft.q.decoration.lanterne.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"1BB767F1BEBA304A"
+			]
 			description: [
 				"{eternalcraft.q.decoration.enseigne.f}"
 			]
@@ -107,10 +110,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.enseigne.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 0.675d
 		}
 		{
+			dependencies: [
+				"1BB767F1BEBA304A"
+			]
 			description: [
 				"{eternalcraft.q.decoration.pot.f}"
 			]
@@ -135,10 +141,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.pot.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 2.025d
 		}
 		{
+			dependencies: [
+				"1BB767F1BEBA304A"
+			]
 			description: [
 				"{eternalcraft.q.decoration.jarre.f}"
 			]
@@ -163,8 +172,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.jarre.title}"
-			x: 0.0d
-			y: 4.5d
+			x: 1.6d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -194,8 +203,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.drapeau.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 3.2d
+			y: 0.675d
 		}
 		{
 			dependencies: [
@@ -225,8 +234,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.horloge.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 4.725d
 		}
 		{
 			description: [
@@ -253,10 +262,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.demi_vertical.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 5.95d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"53B0A77DC8785824"
+			]
 			description: [
 				"{eternalcraft.q.decoration.pont.f}"
 			]
@@ -281,8 +293,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.pont.title}"
-			x: 0.0d
-			y: 8.75d
+			x: 7.55d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -312,10 +324,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.trappe.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 9.15d
+			y: 0.0d
 		}
 		{
+			dependencies: [
+				"53B0A77DC8785824"
+			]
 			description: [
 				"{eternalcraft.q.decoration.framed.f}"
 			]
@@ -340,8 +355,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.framed.title}"
-			x: 0.0d
-			y: 10.25d
+			x: 7.55d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -371,10 +386,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.framed_marteau.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 9.15d
+			y: 1.35d
 		}
 		{
+			dependencies: [
+				"53B0A77DC8785824"
+			]
 			description: [
 				"{eternalcraft.q.decoration.ciseau.f}"
 			]
@@ -399,10 +417,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.ciseau.title}"
-			x: 0.0d
-			y: 11.75d
+			x: 7.55d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"53B0A77DC8785824"
+			]
 			description: [
 				"{eternalcraft.q.decoration.brindilles.f}"
 			]
@@ -427,10 +448,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.brindilles.title}"
-			x: 0.0d
-			y: 13.25d
+			x: 7.55d
+			y: 4.05d
 		}
 		{
+			dependencies: [
+				"53B0A77DC8785824"
+			]
 			description: [
 				"{eternalcraft.q.decoration.argile.f}"
 			]
@@ -457,8 +481,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.argile.title}"
-			x: 0.0d
-			y: 14.75d
+			x: 7.55d
+			y: 5.4d
 		}
 		{
 			description: [
@@ -485,8 +509,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.meuble.title}"
-			x: 0.0d
-			y: 17.5d
+			x: 11.9d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -516,10 +540,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.refurbished.title}"
-			x: 1.75d
-			y: 19.0d
+			x: 13.5d
+			y: 0.55d
 		}
 		{
+			dependencies: [
+				"1A79C8E10B2A73E8"
+			]
 			description: [
 				"{eternalcraft.q.decoration.guirlande.f}"
 			]
@@ -539,7 +566,7 @@
 			tasks: [
 				{
 					id: "1AC79D4C3321B3C1"
-					item: "fairylights:fastener"
+					item: "fairylights:hanging_lights"
 					type: "item"
 				}
 				{
@@ -549,8 +576,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.guirlande.title}"
-			x: 0.0d
-			y: 19.0d
+			x: 13.5d
+			y: 2.15d
 		}
 		{
 			dependencies: [
@@ -580,10 +607,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.lanterne_papier.title}"
-			x: 1.75d
-			y: 20.5d
+			x: 15.1d
+			y: 2.15d
 		}
 		{
+			dependencies: [
+				"1A79C8E10B2A73E8"
+			]
 			description: [
 				"{eternalcraft.q.decoration.chevalet.f}"
 			]
@@ -618,10 +648,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.chevalet.title}"
-			x: 0.0d
-			y: 20.5d
+			x: 13.5d
+			y: 3.5d
 		}
 		{
+			dependencies: [
+				"1A79C8E10B2A73E8"
+			]
 			description: [
 				"{eternalcraft.q.decoration.peluche.f}"
 			]
@@ -648,8 +681,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.peluche.title}"
-			x: 0.0d
-			y: 22.0d
+			x: 13.5d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -662,6 +695,7 @@
 			description: [
 				"{eternalcraft.q.decoration.belle_base.f}"
 			]
+			hide_dependency_lines: true
 			id: "62F99C03F7CE925B"
 			rewards: [
 				{
@@ -685,8 +719,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.belle_base.title}"
-			x: 3.5d
-			y: 19.75d
+			x: 15.1d
+			y: 0.55d
 		}
 		{
 			description: [
@@ -713,10 +747,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.architecte.title}"
-			x: 0.0d
-			y: 24.75d
+			x: 17.85d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"3A60AF1029116D29"
+			]
 			description: [
 				"{eternalcraft.q.decoration.foyer.f}"
 			]
@@ -746,10 +783,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.foyer.title}"
-			x: 0.0d
-			y: 26.25d
+			x: 19.45d
+			y: 1.4d
 		}
 		{
+			dependencies: [
+				"3A60AF1029116D29"
+			]
 			description: [
 				"{eternalcraft.q.decoration.scierie_bois.f}"
 			]
@@ -774,10 +814,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.scierie_bois.title}"
-			x: 0.0d
-			y: 27.75d
+			x: 20.81d
+			y: 1.4d
 		}
 		{
+			dependencies: [
+				"3A60AF1029116D29"
+			]
 			description: [
 				"{eternalcraft.q.decoration.lanternes.f}"
 			]
@@ -804,15 +847,18 @@
 				}
 				{
 					id: "1B2C19DDBF2B197B"
-					item: "suppsquared:item_shelf"
+					item: "suppsquared:item_shelf_dark_oak"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.decoration.lanternes.title}"
-			x: 0.0d
-			y: 29.25d
+			x: 19.45d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"3A60AF1029116D29"
+			]
 			description: [
 				"{eternalcraft.q.decoration.musique.f}"
 			]
@@ -844,10 +890,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.musique.title}"
-			x: 0.0d
-			y: 30.75d
+			x: 20.81d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"3A60AF1029116D29"
+			]
 			description: [
 				"{eternalcraft.q.decoration.structures.f}"
 			]
@@ -879,10 +928,13 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.structures.title}"
-			x: 0.0d
-			y: 32.25d
+			x: 19.45d
+			y: 4.0d
 		}
 		{
+			dependencies: [
+				"3A60AF1029116D29"
+			]
 			description: [
 				"{eternalcraft.q.decoration.papillons.f}"
 			]
@@ -909,8 +961,8 @@
 				}
 			]
 			title: "{eternalcraft.q.decoration.papillons.title}"
-			x: 0.0d
-			y: 33.75d
+			x: 20.81d
+			y: 4.0d
 		}
 	]
 	subtitle: [

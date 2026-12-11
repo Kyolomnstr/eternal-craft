@@ -7,26 +7,26 @@
 	id: "16573FC8637C02D1"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.biomes.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 3.75d
+			width: 1.1d
+			x: -1.45d
+			y: 4.213d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.biomes.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 12.5d
+			width: 1.1d
+			x: 6.1d
+			y: 4.213d
 		}
 	]
 	order_index: 1
@@ -58,7 +58,7 @@
 			]
 			title: "{eternalcraft.q.biomes.jacaranda.title}"
 			x: 0.0d
-			y: 2.25d
+			y: 4.213d
 		}
 		{
 			dependencies: [
@@ -98,8 +98,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.arbres_bop.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 1.175d
 		}
 		{
 			dependencies: [
@@ -141,10 +141,13 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.lavande.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 2.525d
 		}
 		{
+			dependencies: [
+				"16995949150FB63B"
+			]
 			description: [
 				"{eternalcraft.q.biomes.erable.f}"
 			]
@@ -169,8 +172,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.erable.title}"
-			x: 0.0d
-			y: 3.75d
+			x: 1.6d
+			y: 4.55d
 		}
 		{
 			dependencies: [
@@ -200,8 +203,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.sirop.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 3.2d
+			y: 3.875d
 		}
 		{
 			dependencies: [
@@ -234,8 +237,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.crepes.title}"
-			x: 3.5d
-			y: 3.75d
+			x: 4.8d
+			y: 3.875d
 		}
 		{
 			dependencies: [
@@ -267,10 +270,13 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.escargot.title}"
-			x: 1.75d
-			y: 4.5d
+			x: 3.2d
+			y: 5.225d
 		}
 		{
+			dependencies: [
+				"16995949150FB63B"
+			]
 			description: [
 				"{eternalcraft.q.biomes.desert.f}"
 			]
@@ -290,7 +296,7 @@
 			tasks: [
 				{
 					id: "6E3F4586A806C9ED"
-					item: "atmospheric:aloe_vera"
+					item: "atmospheric:aloe_kernels"
 					type: "item"
 				}
 				{
@@ -300,8 +306,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.desert.title}"
-			x: 0.0d
-			y: 5.25d
+			x: 1.6d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -331,8 +337,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.fruit_dragon.title}"
-			x: 1.75d
-			y: 6.0d
+			x: 3.2d
+			y: 6.575d
 		}
 		{
 			dependencies: [
@@ -369,8 +375,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.passion.title}"
-			x: 1.75d
-			y: 7.5d
+			x: 3.2d
+			y: 7.925d
 		}
 		{
 			description: [
@@ -398,8 +404,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.argent.title}"
-			x: 0.0d
-			y: 11.75d
+			x: 7.55d
+			y: 4.213d
 		}
 		{
 			dependencies: [
@@ -436,8 +442,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.allurite.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 9.15d
+			y: 2.275d
 		}
 		{
 			dependencies: [
@@ -469,8 +475,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.barometre.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -503,8 +509,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.spectre.title}"
-			x: 3.5d
-			y: 11.75d
+			x: 10.75d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -536,10 +542,13 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.lampe.title}"
-			x: 3.5d
-			y: 13.25d
+			x: 10.75d
+			y: 2.95d
 		}
 		{
+			dependencies: [
+				"1807712D6FC3CB33"
+			]
 			description: [
 				"{eternalcraft.q.biomes.marbre.f}"
 			]
@@ -560,19 +569,19 @@
 				{
 					count: 16L
 					id: "1EB78941A728A8B7"
-					item: "yungscavebiomes:marble"
+					item: "yungscavebiomes:ancient_sandstone"
 					type: "item"
 				}
 				{
-					count: 16L
+					count: 4L
 					id: "1E3B7B4E5A145F7D"
-					item: "yungscavebiomes:travertine"
+					item: "yungscavebiomes:ice_sheet"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.biomes.marbre.title}"
-			x: 0.0d
-			y: 13.25d
+			x: 9.15d
+			y: 6.15d
 		}
 		{
 			dependencies: [
@@ -604,8 +613,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.peche_epineuse.title}"
-			x: 1.75d
-			y: 13.25d
+			x: 10.75d
+			y: 6.15d
 		}
 		{
 			dependencies: [
@@ -617,6 +626,7 @@
 			description: [
 				"{eternalcraft.q.biomes.voyageur.f}"
 			]
+			hide_dependency_lines: true
 			id: "339700A66C44F9BF"
 			rewards: [
 				{
@@ -640,8 +650,8 @@
 				}
 			]
 			title: "{eternalcraft.q.biomes.voyageur.title}"
-			x: 3.5d
-			y: 14.75d
+			x: 10.75d
+			y: 4.55d
 		}
 	]
 	subtitle: [

@@ -7,37 +7,37 @@
 	id: "6428CE3A4F971EB7"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.forbidden.sec0}"
 			]
 			image: "eternalcraft:textures/quests/lune_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 2.25d
+			width: 1.1d
+			x: -1.45d
+			y: 4.325d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.forbidden.sec1}"
 			]
 			image: "eternalcraft:textures/quests/lune_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 9.5d
+			width: 1.1d
+			x: 4.5d
+			y: 4.325d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.forbidden.sec2}"
 			]
 			image: "eternalcraft:textures/quests/lune_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 19.75d
+			width: 1.1d
+			x: 12.05d
+			y: 4.325d
 		}
 	]
 	order_index: 3
@@ -70,12 +70,16 @@
 			]
 			title: "{eternalcraft.q.forbidden.cristal.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 4.325d
 		}
 		{
+			dependencies: [
+				"15AB722D28474B1A"
+			]
 			description: [
 				"{eternalcraft.q.forbidden.livre.f}"
 			]
+			icon: "forbidden_arcanus:arcane_crystal"
 			id: "427B75549CB1928E"
 			rewards: [
 				{
@@ -88,13 +92,13 @@
 			tasks: [
 				{
 					id: "1A0F8C2E05B0243D"
-					item: "forbidden_arcanus:forbiddenmicon"
-					type: "item"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
 				}
 			]
 			title: "{eternalcraft.q.forbidden.livre.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 2.3d
 		}
 		{
 			dependencies: [
@@ -125,10 +129,13 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.poussiere.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 1.6d
+			y: 3.65d
 		}
 		{
+			dependencies: [
+				"15AB722D28474B1A"
+			]
 			description: [
 				"{eternalcraft.q.forbidden.runes.f}"
 			]
@@ -154,8 +161,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.runes.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -186,10 +193,13 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.mundabitur.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 3.2d
+			y: 3.65d
 		}
 		{
+			dependencies: [
+				"15AB722D28474B1A"
+			]
 			description: [
 				"{eternalcraft.q.forbidden.pierre_noire.f}"
 			]
@@ -215,8 +225,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.pierre_noire.title}"
-			x: 0.0d
-			y: 4.5d
+			x: 1.6d
+			y: 6.35d
 		}
 		{
 			dependencies: [
@@ -228,6 +238,7 @@
 				""
 				"{eternalcraft.q.forbidden.forge.i}"
 			]
+			hide_dependency_lines: true
 			id: "1D3C7EFF2AFE5440"
 			rewards: [
 				{
@@ -251,8 +262,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.forge.title}"
-			x: 0.0d
-			y: 9.5d
+			x: 5.95d
+			y: 4.325d
 		}
 		{
 			dependencies: [
@@ -283,8 +294,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.deorum.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 7.55d
+			y: 1.713d
 		}
 		{
 			dependencies: [
@@ -314,8 +325,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.clibano.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 9.15d
+			y: 1.038d
 		}
 		{
 			dependencies: [
@@ -346,8 +357,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.piedestal.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 7.55d
+			y: 3.738d
 		}
 		{
 			dependencies: [
@@ -356,6 +367,7 @@
 			description: [
 				"{eternalcraft.q.forbidden.forge2.f}"
 			]
+			icon: "forbidden_arcanus:hephaestus_forge"
 			id: "1E1B24D04E13B338"
 			rewards: [
 				{
@@ -374,13 +386,13 @@
 			tasks: [
 				{
 					id: "50332DFEB62DC3C4"
-					item: "forbidden_arcanus:hephaestus_forge_tier_2"
-					type: "item"
+					title: "{eternalcraft.txt.d91305b673}"
+					type: "checkmark"
 				}
 			]
 			title: "{eternalcraft.q.forbidden.forge2.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 7.55d
+			y: 5.213d
 		}
 		{
 			dependencies: [
@@ -405,13 +417,13 @@
 			tasks: [
 				{
 					id: "1A00E385CFAB8830"
-					item: "forbidden_arcanus:deorum_blacksmith_gavel"
+					item: "forbidden_arcanus:reinforced_deorum_blacksmith_gavel"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.forbidden.marteau.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 9.15d
+			y: 2.388d
 		}
 		{
 			dependencies: [
@@ -448,8 +460,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.outils_deorum.title}"
-			x: 5.25d
-			y: 9.5d
+			x: 10.75d
+			y: 2.388d
 		}
 		{
 			dependencies: [
@@ -481,8 +493,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.stellarite.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 7.55d
+			y: 6.938d
 		}
 		{
 			dependencies: [
@@ -491,6 +503,7 @@
 			description: [
 				"{eternalcraft.q.forbidden.ame.f}"
 			]
+			hide_dependency_lines: true
 			id: "7E9F2B810AC6501D"
 			rewards: [
 				{
@@ -512,8 +525,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.ame.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 13.5d
+			y: 4.325d
 		}
 		{
 			dependencies: [
@@ -543,8 +556,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.extracteur.title}"
-			x: 1.75d
-			y: 18.25d
+			x: 15.1d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -574,8 +587,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.ame_enchantee.title}"
-			x: 3.5d
-			y: 19.75d
+			x: 16.7d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -607,16 +620,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.bouteille.title}"
-			x: 5.25d
-			y: 19.75d
+			x: 18.3d
+			y: 3.9d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"7EB4905324D50021"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.crane.f}"
 			]
+			hide_dependency_lines: true
 			id: "1C0C3F3A1F3564AE"
 			rewards: [
 				{
@@ -638,8 +653,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.crane.title}"
-			x: 0.0d
-			y: 16.0d
+			x: 15.1d
+			y: 5.375d
 		}
 		{
 			dependencies: [
@@ -672,16 +687,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.crane_eternel.title}"
-			x: 1.75d
-			y: 19.75d
+			x: 16.7d
+			y: 5.375d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"1E1B24D04E13B338"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.orbe_vol.f}"
 			]
+			hide_dependency_lines: true
 			id: "1B05A56311625E29"
 			rewards: [
 				{
@@ -703,16 +720,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.orbe_vol.title}"
-			x: 0.0d
-			y: 17.5d
+			x: 15.1d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"1E1B24D04E13B338"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.attrapeur.f}"
 			]
+			hide_dependency_lines: true
 			id: "19874E534611ED52"
 			rewards: [
 				{
@@ -734,16 +753,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.attrapeur.title}"
-			x: 0.0d
-			y: 19.0d
+			x: 16.46d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"1E1B24D04E13B338"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.utrem.f}"
 			]
+			hide_dependency_lines: true
 			id: "197230E3BAE20CC9"
 			optional: true
 			rewards: [
@@ -767,16 +788,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.utrem.title}"
-			x: 0.0d
-			y: 20.5d
+			x: 15.1d
+			y: 1.3d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"19F6A08A139CE110"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.etoile_noire.f}"
 			]
+			hide_dependency_lines: true
 			id: "60946FF426706D3B"
 			rewards: [
 				{
@@ -800,8 +823,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.etoile_noire.title}"
-			x: 0.0d
-			y: 22.0d
+			x: 15.1d
+			y: 7.35d
 		}
 		{
 			dependencies: [
@@ -848,16 +871,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.draco.title}"
-			x: 1.75d
-			y: 21.25d
+			x: 16.7d
+			y: 7.35d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"1D3C7EFF2AFE5440"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.orchidee.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E63D0970CD7304A"
 			optional: true
 			rewards: [
@@ -881,16 +906,18 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.orchidee.title}"
-			x: 0.0d
-			y: 23.5d
+			x: 16.46d
+			y: 1.3d
 		}
 		{
 			dependencies: [
+				"7E9F2B810AC6501D"
 				"15AB722D28474B1A"
 			]
 			description: [
 				"{eternalcraft.q.forbidden.edelwood.f}"
 			]
+			hide_dependency_lines: true
 			id: "623851A3645B3C0E"
 			optional: true
 			rewards: [
@@ -915,8 +942,8 @@
 				}
 			]
 			title: "{eternalcraft.q.forbidden.edelwood.title}"
-			x: 0.0d
-			y: 25.0d
+			x: 15.1d
+			y: 2.6d
 		}
 	]
 	subtitle: [

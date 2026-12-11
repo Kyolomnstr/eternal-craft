@@ -7,37 +7,37 @@
 	id: "72E455DC16E5C2AC"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.airs.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 4.025d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.airs.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.0d
+			width: 1.1d
+			x: 4.5d
+			y: 4.025d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.airs.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 14.5d
+			width: 1.1d
+			x: 12.05d
+			y: 4.025d
 		}
 	]
 	order_index: 4
@@ -71,7 +71,7 @@
 			]
 			title: "{eternalcraft.q.airs.barre.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 4.025d
 		}
 		{
 			dependencies: [
@@ -102,8 +102,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.ballon.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 2.15d
 		}
 		{
 			dependencies: [
@@ -133,8 +133,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.moteur.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 4.55d
 		}
 		{
 			dependencies: [
@@ -164,8 +164,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.ancre.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 1.6d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -200,8 +200,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.flotteur.title}"
-			x: 3.5d
-			y: 0.75d
+			x: 3.2d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -236,8 +236,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.envol.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 3.2d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -246,6 +246,7 @@
 			description: [
 				"{eternalcraft.q.airs.clockwork.f}"
 			]
+			hide_dependency_lines: true
 			id: "1FE711DF72DA272C"
 			rewards: [
 				{
@@ -269,8 +270,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.clockwork.title}"
-			x: 0.0d
-			y: 8.0d
+			x: 5.95d
+			y: 4.025d
 		}
 		{
 			dependencies: [
@@ -301,8 +302,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.aile.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 7.55d
+			y: 0.8d
 		}
 		{
 			dependencies: [
@@ -327,7 +328,7 @@
 			tasks: [
 				{
 					id: "15E024427AD4A558"
-					item: "vs_clockwork:propeller_bearing"
+					item: "vs_clockwork:brass_propeller_bearing"
 					type: "item"
 				}
 				{
@@ -338,8 +339,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.helice.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 7.55d
+			y: 3.875d
 		}
 		{
 			dependencies: [
@@ -364,7 +365,7 @@
 			tasks: [
 				{
 					id: "1BD0DF23A7232F68"
-					item: "vs_clockwork:flap_bearing"
+					item: "vs_clockwork:andesite_flap_bearing"
 					type: "item"
 				}
 				{
@@ -375,8 +376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.volets.title}"
-			x: 3.5d
-			y: 5.75d
+			x: 9.15d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -412,8 +413,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.gaz.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 7.55d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -443,8 +444,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.gyroscope.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 9.15d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -474,8 +475,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.siege.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 9.15d
+			y: 4.55d
 		}
 		{
 			dependencies: [
@@ -512,8 +513,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.aeronaute.title}"
-			x: 5.25d
-			y: 8.0d
+			x: 10.75d
+			y: 4.55d
 		}
 		{
 			dependencies: [
@@ -546,8 +547,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.wanderlite.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 7.55d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -557,6 +558,7 @@
 			description: [
 				"{eternalcraft.q.airs.dirigeable.f}"
 			]
+			hide_dependency_lines: true
 			id: "1F2B5A5332107775"
 			rewards: [
 				{
@@ -580,8 +582,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.dirigeable.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 9.15d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -590,6 +592,7 @@
 			description: [
 				"{eternalcraft.q.airs.jauges.f}"
 			]
+			hide_dependency_lines: true
 			id: "175BDD1F1A013123"
 			optional: true
 			rewards: [
@@ -618,16 +621,18 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.jauges.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 13.5d
+			y: 4.025d
 		}
 		{
 			dependencies: [
+				"175BDD1F1A013123"
 				"3D38A47EF79863DA"
 			]
 			description: [
 				"{eternalcraft.q.airs.altimetre.f}"
 			]
+			hide_dependency_lines: true
 			id: "11460E96127C7AF2"
 			optional: true
 			rewards: [
@@ -651,16 +656,18 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.altimetre.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 15.1d
+			y: 3.288d
 		}
 		{
 			dependencies: [
+				"175BDD1F1A013123"
 				"1F2B5A5332107775"
 			]
 			description: [
 				"{eternalcraft.q.airs.charge_navire.f}"
 			]
+			hide_dependency_lines: true
 			id: "1B205ACD20B08CA9"
 			optional: true
 			rewards: [
@@ -685,8 +692,8 @@
 				}
 			]
 			title: "{eternalcraft.q.airs.charge_navire.title}"
-			x: 0.0d
-			y: 16.0d
+			x: 15.1d
+			y: 4.763d
 		}
 	]
 	subtitle: [

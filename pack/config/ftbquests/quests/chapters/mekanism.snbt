@@ -7,81 +7,81 @@
 	id: "10138904D2605D92"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 3.375d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 7.25d
+			width: 1.1d
+			x: 7.7d
+			y: 3.375d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.0d
+			width: 1.1d
+			x: 15.25d
+			y: 3.375d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec3}"
 			]
 			image: "eternalcraft:textures/quests/soleil_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 19.5d
+			width: 1.1d
+			x: 22.8d
+			y: 3.375d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec4}"
 			]
 			image: "eternalcraft:textures/quests/soleil_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 26.75d
+			width: 1.1d
+			x: -1.45d
+			y: 14.637d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec5}"
 			]
 			image: "eternalcraft:textures/quests/soleil_6.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 37.75d
+			width: 1.1d
+			x: 4.5d
+			y: 14.637d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.mekanism.sec6}"
 			]
 			image: "eternalcraft:textures/quests/soleil_7.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 47.25d
+			width: 1.1d
+			x: 10.45d
+			y: 14.637d
 		}
 	]
 	order_index: 0
@@ -116,7 +116,7 @@
 			]
 			title: "{eternalcraft.q.mekanism.osmium.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -148,8 +148,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.infuseur.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -180,8 +180,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.acier.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -211,8 +211,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.boitier.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -243,8 +243,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.circuit.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 4.05d
 		}
 		{
 			dependencies: [
@@ -281,8 +281,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.alliages.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 3.2d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -310,7 +310,7 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.configurateur.title}"
-			x: 7.0d
+			x: 6.4d
 			y: 0.0d
 		}
 		{
@@ -341,8 +341,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.concasseur.title}"
-			x: 7.0d
-			y: 1.5d
+			x: 6.4d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -372,44 +372,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.four.title}"
-			x: 7.0d
-			y: 3.0d
-		}
-		{
-			dependencies: [
-				"168F7BFD7047EF6B"
-			]
-			description: [
-				"{eternalcraft.q.mekanism.ameliorations.f}"
-			]
-			id: "1DC2601726DF1765"
-			rewards: [
-				{
-					id: "39189366B513BC1B"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "4F4632076C636245"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			tasks: [
-				{
-					id: "51436170287D9AE4"
-					item: "mekanism:upgrade_speed"
-					type: "item"
-				}
-				{
-					id: "25DDA078BA0E46EA"
-					item: "mekanism:upgrade_energy"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.mekanism.ameliorations.title}"
-			x: 0.0d
-			y: 2.25d
+			x: 6.4d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -418,6 +382,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.generateur.f}"
 			]
+			hide_dependency_lines: true
 			id: "157A02FCA5BF35B6"
 			rewards: [
 				{
@@ -439,8 +404,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.generateur.title}"
-			x: 0.0d
-			y: 6.5d
+			x: 9.15d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -471,8 +436,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.cable.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 10.75d
+			y: 1.962d
 		}
 		{
 			dependencies: [
@@ -502,8 +467,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.cube.title}"
-			x: 3.5d
-			y: 6.5d
+			x: 12.35d
+			y: 1.962d
 		}
 		{
 			dependencies: [
@@ -533,8 +498,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.solaire.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 10.75d
+			y: 3.438d
 		}
 		{
 			dependencies: [
@@ -564,8 +529,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.eolienne.title}"
-			x: 3.5d
-			y: 8.0d
+			x: 12.35d
+			y: 3.438d
 		}
 		{
 			dependencies: [
@@ -597,41 +562,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.bio.title}"
-			x: 1.75d
-			y: 8.75d
-		}
-		{
-			dependencies: [
-				"5E1C4EE89DE15810"
-			]
-			description: [
-				"{eternalcraft.q.mekanism.gaz.f}"
-			]
-			id: "1925D4DD0D83A63A"
-			rewards: [
-				{
-					id: "178B25A6D5CCC588"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "136C7273BF8C668C"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "gear"
-			size: 1.25d
-			tasks: [
-				{
-					id: "1FB5BA2353AF4956"
-					item: "mekanismgenerators:gas_burning_generator"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.mekanism.gaz.title}"
-			x: 0.0d
-			y: 8.0d
+			x: 10.75d
+			y: 4.787d
 		}
 		{
 			dependencies: [
@@ -681,8 +613,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.induction.title}"
-			x: 5.25d
-			y: 7.25d
+			x: 13.95d
+			y: 1.962d
 		}
 		{
 			dependencies: [
@@ -692,6 +624,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.enrichissement.f}"
 			]
+			hide_dependency_lines: true
 			id: "2623370BD2BBBC59"
 			rewards: [
 				{
@@ -715,8 +648,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.enrichissement.title}"
-			x: 0.0d
-			y: 11.5d
+			x: 16.7d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -748,16 +681,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.purification.title}"
-			x: 1.75d
-			y: 12.25d
+			x: 18.3d
+			y: 0.175d
 		}
 		{
 			dependencies: [
+				"2623370BD2BBBC59"
 				"12F23FA6A14D5FAE"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.circuit_avance.f}"
 			]
+			hide_dependency_lines: true
 			id: "168F7BFD7047EF6B"
 			rewards: [
 				{
@@ -780,8 +715,111 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.circuit_avance.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 18.3d
+			y: 2.825d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.circuit_elite.f}"
+			]
+			id: "29C4542BC1BC9B74"
+			rewards: [
+				{
+					id: "1182716033C235D2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7F272FDA88601790"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "64612C66065C30DF"
+					item: "mekanism:elite_control_circuit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.circuit_elite.title}"
+			x: 19.9d
+			y: 2.025d
+		}
+		{
+			dependencies: [
+				"29C4542BC1BC9B74"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.circuit_ultime.f}"
+			]
+			id: "20C173F19070C14C"
+			rewards: [
+				{
+					id: "1F5F4CDC7B1114FE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "432BF31F97BAE52C"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15CC8AE907649413"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.circuit_ultime.title}"
+			x: 21.5d
+			y: 2.025d
+		}
+		{
+			dependencies: [
+				"168F7BFD7047EF6B"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.ameliorations.f}"
+			]
+			id: "1DC2601726DF1765"
+			rewards: [
+				{
+					id: "39189366B513BC1B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4F4632076C636245"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "51436170287D9AE4"
+					item: "mekanism:upgrade_speed"
+					type: "item"
+				}
+				{
+					id: "25DDA078BA0E46EA"
+					item: "mekanism:upgrade_energy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.ameliorations.title}"
+			x: 19.9d
+			y: 3.625d
 		}
 		{
 			dependencies: [
@@ -814,8 +852,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.injection.title}"
-			x: 3.5d
-			y: 13.0d
+			x: 19.9d
+			y: 0.175d
 		}
 		{
 			dependencies: [
@@ -857,8 +895,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.dissolution.title}"
-			x: 5.25d
-			y: 13.0d
+			x: 21.5d
+			y: 0.175d
 		}
 		{
 			dependencies: [
@@ -897,16 +935,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.usine.title}"
-			x: 1.75d
-			y: 13.75d
+			x: 18.3d
+			y: 5.1d
 		}
 		{
 			dependencies: [
+				"2623370BD2BBBC59"
 				"1C9332BF5C54D493"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.scie.f}"
 			]
+			hide_dependency_lines: true
 			id: "7CEDA582A2DAF6EA"
 			optional: true
 			rewards: [
@@ -930,8 +970,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.scie.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 18.3d
+			y: 6.575d
 		}
 		{
 			dependencies: [
@@ -940,6 +980,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.separateur.f}"
 			]
+			hide_dependency_lines: true
 			id: "5E1C4EE89DE15810"
 			rewards: [
 				{
@@ -963,8 +1004,41 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.separateur.title}"
-			x: 0.0d
-			y: 19.5d
+			x: 24.25d
+			y: 3.375d
+		}
+		{
+			dependencies: [
+				"5E1C4EE89DE15810"
+			]
+			description: [
+				"{eternalcraft.q.mekanism.gaz.f}"
+			]
+			id: "1925D4DD0D83A63A"
+			rewards: [
+				{
+					id: "178B25A6D5CCC588"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "136C7273BF8C668C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1FB5BA2353AF4956"
+					item: "mekanismgenerators:gas_burning_generator"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.mekanism.gaz.title}"
+			x: 25.85d
+			y: 0.487d
 		}
 		{
 			dependencies: [
@@ -994,8 +1068,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.condensateur.title}"
-			x: 1.75d
-			y: 17.25d
+			x: 25.85d
+			y: 1.962d
 		}
 		{
 			dependencies: [
@@ -1038,8 +1112,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.evaporation.title}"
-			x: 1.75d
-			y: 18.75d
+			x: 25.85d
+			y: 3.438d
 		}
 		{
 			dependencies: [
@@ -1071,8 +1145,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.reaction.title}"
-			x: 1.75d
-			y: 20.25d
+			x: 25.85d
+			y: 4.913d
 		}
 		{
 			dependencies: [
@@ -1103,8 +1177,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.pehd.title}"
-			x: 3.5d
-			y: 19.5d
+			x: 27.45d
+			y: 4.913d
 		}
 		{
 			dependencies: [
@@ -1134,8 +1208,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.infuseur_chimique.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 25.85d
+			y: 6.263d
 		}
 		{
 			dependencies: [
@@ -1144,6 +1218,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.transporteur.f}"
 			]
+			hide_dependency_lines: true
 			id: "1655BB961244CC22"
 			rewards: [
 				{
@@ -1167,7 +1242,7 @@
 			]
 			title: "{eternalcraft.q.mekanism.transporteur.title}"
 			x: 0.0d
-			y: 25.25d
+			y: 14.637d
 		}
 		{
 			dependencies: [
@@ -1204,8 +1279,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.tuyaux.title}"
-			x: 1.75d
-			y: 24.5d
+			x: 1.6d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -1235,16 +1310,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.trieur.title}"
-			x: 1.75d
-			y: 26.0d
+			x: 1.6d
+			y: 13.1d
 		}
 		{
 			dependencies: [
+				"1655BB961244CC22"
 				"29C4542BC1BC9B74"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.teleporteur.f}"
 			]
+			hide_dependency_lines: true
 			id: "5B59B6A719305B87"
 			rewards: [
 				{
@@ -1274,8 +1351,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.teleporteur.title}"
-			x: 0.0d
-			y: 26.75d
+			x: 1.6d
+			y: 15.188d
 		}
 		{
 			dependencies: [
@@ -1305,8 +1382,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.teleporteur_portable.title}"
-			x: 1.75d
-			y: 27.5d
+			x: 3.2d
+			y: 14.45d
 		}
 		{
 			dependencies: [
@@ -1338,16 +1415,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.enchevetreur.title}"
-			x: 1.75d
-			y: 29.0d
+			x: 3.2d
+			y: 15.925d
 		}
 		{
 			dependencies: [
+				"1655BB961244CC22"
 				"562F1AF908C9E874"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.qio.f}"
 			]
+			hide_dependency_lines: true
 			id: "178B34D3803D3C16"
 			rewards: [
 				{
@@ -1382,8 +1461,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.qio.title}"
-			x: 0.0d
-			y: 28.25d
+			x: 1.6d
+			y: 17.525d
 		}
 		{
 			dependencies: [
@@ -1392,6 +1471,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.disassembleur.f}"
 			]
+			hide_dependency_lines: true
 			id: "266A44C6852C24AB"
 			rewards: [
 				{
@@ -1415,16 +1495,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.disassembleur.title}"
-			x: 0.0d
-			y: 31.75d
+			x: 5.95d
+			y: 14.637d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"168F7BFD7047EF6B"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.jetpack.f}"
 			]
+			hide_dependency_lines: true
 			id: "1834D7EFBA5EBAD1"
 			rewards: [
 				{
@@ -1448,16 +1530,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.jetpack.title}"
-			x: 0.0d
-			y: 33.25d
+			x: 7.55d
+			y: 15.525d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"168F7BFD7047EF6B"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.course.f}"
 			]
+			hide_dependency_lines: true
 			id: "1584CB3393FBE24F"
 			rewards: [
 				{
@@ -1479,16 +1563,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.course.title}"
-			x: 0.0d
-			y: 34.75d
+			x: 7.55d
+			y: 9.825d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"5E1C4EE89DE15810"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.plongee.f}"
 			]
+			hide_dependency_lines: true
 			id: "1CD55330791BBA98"
 			optional: true
 			rewards: [
@@ -1517,16 +1603,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.plongee.title}"
-			x: 0.0d
-			y: 36.25d
+			x: 8.91d
+			y: 9.825d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"29C4542BC1BC9B74"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.hazmat.f}"
 			]
+			hide_dependency_lines: true
 			id: "3CC55B6261BE7AB1"
 			rewards: [
 				{
@@ -1563,16 +1651,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.hazmat.title}"
-			x: 1.75d
-			y: 37.0d
+			x: 7.55d
+			y: 11.125d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"168F7BFD7047EF6B"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.robit.f}"
 			]
+			hide_dependency_lines: true
 			id: "22D88C84ABE56C6E"
 			optional: true
 			rewards: [
@@ -1596,16 +1686,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.robit.title}"
-			x: 0.0d
-			y: 37.75d
+			x: 8.91d
+			y: 11.125d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"6CA6685241A29091"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.outils_osmium.f}"
 			]
+			hide_dependency_lines: true
 			id: "1441A0053C48993E"
 			optional: true
 			rewards: [
@@ -1634,16 +1726,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.outils_osmium.title}"
-			x: 0.0d
-			y: 39.25d
+			x: 7.55d
+			y: 12.425d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"12F23FA6A14D5FAE"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.additions.f}"
 			]
+			hide_dependency_lines: true
 			id: "1ADBA0D950DDB3D2"
 			optional: true
 			rewards: [
@@ -1668,22 +1762,24 @@
 				{
 					count: 4L
 					id: "303AB320101C377C"
-					item: "mekanismadditions:glow_panel"
+					item: "mekanismadditions:white_glow_panel"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.mekanism.additions.title}"
-			x: 0.0d
-			y: 40.75d
+			x: 8.91d
+			y: 12.425d
 		}
 		{
 			dependencies: [
+				"266A44C6852C24AB"
 				"1C282829E52262A0"
 				"1363AC97CBD75F09"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.mineur.f}"
 			]
+			hide_dependency_lines: true
 			id: "1CA9C3D347C80AEB"
 			rewards: [
 				{
@@ -1707,83 +1803,18 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.mineur.title}"
-			x: 0.0d
-			y: 42.25d
+			x: 7.55d
+			y: 13.725d
 		}
 		{
 			dependencies: [
-				"168F7BFD7047EF6B"
-			]
-			description: [
-				"{eternalcraft.q.mekanism.circuit_elite.f}"
-			]
-			id: "29C4542BC1BC9B74"
-			rewards: [
-				{
-					id: "1182716033C235D2"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "7F272FDA88601790"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "gear"
-			size: 1.25d
-			tasks: [
-				{
-					count: 2L
-					id: "64612C66065C30DF"
-					item: "mekanism:elite_control_circuit"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.mekanism.circuit_elite.title}"
-			x: 0.0d
-			y: 43.75d
-		}
-		{
-			dependencies: [
-				"29C4542BC1BC9B74"
-			]
-			description: [
-				"{eternalcraft.q.mekanism.circuit_ultime.f}"
-			]
-			id: "20C173F19070C14C"
-			rewards: [
-				{
-					id: "1F5F4CDC7B1114FE"
-					type: "xp"
-					xp: 120
-				}
-				{
-					id: "432BF31F97BAE52C"
-					table_id: 2015607439924234350L
-					type: "random"
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					id: "15CC8AE907649413"
-					item: "mekanism:ultimate_control_circuit"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.mekanism.circuit_ultime.title}"
-			x: 1.75d
-			y: 38.5d
-		}
-		{
-			dependencies: [
+				"266A44C6852C24AB"
 				"20C173F19070C14C"
 			]
 			description: [
 				"{eternalcraft.q.mekanism.station.f}"
 			]
+			hide_dependency_lines: true
 			id: "1DFEEB1C6812E3AE"
 			rewards: [
 				{
@@ -1812,8 +1843,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.station.title}"
-			x: 3.5d
-			y: 38.5d
+			x: 7.55d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -1845,8 +1876,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.meka_outil.title}"
-			x: 5.25d
-			y: 37.75d
+			x: 9.15d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -1856,6 +1887,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.mekasuit.f}"
 			]
+			hide_dependency_lines: true
 			id: "1D3FCF5342B7F7D8"
 			rewards: [
 				{
@@ -1894,8 +1926,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.mekasuit.title}"
-			x: 3.5d
-			y: 37.0d
+			x: 9.15d
+			y: 15.525d
 		}
 		{
 			dependencies: [
@@ -1904,6 +1936,7 @@
 			description: [
 				"{eternalcraft.q.mekanism.turbine.f}"
 			]
+			hide_dependency_lines: true
 			id: "213057252DB3BB90"
 			rewards: [
 				{
@@ -1949,8 +1982,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.turbine.title}"
-			x: 0.0d
-			y: 47.25d
+			x: 11.9d
+			y: 14.637d
 		}
 		{
 			dependencies: [
@@ -1988,8 +2021,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.chaudiere.title}"
-			x: 1.75d
-			y: 46.5d
+			x: 13.5d
+			y: 13.469d
 		}
 		{
 			dependencies: [
@@ -2001,6 +2034,7 @@
 				""
 				"{eternalcraft.q.mekanism.fission.i}"
 			]
+			hide_dependency_lines: true
 			id: "450FD4F2B4192C24"
 			rewards: [
 				{
@@ -2040,8 +2074,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.fission.title}"
-			x: 1.75d
-			y: 48.0d
+			x: 13.5d
+			y: 15.806d
 		}
 		{
 			dependencies: [
@@ -2071,8 +2105,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.centrifugeuse.title}"
-			x: 3.5d
-			y: 46.5d
+			x: 15.1d
+			y: 14.944d
 		}
 		{
 			dependencies: [
@@ -2110,8 +2144,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.sps.title}"
-			x: 5.25d
-			y: 47.25d
+			x: 16.7d
+			y: 14.944d
 		}
 		{
 			dependencies: [
@@ -2143,8 +2177,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.antimatiere.title}"
-			x: 7.0d
-			y: 47.25d
+			x: 18.3d
+			y: 14.944d
 		}
 		{
 			dependencies: [
@@ -2187,8 +2221,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.fusion.title}"
-			x: 3.5d
-			y: 48.0d
+			x: 15.1d
+			y: 16.669d
 		}
 		{
 			dependencies: [
@@ -2221,8 +2255,8 @@
 				}
 			]
 			title: "{eternalcraft.q.mekanism.nucleosynthetiseur.title}"
-			x: 8.75d
-			y: 47.25d
+			x: 19.9d
+			y: 14.944d
 		}
 	]
 	subtitle: [

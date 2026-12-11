@@ -7,59 +7,59 @@
 	id: "3B129A05F944DF60"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.qualite_vie.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 0.75d
+			width: 1.1d
+			x: -1.45d
+			y: 1.475d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.qualite_vie.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 5.0d
+			width: 1.1d
+			x: 4.5d
+			y: 1.475d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.qualite_vie.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 9.25d
+			width: 1.1d
+			x: 8.85d
+			y: 1.475d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.qualite_vie.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 14.25d
+			width: 1.1d
+			x: 13.2d
+			y: 1.475d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.qualite_vie.sec4}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 20.0d
+			width: 1.1d
+			x: 19.15d
+			y: 1.475d
 		}
 	]
 	order_index: 2
@@ -93,7 +93,7 @@
 			]
 			title: "{eternalcraft.q.qualite_vie.waystone_trouvee.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -123,8 +123,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.parchemin.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 0.125d
 		}
 		{
 			dependencies: [
@@ -156,8 +156,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.pierre_warp.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -187,10 +187,13 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.sharestone.title}"
-			x: 3.5d
-			y: 0.75d
+			x: 3.2d
+			y: 1.475d
 		}
 		{
+			dependencies: [
+				"18D338EC8DCFCE1D"
+			]
 			description: [
 				"{eternalcraft.q.qualite_vie.ascenseur.f}"
 			]
@@ -216,8 +219,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.ascenseur.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 2.825d
 		}
 		{
 			description: [
@@ -244,8 +247,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.sac_couchage.title}"
-			x: 0.0d
-			y: 5.0d
+			x: 5.95d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -275,8 +278,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.hamac.title}"
-			x: 1.75d
-			y: 4.25d
+			x: 7.55d
+			y: 0.8d
 		}
 		{
 			dependencies: [
@@ -306,8 +309,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.feu_camp.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 7.55d
+			y: 2.15d
 		}
 		{
 			description: [
@@ -336,8 +339,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.megatorche.title}"
-			x: 0.0d
-			y: 8.5d
+			x: 10.3d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -369,8 +372,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.lampe_effroi.title}"
-			x: 1.75d
-			y: 8.5d
+			x: 11.9d
+			y: 0.062d
 		}
 		{
 			dependencies: [
@@ -400,10 +403,13 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.lanterne_feral.title}"
-			x: 1.75d
-			y: 10.0d
+			x: 11.9d
+			y: 1.413d
 		}
 		{
+			dependencies: [
+				"4F09D6962D0CEBE2"
+			]
 			description: [
 				"{eternalcraft.q.qualite_vie.totem.f}"
 				""
@@ -433,8 +439,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.totem.title}"
-			x: 0.0d
-			y: 10.0d
+			x: 11.9d
+			y: 2.888d
 		}
 		{
 			description: [
@@ -456,15 +462,18 @@
 			tasks: [
 				{
 					id: "1A36E05658C64208"
-					item: "chalk:chalk"
+					item: "chalk:white_chalk"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.craie.title}"
-			x: 0.0d
-			y: 12.75d
+			x: 14.65d
+			y: 1.475d
 		}
 		{
+			dependencies: [
+				"126F36B9BE03DD49"
+			]
 			description: [
 				"{eternalcraft.q.qualite_vie.pancarte.f}"
 			]
@@ -489,10 +498,13 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.pancarte.title}"
-			x: 0.0d
-			y: 14.25d
+			x: 16.25d
+			y: 0.0d
 		}
 		{
+			dependencies: [
+				"126F36B9BE03DD49"
+			]
 			description: [
 				"{eternalcraft.q.qualite_vie.musique.f}"
 			]
@@ -524,8 +536,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.musique.title}"
-			x: 0.0d
-			y: 15.75d
+			x: 16.25d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -557,8 +569,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.boombox.title}"
-			x: 1.75d
-			y: 15.0d
+			x: 17.85d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -570,6 +582,7 @@
 			description: [
 				"{eternalcraft.q.qualite_vie.ensemble.f}"
 			]
+			hide_dependency_lines: true
 			id: "16605026B88ADF78"
 			rewards: [
 				{
@@ -593,8 +606,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.ensemble.title}"
-			x: 1.75d
-			y: 13.5d
+			x: 16.25d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -622,8 +635,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.plaque_vecteur.title}"
-			x: 0.0d
-			y: 18.5d
+			x: 20.6d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -660,10 +673,13 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.charmes.title}"
-			x: 1.75d
-			y: 20.0d
+			x: 22.2d
+			y: 0.125d
 		}
 		{
+			dependencies: [
+				"6668BAF1EEA76155"
+			]
 			description: [
 				"{eternalcraft.q.qualite_vie.enclos.f}"
 			]
@@ -695,10 +711,13 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.enclos.title}"
-			x: 0.0d
-			y: 20.0d
+			x: 22.2d
+			y: 1.475d
 		}
 		{
+			dependencies: [
+				"6668BAF1EEA76155"
+			]
 			description: [
 				"{eternalcraft.q.qualite_vie.filtres.f}"
 			]
@@ -725,8 +744,8 @@
 				}
 			]
 			title: "{eternalcraft.q.qualite_vie.filtres.title}"
-			x: 0.0d
-			y: 21.5d
+			x: 22.2d
+			y: 2.825d
 		}
 	]
 	subtitle: [

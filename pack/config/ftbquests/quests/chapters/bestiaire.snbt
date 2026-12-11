@@ -7,59 +7,59 @@
 	id: "70DD98FF0A87D272"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 3.75d
+			width: 1.1d
+			x: -1.45d
+			y: 3.688d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 12.5d
+			width: 1.1d
+			x: 6.1d
+			y: 3.688d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 18.25d
+			width: 1.1d
+			x: 12.05d
+			y: 3.688d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 23.25d
+			width: 1.1d
+			x: 19.6d
+			y: 3.688d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec4}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 28.25d
+			width: 1.1d
+			x: -1.45d
+			y: 13.902d
 		}
 	]
 	order_index: 0
@@ -91,7 +91,7 @@
 			]
 			title: "{eternalcraft.q.bestiaire.dictionnaire.title}"
 			x: 0.0d
-			y: 3.75d
+			y: 3.688d
 		}
 		{
 			dependencies: [
@@ -121,7 +121,7 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.plume_emeu.title}"
-			x: 1.75d
+			x: 1.6d
 			y: 0.0d
 		}
 		{
@@ -152,8 +152,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.fourrure_ours.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -184,8 +184,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ecaille_croco.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 1.6d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -215,8 +215,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.plastron_croco.title}"
-			x: 3.5d
-			y: 3.75d
+			x: 3.2d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -246,8 +246,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.bois_elan.title}"
-			x: 1.75d
-			y: 4.5d
+			x: 1.6d
+			y: 4.175d
 		}
 		{
 			dependencies: [
@@ -277,8 +277,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.dent_requin.title}"
-			x: 1.75d
-			y: 6.0d
+			x: 1.6d
+			y: 5.775d
 		}
 		{
 			dependencies: [
@@ -310,8 +310,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.plumes_roadrunner.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 3.2d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -343,8 +343,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.gant_fauconnerie.title}"
-			x: 1.75d
-			y: 7.5d
+			x: 1.6d
+			y: 7.375d
 		}
 		{
 			dependencies: [
@@ -376,8 +376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ambre_gris.title}"
-			x: 3.5d
-			y: 5.25d
+			x: 3.2d
+			y: 5.775d
 		}
 		{
 			dependencies: [
@@ -409,8 +409,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ver_vide.title}"
-			x: 5.25d
-			y: 3.75d
+			x: 4.8d
+			y: 5.775d
 		}
 		{
 			description: [
@@ -437,8 +437,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.lance_tribale.title}"
-			x: 0.0d
-			y: 10.25d
+			x: 7.55d
+			y: 3.688d
 		}
 		{
 			dependencies: [
@@ -463,13 +463,13 @@
 			tasks: [
 				{
 					id: "3437208845DA8AC9"
-					item: "mowziesmobs:umvuthana_mask"
+					item: "mowziesmobs:umvuthana_mask_fury"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.masque.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 9.15d
+			y: 2.888d
 		}
 		{
 			dependencies: [
@@ -501,8 +501,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.sol_visage.title}"
-			x: 3.5d
-			y: 12.5d
+			x: 10.75d
+			y: 2.888d
 		}
 		{
 			dependencies: [
@@ -532,8 +532,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.sarbacane.title}"
-			x: 1.75d
-			y: 13.25d
+			x: 9.15d
+			y: 4.487d
 		}
 		{
 			description: [
@@ -562,8 +562,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.gantelet.title}"
-			x: 0.0d
-			y: 11.75d
+			x: 7.55d
+			y: 6.543d
 		}
 		{
 			description: [
@@ -592,8 +592,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.croc_naga.title}"
-			x: 0.0d
-			y: 13.25d
+			x: 7.55d
+			y: 8.723d
 		}
 		{
 			description: [
@@ -622,8 +622,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.gelee.title}"
-			x: 0.0d
-			y: 14.75d
+			x: 7.55d
+			y: 10.652d
 		}
 		{
 			description: [
@@ -652,8 +652,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.coffre_gele.title}"
-			x: 0.0d
-			y: 18.25d
+			x: 13.5d
+			y: 3.688d
 		}
 		{
 			dependencies: [
@@ -683,8 +683,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.spinefish.title}"
-			x: 1.75d
-			y: 17.5d
+			x: 15.1d
+			y: 2.888d
 		}
 		{
 			dependencies: [
@@ -716,8 +716,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.rose_labyrinthe.title}"
-			x: 1.75d
-			y: 19.0d
+			x: 15.1d
+			y: 4.487d
 		}
 		{
 			dependencies: [
@@ -749,8 +749,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.terrible.title}"
-			x: 3.5d
-			y: 18.25d
+			x: 16.7d
+			y: 4.487d
 		}
 		{
 			dependencies: [
@@ -782,8 +782,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.abyssale.title}"
-			x: 5.25d
-			y: 18.25d
+			x: 18.3d
+			y: 4.487d
 		}
 		{
 			description: [
@@ -812,8 +812,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ravageur.title}"
-			x: 0.0d
-			y: 22.5d
+			x: 21.05d
+			y: 3.688d
 		}
 		{
 			dependencies: [
@@ -843,8 +843,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.griefer.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 22.65d
+			y: 3.013d
 		}
 		{
 			dependencies: [
@@ -876,8 +876,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.baguette_gel.title}"
-			x: 1.75d
-			y: 23.25d
+			x: 22.65d
+			y: 4.362d
 		}
 		{
 			description: [
@@ -905,8 +905,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ame_acier.title}"
-			x: 0.0d
-			y: 24.0d
+			x: 21.05d
+			y: 6.668d
 		}
 		{
 			dependencies: [
@@ -938,8 +938,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ether.title}"
-			x: 1.75d
-			y: 24.75d
+			x: 22.65d
+			y: 6.668d
 		}
 		{
 			dependencies: [
@@ -952,6 +952,7 @@
 			description: [
 				"{eternalcraft.q.bestiaire.chasseur.f}"
 			]
+			hide_dependency_lines: true
 			id: "1B146AC02D437BED"
 			rewards: [
 				{
@@ -975,8 +976,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.chasseur.title}"
-			x: 3.5d
-			y: 23.25d
+			x: 24.25d
+			y: 6.668d
 		}
 		{
 			description: [
@@ -1005,7 +1006,7 @@
 			]
 			title: "{eternalcraft.q.bestiaire.creepers.title}"
 			x: 0.0d
-			y: 27.5d
+			y: 13.902d
 		}
 		{
 			description: [
@@ -1034,7 +1035,7 @@
 			]
 			title: "{eternalcraft.q.bestiaire.endermen.title}"
 			x: 0.0d
-			y: 29.0d
+			y: 15.832d
 		}
 		{
 			dependencies: [
@@ -1071,8 +1072,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.perles.title}"
-			x: 1.75d
-			y: 28.25d
+			x: 1.6d
+			y: 15.832d
 		}
 		{
 			dependencies: [
@@ -1105,8 +1106,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.lame_corrompue.title}"
-			x: 3.5d
-			y: 28.25d
+			x: 3.2d
+			y: 15.832d
 		}
 	]
 	subtitle: [

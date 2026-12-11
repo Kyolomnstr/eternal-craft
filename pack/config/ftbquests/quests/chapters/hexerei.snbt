@@ -7,26 +7,37 @@
 	id: "2D557E138EE8E5B4"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.hexerei.sec0}"
 			]
 			image: "eternalcraft:textures/quests/lune_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 2.6d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.hexerei.sec1}"
 			]
 			image: "eternalcraft:textures/quests/lune_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 10.25d
+			width: 1.1d
+			x: 6.1d
+			y: 2.6d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.hexerei.sec2}"
+			]
+			image: "eternalcraft:textures/quests/lune_3.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 12.05d
+			y: 2.6d
 		}
 	]
 	order_index: 5
@@ -58,9 +69,12 @@
 			]
 			title: "{eternalcraft.q.hexerei.chaudron.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 2.6d
 		}
 		{
+			dependencies: [
+				"110418021B1A1910"
+			]
 			description: [
 				"{eternalcraft.q.hexerei.herbes.f}"
 			]
@@ -92,8 +106,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.herbes.title}"
-			x: 0.0d
-			y: 2.25d
+			x: 1.6d
+			y: 1.588d
 		}
 		{
 			dependencies: [
@@ -123,8 +137,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.sechoir.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 3.2d
+			y: 1.588d
 		}
 		{
 			dependencies: [
@@ -155,8 +169,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.sauge.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 4.8d
+			y: 0.913d
 		}
 		{
 			dependencies: [
@@ -188,8 +202,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.bocal.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 4.8d
+			y: 2.263d
 		}
 		{
 			dependencies: [
@@ -219,8 +233,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.livre.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 1.6d
+			y: 3.613d
 		}
 		{
 			dependencies: [
@@ -252,8 +266,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.autel_livre.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 3.613d
 		}
 		{
 			dependencies: [
@@ -263,6 +277,7 @@
 			description: [
 				"{eternalcraft.q.hexerei.balai.f}"
 			]
+			hide_dependency_lines: true
 			id: "185432169AC4FE79"
 			rewards: [
 				{
@@ -286,8 +301,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.balai.title}"
-			x: 0.0d
-			y: 5.75d
+			x: 7.55d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -317,8 +332,8 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.brosse.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 9.15d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -350,11 +365,12 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.embout.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 10.75d
+			y: 3.9d
 		}
 		{
 			dependencies: [
+				"185432169AC4FE79"
 				"110418021B1A1910"
 			]
 			description: [
@@ -362,6 +378,7 @@
 				""
 				"{eternalcraft.q.hexerei.corbeau.i}"
 			]
+			hide_dependency_lines: true
 			id: "17370105223259E6"
 			rewards: [
 				{
@@ -383,16 +400,18 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.corbeau.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 9.15d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"185432169AC4FE79"
 				"18EEE863F8CB77CF"
 			]
 			description: [
 				"{eternalcraft.q.hexerei.boule.f}"
 			]
+			hide_dependency_lines: true
 			id: "12D8989CCD13CA15"
 			optional: true
 			rewards: [
@@ -416,16 +435,18 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.boule.title}"
-			x: 0.0d
-			y: 8.75d
+			x: 10.51d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"185432169AC4FE79"
 				"110418021B1A1910"
 			]
 			description: [
 				"{eternalcraft.q.hexerei.bougies.f}"
 			]
+			hide_dependency_lines: true
 			id: "30792E4F5A5D17AB"
 			rewards: [
 				{
@@ -453,16 +474,18 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.bougies.title}"
-			x: 0.0d
-			y: 10.25d
+			x: 9.15d
+			y: 1.3d
 		}
 		{
 			dependencies: [
+				"185432169AC4FE79"
 				"102F7512E528E506"
 			]
 			description: [
 				"{eternalcraft.q.hexerei.baguette_sourcier.f}"
 			]
+			hide_dependency_lines: true
 			id: "6249C59EC64D055F"
 			optional: true
 			rewards: [
@@ -486,16 +509,18 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.baguette_sourcier.title}"
-			x: 0.0d
-			y: 11.75d
+			x: 10.51d
+			y: 1.3d
 		}
 		{
 			dependencies: [
+				"185432169AC4FE79"
 				"18EEE863F8CB77CF"
 			]
 			description: [
 				"{eternalcraft.q.hexerei.druide.f}"
 			]
+			hide_dependency_lines: true
 			id: "75D4AD3D7474F658"
 			optional: true
 			rewards: [
@@ -514,26 +539,28 @@
 			tasks: [
 				{
 					id: "10C1BFAB60EA52D7"
-					item: "hexerei:druid_helmet"
+					item: "hexerei:witch_helmet"
 					type: "item"
 				}
 				{
 					id: "1F5E4771AD75AF95"
-					item: "hexerei:druid_chestplate"
+					item: "hexerei:witch_chestplate"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.hexerei.druide.title}"
-			x: 0.0d
-			y: 13.25d
+			x: 9.15d
+			y: 2.6d
 		}
 		{
 			dependencies: [
+				"185432169AC4FE79"
 				"18EEE863F8CB77CF"
 			]
 			description: [
 				"{eternalcraft.q.hexerei.sang.f}"
 			]
+			hide_dependency_lines: true
 			id: "19215211B9B2199E"
 			rewards: [
 				{
@@ -557,8 +584,396 @@
 				}
 			]
 			title: "{eternalcraft.q.hexerei.sang.title}"
-			x: 0.0d
-			y: 14.75d
+			x: 10.51d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"102F7512E528E506"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.mandragore.f}"
+			]
+			hide_dependency_lines: true
+			id: "17FA655B6AFBF628"
+			rewards: [
+				{
+					id: "1B8B371E052D6713"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "51DD6C835243C5F7"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "750F8E89A7DD728A"
+					item: "hexerei:mandrake_root"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.mandragore.title}"
+			x: 13.5d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"17FA655B6AFBF628"
+				"102F7512E528E506"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.belladone.f}"
+			]
+			hide_dependency_lines: true
+			id: "135C2771A08AD326"
+			rewards: [
+				{
+					id: "18FA3DCCBC72D66D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "133C115F9C9BF922"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "154836A8D678F138"
+					item: "hexerei:belladonna_berries"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.belladone.title}"
+			x: 15.1d
+			y: 1.663d
+		}
+		{
+			dependencies: [
+				"17FA655B6AFBF628"
+				"3E0160EBF2862BB0"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.herbes_toutes.f}"
+			]
+			hide_dependency_lines: true
+			id: "12D6A91151BFB857"
+			rewards: [
+				{
+					id: "12FBDFB5D43CEE40"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2058EF6EE77C3ECF"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3A1F9C84FFBD5361"
+					item: "hexerei:dried_sage"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.herbes_toutes.title}"
+			x: 15.1d
+			y: 3.538d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13C5EA999C2FC998"
+			optional: true
+			rewards: [
+				{
+					id: "254BAC91AD795B12"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "70EFA563A9D4EFA8"
+					item: "hexerei:dried_sage"
+					type: "item"
+				}
+			]
+			x: 16.7d
+			y: 3.013d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16B5D1ACD242D917"
+			optional: true
+			rewards: [
+				{
+					id: "1B22EA212A3C6402"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5A328220089F37EE"
+					item: "hexerei:dried_mugwort_leaves"
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 3.013d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5E9D446F5C38FF54"
+			optional: true
+			rewards: [
+				{
+					id: "1D3D396230746D1A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "102D758345F22F27"
+					item: "hexerei:dried_mugwort_flowers"
+					type: "item"
+				}
+			]
+			x: 18.8d
+			y: 3.013d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11FED3EF9653B8A6"
+			optional: true
+			rewards: [
+				{
+					id: "182DF768DD521801"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "184266592EC5600A"
+					item: "hexerei:dried_mandrake_flowers"
+					type: "item"
+				}
+			]
+			x: 19.85d
+			y: 3.013d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "54C1DEBFB7F120DB"
+			optional: true
+			rewards: [
+				{
+					id: "749D919B326BDD4F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1277A33899B89362"
+					item: "hexerei:dried_belladonna_flowers"
+					type: "item"
+				}
+			]
+			x: 20.9d
+			y: 3.013d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "178EEDDA878AD59D"
+			optional: true
+			rewards: [
+				{
+					id: "1F23B8964379BBDE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4C9DF505F97F8322"
+					item: "hexerei:dried_yellow_dock_leaves"
+					type: "item"
+				}
+			]
+			x: 16.7d
+			y: 4.062d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "32B6C7851CB54D23"
+			optional: true
+			rewards: [
+				{
+					id: "1C643C796EFDDA84"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5911A4ED7B30B616"
+					item: "hexerei:dried_yellow_dock_flowers"
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 4.062d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1918301787688BCB"
+			optional: true
+			rewards: [
+				{
+					id: "1B869B2BBAB7C1F2"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11CE00469A3D3FF9"
+					item: "hexerei:sage_bundle"
+					type: "item"
+				}
+			]
+			x: 18.8d
+			y: 4.062d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7A2BF9F064832EA4"
+			optional: true
+			rewards: [
+				{
+					id: "141371990E268C80"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2120E297B2730BE3"
+					item: "hexerei:dried_sage_bundle"
+					type: "item"
+				}
+			]
+			x: 19.85d
+			y: 4.062d
+		}
+		{
+			dependencies: [
+				"12D6A91151BFB857"
+				"185432169AC4FE79"
+				"19215211B9B2199E"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.grande_sorciere.f}"
+			]
+			hide_dependency_lines: true
+			id: "17A45AB691776C1B"
+			rewards: [
+				{
+					id: "1EBBC8A3189D3408"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "163A7DB494AE9238"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1867C356033E60EF"
+					title: "{eternalcraft.txt.578a66090c}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.grande_sorciere.title}"
+			x: 16.7d
+			y: 6.263d
 		}
 	]
 	subtitle: [

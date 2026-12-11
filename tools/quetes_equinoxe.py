@@ -215,7 +215,7 @@ def qualite_vie(M):
         "Une seconde chance, gardée au creux de la main.|Charm of Undying permet de le porter dans un emplacement de bijou.",
         "A second chance, held in your palm.|Charm of Undying lets you wear it in a charm slot.", opt=True)
     c.sec("Jouer à plusieurs", "Play Together")
-    c.a("craie", "La craie", "Chalk", "chalk:chalk", (), 1,
+    c.a("craie", "La craie", "Chalk", "chalk:white_chalk", (), 1,
         "Pour marquer le chemin dans les grottes et retrouver la sortie. Ou laisser des messages aux amis.",
         "To mark the path in caves and find the way out. Or leave messages for friends.")
     c.a("pancarte", "Laisser un mot", "Leave a Note", "minecraft:writable_book", (), 1,
@@ -271,7 +271,7 @@ def decoration(M):
         "Tables, chaises, armoires : une maison qui a l'air habitée.", "Tables, chairs, wardrobes: a home that looks lived in.")
     c.a("refurbished", "La cuisine équipée", "The Fitted Kitchen", "refurbished_furniture:oak_kitchen_sink", "meuble", 1,
         "MrCrayfish's Furniture Refurbished : évier, frigo, cuisinière qui marchent vraiment.", "MrCrayfish's Furniture Refurbished: sink, fridge and stove that actually work.")
-    c.a("guirlande", "Des guirlandes lumineuses", "Fairy Lights", ["fairylights:fastener", "fairylights:fairy_light"], (), 1,
+    c.a("guirlande", "Des guirlandes lumineuses", "Fairy Lights", ["fairylights:hanging_lights", "fairylights:fairy_light"], (), 1,
         "Tends une guirlande entre deux poteaux. Les soirs de fête n'ont jamais été aussi beaux.",
         "String lights between two posts. Festive evenings have never looked so good.")
     c.a("lanterne_papier", "Une lanterne en papier", "A Paper Lantern", "fairylights:paper_lantern", "guirlande", 1,
@@ -382,9 +382,10 @@ from quetes_eq_mondes import (aether, alexscaves, bumblezone, crepuscule, explor
                               profondeurs, undergarden)
 from quetes_eq_aventure import armes, bestiaire, boss, equipement, eternite  # noqa: E402
 
+from quetes_eq_recueil import CHAPITRES as RECUEIL  # noqa: E402
 from quetes_eq_complements import biomes, plus, _bestiaire, _deco, _ferme, _qualite  # noqa: E402
 
 CHAPITRES = [premiers_pas, stockage, plus(qualite_vie, _qualite), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
              abeilles, peche, elevage, colonies,
              exploration, biomes, nether, crepuscule, aether, undergarden, bumblezone, alexscaves, profondeurs, fin,
-             plus(bestiaire, _bestiaire), boss, equipement, armes, eternite]
+             plus(bestiaire, _bestiaire), boss, equipement, armes, eternite] + RECUEIL

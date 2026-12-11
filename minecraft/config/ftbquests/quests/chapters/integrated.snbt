@@ -7,37 +7,37 @@
 	id: "1F8639F242F59398"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.integrated.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 2.825d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.integrated.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 5.0d
+			width: 1.1d
+			x: 7.7d
+			y: 2.825d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.integrated.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 11.5d
+			width: 1.1d
+			x: 15.25d
+			y: 2.825d
 		}
 	]
 	order_index: 2
@@ -72,7 +72,7 @@
 			]
 			title: "{eternalcraft.q.integrated.menril.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -102,8 +102,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.presse.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -133,8 +133,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.bassin.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -165,8 +165,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.cristal.title}"
-			x: 5.25d
-			y: 0.0d
+			x: 4.8d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -203,8 +203,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.mecanique.title}"
-			x: 7.0d
-			y: 0.0d
+			x: 6.4d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -213,6 +213,7 @@
 			description: [
 				"{eternalcraft.q.integrated.cable.f}"
 			]
+			hide_dependency_lines: true
 			id: "2CA696750D69D53A"
 			rewards: [
 				{
@@ -235,8 +236,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.cable.title}"
-			x: 0.0d
-			y: 5.0d
+			x: 9.15d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -268,8 +269,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.programmeur.title}"
-			x: 1.75d
-			y: 3.5d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -305,8 +306,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.variables.title}"
-			x: 3.5d
-			y: 2.75d
+			x: 12.35d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -336,8 +337,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.lecteur.title}"
-			x: 1.75d
-			y: 5.0d
+			x: 10.75d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -367,8 +368,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.ecran.title}"
-			x: 3.5d
-			y: 4.25d
+			x: 12.35d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -403,8 +404,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.redstone.title}"
-			x: 3.5d
-			y: 5.75d
+			x: 12.35d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -441,8 +442,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.lecteurs.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 12.35d
+			y: 4.3d
 		}
 		{
 			dependencies: [
@@ -477,8 +478,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.batterie.title}"
-			x: 1.75d
-			y: 6.5d
+			x: 10.75d
+			y: 5.65d
 		}
 		{
 			dependencies: [
@@ -511,8 +512,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.logique.title}"
-			x: 5.25d
-			y: 5.0d
+			x: 13.95d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -521,6 +522,7 @@
 			description: [
 				"{eternalcraft.q.integrated.tunnels.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E9FE4667323ABDF"
 			rewards: [
 				{
@@ -547,8 +549,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.tunnels.title}"
-			x: 0.0d
-			y: 11.5d
+			x: 16.7d
+			y: 2.825d
 		}
 		{
 			dependencies: [
@@ -583,8 +585,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.interface.title}"
-			x: 1.75d
-			y: 10.0d
+			x: 18.3d
+			y: 0.919d
 		}
 		{
 			dependencies: [
@@ -616,8 +618,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.terminal.title}"
-			x: 3.5d
-			y: 11.5d
+			x: 19.9d
+			y: 0.919d
 		}
 		{
 			dependencies: [
@@ -649,8 +651,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.portable.title}"
-			x: 5.25d
-			y: 10.75d
+			x: 21.5d
+			y: 0.181d
 		}
 		{
 			dependencies: [
@@ -688,8 +690,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.artisanat.title}"
-			x: 5.25d
-			y: 12.25d
+			x: 21.5d
+			y: 1.656d
 		}
 		{
 			dependencies: [
@@ -722,8 +724,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.simulateur.title}"
-			x: 1.75d
-			y: 11.5d
+			x: 18.3d
+			y: 3.256d
 		}
 		{
 			dependencies: [
@@ -760,8 +762,8 @@
 				}
 			]
 			title: "{eternalcraft.q.integrated.monde.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 18.3d
+			y: 4.731d
 		}
 	]
 	subtitle: [

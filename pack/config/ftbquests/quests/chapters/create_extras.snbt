@@ -7,48 +7,48 @@
 	id: "6964F1BD9320BD29"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.create_extras.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 0.75d
+			width: 1.1d
+			x: -1.45d
+			y: 2.213d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.create_extras.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 5.0d
+			width: 1.1d
+			x: 10.9d
+			y: 2.213d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.create_extras.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 11.5d
+			width: 1.1d
+			x: 16.85d
+			y: 2.213d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.create_extras.sec3}"
 			]
 			image: "eternalcraft:textures/quests/soleil_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 19.5d
+			width: 1.1d
+			x: 24.4d
+			y: 2.213d
 		}
 	]
 	order_index: 2
@@ -83,7 +83,7 @@
 			]
 			title: "{eternalcraft.q.create_extras.fonte.title}"
 			x: 0.0d
-			y: 0.75d
+			y: 2.213d
 		}
 		{
 			dependencies: [
@@ -113,8 +113,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.affut.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 1.6d
+			y: 2.213d
 		}
 		{
 			dependencies: [
@@ -150,8 +150,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.tube_canon.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 1.013d
 		}
 		{
 			dependencies: [
@@ -181,8 +181,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.culasse.title}"
-			x: 5.25d
-			y: 0.0d
+			x: 4.8d
+			y: 1.013d
 		}
 		{
 			dependencies: [
@@ -219,8 +219,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.munitions.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 3.413d
 		}
 		{
 			dependencies: [
@@ -257,8 +257,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.obus.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 3.413d
 		}
 		{
 			dependencies: [
@@ -291,8 +291,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.tir_canon.title}"
-			x: 7.0d
-			y: 0.75d
+			x: 6.4d
+			y: 1.013d
 		}
 		{
 			dependencies: [
@@ -323,8 +323,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.acier_canon.title}"
-			x: 8.75d
-			y: 0.75d
+			x: 8.0d
+			y: 1.013d
 		}
 		{
 			dependencies: [
@@ -362,8 +362,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.autocanon.title}"
-			x: 10.5d
-			y: 0.0d
+			x: 9.6d
+			y: 0.213d
 		}
 		{
 			dependencies: [
@@ -397,8 +397,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.netheracier.title}"
-			x: 10.5d
-			y: 1.5d
+			x: 9.6d
+			y: 1.813d
 		}
 		{
 			description: [
@@ -432,8 +432,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.radar.title}"
-			x: 0.0d
-			y: 5.0d
+			x: 12.35d
+			y: 2.213d
 		}
 		{
 			dependencies: [
@@ -464,8 +464,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.moniteur.title}"
-			x: 1.75d
-			y: 4.25d
+			x: 13.95d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -495,8 +495,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.jumelles.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 13.95d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -506,6 +506,7 @@
 			description: [
 				"{eternalcraft.q.create_extras.tir_auto.f}"
 			]
+			hide_dependency_lines: true
 			id: "15D218B0B1A2359E"
 			optional: true
 			rewards: [
@@ -530,8 +531,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.tir_auto.title}"
-			x: 3.5d
-			y: 5.0d
+			x: 15.55d
+			y: 1.475d
 		}
 		{
 			description: [
@@ -558,8 +559,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.transmetteur.title}"
-			x: 0.0d
-			y: 10.75d
+			x: 18.3d
+			y: 2.213d
 		}
 		{
 			dependencies: [
@@ -594,8 +595,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.transmetteurs.title}"
-			x: 1.75d
-			y: 8.5d
+			x: 19.9d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -629,10 +630,13 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.charge.title}"
-			x: 1.75d
-			y: 10.0d
+			x: 19.9d
+			y: 1.475d
 		}
 		{
+			dependencies: [
+				"14523E2CA5BC123D"
+			]
 			description: [
 				"{eternalcraft.q.create_extras.experience.f}"
 			]
@@ -657,8 +661,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.experience.title}"
-			x: 0.0d
-			y: 12.25d
+			x: 19.9d
+			y: 4.425d
 		}
 		{
 			dependencies: [
@@ -688,8 +692,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.meule_exp.title}"
-			x: 1.75d
-			y: 11.5d
+			x: 21.5d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -721,8 +725,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.imprimante.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 21.5d
+			y: 4.425d
 		}
 		{
 			dependencies: [
@@ -755,8 +759,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.forgeur.title}"
-			x: 3.5d
-			y: 11.5d
+			x: 23.1d
+			y: 4.425d
 		}
 		{
 			dependencies: [
@@ -788,8 +792,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.lanterne.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 21.5d
+			y: 5.9d
 		}
 		{
 			description: [
@@ -825,8 +829,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.imitateurs.title}"
-			x: 0.0d
-			y: 19.5d
+			x: 25.85d
+			y: 2.213d
 		}
 		{
 			dependencies: [
@@ -866,8 +870,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.imitateurs_plus.title}"
-			x: 1.75d
-			y: 17.25d
+			x: 27.45d
+			y: 0.188d
 		}
 		{
 			dependencies: [
@@ -899,8 +903,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.ciseau.title}"
-			x: 1.75d
-			y: 18.75d
+			x: 27.45d
+			y: 1.538d
 		}
 		{
 			dependencies: [
@@ -927,13 +931,13 @@
 			tasks: [
 				{
 					id: "1BFCA6AF7431A302"
-					item: "create_dragons_plus:dye_bucket"
+					item: "create_dragons_plus:blue_dye_bucket"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.create_extras.teinture.title}"
-			x: 1.75d
-			y: 20.25d
+			x: 27.45d
+			y: 2.888d
 		}
 		{
 			dependencies: [
@@ -965,8 +969,8 @@
 				}
 			]
 			title: "{eternalcraft.q.create_extras.propagateur.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 27.45d
+			y: 4.238d
 		}
 	]
 	subtitle: [

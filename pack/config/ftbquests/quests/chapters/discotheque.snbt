@@ -1,0 +1,1539 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "discotheque"
+	group: "1633EFBEBD05FBDF"
+	icon: "minecraft:jukebox"
+	id: "15489CEAC240F1D4"
+	images: [
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.discotheque.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 2.1d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.discotheque.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 11.85d
+			y: 2.1d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.discotheque.intro.f}"
+				""
+				"{eternalcraft.q.discotheque.intro.i}"
+			]
+			icon: "minecraft:jukebox"
+			id: "17B497BB783ED6EB"
+			rewards: [
+				{
+					id: "114E7E7BEE2A5A21"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "794152C60083A5D1"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.discotheque.intro.title}"
+			x: 0.0d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"17B497BB783ED6EB"
+			]
+			description: [
+				"{eternalcraft.q.discotheque.vanille.f}"
+			]
+			id: "1F504AF04106FE1A"
+			rewards: [
+				{
+					id: "1AF0B78BA08C8D53"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "123591E7DCC833A0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1F78845FE291D2FF"
+					item: "minecraft:music_disc_cat"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.discotheque.vanille.title}"
+			x: 1.6d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11F049789040B013"
+			optional: true
+			rewards: [
+				{
+					id: "148D36B14AFF7AA5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1275043444723665"
+					item: "minecraft:music_disc_13"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10DB3076A09760A6"
+			optional: true
+			rewards: [
+				{
+					id: "15C32B70BDEBF78D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E05C6CBEB3AFC29"
+					item: "minecraft:music_disc_cat"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "61E173BD0545B820"
+			optional: true
+			rewards: [
+				{
+					id: "13B29C1AC0A9C846"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A3E006C7BC32CDA"
+					item: "minecraft:music_disc_blocks"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "156001ED9D272479"
+			optional: true
+			rewards: [
+				{
+					id: "55FB56CF412AA99B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "39E857DF0DF36FEE"
+					item: "minecraft:music_disc_chirp"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "37CC8A50C09EF673"
+			optional: true
+			rewards: [
+				{
+					id: "1E5D448D2A73372B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5D1A628670403247"
+					item: "minecraft:music_disc_far"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1343090B6065C91F"
+			optional: true
+			rewards: [
+				{
+					id: "6AB1F775762D0498"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "110D09E453FB3F2E"
+					item: "minecraft:music_disc_mall"
+					type: "item"
+				}
+			]
+			x: 8.45d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A631928A4322004"
+			optional: true
+			rewards: [
+				{
+					id: "46224FFE9AE3550B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7C5314380F1AB05F"
+					item: "minecraft:music_disc_mellohi"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "791BFCDE35D2B6E7"
+			optional: true
+			rewards: [
+				{
+					id: "30CA7EA06BD7362C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DBF4A2453836298"
+					item: "minecraft:music_disc_stal"
+					type: "item"
+				}
+			]
+			x: 10.55d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3F13EDDDC7D77787"
+			optional: true
+			rewards: [
+				{
+					id: "4AD648A00BE9DECA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F7684031614CCD1"
+					item: "minecraft:music_disc_strad"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15683DBFDEF7825D"
+			optional: true
+			rewards: [
+				{
+					id: "103CE055150D04B8"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12906ABB79A5C9BE"
+					item: "minecraft:music_disc_ward"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F1C23D87CB5706F"
+			optional: true
+			rewards: [
+				{
+					id: "5AE0DA5A163C266B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5CE052119A07EDCA"
+					item: "minecraft:music_disc_11"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13C370491DB626E8"
+			optional: true
+			rewards: [
+				{
+					id: "3AD6579B1E268C7D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "27D79D2082585645"
+					item: "minecraft:music_disc_wait"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1BF70D2ECBFEE4A7"
+			optional: true
+			rewards: [
+				{
+					id: "13F12A099F54AEF0"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BE07F9D5034AEE1"
+					item: "minecraft:music_disc_otherside"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "37806D96595F6A9D"
+			optional: true
+			rewards: [
+				{
+					id: "6EBB85BDBC8FEA80"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CF1F4DD2B27DD30"
+					item: "minecraft:music_disc_5"
+					type: "item"
+				}
+			]
+			x: 8.45d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2A05C042822B2C20"
+			optional: true
+			rewards: [
+				{
+					id: "1DC1B6C48EFD4DB3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "75B97EBC90832412"
+					item: "minecraft:music_disc_pigstep"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "109B16BC20EAFF4F"
+			optional: true
+			rewards: [
+				{
+					id: "6C2B43BBF06CC390"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6A1FD7B4F7330D4F"
+					item: "minecraft:music_disc_relic"
+					type: "item"
+				}
+			]
+			x: 10.55d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1F504AF04106FE1A"
+			]
+			description: [
+				"{eternalcraft.q.discotheque.mods.f}"
+			]
+			hide_dependency_lines: true
+			id: "1975D1E6D380F5AB"
+			rewards: [
+				{
+					id: "5B6C154A513AAFAD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "572A2C63127F1D81"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1303AAFBA35B9FA1"
+					item: "aether:music_disc_aether_tune"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.discotheque.mods.title}"
+			x: 13.3d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12BE72F6D1418E65"
+			optional: true
+			rewards: [
+				{
+					id: "71F6E377ABFF9E20"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "129F0F7EEFFEEA3E"
+					item: "aether:music_disc_aether_tune"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CAAF81819F839B2"
+			optional: true
+			rewards: [
+				{
+					id: "4F8E9C342C878333"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "147D77A749A13821"
+					item: "aether:music_disc_ascending_dawn"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AE67F73396DABDB"
+			optional: true
+			rewards: [
+				{
+					id: "35125D0B3FD105E9"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "198C087581585B1B"
+					item: "aether:music_disc_chinchilla"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "492AE36E7CE952F9"
+			optional: true
+			rewards: [
+				{
+					id: "134652AA09CE4FDD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13EE30272F0D7AB7"
+					item: "aether:music_disc_high"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10282BD8F5651E22"
+			optional: true
+			rewards: [
+				{
+					id: "4A0EB87E8A7CAFA9"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "122B4BE948C39625"
+					item: "aether:music_disc_klepto"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11D34E9711975BD2"
+			optional: true
+			rewards: [
+				{
+					id: "49FED387D1FEB1C4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "75E65A0FDE417124"
+					item: "aether:music_disc_sliders_wrath"
+					type: "item"
+				}
+			]
+			x: 20.15d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7FB8408641872CCF"
+			optional: true
+			rewards: [
+				{
+					id: "5303654BA07BEEBA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CCA5311C6128C5C"
+					item: "deep_aether:music_disc_a_morning_wish"
+					type: "item"
+				}
+			]
+			x: 21.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17F59C9C0295796E"
+			optional: true
+			rewards: [
+				{
+					id: "32CE1B633B6FE602"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "123763B6F4DD44E9"
+					item: "deep_aether:music_disc_above_the_rain"
+					type: "item"
+				}
+			]
+			x: 22.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "133D3137D6145DF2"
+			optional: true
+			rewards: [
+				{
+					id: "57A5B67D9D40C7E3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12FC99627E13F406"
+					item: "deep_aether:music_disc_atta"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DA4E1D3BB8C3CFA"
+			optional: true
+			rewards: [
+				{
+					id: "1ED566D7C13FBBEE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7354F66A3D60B331"
+					item: "deep_aether:music_disc_cyclone"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "113CC35D4630AFBA"
+			optional: true
+			rewards: [
+				{
+					id: "6882D9B07730319B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "103820137880C871"
+					item: "deep_aether:music_disc_faent"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1BED14FA353EF2A7"
+			optional: true
+			rewards: [
+				{
+					id: "7F31767F2B2FA0C6"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3A0EE1DDC1D77505"
+					item: "deep_aether:music_disc_himininn"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "23A3EBE57C4995DB"
+			optional: true
+			rewards: [
+				{
+					id: "489268DD83AB6AFD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "100339539F60FCB3"
+					item: "deep_aether:music_disc_nabooru"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AB44F4938A5E333"
+			optional: true
+			rewards: [
+				{
+					id: "12599F0D57CFA54C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18D1D053798C6D7C"
+					item: "lost_aether_content:music_disc_legacy"
+					type: "item"
+				}
+			]
+			x: 20.15d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12E5876FF45AFB55"
+			optional: true
+			rewards: [
+				{
+					id: "15EBA54AA6D8C55F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F2722AE8267A1FF"
+					item: "lost_aether_content:music_disc_sovereign_of_the_skies"
+					type: "item"
+				}
+			]
+			x: 21.2d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11D240A2E046FFA8"
+			optional: true
+			rewards: [
+				{
+					id: "461C462AE6C6B18B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "638B9A6491620325"
+					item: "alexscaves:music_disc_fusion"
+					type: "item"
+				}
+			]
+			x: 22.25d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "45E46ECB5869F69B"
+			optional: true
+			rewards: [
+				{
+					id: "1A0E6ED3D5B30D69"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A8002EF3C689B90"
+					item: "alexscaves:music_disc_tasty"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DCE37C6BBB7E0DA"
+			optional: true
+			rewards: [
+				{
+					id: "24266BE3A765172A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6058114BFD1CDF6D"
+					item: "alexsmobs:music_disc_daze"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1826FE3120BEFDB3"
+			optional: true
+			rewards: [
+				{
+					id: "43D5D60301BF2DF7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "68713D0613482A73"
+					item: "alexsmobs:music_disc_thime"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19E01818F0F96CA2"
+			optional: true
+			rewards: [
+				{
+					id: "1D39DC607A807E91"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "69F7F050F1C8F82C"
+					item: "aquamirae:music_disc_forsaken_drownage"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "535AE84AE6F8E93D"
+			optional: true
+			rewards: [
+				{
+					id: "5A235E5B921F4B31"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DAE54ADE06FDBE3"
+					item: "aquamirae:music_disc_horizon"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16A87BE154AAA454"
+			optional: true
+			rewards: [
+				{
+					id: "1FF19769DD9AC488"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19A8DCC09275D7A5"
+					item: "ars_nouveau:music_disc_aria_biblio"
+					type: "item"
+				}
+			]
+			x: 20.15d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "21B705FD132AD32D"
+			optional: true
+			rewards: [
+				{
+					id: "61116A86DA3603DD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "258EF01DB5FA81BC"
+					item: "ars_nouveau:music_disc_firel_the_wild_hunt"
+					type: "item"
+				}
+			]
+			x: 21.2d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C5ADDF7B9902A46"
+			optional: true
+			rewards: [
+				{
+					id: "59A38A8CF043F4FE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13FD1FC60BC37745"
+					item: "ars_nouveau:music_disc_thistle_the_sound_of_glass"
+					type: "item"
+				}
+			]
+			x: 22.25d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "46966DC809E10C70"
+			optional: true
+			rewards: [
+				{
+					id: "1570A85B70E66E67"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2357497305D4EEEF"
+					item: "malum:music_disc_aesthetica"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "147777EF89CC969A"
+			optional: true
+			rewards: [
+				{
+					id: "14CC4769776B1140"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5425DC6EAF67C0CB"
+					item: "malum:music_disc_arcane_elegy"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1470871DE120D7B4"
+			optional: true
+			rewards: [
+				{
+					id: "19B4EB0FB021C414"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "28EB827AECD5543F"
+					item: "embers:music_disc_7f_patterns"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "32E8A116DD195BB5"
+			optional: true
+			rewards: [
+				{
+					id: "154B51A0AA9913B7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "26369777ED3C86B9"
+					item: "biomesoplenty:music_disc_wanderer"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1868B37C830E219A"
+			optional: true
+			rewards: [
+				{
+					id: "1DE3660FB7CD409C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "122D49F54C695070"
+					item: "ecologics:music_disc_coconut"
+					type: "item"
+				}
+			]
+			x: 19.1d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "45A5224356FE30CE"
+			optional: true
+			rewards: [
+				{
+					id: "1DB9545E5194ADE4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6DE92C1B96E24EFA"
+					item: "endergetic:music_disc_kilobyte"
+					type: "item"
+				}
+			]
+			x: 20.15d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7FA686E85682598C"
+			optional: true
+			rewards: [
+				{
+					id: "154C8345A3CB60F5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E0BF6CA601351FE"
+					item: "enlightened_end:sprog_music_disc"
+					type: "item"
+				}
+			]
+			x: 21.2d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4BC168001C722211"
+			optional: true
+			rewards: [
+				{
+					id: "1A6C2BFDBBEC2D7B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5E20017C520959DA"
+					item: "berry_good:music_disc_fox"
+					type: "item"
+				}
+			]
+			x: 22.25d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7BFD188D4C820B9E"
+			optional: true
+			rewards: [
+				{
+					id: "2D0303C7676CEAF6"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "101EC38E4288E7F7"
+					item: "conjurer_illager:music_disc_delve_deeper"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"1975D1E6D380F5AB"
+			]
+			description: [
+				"{eternalcraft.q.discotheque.fin.f}"
+			]
+			id: "30E868658799CA03"
+			rewards: [
+				{
+					id: "444B86E17DBA69AC"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1C6FA60C546F29A4"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1684509F6DA1AC31"
+					title: "{eternalcraft.txt.0e88c939a3}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.discotheque.fin.title}"
+			x: 14.9d
+			y: 6.4d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.discotheque.sub}"
+	]
+	title: "{eternalcraft.ch.discotheque.title}"
+}

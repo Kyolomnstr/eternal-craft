@@ -53,9 +53,12 @@
 			]
 			title: "{eternalcraft.q.eternite.part_soleil.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 1.975d
 		}
 		{
+			dependencies: [
+				"1AFF2F4925FA0955"
+			]
 			description: [
 				"{eternalcraft.q.eternite.part_lune.f}"
 			]
@@ -97,10 +100,13 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_lune.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 0.0d
 		}
 		{
+			dependencies: [
+				"1AFF2F4925FA0955"
+			]
 			description: [
 				"{eternalcraft.q.eternite.part_equinoxe.f}"
 			]
@@ -142,10 +148,13 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_equinoxe.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 2.1d
 		}
 		{
+			dependencies: [
+				"1AFF2F4925FA0955"
+			]
 			description: [
 				"{eternalcraft.q.eternite.part_mondes.f}"
 			]
@@ -188,8 +197,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_mondes.title}"
-			x: 0.0d
-			y: 4.5d
+			x: 1.6d
+			y: 3.95d
 		}
 		{
 			dependencies: [
@@ -225,8 +234,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.eternite.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 3.2d
+			y: 0.0d
 		}
 	]
 	subtitle: [

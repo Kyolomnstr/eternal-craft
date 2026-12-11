@@ -7,37 +7,37 @@
 	id: "13B0544BBDA0E84A"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.etoiles.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 3.0d
+			width: 1.1d
+			x: -1.45d
+			y: 6.493d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.etoiles.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 10.25d
+			width: 1.1d
+			x: 6.1d
+			y: 6.493d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.etoiles.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 15.25d
+			width: 1.1d
+			x: 12.05d
+			y: 6.493d
 		}
 	]
 	order_index: 3
@@ -70,7 +70,7 @@
 			]
 			title: "{eternalcraft.q.etoiles.acier.title}"
 			x: 0.0d
-			y: 3.0d
+			y: 6.493d
 		}
 		{
 			dependencies: [
@@ -100,8 +100,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.generateur.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 2.068d
 		}
 		{
 			dependencies: [
@@ -131,8 +131,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.compresseur.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 1.6d
+			y: 6.43d
 		}
 		{
 			dependencies: [
@@ -169,8 +169,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.plaques.title}"
-			x: 3.5d
-			y: 0.75d
+			x: 3.2d
+			y: 3.418d
 		}
 		{
 			dependencies: [
@@ -202,8 +202,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.etabli.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 3.2d
+			y: 5.568d
 		}
 		{
 			dependencies: [
@@ -249,8 +249,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.pieces.title}"
-			x: 5.25d
-			y: 0.0d
+			x: 4.8d
+			y: 3.418d
 		}
 		{
 			dependencies: [
@@ -282,8 +282,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.petrole.title}"
-			x: 1.75d
-			y: 4.5d
+			x: 1.6d
+			y: 10.918d
 		}
 		{
 			dependencies: [
@@ -313,8 +313,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.raffinerie.title}"
-			x: 3.5d
-			y: 3.75d
+			x: 3.2d
+			y: 7.968d
 		}
 		{
 			dependencies: [
@@ -345,8 +345,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.carburant.title}"
-			x: 5.25d
-			y: 4.5d
+			x: 4.8d
+			y: 7.968d
 		}
 		{
 			dependencies: [
@@ -376,8 +376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.oxygene.title}"
-			x: 3.5d
-			y: 5.25d
+			x: 3.2d
+			y: 9.443d
 		}
 		{
 			dependencies: [
@@ -424,8 +424,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.combinaison.title}"
-			x: 5.25d
-			y: 6.0d
+			x: 4.8d
+			y: 9.443d
 		}
 		{
 			dependencies: [
@@ -455,8 +455,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.pas_de_tir.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 4.768d
 		}
 		{
 			dependencies: [
@@ -489,8 +489,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.fusee.title}"
-			x: 5.25d
-			y: 3.0d
+			x: 4.8d
+			y: 6.368d
 		}
 		{
 			dependencies: [
@@ -500,6 +500,7 @@
 			description: [
 				"{eternalcraft.q.etoiles.lune.f}"
 			]
+			hide_dependency_lines: true
 			id: "1F9D0B212FF9C1B7"
 			rewards: [
 				{
@@ -524,11 +525,12 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.lune.title}"
-			x: 0.0d
-			y: 9.5d
+			x: 7.55d
+			y: 6.493d
 		}
 		{
 			dependencies: [
+				"1F9D0B212FF9C1B7"
 				"10D549F87B2ED998"
 			]
 			description: [
@@ -536,6 +538,7 @@
 				""
 				"{eternalcraft.q.etoiles.orbite.i}"
 			]
+			hide_dependency_lines: true
 			id: "4D958B331D90461A"
 			optional: true
 			rewards: [
@@ -560,8 +563,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.orbite.title}"
-			x: 0.0d
-			y: 11.0d
+			x: 9.15d
+			y: 3.668d
 		}
 		{
 			dependencies: [
@@ -594,8 +597,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.fromage.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 5.018d
 		}
 		{
 			dependencies: [
@@ -626,8 +629,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.desh.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 9.15d
+			y: 7.105d
 		}
 		{
 			dependencies: [
@@ -661,8 +664,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.distributeur.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 9.15d
+			y: 9.318d
 		}
 		{
 			dependencies: [
@@ -694,8 +697,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.gravite.title}"
-			x: 3.5d
-			y: 11.75d
+			x: 10.75d
+			y: 9.318d
 		}
 		{
 			dependencies: [
@@ -727,8 +730,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.rover.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 10.75d
+			y: 6.368d
 		}
 		{
 			dependencies: [
@@ -760,8 +763,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.fusee2.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 10.75d
+			y: 7.843d
 		}
 		{
 			dependencies: [
@@ -770,6 +773,7 @@
 			description: [
 				"{eternalcraft.q.etoiles.mars.f}"
 			]
+			hide_dependency_lines: true
 			id: "1084AE1B1EB4CDFF"
 			rewards: [
 				{
@@ -794,8 +798,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.mars.title}"
-			x: 0.0d
-			y: 15.25d
+			x: 13.5d
+			y: 6.493d
 		}
 		{
 			dependencies: [
@@ -826,8 +830,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.ostrum.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 15.1d
+			y: 4.986d
 		}
 		{
 			dependencies: [
@@ -860,8 +864,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.raptor.title}"
-			x: 1.75d
-			y: 16.0d
+			x: 15.1d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -893,8 +897,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.fusee3.title}"
-			x: 3.5d
-			y: 15.25d
+			x: 16.7d
+			y: 4.986d
 		}
 		{
 			dependencies: [
@@ -927,8 +931,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.venus.title}"
-			x: 5.25d
-			y: 14.5d
+			x: 18.3d
+			y: 3.447d
 		}
 		{
 			dependencies: [
@@ -961,8 +965,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.mercure.title}"
-			x: 5.25d
-			y: 16.0d
+			x: 18.3d
+			y: 6.525d
 		}
 		{
 			dependencies: [
@@ -993,8 +997,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.calorite.title}"
-			x: 7.0d
-			y: 14.5d
+			x: 19.9d
+			y: 1.969d
 		}
 		{
 			dependencies: [
@@ -1041,8 +1045,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.netherite_spatiale.title}"
-			x: 7.0d
-			y: 16.0d
+			x: 19.9d
+			y: 4.925d
 		}
 		{
 			dependencies: [
@@ -1074,8 +1078,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.fusee4.title}"
-			x: 8.75d
-			y: 14.5d
+			x: 21.5d
+			y: 0.737d
 		}
 		{
 			dependencies: [
@@ -1108,8 +1112,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.glacio.title}"
-			x: 10.5d
-			y: 15.25d
+			x: 23.1d
+			y: 0.737d
 		}
 		{
 			dependencies: [
@@ -1142,8 +1146,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.belier.title}"
-			x: 12.25d
-			y: 14.5d
+			x: 24.7d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1190,8 +1194,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.jet_suit.title}"
-			x: 8.75d
-			y: 16.0d
+			x: 21.5d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -1249,8 +1253,8 @@
 				}
 			]
 			title: "{eternalcraft.q.etoiles.globes.title}"
-			x: 12.25d
-			y: 16.0d
+			x: 24.7d
+			y: 1.475d
 		}
 	]
 	subtitle: [

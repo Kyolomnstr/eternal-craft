@@ -7,37 +7,37 @@
 	id: "1F3312C40747F84E"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.exploration.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 0.75d
+			width: 1.1d
+			x: -1.45d
+			y: 2.725d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.exploration.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 5.75d
+			width: 1.1d
+			x: 4.5d
+			y: 2.725d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.exploration.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.0d
+			width: 1.1d
+			x: 12.05d
+			y: 2.725d
 		}
 	]
 	order_index: 0
@@ -69,9 +69,12 @@
 			]
 			title: "{eternalcraft.q.exploration.boussole.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.725d
 		}
 		{
+			dependencies: [
+				"1700E30DDFC8EBBF"
+			]
 			description: [
 				"{eternalcraft.q.exploration.carte_vide.f}"
 			]
@@ -96,8 +99,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.carte_vide.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 2.05d
 		}
 		{
 			dependencies: [
@@ -127,8 +130,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.longue_vue.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 3.2d
+			y: 2.05d
 		}
 		{
 			dependencies: [
@@ -167,8 +170,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.grottes.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 3.4d
 		}
 		{
 			dependencies: [
@@ -177,6 +180,7 @@
 			description: [
 				"{eternalcraft.q.exploration.butin.f}"
 			]
+			hide_dependency_lines: true
 			id: "10F6BB04284A57F7"
 			rewards: [
 				{
@@ -198,8 +202,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.butin.title}"
-			x: 0.0d
-			y: 5.75d
+			x: 5.95d
+			y: 2.725d
 		}
 		{
 			dependencies: [
@@ -229,8 +233,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.donjon.title}"
-			x: 1.75d
-			y: 5.0d
+			x: 7.55d
+			y: 1.588d
 		}
 		{
 			dependencies: [
@@ -260,8 +264,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.temple.title}"
-			x: 3.5d
-			y: 4.25d
+			x: 9.15d
+			y: 0.788d
 		}
 		{
 			dependencies: [
@@ -293,8 +297,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.forteresse.title}"
-			x: 3.5d
-			y: 5.75d
+			x: 9.15d
+			y: 2.388d
 		}
 		{
 			dependencies: [
@@ -324,8 +328,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.valhelsia.title}"
-			x: 1.75d
-			y: 6.5d
+			x: 7.55d
+			y: 3.863d
 		}
 		{
 			dependencies: [
@@ -355,8 +359,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.gobelin.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 9.15d
+			y: 3.863d
 		}
 		{
 			dependencies: [
@@ -396,8 +400,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.artefact.title}"
-			x: 5.25d
-			y: 5.75d
+			x: 10.75d
+			y: 0.788d
 		}
 		{
 			dependencies: [
@@ -408,6 +412,7 @@
 				""
 				"{eternalcraft.q.exploration.nether.i}"
 			]
+			hide_dependency_lines: true
 			id: "16967742DC694373"
 			rewards: [
 				{
@@ -432,11 +437,12 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.nether.title}"
-			x: 0.0d
-			y: 10.0d
+			x: 13.5d
+			y: 2.725d
 		}
 		{
 			dependencies: [
+				"16967742DC694373"
 				"1700E30DDFC8EBBF"
 			]
 			description: [
@@ -444,6 +450,7 @@
 				""
 				"{eternalcraft.q.exploration.crepuscule.i}"
 			]
+			hide_dependency_lines: true
 			id: "56EBF1146F8B7713"
 			rewards: [
 				{
@@ -468,11 +475,12 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.crepuscule.title}"
-			x: 0.0d
-			y: 11.5d
+			x: 15.1d
+			y: 4.15d
 		}
 		{
 			dependencies: [
+				"16967742DC694373"
 				"1700E30DDFC8EBBF"
 			]
 			description: [
@@ -480,6 +488,7 @@
 				""
 				"{eternalcraft.q.exploration.aether.i}"
 			]
+			hide_dependency_lines: true
 			id: "7007407795EDFA91"
 			rewards: [
 				{
@@ -504,11 +513,12 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.aether.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 15.1d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"16967742DC694373"
 				"1700E30DDFC8EBBF"
 			]
 			description: [
@@ -516,6 +526,7 @@
 				""
 				"{eternalcraft.q.exploration.undergarden.i}"
 			]
+			hide_dependency_lines: true
 			id: "169A593A10E583E7"
 			rewards: [
 				{
@@ -540,11 +551,12 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.undergarden.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 16.46d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"16967742DC694373"
 				"1700E30DDFC8EBBF"
 			]
 			description: [
@@ -552,6 +564,7 @@
 				""
 				"{eternalcraft.q.exploration.ruche.i}"
 			]
+			hide_dependency_lines: true
 			id: "1A30BA08D6CBDAD1"
 			rewards: [
 				{
@@ -574,8 +587,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.ruche.title}"
-			x: 0.0d
-			y: 16.0d
+			x: 15.1d
+			y: 1.3d
 		}
 		{
 			dependencies: [
@@ -608,8 +621,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.otherside.title}"
-			x: 1.75d
-			y: 12.25d
+			x: 16.46d
+			y: 1.3d
 		}
 		{
 			dependencies: [
@@ -642,8 +655,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.end.title}"
-			x: 1.75d
-			y: 13.75d
+			x: 15.1d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -679,8 +692,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.voyageur.title}"
-			x: 3.5d
-			y: 13.0d
+			x: 16.7d
+			y: 4.15d
 		}
 		{
 			dependencies: [
@@ -714,8 +727,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.orbite.title}"
-			x: 5.25d
-			y: 13.0d
+			x: 18.3d
+			y: 4.15d
 		}
 	]
 	subtitle: [

@@ -7,48 +7,48 @@
 	id: "11A91F42ACAD414E"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.colonies.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 2.731d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.colonies.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.0d
+			width: 1.1d
+			x: 6.1d
+			y: 2.731d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.colonies.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 15.25d
+			width: 1.1d
+			x: 15.25d
+			y: 2.731d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.colonies.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 22.5d
+			width: 1.1d
+			x: 21.2d
+			y: 2.731d
 		}
 	]
 	order_index: 4
@@ -82,7 +82,7 @@
 			]
 			title: "{eternalcraft.q.colonies.camp.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 2.731d
 		}
 		{
 			dependencies: [
@@ -114,8 +114,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.mairie.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 2.731d
 		}
 		{
 			dependencies: [
@@ -145,8 +145,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.sceptre.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 0.706d
 		}
 		{
 			dependencies: [
@@ -176,8 +176,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.batisseur.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 2.731d
 		}
 		{
 			dependencies: [
@@ -207,8 +207,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.maison.title}"
-			x: 5.25d
-			y: 0.75d
+			x: 4.8d
+			y: 2.056d
 		}
 		{
 			dependencies: [
@@ -238,8 +238,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.presse_papier.title}"
-			x: 5.25d
-			y: 2.25d
+			x: 4.8d
+			y: 3.406d
 		}
 		{
 			dependencies: [
@@ -271,8 +271,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.banniere.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 3.2d
+			y: 4.756d
 		}
 		{
 			dependencies: [
@@ -281,6 +281,7 @@
 			description: [
 				"{eternalcraft.q.colonies.cuisine.f}"
 			]
+			hide_dependency_lines: true
 			id: "1CDABAEBE7AD063D"
 			rewards: [
 				{
@@ -302,16 +303,18 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.cuisine.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 7.55d
+			y: 2.731d
 		}
 		{
 			dependencies: [
+				"1CDABAEBE7AD063D"
 				"29E176E87AAA8A93"
 			]
 			description: [
 				"{eternalcraft.q.colonies.bucheron.f}"
 			]
+			hide_dependency_lines: true
 			id: "17D68B32E46EC8C0"
 			rewards: [
 				{
@@ -338,8 +341,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.bucheron.title}"
-			x: 0.0d
-			y: 8.75d
+			x: 9.15d
+			y: 1.044d
 		}
 		{
 			dependencies: [
@@ -374,8 +377,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.fermier.title}"
-			x: 1.75d
-			y: 6.5d
+			x: 9.15d
+			y: 4.419d
 		}
 		{
 			dependencies: [
@@ -405,8 +408,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.boulangerie.title}"
-			x: 3.5d
-			y: 5.75d
+			x: 10.75d
+			y: 3.069d
 		}
 		{
 			dependencies: [
@@ -446,8 +449,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.eleveurs.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 10.75d
+			y: 4.419d
 		}
 		{
 			dependencies: [
@@ -477,8 +480,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.scierie.title}"
-			x: 1.75d
-			y: 8.0d
+			x: 10.75d
+			y: 0.369d
 		}
 		{
 			dependencies: [
@@ -508,8 +511,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.tailleur.title}"
-			x: 1.75d
-			y: 9.5d
+			x: 10.75d
+			y: 1.719d
 		}
 		{
 			dependencies: [
@@ -539,8 +542,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.forgeron.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 12.35d
+			y: 1.719d
 		}
 		{
 			dependencies: [
@@ -570,8 +573,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.fonderie.title}"
-			x: 5.25d
-			y: 8.75d
+			x: 13.95d
+			y: 1.719d
 		}
 		{
 			dependencies: [
@@ -601,8 +604,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.composteur.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 10.75d
+			y: 5.769d
 		}
 		{
 			dependencies: [
@@ -634,8 +637,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.apiculteur.title}"
-			x: 5.25d
-			y: 7.25d
+			x: 12.35d
+			y: 4.419d
 		}
 		{
 			dependencies: [
@@ -644,6 +647,7 @@
 			description: [
 				"{eternalcraft.q.colonies.entrepot.f}"
 			]
+			hide_dependency_lines: true
 			id: "124E3064887D4332"
 			rewards: [
 				{
@@ -672,16 +676,18 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.entrepot.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 16.7d
+			y: 2.731d
 		}
 		{
 			dependencies: [
+				"124E3064887D4332"
 				"700867890CDB8773"
 			]
 			description: [
 				"{eternalcraft.q.colonies.taverne.f}"
 			]
+			hide_dependency_lines: true
 			id: "114BB30B16BCB4CB"
 			rewards: [
 				{
@@ -703,16 +709,18 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.taverne.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 18.3d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"124E3064887D4332"
 				"700867890CDB8773"
 			]
 			description: [
 				"{eternalcraft.q.colonies.ecole.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E226FD2A28EA8B1"
 			rewards: [
 				{
@@ -734,8 +742,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.ecole.title}"
-			x: 0.0d
-			y: 16.0d
+			x: 18.3d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -765,16 +773,18 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.bibliotheque.title}"
-			x: 1.75d
-			y: 16.0d
+			x: 19.9d
+			y: 1.35d
 		}
 		{
 			dependencies: [
+				"124E3064887D4332"
 				"700867890CDB8773"
 			]
 			description: [
 				"{eternalcraft.q.colonies.hopital.f}"
 			]
+			hide_dependency_lines: true
 			id: "658BAC14F1599F7C"
 			rewards: [
 				{
@@ -796,8 +806,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.hopital.title}"
-			x: 0.0d
-			y: 17.5d
+			x: 18.3d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -807,6 +817,7 @@
 			description: [
 				"{eternalcraft.q.colonies.universite.f}"
 			]
+			hide_dependency_lines: true
 			id: "132087E1AAD2C5B8"
 			rewards: [
 				{
@@ -830,8 +841,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.universite.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 18.3d
+			y: 5.463d
 		}
 		{
 			dependencies: [
@@ -861,8 +872,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.mecanicien.title}"
-			x: 3.5d
-			y: 13.75d
+			x: 19.9d
+			y: 4.05d
 		}
 		{
 			dependencies: [
@@ -894,8 +905,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.alchimiste.title}"
-			x: 3.5d
-			y: 15.25d
+			x: 19.9d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -927,8 +938,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.enchanteur.title}"
-			x: 3.5d
-			y: 16.75d
+			x: 19.9d
+			y: 6.875d
 		}
 		{
 			dependencies: [
@@ -937,6 +948,7 @@
 			description: [
 				"{eternalcraft.q.colonies.garde.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E50A78EAF45D22A"
 			rewards: [
 				{
@@ -958,8 +970,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.garde.title}"
-			x: 0.0d
-			y: 22.5d
+			x: 22.65d
+			y: 2.731d
 		}
 		{
 			dependencies: [
@@ -989,8 +1001,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.torche.title}"
-			x: 1.75d
-			y: 20.25d
+			x: 24.25d
+			y: 0.206d
 		}
 		{
 			dependencies: [
@@ -1022,8 +1034,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.caserne.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 24.25d
+			y: 2.056d
 		}
 		{
 			dependencies: [
@@ -1053,8 +1065,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.archers.title}"
-			x: 1.75d
-			y: 23.25d
+			x: 24.25d
+			y: 3.906d
 		}
 		{
 			dependencies: [
@@ -1084,8 +1096,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.academie.title}"
-			x: 1.75d
-			y: 24.75d
+			x: 24.25d
+			y: 5.256d
 		}
 		{
 			dependencies: [
@@ -1098,6 +1110,7 @@
 			description: [
 				"{eternalcraft.q.colonies.ville.f}"
 			]
+			hide_dependency_lines: true
 			id: "4D5552457712A4FD"
 			rewards: [
 				{
@@ -1121,8 +1134,8 @@
 				}
 			]
 			title: "{eternalcraft.q.colonies.ville.title}"
-			x: 3.5d
-			y: 22.5d
+			x: 25.85d
+			y: 2.056d
 		}
 	]
 	subtitle: [

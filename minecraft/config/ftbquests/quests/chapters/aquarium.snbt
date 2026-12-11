@@ -1,0 +1,1362 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aquarium"
+	group: "1633EFBEBD05FBDF"
+	icon: "aquaculture:arapaima"
+	id: "1F3FE8E865572838"
+	images: [
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.aquarium.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 2.1d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.aquarium.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 7.65d
+			y: 2.1d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.aquarium.sec2}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 17.25d
+			y: 2.1d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.aquarium.intro.f}"
+				""
+				"{eternalcraft.q.aquarium.intro.i}"
+			]
+			icon: "minecraft:fishing_rod"
+			id: "1A7F8F1A52972D37"
+			rewards: [
+				{
+					id: "396DED891A958F5D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "10C5F332D177D95B"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.aquarium.intro.title}"
+			x: 0.0d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1A7F8F1A52972D37"
+			]
+			description: [
+				"{eternalcraft.q.aquarium.vanille.f}"
+			]
+			id: "16528C6C33701665"
+			rewards: [
+				{
+					id: "639AD1E580B14E81"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "131464DD7563E056"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "73117157BA14C63A"
+					item: "minecraft:cod"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aquarium.vanille.title}"
+			x: 1.6d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"16528C6C33701665"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5EAA82C45B83EDB8"
+			optional: true
+			rewards: [
+				{
+					id: "6A9B787AF8E9A960"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "76B953443E287DB4"
+					item: "minecraft:cod"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"16528C6C33701665"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D3FE30D11CDB987"
+			optional: true
+			rewards: [
+				{
+					id: "3263A3999036F407"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D87F1A0E1D4C7CF"
+					item: "minecraft:salmon"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"16528C6C33701665"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3092EBDA4F9364C6"
+			optional: true
+			rewards: [
+				{
+					id: "1E8B901922C65C0A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "52D9F8980DE4C132"
+					item: "minecraft:tropical_fish"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"16528C6C33701665"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D2E8D2653FC509A"
+			optional: true
+			rewards: [
+				{
+					id: "1D5FC77973643628"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "165DD445C69122FC"
+					item: "minecraft:pufferfish"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"16528C6C33701665"
+			]
+			description: [
+				"{eternalcraft.q.aquarium.aquaculture.f}"
+			]
+			hide_dependency_lines: true
+			id: "1E5CFF817A88A424"
+			rewards: [
+				{
+					id: "1EE91E71A827A6B0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6C5BB64257A0AE53"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "197F4A547223F9BD"
+					item: "aquaculture:tuna"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aquarium.aquaculture.title}"
+			x: 9.1d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "100591DE8A3B22BF"
+			optional: true
+			rewards: [
+				{
+					id: "753A4554FB95BA6E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "121D070CEF26CE3D"
+					item: "aquaculture:atlantic_cod"
+					type: "item"
+				}
+			]
+			x: 10.7d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FC3D6E917C7768F"
+			optional: true
+			rewards: [
+				{
+					id: "1EEFB18B0F870327"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CA84B87EA93B2C2"
+					item: "aquaculture:atlantic_halibut"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B55B75D91CA8DE9"
+			optional: true
+			rewards: [
+				{
+					id: "1B19FC916505CC41"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12F4B0156D64B64E"
+					item: "aquaculture:atlantic_herring"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16558D7498BD65A0"
+			optional: true
+			rewards: [
+				{
+					id: "15B5CF790DA7908A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "297FBD18A516D127"
+					item: "aquaculture:pacific_halibut"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7E7BA8AF62EF366A"
+			optional: true
+			rewards: [
+				{
+					id: "1E0FECD9593C6198"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "109DEC0867E8B2B4"
+					item: "aquaculture:pink_salmon"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18E4E95E7359CAC6"
+			optional: true
+			rewards: [
+				{
+					id: "106CE8045C1360CA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19085B34B7CC56E3"
+					item: "aquaculture:pollock"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "196E56A64BF84987"
+			optional: true
+			rewards: [
+				{
+					id: "69E3D49F009BF40E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "31B64E94D356DE66"
+					item: "aquaculture:blackfish"
+					type: "item"
+				}
+			]
+			x: 10.7d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C9AB4CD8A5FFE11"
+			optional: true
+			rewards: [
+				{
+					id: "11D48FAAC4621B6A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14F41C3059845ED3"
+					item: "aquaculture:red_grouper"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1332436CBD4F2CFF"
+			optional: true
+			rewards: [
+				{
+					id: "5733E4B85A67C84B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C3A1A41F5C65428"
+					item: "aquaculture:tuna"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1BAAF38825CBFC3B"
+			optional: true
+			rewards: [
+				{
+					id: "108A4C845DE701B1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B824C9D34D964D9"
+					item: "aquaculture:bluegill"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "33CED8C99B1C3808"
+			optional: true
+			rewards: [
+				{
+					id: "120117D1B363F94B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "37A06169D7D0A0FD"
+					item: "aquaculture:brown_trout"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B1BEDEBFC8081C8"
+			optional: true
+			rewards: [
+				{
+					id: "11EE809565B8238D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A5637C51072FBEE"
+					item: "aquaculture:rainbow_trout"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B10BADCB6A010F2"
+			optional: true
+			rewards: [
+				{
+					id: "5F33FACCED70086F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BC82F71EAB9CD9B"
+					item: "aquaculture:carp"
+					type: "item"
+				}
+			]
+			x: 10.7d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "44EFE9BF794337AD"
+			optional: true
+			rewards: [
+				{
+					id: "1EC05CFB8B3E6118"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4748112743737244"
+					item: "aquaculture:catfish"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1621B4CD11BB074B"
+			optional: true
+			rewards: [
+				{
+					id: "23128178CD4F82F0"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B625E29E0728AF5"
+					item: "aquaculture:gar"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "390EB4D33289909E"
+			optional: true
+			rewards: [
+				{
+					id: "32B64F91F72EFC8C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CF7DB5A8FEF9E8D"
+					item: "aquaculture:minnow"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "29D77EAB0CB8545C"
+			optional: true
+			rewards: [
+				{
+					id: "1409A5442D8A4A60"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "148DAD213AA1D99E"
+					item: "aquaculture:muskellunge"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7C79A72ECA8AC880"
+			optional: true
+			rewards: [
+				{
+					id: "107880975970719A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "191346F77A021984"
+					item: "aquaculture:perch"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17F2419B1A5EF6DF"
+			optional: true
+			rewards: [
+				{
+					id: "356E1956A6D988D3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "695144F70EABFAD6"
+					item: "aquaculture:smallmouth_bass"
+					type: "item"
+				}
+			]
+			x: 10.7d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "146A1AF5A7B28A1D"
+			optional: true
+			rewards: [
+				{
+					id: "63F2ED71D4E82B6F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14DA1BAF8D5C6C06"
+					item: "aquaculture:arapaima"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10611096CAA152BB"
+			optional: true
+			rewards: [
+				{
+					id: "75913D74B3009CE9"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10FD2CC9765E0F9A"
+					item: "aquaculture:piranha"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1BA3AD62B64056E8"
+			optional: true
+			rewards: [
+				{
+					id: "1D9E7107CD3974CC"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "138C504F936FFF81"
+					item: "aquaculture:tambaqui"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5190ABFF669D8DB1"
+			optional: true
+			rewards: [
+				{
+					id: "1B23A42DC5535A22"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6B58B1B4C0F5BD93"
+					item: "aquaculture:bayad"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "73A89F099FD327CC"
+			optional: true
+			rewards: [
+				{
+					id: "151E1AB12A955390"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "113C628153648580"
+					item: "aquaculture:boulti"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 3.15d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "319F2D4ECC61BB4B"
+			optional: true
+			rewards: [
+				{
+					id: "3CA18A616DB80A7F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7B82BC865C719834"
+					item: "aquaculture:capitaine"
+					type: "item"
+				}
+			]
+			x: 10.7d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FD2CB7AE1F99240"
+			optional: true
+			rewards: [
+				{
+					id: "1EE7E7E13F1E8046"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "48AAC05F9766136C"
+					item: "aquaculture:synodontis"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "143EB78AC10A83B8"
+			optional: true
+			rewards: [
+				{
+					id: "6A22519F51E54B1A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19C492ED681F86B3"
+					item: "aquaculture:brown_shrooma"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "36EA0310B8CC9553"
+			optional: true
+			rewards: [
+				{
+					id: "7B48EAD7A70A2B1F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E462682FB531770"
+					item: "aquaculture:red_shrooma"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "591C602A75A09E7B"
+			optional: true
+			rewards: [
+				{
+					id: "19C7462B73F73CC7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6C2FFD4677C746DA"
+					item: "aquaculture:goldfish"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1988597CCB80593B"
+			optional: true
+			rewards: [
+				{
+					id: "13409E176ED3ECD5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D6CE24CF57A29BE"
+					item: "aquaculture:jellyfish"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"16528C6C33701665"
+			]
+			description: [
+				"{eternalcraft.q.aquarium.rares.f}"
+			]
+			hide_dependency_lines: true
+			id: "39FF7D5678474FB2"
+			rewards: [
+				{
+					id: "3DC81956AFA20695"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14340B657FC72A67"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6E7C5E3642B42BCE"
+					item: "alexsmobs:blobfish"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.aquarium.rares.title}"
+			x: 18.7d
+			y: 2.1d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18B62615498E6830"
+			optional: true
+			rewards: [
+				{
+					id: "1D5DBF04B690A90D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "123E4E0F2BCEA534"
+					item: "upgrade_aquatic:pike"
+					type: "item"
+				}
+			]
+			x: 20.3d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15E6B0573F84A536"
+			optional: true
+			rewards: [
+				{
+					id: "7C2A3A55ABE91DE0"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19A7F0DC50A2F4B1"
+					item: "upgrade_aquatic:perch"
+					type: "item"
+				}
+			]
+			x: 21.35d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14ECC5724EE79268"
+			optional: true
+			rewards: [
+				{
+					id: "30D746BB97E6215E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BCCDDBCD9BE1978"
+					item: "upgrade_aquatic:lionfish"
+					type: "item"
+				}
+			]
+			x: 22.4d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E5BC743E978F995"
+			optional: true
+			rewards: [
+				{
+					id: "1F38DC2393B2080C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13C4C2B6D95F2073"
+					item: "alexsmobs:blobfish"
+					type: "item"
+				}
+			]
+			x: 23.45d
+			y: 1.575d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2137032D53B70F29"
+			optional: true
+			rewards: [
+				{
+					id: "1C2D6F17EEB8A1E6"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DB2690D9A8ED93B"
+					item: "alexsmobs:flying_fish"
+					type: "item"
+				}
+			]
+			x: 20.3d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E6BCE8CCB97FC48"
+			optional: true
+			rewards: [
+				{
+					id: "4FFA55D9844B5FAA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EEFEFD7822BB703"
+					item: "alexsmobs:raw_catfish"
+					type: "item"
+				}
+			]
+			x: 21.35d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"39FF7D5678474FB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2111842B0DB9A66C"
+			optional: true
+			rewards: [
+				{
+					id: "177A796DB05A44F7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11B282D74503BB33"
+					item: "alexsmobs:cosmic_cod"
+					type: "item"
+				}
+			]
+			x: 22.4d
+			y: 2.625d
+		}
+		{
+			dependencies: [
+				"1E5CFF817A88A424"
+				"39FF7D5678474FB2"
+			]
+			description: [
+				"{eternalcraft.q.aquarium.fin.f}"
+			]
+			hide_dependency_lines: true
+			id: "1349D2F46D054D23"
+			rewards: [
+				{
+					id: "1AE24980E61191E2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "26D79E477996E224"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3E5952C5E9FB9F5D"
+					title: "{eternalcraft.txt.54b5978603}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.aquarium.fin.title}"
+			x: 20.3d
+			y: 4.825d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.aquarium.sub}"
+	]
+	title: "{eternalcraft.ch.aquarium.title}"
+}

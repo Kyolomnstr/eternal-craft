@@ -7,37 +7,37 @@
 	id: "46EC7EBAC7805BAE"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peches.sec0}"
 			]
 			image: "eternalcraft:textures/quests/lune_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 4.0d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peches.sec1}"
 			]
 			image: "eternalcraft:textures/quests/lune_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 7.25d
+			width: 1.1d
+			x: 6.1d
+			y: 4.0d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peches.sec2}"
 			]
 			image: "eternalcraft:textures/quests/lune_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.0d
+			width: 1.1d
+			x: 13.65d
+			y: 4.0d
 		}
 	]
 	order_index: 2
@@ -69,7 +69,7 @@
 			]
 			title: "{eternalcraft.q.peches.coeur.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -104,8 +104,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.muscle.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 1.6d
+			y: 2.925d
 		}
 		{
 			dependencies: [
@@ -135,8 +135,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.sang.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 1.6d
+			y: 5.075d
 		}
 		{
 			dependencies: [
@@ -171,8 +171,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.outils_chair.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 2.25d
 		}
 		{
 			dependencies: [
@@ -209,8 +209,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.os.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -244,8 +244,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.boucher.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 3.2d
+			y: 5.075d
 		}
 		{
 			dependencies: [
@@ -279,8 +279,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.devoreur.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 5.075d
 		}
 		{
 			dependencies: [
@@ -289,6 +289,7 @@
 			description: [
 				"{eternalcraft.q.peches.ether.f}"
 			]
+			hide_dependency_lines: true
 			id: "38075696625C326C"
 			rewards: [
 				{
@@ -310,8 +311,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.ether.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 7.55d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -342,8 +343,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.acier_ame.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 9.15d
+			y: 1.725d
 		}
 		{
 			dependencies: [
@@ -375,8 +376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.moteur.title}"
-			x: 3.5d
-			y: 5.75d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -408,8 +409,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.lanterne.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 9.15d
+			y: 4.925d
 		}
 		{
 			dependencies: [
@@ -441,8 +442,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.epee_ether.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 10.75d
+			y: 1.725d
 		}
 		{
 			dependencies: [
@@ -490,8 +491,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.armure.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 10.75d
+			y: 3.45d
 		}
 		{
 			dependencies: [
@@ -523,8 +524,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.urne.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 6.275d
 		}
 		{
 			dependencies: [
@@ -534,6 +535,7 @@
 			description: [
 				"{eternalcraft.q.peches.sept.f}"
 			]
+			hide_dependency_lines: true
 			id: "129EFB8BCD9594BF"
 			rewards: [
 				{
@@ -567,8 +569,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.sept.title}"
-			x: 5.25d
-			y: 7.25d
+			x: 12.35d
+			y: 1.725d
 		}
 		{
 			description: [
@@ -595,8 +597,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.champignon.title}"
-			x: 0.0d
-			y: 13.0d
+			x: 15.1d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -627,8 +629,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.spores.title}"
-			x: 1.75d
-			y: 11.5d
+			x: 16.7d
+			y: 2.65d
 		}
 		{
 			dependencies: [
@@ -660,8 +662,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.couronne.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 16.7d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -694,8 +696,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.roseau.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 16.7d
+			y: 5.35d
 		}
 	]
 	subtitle: [

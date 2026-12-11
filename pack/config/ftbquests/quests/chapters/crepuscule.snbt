@@ -7,48 +7,48 @@
 	id: "1A2DB685F5291DB1"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.crepuscule.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 2.25d
+			width: 1.1d
+			x: -1.45d
+			y: 2.062d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.crepuscule.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.0d
+			width: 1.1d
+			x: 6.1d
+			y: 2.062d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.crepuscule.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.0d
+			width: 1.1d
+			x: 12.05d
+			y: 2.062d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.crepuscule.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 19.5d
+			width: 1.1d
+			x: 21.2d
+			y: 2.062d
 		}
 	]
 	order_index: 3
@@ -80,9 +80,12 @@
 			]
 			title: "{eternalcraft.q.crepuscule.luciole.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 2.062d
 		}
 		{
+			dependencies: [
+				"3D468DD054C805A3"
+			]
 			description: [
 				"{eternalcraft.q.crepuscule.carte_magique.f}"
 				""
@@ -109,10 +112,13 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.carte_magique.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 0.65d
 		}
 		{
+			dependencies: [
+				"3D468DD054C805A3"
+			]
 			description: [
 				"{eternalcraft.q.crepuscule.racine.f}"
 			]
@@ -138,8 +144,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.racine.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 2.125d
 		}
 		{
 			dependencies: [
@@ -170,8 +176,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.bois_fer.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 3.2d
+			y: 2.125d
 		}
 		{
 			dependencies: [
@@ -201,10 +207,13 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.outils_bois_fer.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 4.8d
+			y: 2.125d
 		}
 		{
+			dependencies: [
+				"3D468DD054C805A3"
+			]
 			description: [
 				"{eternalcraft.q.crepuscule.baies_torche.f}"
 			]
@@ -230,8 +239,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.baies_torche.title}"
-			x: 0.0d
-			y: 4.5d
+			x: 1.6d
+			y: 3.475d
 		}
 		{
 			dependencies: [
@@ -263,8 +272,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.table_desassemblage.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 3.2d
+			y: 0.65d
 		}
 		{
 			dependencies: [
@@ -273,6 +282,7 @@
 			description: [
 				"{eternalcraft.q.crepuscule.ecaille.f}"
 			]
+			hide_dependency_lines: true
 			id: "168B288230C9891B"
 			rewards: [
 				{
@@ -297,8 +307,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.ecaille.title}"
-			x: 0.0d
-			y: 8.0d
+			x: 7.55d
+			y: 2.062d
 		}
 		{
 			dependencies: [
@@ -333,8 +343,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.armure_naga.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 9.15d
+			y: 1.387d
 		}
 		{
 			dependencies: [
@@ -366,8 +376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.sceptre_vie.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 2.737d
 		}
 		{
 			dependencies: [
@@ -399,8 +409,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.couronne.title}"
-			x: 3.5d
-			y: 8.0d
+			x: 10.75d
+			y: 2.737d
 		}
 		{
 			dependencies: [
@@ -409,6 +419,7 @@
 			description: [
 				"{eternalcraft.q.crepuscule.meef.f}"
 			]
+			hide_dependency_lines: true
 			id: "1B42D00392120C7D"
 			rewards: [
 				{
@@ -430,8 +441,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.meef.title}"
-			x: 0.0d
-			y: 12.25d
+			x: 13.5d
+			y: 2.062d
 		}
 		{
 			dependencies: [
@@ -463,8 +474,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.pioche_labyrinthe.title}"
-			x: 1.75d
-			y: 11.5d
+			x: 15.1d
+			y: 0.862d
 		}
 		{
 			dependencies: [
@@ -496,8 +507,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.sang_feu.title}"
-			x: 3.5d
-			y: 12.25d
+			x: 16.7d
+			y: 0.862d
 		}
 		{
 			dependencies: [
@@ -530,8 +541,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.lingot_feu.title}"
-			x: 5.25d
-			y: 13.0d
+			x: 18.3d
+			y: 0.862d
 		}
 		{
 			dependencies: [
@@ -563,16 +574,18 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.armure_feu.title}"
-			x: 7.0d
-			y: 13.0d
+			x: 19.9d
+			y: 0.862d
 		}
 		{
 			dependencies: [
+				"1B42D00392120C7D"
 				"28DC330AE0D1F0AE"
 			]
 			description: [
 				"{eternalcraft.q.crepuscule.fourrure.f}"
 			]
+			hide_dependency_lines: true
 			id: "5088657E27C886C0"
 			rewards: [
 				{
@@ -595,8 +608,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.fourrure.title}"
-			x: 0.0d
-			y: 13.75d
+			x: 15.1d
+			y: 3.263d
 		}
 		{
 			dependencies: [
@@ -626,8 +639,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.armure_arctique.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 16.7d
+			y: 2.462d
 		}
 		{
 			dependencies: [
@@ -659,8 +672,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.fourrure_alpha.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 16.7d
+			y: 4.062d
 		}
 		{
 			dependencies: [
@@ -674,26 +687,33 @@
 				{
 					id: "32B1C51B759FE1F2"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "1A0EBF342578DF8E"
-					table_id: 1410957008786808058L
+					table_id: 5990497685062925435L
 					type: "random"
 				}
 			]
-			shape: "octagon"
-			size: 1.25d
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
+					entity: "twilightforest:snow_queen"
+					icon: "twilightforest:ice_bomb"
 					id: "1C3F9919F62CCCD3"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1755B47F748628AB"
 					item: "twilightforest:ice_bomb"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.bombe_glace.title}"
-			x: 3.5d
-			y: 13.75d
+			x: 18.3d
+			y: 4.062d
 		}
 		{
 			dependencies: [
@@ -702,6 +722,7 @@
 			description: [
 				"{eternalcraft.q.crepuscule.feuille_acier.f}"
 			]
+			hide_dependency_lines: true
 			id: "13231155B4E1E222"
 			rewards: [
 				{
@@ -724,15 +745,53 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.feuille_acier.title}"
-			x: 0.0d
-			y: 17.25d
+			x: 22.65d
+			y: 2.062d
 		}
 		{
 			dependencies: [
-				"28DC330AE0D1F0AE"
+				"13231155B4E1E222"
+				"75A572C7446C7A7F"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.metal_chevalier.f}"
+			]
+			hide_dependency_lines: true
+			id: "1CF39AE44FEA2307"
+			rewards: [
+				{
+					id: "178CE276D602BFCA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1695D3647B40EEB0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "141A386AAC25CEC7"
+					item: "twilightforest:knightmetal_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.metal_chevalier.title}"
+			x: 24.25d
+			y: 0.925d
+		}
+		{
+			dependencies: [
+				"1CF39AE44FEA2307"
 			]
 			description: [
 				"{eternalcraft.q.crepuscule.carminite.f}"
+				""
+				"{eternalcraft.q.crepuscule.carminite.i}"
 			]
 			id: "54CA72B929F25353"
 			rewards: [
@@ -756,8 +815,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.carminite.title}"
-			x: 0.0d
-			y: 18.75d
+			x: 25.85d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -789,42 +848,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.larmes_feu.title}"
-			x: 1.75d
-			y: 18.75d
-		}
-		{
-			dependencies: [
-				"75A572C7446C7A7F"
-			]
-			description: [
-				"{eternalcraft.q.crepuscule.metal_chevalier.f}"
-			]
-			id: "1CF39AE44FEA2307"
-			rewards: [
-				{
-					id: "178CE276D602BFCA"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1695D3647B40EEB0"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "octagon"
-			size: 1.25d
-			tasks: [
-				{
-					count: 8L
-					id: "141A386AAC25CEC7"
-					item: "twilightforest:knightmetal_ingot"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.crepuscule.metal_chevalier.title}"
-			x: 0.0d
-			y: 20.25d
+			x: 27.45d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -854,16 +879,18 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.bloc_chaine.title}"
-			x: 1.75d
-			y: 20.25d
+			x: 25.85d
+			y: 1.85d
 		}
 		{
 			dependencies: [
+				"13231155B4E1E222"
 				"1A6605EC04FE99DB"
 			]
 			description: [
 				"{eternalcraft.q.crepuscule.trophee_hydre.f}"
 			]
+			hide_dependency_lines: true
 			id: "5811C24AED533C46"
 			optional: true
 			rewards: [
@@ -887,8 +914,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.trophee_hydre.title}"
-			x: 0.0d
-			y: 21.75d
+			x: 24.25d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -901,6 +928,7 @@
 			description: [
 				"{eternalcraft.q.crepuscule.forteresse_finale.f}"
 			]
+			hide_dependency_lines: true
 			id: "17BBC6D511B6935B"
 			rewards: [
 				{
@@ -924,8 +952,8 @@
 				}
 			]
 			title: "{eternalcraft.q.crepuscule.forteresse_finale.title}"
-			x: 3.5d
-			y: 19.5d
+			x: 29.05d
+			y: 0.0d
 		}
 	]
 	subtitle: [

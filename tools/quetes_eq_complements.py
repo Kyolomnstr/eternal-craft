@@ -33,7 +33,7 @@ def biomes(M):
         "Avec du sirop, évidemment.", "With syrup, obviously.", opt=True)
     c.a("escargot", "La coquille d'escargot", "The Snail Shell", "autumnity:snail_shell_chestplate", "erable", 1,
         "Les escargots des forêts d'automne laissent une coquille solide.", "Autumn forest snails leave a sturdy shell.", opt=True)
-    c.a("desert", "Le désert d'Atmospheric", "Atmospheric's Desert", ["atmospheric:aloe_vera", "atmospheric:barrel_cactus"], (), 1,
+    c.a("desert", "Le désert d'Atmospheric", "Atmospheric's Desert", ["atmospheric:aloe_kernels", "atmospheric:barrel_cactus"], (), 1,
         "Atmospheric : déserts rouges, forêts tropicales, dunes. L'aloe soigne les coups de soleil.",
         "Atmospheric: red deserts, rainforests, dunes. Aloe soothes sunburn.")
     c.a("fruit_dragon", "Le fruit du dragon", "Dragon Fruit", "atmospheric:dragon_fruit", "desert", 1,
@@ -51,7 +51,7 @@ def biomes(M):
         "Une créature de cristal que l'on peut apprivoiser, et qui voit pour toi.", "A crystal creature you can tame, and that sees for you.", opt=True)
     c.a("lampe", "La lampe de lumière", "The Lumiere Lamp", "galosphere:lumiere_lamp", "allurite", 1,
         "Une lumière dorée pour les galeries.", "A golden light for the tunnels.", opt=True)
-    c.a("marbre", "Le marbre et le travertin", "Marble and Travertine", [("yungscavebiomes:marble", 16), ("yungscavebiomes:travertine", 16)], (), 1,
+    c.a("marbre", "Le grès ancien", "Ancient Sandstone", [("yungscavebiomes:ancient_sandstone", 16), ("yungscavebiomes:ice_sheet", 4)], (), 1,
         "YUNG's Cave Biomes : déserts souterrains, grottes de glace et de calcaire.", "YUNG's Cave Biomes: underground deserts, ice and limestone caves.")
     c.a("peche_epineuse", "La pêche épineuse", "The Prickly Peach", "yungscavebiomes:prickly_peach", "marbre", 1,
         "Un fruit qui pousse sur des cactus souterrains.", "A fruit that grows on underground cacti.", opt=True)
@@ -72,7 +72,7 @@ def _ferme(M, c):
         "Bonbons gélatineux et puddings brûlants.", "Jelly sweets and scorching puddings.", opt=True)
     c.a("mais", "Le maïs de la récolte hantée", "Haunted Harvest Corn", [("hauntedharvest:corn", 8), "hauntedharvest:popcorn"], "planche", 1,
         "Haunted Harvest : du maïs, du pop-corn, et des bonbons pour la nuit d'Halloween.", "Haunted Harvest: corn, popcorn, and sweets for Halloween night.", opt=True)
-    c.a("bonbons", "Le sac de bonbons", "The Candy Bag", "hauntedharvest:candy_bag", "mais", 1,
+    c.a("bonbons", "Le sac de bonbons", "The Candy Bag", "hauntedharvest:paper_bag", "mais", 1,
         "Le soir d'Halloween, les villageois en donnent.", "On Halloween night, villagers hand some out.", opt=True)
 
 
@@ -84,7 +84,7 @@ def _deco(M, c):
         "Hearth and Home : de quoi rendre une maison chaleureuse.", "Hearth and Home: everything to make a house cosy.")
     c.a("scierie_bois", "La scierie de Woodworks", "The Woodworks Sawmill", "woodworks:sawmill", (), 1,
         "Le bois coupé à la bonne forme, sans gaspiller.", "Wood cut to the right shape, without waste.")
-    c.a("lanternes", "Lanternes et plaques", "Lanterns and Plaques", ["suppsquared:copper_lantern", "suppsquared:item_shelf"], (), 1,
+    c.a("lanternes", "Lanternes et plaques", "Lanterns and Plaques", ["suppsquared:copper_lantern", "suppsquared:item_shelf_dark_oak"], (), 1,
         "Supplementaries Squared : encore plus de petits objets de déco.", "Supplementaries Squared: even more little decorations.", opt=True)
     c.a("musique", "Un instrument de musique", "A Musical Instrument", ["xercamusic:guitar", "xercamusic:music_sheet"], (), 1,
         "Joue un air pour tes amis. Ou contre eux.", "Play a tune for your friends. Or against them.", opt=True)

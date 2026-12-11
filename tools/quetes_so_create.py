@@ -299,7 +299,7 @@ def create_extras(M):
         "Copycats+ : pentes, escaliers, poutres... Tout peut imiter tout.", "Copycats+: slopes, stairs, beams... Anything can mimic anything.")
     c.a("ciseau", "Le burin de Create", "Rechiseled: Create", "rechiseledcreate:mechanical_chisel", "imitateurs", 1,
         "Des centaines de variantes de blocs, taillées à la machine.", "Hundreds of block variants, cut by machine.", opt=True)
-    c.a("teinture", "Teintures en seau", "Dye Buckets", "create_dragons_plus:dye_bucket", "imitateurs", 1,
+    c.a("teinture", "Teintures en seau", "Dye Buckets", "create_dragons_plus:blue_dye_bucket", "imitateurs", 1,
         "Create Dragons Plus : la teinture devient liquide, pour colorer en masse.", "Create Dragons Plus: dye becomes liquid, for colouring in bulk.", opt=True)
     c.a("propagateur", "Le roulement propagateur", "The Propagator Bearing", "create_interactive:propagator_bearing", "imitateurs", 1,
         "Create Interactive : les machines qui bougent deviennent des navires que tu peux arpenter.",
@@ -384,9 +384,9 @@ def airs(M):
         "Clockwork adds wings, propellers and mechanisms for big ships.")
     c.a("aile", "Des ailes", "Wings", ("vs_clockwork:wing", 4), "clockwork", 1,
         "Pour planer au lieu de flotter.", "To glide instead of float.")
-    c.a("helice", "L'hélice", "The Propeller", ["vs_clockwork:propeller_bearing", ("vs_clockwork:propeller_blade", 4)], "clockwork", 1,
+    c.a("helice", "L'hélice", "The Propeller", ["vs_clockwork:brass_propeller_bearing", ("vs_clockwork:propeller_blade", 4)], "clockwork", 1,
         "La rotation de Create devient poussée.", "Create rotation becomes thrust.")
-    c.a("volets", "Les volets", "Flaps", ["vs_clockwork:flap_bearing", ("vs_clockwork:flap", 2)], "aile", 1,
+    c.a("volets", "Les volets", "Flaps", ["vs_clockwork:andesite_flap_bearing", ("vs_clockwork:flap", 2)], "aile", 1,
         "Pour tourner, monter et descendre.", "To turn, climb and dive.")
     c.a("gaz", "Le gaz chaud", "Hot Gas", ["vs_clockwork:gas_heater", ("vs_clockwork:balloon_casing", 8)], "clockwork", 1,
         "Un ballon rempli de gaz chaud porte bien plus lourd.", "A balloon full of hot gas carries much more weight.")

@@ -7,59 +7,59 @@
 	id: "32F4545024F13413"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ae2.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 2.25d
+			width: 1.1d
+			x: -1.45d
+			y: 4.419d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ae2.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 10.25d
+			width: 1.1d
+			x: 4.5d
+			y: 4.419d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ae2.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 17.5d
+			width: 1.1d
+			x: 15.25d
+			y: 4.419d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ae2.sec3}"
 			]
 			image: "eternalcraft:textures/quests/soleil_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 24.0d
+			width: 1.1d
+			x: 24.4d
+			y: 4.419d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.ae2.sec4}"
 			]
 			image: "eternalcraft:textures/quests/soleil_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 32.75d
+			width: 1.1d
+			x: -1.45d
+			y: 19.7d
 		}
 	]
 	order_index: 1
@@ -94,7 +94,7 @@
 			]
 			title: "{eternalcraft.q.ae2.certus.title}"
 			x: 0.0d
-			y: 2.25d
+			y: 4.419d
 		}
 		{
 			dependencies: [
@@ -127,8 +127,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.meteorite.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 1.6d
+			y: 2.025d
 		}
 		{
 			dependencies: [
@@ -160,8 +160,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.accelerateur.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -191,8 +191,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.chargeur.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 1.6d
+			y: 4.05d
 		}
 		{
 			dependencies: [
@@ -223,8 +223,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.fluix.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 4.725d
 		}
 		{
 			dependencies: [
@@ -258,8 +258,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.inscripteur.title}"
-			x: 1.75d
-			y: 3.75d
+			x: 1.6d
+			y: 6.812d
 		}
 		{
 			dependencies: [
@@ -290,8 +290,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.silicium.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 3.2d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -333,8 +333,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.processeurs.title}"
-			x: 3.5d
-			y: 4.5d
+			x: 3.2d
+			y: 7.55d
 		}
 		{
 			dependencies: [
@@ -343,6 +343,7 @@
 			description: [
 				"{eternalcraft.q.ae2.cable.f}"
 			]
+			hide_dependency_lines: true
 			id: "15768A81EFC1E3AD"
 			rewards: [
 				{
@@ -365,8 +366,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.cable.title}"
-			x: 0.0d
-			y: 9.5d
+			x: 5.95d
+			y: 4.419d
 		}
 		{
 			dependencies: [
@@ -401,8 +402,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.energie_ae.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 7.55d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -412,6 +413,7 @@
 			description: [
 				"{eternalcraft.q.ae2.terminal.f}"
 			]
+			hide_dependency_lines: true
 			id: "12967E589692A5C0"
 			rewards: [
 				{
@@ -433,16 +435,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.terminal.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 7.55d
+			y: 1.35d
 		}
 		{
 			dependencies: [
+				"15768A81EFC1E3AD"
 				"1BE5E4EFD3DFF2EA"
 			]
 			description: [
 				"{eternalcraft.q.ae2.lecteur.f}"
 			]
+			hide_dependency_lines: true
 			id: "119A9D9037125C6C"
 			rewards: [
 				{
@@ -464,8 +468,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.lecteur.title}"
-			x: 0.0d
-			y: 11.0d
+			x: 7.55d
+			y: 8.837d
 		}
 		{
 			dependencies: [
@@ -495,8 +499,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.cellule.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 9.15d
+			y: 8.837d
 		}
 		{
 			dependencies: [
@@ -529,8 +533,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.reseau.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 10.75d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -559,8 +563,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.canaux.title}"
-			x: 5.25d
-			y: 7.25d
+			x: 12.35d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -592,8 +596,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.controleur.title}"
-			x: 5.25d
-			y: 8.75d
+			x: 12.35d
+			y: 4.05d
 		}
 		{
 			dependencies: [
@@ -624,8 +628,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.dense.title}"
-			x: 7.0d
-			y: 8.0d
+			x: 13.95d
+			y: 4.05d
 		}
 		{
 			dependencies: [
@@ -655,8 +659,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.terminal_craft.title}"
-			x: 5.25d
-			y: 10.25d
+			x: 12.35d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -691,8 +695,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.bus.title}"
-			x: 5.25d
-			y: 11.75d
+			x: 12.35d
+			y: 8.1d
 		}
 		{
 			dependencies: [
@@ -722,8 +726,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.bus_stockage.title}"
-			x: 7.0d
-			y: 9.5d
+			x: 13.95d
+			y: 6.75d
 		}
 		{
 			dependencies: [
@@ -758,8 +762,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.cartes.title}"
-			x: 7.0d
-			y: 11.0d
+			x: 13.95d
+			y: 8.1d
 		}
 		{
 			dependencies: [
@@ -791,8 +795,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.emetteur.title}"
-			x: 7.0d
-			y: 12.5d
+			x: 13.95d
+			y: 9.45d
 		}
 		{
 			dependencies: [
@@ -822,8 +826,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.fluides_ae.title}"
-			x: 3.5d
-			y: 10.25d
+			x: 10.75d
+			y: 10.8d
 		}
 		{
 			dependencies: [
@@ -855,8 +859,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.cellule_64k.title}"
-			x: 3.5d
-			y: 11.75d
+			x: 10.75d
+			y: 12.275d
 		}
 		{
 			dependencies: [
@@ -888,8 +892,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.cellule_256k.title}"
-			x: 5.25d
-			y: 13.25d
+			x: 12.35d
+			y: 12.275d
 		}
 		{
 			dependencies: [
@@ -898,6 +902,7 @@
 			description: [
 				"{eternalcraft.q.ae2.assembleur.f}"
 			]
+			hide_dependency_lines: true
 			id: "71CFCAD4AA35739E"
 			rewards: [
 				{
@@ -932,8 +937,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.assembleur.title}"
-			x: 0.0d
-			y: 17.5d
+			x: 16.7d
+			y: 4.419d
 		}
 		{
 			dependencies: [
@@ -963,8 +968,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.encodage.title}"
-			x: 1.75d
-			y: 16.0d
+			x: 18.3d
+			y: 2.162d
 		}
 		{
 			dependencies: [
@@ -994,8 +999,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.interface.title}"
-			x: 1.75d
-			y: 17.5d
+			x: 18.3d
+			y: 3.512d
 		}
 		{
 			dependencies: [
@@ -1032,8 +1037,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.cpu.title}"
-			x: 1.75d
-			y: 19.0d
+			x: 18.3d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -1063,8 +1068,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.stockage_cpu.title}"
-			x: 3.5d
-			y: 16.75d
+			x: 19.9d
+			y: 4.862d
 		}
 		{
 			dependencies: [
@@ -1096,8 +1101,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.autocraft.title}"
-			x: 3.5d
-			y: 18.25d
+			x: 19.9d
+			y: 8.487d
 		}
 		{
 			dependencies: [
@@ -1127,8 +1132,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.acces_schemas.title}"
-			x: 5.25d
-			y: 16.0d
+			x: 21.5d
+			y: 6.213d
 		}
 		{
 			dependencies: [
@@ -1160,8 +1165,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.sans_fil.title}"
-			x: 5.25d
-			y: 17.5d
+			x: 21.5d
+			y: 8.3d
 		}
 		{
 			dependencies: [
@@ -1191,8 +1196,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.point_acces.title}"
-			x: 7.0d
-			y: 16.75d
+			x: 23.1d
+			y: 7.562d
 		}
 		{
 			dependencies: [
@@ -1225,8 +1230,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.universel.title}"
-			x: 7.0d
-			y: 18.25d
+			x: 23.1d
+			y: 9.037d
 		}
 		{
 			dependencies: [
@@ -1258,8 +1263,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.singularite.title}"
-			x: 5.25d
-			y: 19.0d
+			x: 21.5d
+			y: 10.762d
 		}
 		{
 			dependencies: [
@@ -1268,6 +1273,7 @@
 			description: [
 				"{eternalcraft.q.ae2.quantique.f}"
 			]
+			hide_dependency_lines: true
 			id: "69068735946A5C44"
 			rewards: [
 				{
@@ -1303,16 +1309,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.quantique.title}"
-			x: 0.0d
-			y: 21.75d
+			x: 25.85d
+			y: 4.419d
 		}
 		{
 			dependencies: [
+				"69068735946A5C44"
 				"331A34086B9DBBFB"
 			]
 			description: [
 				"{eternalcraft.q.ae2.tunnel.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E7084296954D062"
 			rewards: [
 				{
@@ -1335,8 +1343,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.tunnel.title}"
-			x: 0.0d
-			y: 23.25d
+			x: 27.45d
+			y: 2.269d
 		}
 		{
 			dependencies: [
@@ -1380,16 +1388,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.spatial.title}"
-			x: 1.75d
-			y: 24.0d
+			x: 27.45d
+			y: 3.744d
 		}
 		{
 			dependencies: [
+				"69068735946A5C44"
 				"581FB90CC5F06978"
 			]
 			description: [
 				"{eternalcraft.q.ae2.plans.f}"
 			]
+			hide_dependency_lines: true
 			id: "3249A93BF11A2DEC"
 			optional: true
 			rewards: [
@@ -1418,16 +1428,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.plans.title}"
-			x: 0.0d
-			y: 24.75d
+			x: 27.45d
+			y: 5.219d
 		}
 		{
 			dependencies: [
+				"69068735946A5C44"
 				"1BE5E4EFD3DFF2EA"
 			]
 			description: [
 				"{eternalcraft.q.ae2.canon_matiere.f}"
 			]
+			hide_dependency_lines: true
 			id: "157135A99668CE93"
 			optional: true
 			rewards: [
@@ -1451,8 +1463,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.canon_matiere.title}"
-			x: 0.0d
-			y: 26.25d
+			x: 27.45d
+			y: 6.569d
 		}
 		{
 			dependencies: [
@@ -1461,6 +1473,7 @@
 			description: [
 				"{eternalcraft.q.ae2.mega.f}"
 			]
+			hide_dependency_lines: true
 			id: "16DBC0D3B8316416"
 			rewards: [
 				{
@@ -1490,7 +1503,7 @@
 			]
 			title: "{eternalcraft.q.ae2.mega.title}"
 			x: 0.0d
-			y: 29.0d
+			y: 19.7d
 		}
 		{
 			dependencies: [
@@ -1522,16 +1535,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.mega_cpu.title}"
-			x: 1.75d
-			y: 30.5d
+			x: 1.6d
+			y: 15.525d
 		}
 		{
 			dependencies: [
+				"16DBC0D3B8316416"
 				"5A58857FD0D63BB0"
 			]
 			description: [
 				"{eternalcraft.q.ae2.ex_fournisseur.f}"
 			]
+			hide_dependency_lines: true
 			id: "1FCEAB2EE441635C"
 			rewards: [
 				{
@@ -1558,8 +1573,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.ex_fournisseur.title}"
-			x: 0.0d
-			y: 30.5d
+			x: 1.6d
+			y: 17.613d
 		}
 		{
 			dependencies: [
@@ -1592,8 +1607,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.connecteur.title}"
-			x: 1.75d
-			y: 32.0d
+			x: 3.2d
+			y: 16.875d
 		}
 		{
 			dependencies: [
@@ -1627,16 +1642,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.matrice.title}"
-			x: 1.75d
-			y: 33.5d
+			x: 3.2d
+			y: 18.35d
 		}
 		{
 			dependencies: [
+				"16DBC0D3B8316416"
 				"1A536F9C8CA1263A"
 			]
 			description: [
 				"{eternalcraft.q.ae2.disques.f}"
 			]
+			hide_dependency_lines: true
 			id: "10C81C6CD979499F"
 			optional: true
 			rewards: [
@@ -1660,8 +1677,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.disques.title}"
-			x: 0.0d
-			y: 32.0d
+			x: 1.6d
+			y: 19.825d
 		}
 		{
 			dependencies: [
@@ -1694,16 +1711,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.mega_disques.title}"
-			x: 1.75d
-			y: 35.0d
+			x: 3.2d
+			y: 19.825d
 		}
 		{
 			dependencies: [
+				"16DBC0D3B8316416"
 				"763565B718229DCD"
 			]
 			description: [
 				"{eternalcraft.q.ae2.chimique.f}"
 			]
+			hide_dependency_lines: true
 			id: "18F9C1C46774F7BA"
 			optional: true
 			rewards: [
@@ -1727,16 +1746,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.chimique.title}"
-			x: 0.0d
-			y: 33.5d
+			x: 1.6d
+			y: 21.175d
 		}
 		{
 			dependencies: [
+				"16DBC0D3B8316416"
 				"763565B718229DCD"
 			]
 			description: [
 				"{eternalcraft.q.ae2.source_ae.f}"
 			]
+			hide_dependency_lines: true
 			id: "16909248A029E1B2"
 			optional: true
 			rewards: [
@@ -1760,16 +1781,18 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.source_ae.title}"
-			x: 0.0d
-			y: 35.0d
+			x: 1.6d
+			y: 22.525d
 		}
 		{
 			dependencies: [
+				"16DBC0D3B8316416"
 				"763565B718229DCD"
 			]
 			description: [
 				"{eternalcraft.q.ae2.mana_ae.f}"
 			]
+			hide_dependency_lines: true
 			id: "2658C2EE923DBB3D"
 			optional: true
 			rewards: [
@@ -1793,8 +1816,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ae2.mana_ae.title}"
-			x: 0.0d
-			y: 36.5d
+			x: 1.6d
+			y: 23.875d
 		}
 	]
 	subtitle: [

@@ -7,59 +7,59 @@
 	id: "60F966B747FB135A"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.usines.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 3.625d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.usines.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.75d
+			width: 1.1d
+			x: 4.5d
+			y: 3.625d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.usines.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 16.75d
+			width: 1.1d
+			x: 10.45d
+			y: 3.625d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.usines.sec3}"
 			]
 			image: "eternalcraft:textures/quests/soleil_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 22.5d
+			width: 1.1d
+			x: 19.6d
+			y: 3.625d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.usines.sec4}"
 			]
 			image: "eternalcraft:textures/quests/soleil_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 29.75d
+			width: 1.1d
+			x: -1.45d
+			y: 14.188d
 		}
 	]
 	order_index: 1
@@ -93,7 +93,7 @@
 			]
 			title: "{eternalcraft.q.usines.bruleur.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 3.625d
 		}
 		{
 			dependencies: [
@@ -123,10 +123,13 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.gateau.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 1.6d
+			y: 1.475d
 		}
 		{
+			dependencies: [
+				"1B923F8706CD01DB"
+			]
 			description: [
 				"{eternalcraft.q.usines.remplisseur.f}"
 			]
@@ -156,10 +159,13 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.remplisseur.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 2.825d
 		}
 		{
+			dependencies: [
+				"1B923F8706CD01DB"
+			]
 			description: [
 				"{eternalcraft.q.usines.broyeur.f}"
 			]
@@ -187,8 +193,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.broyeur.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 4.3d
 		}
 		{
 			dependencies: [
@@ -228,8 +234,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.vapeur.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 1.6d
+			y: 5.775d
 		}
 		{
 			dependencies: [
@@ -261,8 +267,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.sifflet.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 5.775d
 		}
 		{
 			description: [
@@ -289,8 +295,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.deployeur.title}"
-			x: 0.0d
-			y: 8.0d
+			x: 5.95d
+			y: 3.625d
 		}
 		{
 			dependencies: [
@@ -322,8 +328,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.bras.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 7.55d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -356,8 +362,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.assembleur.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 7.55d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -367,6 +373,7 @@
 			description: [
 				"{eternalcraft.q.usines.sequence.f}"
 			]
+			hide_dependency_lines: true
 			id: "58BAF184302D0ED1"
 			rewards: [
 				{
@@ -388,8 +395,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.sequence.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 7.55d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -419,8 +426,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.ejecteur.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 7.55d
+			y: 4.425d
 		}
 		{
 			dependencies: [
@@ -450,8 +457,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.trancheur.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 7.55d
+			y: 5.775d
 		}
 		{
 			dependencies: [
@@ -483,16 +490,18 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.arroseur.title}"
-			x: 3.5d
-			y: 9.5d
+			x: 9.15d
+			y: 5.775d
 		}
 		{
 			dependencies: [
+				"7662B41594B4A1A8"
 				"49EC5847C1B5D719"
 			]
 			description: [
 				"{eternalcraft.q.usines.enchantement.f}"
 			]
+			hide_dependency_lines: true
 			id: "1669956164156C7F"
 			rewards: [
 				{
@@ -516,8 +525,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.enchantement.title}"
-			x: 0.0d
-			y: 9.5d
+			x: 7.55d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -555,8 +564,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.canon.title}"
-			x: 3.5d
-			y: 8.0d
+			x: 9.15d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -567,6 +576,7 @@
 				""
 				"{eternalcraft.q.usines.entonnoir_laiton.i}"
 			]
+			hide_dependency_lines: true
 			id: "4C0CB5D139C668A9"
 			rewards: [
 				{
@@ -595,8 +605,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.entonnoir_laiton.title}"
-			x: 0.0d
-			y: 16.75d
+			x: 11.9d
+			y: 3.625d
 		}
 		{
 			dependencies: [
@@ -631,8 +641,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.filtres.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 13.5d
+			y: 1.262d
 		}
 		{
 			dependencies: [
@@ -668,8 +678,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.goulotte.title}"
-			x: 1.75d
-			y: 16.0d
+			x: 13.5d
+			y: 2.612d
 		}
 		{
 			dependencies: [
@@ -700,8 +710,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.lien.title}"
-			x: 1.75d
-			y: 17.5d
+			x: 13.5d
+			y: 3.962d
 		}
 		{
 			dependencies: [
@@ -737,8 +747,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.affichage.title}"
-			x: 3.5d
-			y: 16.0d
+			x: 15.1d
+			y: 3.962d
 		}
 		{
 			dependencies: [
@@ -769,8 +779,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.coffre_fort.title}"
-			x: 1.75d
-			y: 19.0d
+			x: 13.5d
+			y: 5.988d
 		}
 		{
 			dependencies: [
@@ -809,8 +819,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.colis.title}"
-			x: 3.5d
-			y: 17.5d
+			x: 15.1d
+			y: 5.988d
 		}
 		{
 			dependencies: [
@@ -841,8 +851,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.convoyeur.title}"
-			x: 5.25d
-			y: 16.0d
+			x: 16.7d
+			y: 5.312d
 		}
 		{
 			dependencies: [
@@ -879,8 +889,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.stock.title}"
-			x: 5.25d
-			y: 17.5d
+			x: 16.7d
+			y: 6.662d
 		}
 		{
 			dependencies: [
@@ -913,8 +923,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.jauge_usine.title}"
-			x: 7.0d
-			y: 16.75d
+			x: 18.3d
+			y: 6.662d
 		}
 		{
 			dependencies: [
@@ -923,6 +933,7 @@
 			description: [
 				"{eternalcraft.q.usines.moteur.f}"
 			]
+			hide_dependency_lines: true
 			id: "179568E2FF6D1007"
 			rewards: [
 				{
@@ -951,8 +962,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.moteur.title}"
-			x: 0.0d
-			y: 22.5d
+			x: 21.05d
+			y: 3.625d
 		}
 		{
 			dependencies: [
@@ -982,8 +993,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.laminoir.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 22.65d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -1019,8 +1030,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.fils.title}"
-			x: 3.5d
-			y: 22.5d
+			x: 24.25d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -1050,8 +1061,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.accumulateur.title}"
-			x: 5.25d
-			y: 22.5d
+			x: 25.85d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -1081,8 +1092,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.tesla.title}"
-			x: 7.0d
-			y: 22.5d
+			x: 27.45d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -1114,8 +1125,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.bioethanol.title}"
-			x: 1.75d
-			y: 23.25d
+			x: 22.65d
+			y: 4.3d
 		}
 		{
 			dependencies: [
@@ -1124,6 +1135,7 @@
 			description: [
 				"{eternalcraft.q.usines.schema.f}"
 			]
+			hide_dependency_lines: true
 			id: "4BF3BBC8B8F6651D"
 			rewards: [
 				{
@@ -1146,7 +1158,7 @@
 			]
 			title: "{eternalcraft.q.usines.schema.title}"
 			x: 0.0d
-			y: 28.25d
+			y: 14.188d
 		}
 		{
 			dependencies: [
@@ -1183,16 +1195,18 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.schematicannon.title}"
-			x: 1.75d
-			y: 26.0d
+			x: 1.6d
+			y: 10.5d
 		}
 		{
 			dependencies: [
+				"4BF3BBC8B8F6651D"
 				"58BAF184302D0ED1"
 			]
 			description: [
 				"{eternalcraft.q.usines.scaphandre.f}"
 			]
+			hide_dependency_lines: true
 			id: "1E7E9293625D98B8"
 			rewards: [
 				{
@@ -1219,8 +1233,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.scaphandre.title}"
-			x: 0.0d
-			y: 29.75d
+			x: 1.6d
+			y: 13.387d
 		}
 		{
 			dependencies: [
@@ -1250,8 +1264,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.grappin.title}"
-			x: 1.75d
-			y: 29.0d
+			x: 3.2d
+			y: 11.975d
 		}
 		{
 			dependencies: [
@@ -1283,8 +1297,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.patates.title}"
-			x: 1.75d
-			y: 30.5d
+			x: 3.2d
+			y: 13.325d
 		}
 		{
 			dependencies: [
@@ -1316,8 +1330,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.symetrie.title}"
-			x: 1.75d
-			y: 27.5d
+			x: 1.6d
+			y: 16.275d
 		}
 		{
 			dependencies: [
@@ -1349,11 +1363,12 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.dos_netherite.title}"
-			x: 1.75d
-			y: 32.0d
+			x: 3.2d
+			y: 14.8d
 		}
 		{
 			dependencies: [
+				"4BF3BBC8B8F6651D"
 				"1D83AE9190AE3D72"
 				"1613CCF4FDD07B75"
 				"179568E2FF6D1007"
@@ -1361,6 +1376,7 @@
 			description: [
 				"{eternalcraft.q.usines.usine.f}"
 			]
+			hide_dependency_lines: true
 			id: "1C1F7D7C8310DFB9"
 			rewards: [
 				{
@@ -1384,8 +1400,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.usine.title}"
-			x: 0.0d
-			y: 31.25d
+			x: 1.6d
+			y: 17.875d
 		}
 		{
 			dependencies: [
@@ -1424,8 +1440,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.radiance.title}"
-			x: 1.75d
-			y: 33.5d
+			x: 3.2d
+			y: 17.875d
 		}
 	]
 	subtitle: [

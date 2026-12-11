@@ -7,26 +7,26 @@
 	id: "164F614F36047AE4"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 3.138d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.75d
+			width: 1.1d
+			x: 6.1d
+			y: 3.138d
 		}
 	]
 	order_index: 5
@@ -60,7 +60,7 @@
 			]
 			title: "{eternalcraft.q.undergarden.catalyseur.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -91,8 +91,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.pierre_profonde.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 1.788d
 		}
 		{
 			dependencies: [
@@ -132,8 +132,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.champignons.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -164,8 +164,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.baies.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 1.6d
+			y: 4.488d
 		}
 		{
 			dependencies: [
@@ -195,8 +195,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.fronde.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 3.2d
+			y: 4.488d
 		}
 		{
 			dependencies: [
@@ -226,8 +226,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.courge.title}"
-			x: 3.5d
-			y: 0.75d
+			x: 3.2d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -259,8 +259,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.tarte.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -269,6 +269,7 @@
 			description: [
 				"{eternalcraft.q.undergarden.cloggrum.f}"
 			]
+			hide_dependency_lines: true
 			id: "7B893469E97C44E8"
 			rewards: [
 				{
@@ -291,8 +292,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.cloggrum.title}"
-			x: 0.0d
-			y: 8.75d
+			x: 7.55d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -322,8 +323,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.armure_cloggrum.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 9.15d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -353,8 +354,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.bouclier.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 9.15d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -387,8 +388,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.froststeel.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -421,8 +422,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.utheric.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 9.15d
+			y: 4.8d
 		}
 		{
 			dependencies: [
@@ -453,8 +454,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.regalium.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 9.15d
+			y: 6.275d
 		}
 		{
 			dependencies: [
@@ -488,8 +489,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.oublie.title}"
-			x: 3.5d
-			y: 9.5d
+			x: 10.75d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -521,8 +522,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.hache_oubliee.title}"
-			x: 5.25d
-			y: 8.75d
+			x: 12.35d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -554,8 +555,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.masticateur.title}"
-			x: 3.5d
-			y: 8.0d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -567,6 +568,7 @@
 			description: [
 				"{eternalcraft.q.undergarden.maitre_profondeurs.f}"
 			]
+			hide_dependency_lines: true
 			id: "1838E91F4D9176D0"
 			rewards: [
 				{
@@ -590,8 +592,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.maitre_profondeurs.title}"
-			x: 7.0d
-			y: 8.75d
+			x: 13.95d
+			y: 3.075d
 		}
 	]
 	subtitle: [

@@ -139,8 +139,6 @@ def botania(M):
     c.sec("Les fleurs utiles", "Useful Flowers")
     c.a("amarante", "L'amarante jade", "The Jaded Amaranthus", "botania:jaded_amaranthus", "bassin", 1,
         "Elle fait pousser d'autres fleurs autour d'elle.", "It grows other flowers around it.", opt=True)
-    c.a("orechid", "L'orchidée à minerais", "The Orechid", "botania:orechid", "terrasteel", 1,
-        "Elle change la pierre en minerais. Avec beaucoup de mana.", "It turns stone into ores. With lots of mana.")
     c.a("agricarnation", "L'agricarnation", "The Agricarnation", "botania:agricarnation", "bassin", 1,
         "Les cultures autour poussent plus vite.", "Crops around it grow faster.")
     c.a("hopperhock", "Le hopperhock", "The Hopperhock", "botania:hopperhock", "bassin", 1,
@@ -162,6 +160,8 @@ def botania(M):
     c.a("terrasteel", "L'acier de terre", "Terrasteel", "botania:terrasteel_ingot", "runes", 3,
         "Sur la plaque d'agglomération terrestre, trois matériaux fusionnent sous un torrent de mana.",
         "On the terrestrial agglomeration plate, three materials fuse under a torrent of mana.")
+    c.a("orechid", "L'orchidée à minerais", "The Orechid", "botania:orechid", "terrasteel", 1,
+        "Elle change la pierre en minerais. Avec beaucoup de mana.", "It turns stone into ores. With lots of mana.")
     c.a("lame_terre", "La lame de terre", "The Terra Blade", "botania:terra_sword", "terrasteel", 2,
         "Une épée qui lance des rayons verts.", "A sword that fires green beams.")
     c.a("pioche_terre", "La pioche de terre", "The Terra Shatterer", "botania:terra_pick", "terrasteel", 2,
@@ -264,8 +264,8 @@ def forbidden(M):
     c.sec("Les cristaux", "Crystals")
     c.a("cristal", "Le cristal arcanique", "Arcane Crystal", ("forbidden_arcanus:arcane_crystal", 4), (), 1,
         "Un cristal qui pulse doucement, caché dans la roche.", "A softly pulsing crystal, hidden in the rock.")
-    c.a("livre", "Le Forbiddenmicon", "The Forbiddenmicon", "forbidden_arcanus:forbiddenmicon", (), 0,
-        "Le grimoire du mod. Ses pages se lisent avec prudence.", "The mod's grimoire. Read its pages with care.")
+    c.a("livre", "Le Forbiddenmicon", "The Forbiddenmicon", M.t_check("J'ai lu", "I've read it"), (), 0,
+        "Le grimoire du mod. Ses pages se lisent avec prudence.", "The mod's grimoire. Read its pages with care.", icon="forbidden_arcanus:arcane_crystal")
     c.a("poussiere", "La poussière arcanique", "Arcane Crystal Dust", ("forbidden_arcanus:arcane_crystal_dust", 8), "cristal", 1,
         "Broyé, le cristal devient poudre de magie.", "Crushed, the crystal becomes magic powder.")
     c.a("runes", "Les runes", "Runes", ("forbidden_arcanus:rune", 4), (), 1,
@@ -284,9 +284,9 @@ def forbidden(M):
         "Un four alimenté aux âmes.", "A furnace fuelled by souls.")
     c.a("piedestal", "Le piédestal magnétisé", "The Magnetized Pedestal", ("forbidden_arcanus:magnetized_darkstone_pedestal", 4), "forge", 1,
         "Autour de la forge, ils portent les ingrédients du rituel.", "Around the forge, they hold the ritual's ingredients.")
-    c.a("forge2", "La forge de palier 2", "The Tier 2 Forge", "forbidden_arcanus:hephaestus_forge_tier_2", "forge", 2,
-        "Plus de rituels, plus d'essences.", "More rituals, more essences.")
-    c.a("marteau", "Le marteau de forgeron", "The Blacksmith Gavel", "forbidden_arcanus:deorum_blacksmith_gavel", "deorum", 1,
+    c.a("forge2", "La forge de palier 2", "The Tier 2 Forge", M.t_check("Ma forge est au palier 2", "My forge is tier 2"), "forge", 2,
+        "Plus de rituels, plus d'essences.", "More rituals, more essences.", icon="forbidden_arcanus:hephaestus_forge")
+    c.a("marteau", "Le marteau de forgeron", "The Blacksmith Gavel", "forbidden_arcanus:reinforced_deorum_blacksmith_gavel", "deorum", 1,
         "Pour donner des modificateurs aux outils.", "To give modifiers to tools.")
     c.a("outils_deorum", "Les outils renforcés", "Reinforced Tools", ["forbidden_arcanus:reinforced_deorum_pickaxe", "forbidden_arcanus:reinforced_deorum_sword"], "marteau", 1,
         "Des outils divins, presque indestructibles.", "Divine tools, almost indestructible.", opt=True)
@@ -423,7 +423,7 @@ def hexerei(M):
         "Des bougies trempées dans des herbes, aux effets étranges.", "Candles dipped in herbs, with strange effects.")
     c.a("baguette_sourcier", "La baguette de sourcier", "The Dowsing Rod", "hexerei:dowsing_rod", "herbes", 1,
         "Elle tremble quand un marais est proche.", "It trembles when a swamp is near.", opt=True)
-    c.a("druide", "La tenue du druide", "The Druid's Outfit", ["hexerei:druid_helmet", "hexerei:druid_chestplate"], "livre", 1,
+    c.a("druide", "La tenue du druide", "The Druid's Outfit", ["hexerei:witch_helmet", "hexerei:witch_chestplate"], "livre", 1,
         "La tenue de ceux qui parlent aux arbres.", "The outfit of those who speak to trees.", opt=True)
     c.a("sang", "Le sigil de sang", "The Blood Sigil", "hexerei:blood_sigil", "livre", 2,
         "Une magie plus sombre, qui demande un peu de toi.", "A darker magic, that asks a little of you.")

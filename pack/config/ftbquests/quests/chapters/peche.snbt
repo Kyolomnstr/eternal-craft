@@ -7,48 +7,48 @@
 	id: "1CB024CFCD97065F"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peche.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 2.7d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peche.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.75d
+			width: 1.1d
+			x: 7.7d
+			y: 2.7d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peche.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 15.25d
+			width: 1.1d
+			x: 13.65d
+			y: 2.7d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.peche.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 21.75d
+			width: 1.1d
+			x: 21.2d
+			y: 2.7d
 		}
 	]
 	order_index: 2
@@ -80,7 +80,7 @@
 			]
 			title: "{eternalcraft.q.peche.canne.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -113,8 +113,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.ver.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 1.6d
+			y: 1.656d
 		}
 		{
 			dependencies: [
@@ -144,8 +144,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.ferme_vers.title}"
-			x: 3.5d
-			y: 0.0d
+			x: 3.2d
+			y: 1.656d
 		}
 		{
 			dependencies: [
@@ -175,8 +175,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne_fer.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 1.6d
+			y: 3.744d
 		}
 		{
 			dependencies: [
@@ -206,8 +206,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.boite.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 3.2d
+			y: 3.006d
 		}
 		{
 			dependencies: [
@@ -242,8 +242,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.hamecon.title}"
-			x: 5.25d
-			y: 0.75d
+			x: 4.8d
+			y: 3.006d
 		}
 		{
 			dependencies: [
@@ -270,13 +270,13 @@
 			tasks: [
 				{
 					id: "1007951C09C06CF6"
-					item: "aquaculture:glowstone_hook"
+					item: "aquaculture:redstone_hook"
 					type: "item"
 				}
 			]
 			title: "{eternalcraft.q.peche.hamecon_lumineux.title}"
-			x: 7.0d
-			y: 1.5d
+			x: 6.4d
+			y: 3.006d
 		}
 		{
 			dependencies: [
@@ -306,8 +306,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne_or.title}"
-			x: 3.5d
-			y: 3.0d
+			x: 3.2d
+			y: 4.481d
 		}
 		{
 			dependencies: [
@@ -339,8 +339,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne_diamant.title}"
-			x: 5.25d
-			y: 2.25d
+			x: 4.8d
+			y: 4.481d
 		}
 		{
 			dependencies: [
@@ -349,6 +349,7 @@
 			description: [
 				"{eternalcraft.q.peche.couteau_filet.f}"
 			]
+			hide_dependency_lines: true
 			id: "192E64BDB3A30BFB"
 			rewards: [
 				{
@@ -370,8 +371,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.couteau_filet.title}"
-			x: 0.0d
-			y: 5.75d
+			x: 9.15d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -402,16 +403,18 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.filet.title}"
-			x: 1.75d
-			y: 8.0d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"192E64BDB3A30BFB"
 				"16EF127EC5EBEB77"
 			]
 			description: [
 				"{eternalcraft.q.peche.truite.f}"
 			]
+			hide_dependency_lines: true
 			id: "1FB164C601C3A31E"
 			rewards: [
 				{
@@ -433,16 +436,18 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.truite.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 10.75d
+			y: 1.35d
 		}
 		{
 			dependencies: [
+				"192E64BDB3A30BFB"
 				"30101A84089F1124"
 			]
 			description: [
 				"{eternalcraft.q.peche.thon.f}"
 			]
+			hide_dependency_lines: true
 			id: "16D2383F0FC9AE4A"
 			rewards: [
 				{
@@ -464,16 +469,18 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.thon.title}"
-			x: 0.0d
-			y: 8.75d
+			x: 10.75d
+			y: 2.7d
 		}
 		{
 			dependencies: [
+				"192E64BDB3A30BFB"
 				"30101A84089F1124"
 			]
 			description: [
 				"{eternalcraft.q.peche.piranha.f}"
 			]
+			hide_dependency_lines: true
 			id: "6A9ADD118D21618D"
 			rewards: [
 				{
@@ -495,16 +502,18 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.piranha.title}"
-			x: 0.0d
-			y: 10.25d
+			x: 10.75d
+			y: 4.05d
 		}
 		{
 			dependencies: [
+				"192E64BDB3A30BFB"
 				"1FF08B75565DE136"
 			]
 			description: [
 				"{eternalcraft.q.peche.arapaima.f}"
 			]
+			hide_dependency_lines: true
 			id: "7286A085137FF0F4"
 			rewards: [
 				{
@@ -528,8 +537,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.arapaima.title}"
-			x: 0.0d
-			y: 11.75d
+			x: 10.75d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -559,8 +568,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.sushi.title}"
-			x: 3.5d
-			y: 8.75d
+			x: 12.35d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -590,8 +599,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.trophee.title}"
-			x: 1.75d
-			y: 9.5d
+			x: 12.35d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -600,6 +609,7 @@
 			description: [
 				"{eternalcraft.q.peche.bouteille.f}"
 			]
+			hide_dependency_lines: true
 			id: "169E800CDED3DBAF"
 			optional: true
 			rewards: [
@@ -623,16 +633,18 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.bouteille.title}"
-			x: 0.0d
-			y: 14.5d
+			x: 15.1d
+			y: 2.7d
 		}
 		{
 			dependencies: [
+				"169E800CDED3DBAF"
 				"1FF08B75565DE136"
 			]
 			description: [
 				"{eternalcraft.q.peche.coffre_tresor.f}"
 			]
+			hide_dependency_lines: true
 			id: "3E1F5C802EF934DA"
 			rewards: [
 				{
@@ -656,8 +668,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.coffre_tresor.title}"
-			x: 0.0d
-			y: 16.0d
+			x: 16.7d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -690,8 +702,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.neptunium.title}"
-			x: 1.75d
-			y: 15.25d
+			x: 18.3d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -728,8 +740,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.equip_neptune.title}"
-			x: 3.5d
-			y: 15.25d
+			x: 19.9d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -738,6 +750,7 @@
 			description: [
 				"{eternalcraft.q.peche.brochet.f}"
 			]
+			hide_dependency_lines: true
 			id: "1D11801B54E3C649"
 			rewards: [
 				{
@@ -759,10 +772,13 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.brochet.title}"
-			x: 0.0d
-			y: 18.75d
+			x: 22.65d
+			y: 2.7d
 		}
 		{
+			dependencies: [
+				"1D11801B54E3C649"
+			]
 			description: [
 				"{eternalcraft.q.peche.meduse.f}"
 			]
@@ -789,10 +805,13 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.meduse.title}"
-			x: 0.0d
-			y: 20.25d
+			x: 24.25d
+			y: 0.175d
 		}
 		{
+			dependencies: [
+				"1D11801B54E3C649"
+			]
 			description: [
 				"{eternalcraft.q.peche.dent.f}"
 			]
@@ -819,8 +838,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.dent.title}"
-			x: 0.0d
-			y: 21.75d
+			x: 24.25d
+			y: 2.025d
 		}
 		{
 			dependencies: [
@@ -850,16 +869,18 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.prismarine.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 25.85d
+			y: 2.025d
 		}
 		{
 			dependencies: [
+				"1D11801B54E3C649"
 				"16EF127EC5EBEB77"
 			]
 			description: [
 				"{eternalcraft.q.peche.koi.f}"
 			]
+			hide_dependency_lines: true
 			id: "10CE7AB87416BAC2"
 			rewards: [
 				{
@@ -881,10 +902,13 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.koi.title}"
-			x: 0.0d
-			y: 23.25d
+			x: 24.25d
+			y: 3.875d
 		}
 		{
+			dependencies: [
+				"1D11801B54E3C649"
+			]
 			description: [
 				"{eternalcraft.q.peche.perle.f}"
 			]
@@ -911,8 +935,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.perle.title}"
-			x: 0.0d
-			y: 24.75d
+			x: 24.25d
+			y: 5.225d
 		}
 		{
 			dependencies: [
@@ -924,6 +948,7 @@
 			description: [
 				"{eternalcraft.q.peche.grand_pecheur.f}"
 			]
+			hide_dependency_lines: true
 			id: "285B77E95F532207"
 			rewards: [
 				{
@@ -947,8 +972,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.grand_pecheur.title}"
-			x: 3.5d
-			y: 21.75d
+			x: 27.45d
+			y: 2.025d
 		}
 	]
 	subtitle: [

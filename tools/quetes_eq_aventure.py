@@ -5,6 +5,7 @@ def bestiaire(M):
     c = M.chap("bestiaire", "equinoxe_aventure", "Bestiaire", "Bestiary", "alexsmobs:animal_dictionary",
                "Alex's Mobs, Mowzie's Mobs, Aquamirae, Savage and Ravage, Sons of Sins : les créatures du monde et leurs trésors.",
                "Alex's Mobs, Mowzie's Mobs, Aquamirae, Savage and Ravage, Sons of Sins: the world's creatures and their treasures.", True)
+    c.free = True
     c.sec("Le dictionnaire des animaux", "The Animal Dictionary")
     c.a("dictionnaire", "Le dictionnaire des animaux", "The Animal Dictionary", "alexsmobs:animal_dictionary", (), 1,
         "Alex's Mobs ajoute des dizaines d'animaux. Ce livre les décrit tous.", "Alex's Mobs adds dozens of animals. This book describes them all.")
@@ -31,7 +32,7 @@ def bestiaire(M):
     c.sec("Mowzie's Mobs", "Mowzie's Mobs")
     c.a("lance_tribale", "La lance tribale", "The Tribal Spear", "mowziesmobs:spear", (), 1,
         "Les guerriers Umvuthana vivent dans la savane, autour de leur chef masqué.", "Umvuthana warriors live in the savanna, around their masked chief.")
-    c.a("masque", "Un masque Umvuthana", "An Umvuthana Mask", "mowziesmobs:umvuthana_mask", "lance_tribale", 1,
+    c.a("masque", "Un masque Umvuthana", "An Umvuthana Mask", "mowziesmobs:umvuthana_mask_fury", "lance_tribale", 1,
         "Porte-le et les guerriers te prennent pour l'un des leurs.", "Wear it and the warriors take you for one of their own.")
     c.a("sol_visage", "Le masque solaire", "The Sol Visage", "mowziesmobs:sol_visage", "masque", 3,
         "Le chef Umvuthi le porte. Il commande la lumière du soleil.", "Chief Umvuthi wears it. It commands the light of the sun.")
@@ -77,6 +78,7 @@ def boss(M):
     c = M.chap("boss", "equinoxe_aventure", "Les grands ennemis", "The Great Foes", "minecraft:dragon_head",
                "Les boss du monde, à affronter de préférence en équipe.", "The world's bosses, best faced as a team.", True)
     k = M.kill
+    c.free = True
     c.sec("Le monde d'en haut", "The Overworld")
     c.a("gardien", "Le grand gardien", "The Elder Guardian", k("minecraft:elder_guardian", 1, "minecraft:prismarine_shard"), (), 2,
         "Au fond des monuments marins, un vieux poisson très grognon.", "At the bottom of ocean monuments, a very grumpy old fish.")
@@ -118,15 +120,15 @@ def boss(M):
         "Au sommet de sa tour, elle se cache derrière ses copies.", "At the top of its tower, it hides behind its copies.")
     c.a("minoshroom", "Le Minoshroom", "The Minoshroom", k("twilightforest:minoshroom", 1, "twilightforest:mazebreaker_pickaxe"), "liche", 2,
         "Au cœur du labyrinthe, une vache très, très en colère.", "At the heart of the labyrinth, a very, very angry cow.")
-    c.a("hydre", "L'Hydre", "The Hydra", k("twilightforest:hydra", 1, "twilightforest:fiery_blood"), "liche", 3,
+    c.a("hydre", "L'Hydre", "The Hydra", k("twilightforest:hydra", 1, "twilightforest:fiery_blood"), "minoshroom", 3,
         "Trois têtes, un marais de feu, et zéro patience.", "Three heads, a fire swamp, and zero patience.")
     c.a("chevalier", "Les chevaliers fantômes", "The Knight Phantoms", k("twilightforest:knight_phantom", 6, "twilightforest:knightmetal_ingot"), "hydre", 2,
         "Six chevaliers défendent le tombeau de la colline.", "Six knights defend the hill tomb.")
-    c.a("ur_ghast", "L'Ur-Ghast", "The Ur-Ghast", k("twilightforest:ur_ghast", 1, "twilightforest:fiery_tears"), "hydre", 3,
+    c.a("ur_ghast", "L'Ur-Ghast", "The Ur-Ghast", k("twilightforest:ur_ghast", 1, "twilightforest:fiery_tears"), "chevalier", 3,
         "Au sommet de la tour noire, ses larmes brûlent.", "At the top of the dark tower, its tears burn.")
     c.a("yeti_alpha", "Le Yéti Alpha", "The Alpha Yeti", k("twilightforest:alpha_yeti", 1, "twilightforest:alpha_yeti_fur"), "liche", 2,
         "Le roi des grottes de glace.", "The king of the ice caves.")
-    c.a("reine", "La Reine des neiges", "The Snow Queen", k("twilightforest:snow_queen", 1, "twilightforest:ice_bomb"), "hydre", 3,
+    c.a("reine", "La Reine des neiges", "The Snow Queen", k("twilightforest:snow_queen", 1, "twilightforest:ice_bomb"), "yeti_alpha", 3,
         "Le palais de glace a une maîtresse, et elle n'aime pas les visiteurs.", "The ice palace has a mistress, and she doesn't like visitors.")
     c.sec("Le ciel", "The Sky")
     c.a("slider", "Le Slider", "The Slider", k("aether:slider", 1, "aether:bronze_dungeon_key"), (), 2,
@@ -232,8 +234,8 @@ def armes(M):
         "Range toutes tes munitions au même endroit.", "Keeps all your ammo in one place.")
     c.a("accessoire", "Un accessoire", "An Attachment", "tacz:attachment", "etabli_b", 1,
         "Clic droit sur l'arme avec la touche d'accessoires (&eZ&r) pour l'équiper.", "Use the attachment key (&eZ&r) on the gun to equip it.")
-    c.a("grenade", "La grenade", "The Grenade", "tacz:m67", "etabli_c", 1,
-        "Lance, cours.", "Throw, run.")
+    c.a("grenade", "La cible d'entraînement", "The Practice Target", "tacz:target", "etabli_c", 1,
+        "Pour régler sa visée sans gaspiller de munitions.", "To tune your aim without wasting ammo.")
     c.a("cible", "Le stand de tir", "The Shooting Range", "tacz:target", "arme", 1,
         "Une cible pour régler ta visée sans gaspiller de monstres.", "A target to tune your aim without wasting monsters.")
     c.a("ratelier", "Le râtelier d'armes", "The Gun Pegboard", "tacz:gun_pegboard", "arme", 1,

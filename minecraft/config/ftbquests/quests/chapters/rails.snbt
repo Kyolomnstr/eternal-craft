@@ -7,37 +7,37 @@
 	id: "2D33D70950889CD9"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.rails.sec0}"
 			]
 			image: "eternalcraft:textures/quests/soleil_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 2.25d
+			width: 1.1d
+			x: -1.45d
+			y: 3.038d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.rails.sec1}"
 			]
 			image: "eternalcraft:textures/quests/soleil_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 10.25d
+			width: 1.1d
+			x: 6.1d
+			y: 3.038d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.rails.sec2}"
 			]
 			image: "eternalcraft:textures/quests/soleil_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 17.5d
+			width: 1.1d
+			x: 12.05d
+			y: 3.038d
 		}
 	]
 	order_index: 3
@@ -72,9 +72,12 @@
 			]
 			title: "{eternalcraft.q.rails.voie.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 3.038d
 		}
 		{
+			dependencies: [
+				"18D2A9E17ABC8614"
+			]
 			description: [
 				"{eternalcraft.q.rails.boitier.f}"
 			]
@@ -100,8 +103,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.boitier.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 0.887d
 		}
 		{
 			dependencies: [
@@ -131,8 +134,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.gare.title}"
-			x: 1.75d
-			y: 0.0d
+			x: 1.6d
+			y: 2.487d
 		}
 		{
 			dependencies: [
@@ -162,8 +165,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.commandes.title}"
-			x: 1.75d
-			y: 4.5d
+			x: 3.2d
+			y: 0.887d
 		}
 		{
 			dependencies: [
@@ -196,8 +199,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.train.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 4.8d
+			y: 0.887d
 		}
 		{
 			dependencies: [
@@ -227,8 +230,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.aiguillage.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 3.837d
 		}
 		{
 			dependencies: [
@@ -260,8 +263,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.draisine.title}"
-			x: 1.75d
-			y: 3.0d
+			x: 1.6d
+			y: 5.188d
 		}
 		{
 			dependencies: [
@@ -270,6 +273,7 @@
 			description: [
 				"{eternalcraft.q.rails.signal.f}"
 			]
+			hide_dependency_lines: true
 			id: "34D916DA535F97BA"
 			rewards: [
 				{
@@ -292,16 +296,18 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.signal.title}"
-			x: 0.0d
-			y: 9.5d
+			x: 7.55d
+			y: 3.038d
 		}
 		{
 			dependencies: [
+				"34D916DA535F97BA"
 				"1302F1C9DD27E015"
 			]
 			description: [
 				"{eternalcraft.q.rails.horaire.f}"
 			]
+			hide_dependency_lines: true
 			id: "1523A246523F97C1"
 			rewards: [
 				{
@@ -325,8 +331,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.horaire.title}"
-			x: 0.0d
-			y: 11.0d
+			x: 9.15d
+			y: 0.675d
 		}
 		{
 			dependencies: [
@@ -356,8 +362,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.observateur.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 9.15d
+			y: 2.7d
 		}
 		{
 			dependencies: [
@@ -389,8 +395,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.semaphore.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 4.05d
 		}
 		{
 			dependencies: [
@@ -422,8 +428,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.conducteur.title}"
-			x: 1.75d
-			y: 11.75d
+			x: 10.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -453,8 +459,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.sifflet.title}"
-			x: 1.75d
-			y: 13.25d
+			x: 10.75d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -486,8 +492,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.attelage.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 9.15d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -496,6 +502,7 @@
 			description: [
 				"{eternalcraft.q.rails.locometal.f}"
 			]
+			hide_dependency_lines: true
 			id: "77CB6AAE1D2CE6EA"
 			rewards: [
 				{
@@ -518,8 +525,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.locometal.title}"
-			x: 0.0d
-			y: 16.75d
+			x: 13.5d
+			y: 3.038d
 		}
 		{
 			dependencies: [
@@ -551,8 +558,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.peinture.title}"
-			x: 1.75d
-			y: 16.0d
+			x: 15.1d
+			y: 0.887d
 		}
 		{
 			dependencies: [
@@ -584,8 +591,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.cheminee.title}"
-			x: 1.75d
-			y: 17.5d
+			x: 15.1d
+			y: 2.237d
 		}
 		{
 			dependencies: [
@@ -617,17 +624,19 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.tampon.title}"
-			x: 1.75d
-			y: 19.0d
+			x: 15.1d
+			y: 3.587d
 		}
 		{
 			dependencies: [
+				"77CB6AAE1D2CE6EA"
 				"1523A246523F97C1"
 				"34D916DA535F97BA"
 			]
 			description: [
 				"{eternalcraft.q.rails.reseau_ferre.f}"
 			]
+			hide_dependency_lines: true
 			id: "66862F600DDD6757"
 			rewards: [
 				{
@@ -651,8 +660,8 @@
 				}
 			]
 			title: "{eternalcraft.q.rails.reseau_ferre.title}"
-			x: 0.0d
-			y: 18.25d
+			x: 15.1d
+			y: 5.188d
 		}
 	]
 	subtitle: [

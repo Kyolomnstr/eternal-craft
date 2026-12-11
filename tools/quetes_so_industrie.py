@@ -29,9 +29,6 @@ def mekanism(M):
         "Pour broyer, réduire, recycler.", "To crush, reduce, recycle.")
     c.a("four", "Le four électrique", "The Energized Smelter", "mekanism:energized_smelter", "boitier", 1,
         "Un four qui ne demande pas de charbon.", "A furnace that needs no coal.")
-    c.a("ameliorations", "Les améliorations", "Upgrades", ["mekanism:upgrade_speed", "mekanism:upgrade_energy"], "circuit_avance", 1,
-        "Plus vite, ou moins gourmand : chaque machine accepte des améliorations.",
-        "Faster, or less power-hungry: every machine accepts upgrades.")
     c.sec("L'énergie", "Power")
     c.a("generateur", "Le générateur de chaleur", "The Heat Generator", "mekanismgenerators:heat_generator", "boitier", 1,
         "De la lave ou du bois, et voilà de l'énergie.", "Lava or wood, and there's power.")
@@ -45,8 +42,6 @@ def mekanism(M):
         "Plus elle est haute, plus elle tourne.", "The higher it stands, the more it spins.")
     c.a("bio", "Le générateur bio", "The Bio-Generator", "mekanismgenerators:bio_generator", "generateur", 1,
         "Des graines et des plantes broyées deviennent du carburant.", "Crushed seeds and plants become fuel.", opt=True)
-    c.a("gaz", "Le générateur à gaz", "The Gas-Burning Generator", "mekanismgenerators:gas_burning_generator", "separateur", 2,
-        "L'éthylène ou l'hydrogène brûlent, l'énergie coule à flots.", "Ethylene or hydrogen burn, and power flows freely.")
     c.a("induction", "La matrice d'induction", "The Induction Matrix",
         [("mekanism:induction_casing", 16), "mekanism:induction_port", "mekanism:basic_induction_cell", "mekanism:basic_induction_provider"], "cube", 2,
         "Une batterie géante, à construire bloc par bloc.|Un cube creux de boîtiers, avec des cellules et des fournisseurs à l'intérieur.",
@@ -58,6 +53,13 @@ def mekanism(M):
         "Avec de l'oxygène, un minerai donne trois lingots.", "With oxygen, one ore gives three ingots.")
     c.a("circuit_avance", "Le circuit avancé", "The Advanced Control Circuit", ("mekanism:advanced_control_circuit", 4), "circuit", 1,
         "Le palier suivant.", "The next tier.")
+    c.a("circuit_elite", "Le circuit d'élite", "The Elite Control Circuit", ("mekanism:elite_control_circuit", 2), "circuit_avance", 2,
+        "Toujours plus haut.", "Ever higher.")
+    c.a("circuit_ultime", "Le circuit ultime", "The Ultimate Control Circuit", "mekanism:ultimate_control_circuit", "circuit_elite", 3,
+        "Le cerveau des machines les plus puissantes.", "The brain of the most powerful machines.")
+    c.a("ameliorations", "Les améliorations", "Upgrades", ["mekanism:upgrade_speed", "mekanism:upgrade_energy"], "circuit_avance", 1,
+        "Plus vite, ou moins gourmand : chaque machine accepte des améliorations.",
+        "Faster, or less power-hungry: every machine accepts upgrades.")
     c.a("injection", "La chambre d'injection chimique", "The Chemical Injection Chamber", "mekanism:chemical_injection_chamber",
         ["purification", "circuit_avance"], 2,
         "Quatre lingots par minerai. Les mineurs pleurent de joie.", "Four ingots per ore. Miners weep with joy.")
@@ -72,6 +74,8 @@ def mekanism(M):
     c.sec("La chimie", "Chemistry")
     c.a("separateur", "Le séparateur électrolytique", "The Electrolytic Separator", "mekanism:electrolytic_separator", "circuit_avance", 2,
         "L'eau devient hydrogène et oxygène. Deux gaz, mille usages.", "Water becomes hydrogen and oxygen. Two gases, a thousand uses.")
+    c.a("gaz", "Le générateur à gaz", "The Gas-Burning Generator", "mekanismgenerators:gas_burning_generator", "separateur", 2,
+        "L'éthylène ou l'hydrogène brûlent, l'énergie coule à flots.", "Ethylene or hydrogen burn, and power flows freely.")
     c.a("condensateur", "Le condensentrateur rotatif", "The Rotary Condensentrator", "mekanism:rotary_condensentrator", "separateur", 1,
         "Un gaz devient liquide, un liquide devient gaz.", "A gas becomes a liquid, a liquid becomes a gas.")
     c.a("evaporation", "L'évaporation thermique", "Thermal Evaporation",
@@ -117,15 +121,11 @@ def mekanism(M):
         "Un petit robot qui te suit, ramasse les objets et cuit ta nourriture.", "A little robot that follows you, picks up items and cooks your food.", opt=True)
     c.a("outils_osmium", "Les outils de Mekanism", "Mekanism Tools", ["mekanismtools:osmium_paxel", "mekanismtools:refined_obsidian_sword"], "acier", 1,
         "Mekanism Tools : des outils en osmium, en bronze, en obsidienne raffinée...", "Mekanism Tools: tools of osmium, bronze, refined obsidian...", opt=True)
-    c.a("additions", "Mekanism Additions", "Mekanism Additions", ["mekanismadditions:walkie_talkie", ("mekanismadditions:glow_panel", 4)], "circuit", 1,
+    c.a("additions", "Mekanism Additions", "Mekanism Additions", ["mekanismadditions:walkie_talkie", ("mekanismadditions:white_glow_panel", 4)], "circuit", 1,
         "Talkie-walkie pour jouer entre amis, panneaux lumineux, ballons...", "Walkie-talkie for playing with friends, glow panels, balloons...", opt=True)
     c.a("mineur", "Le mineur numérique", "The Digital Miner", "mekanism:digital_miner", ["dissolution", "cube"], 3,
         "Il creuse un immense trou à ta place, et ne garde que ce que tu veux.",
         "It digs a huge hole for you, and keeps only what you want.")
-    c.a("circuit_elite", "Le circuit d'élite", "The Elite Control Circuit", ("mekanism:elite_control_circuit", 2), "circuit_avance", 2,
-        "Toujours plus haut.", "Ever higher.")
-    c.a("circuit_ultime", "Le circuit ultime", "The Ultimate Control Circuit", "mekanism:ultimate_control_circuit", "circuit_elite", 3,
-        "Le cerveau des machines les plus puissantes.", "The brain of the most powerful machines.")
     c.a("station", "La station de modification", "The Modification Station", ["mekanism:modification_station", "mekanism:module_base"], "circuit_ultime", 2,
         "Pour ajouter des modules à la MekaSuit et au Meka-outil.", "To add modules to the MekaSuit and Meka-Tool.")
     c.a("meka_outil", "Le Meka-outil", "The Meka-Tool", "mekanism:meka_tool", "station", 2,

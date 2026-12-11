@@ -100,7 +100,7 @@ def peche(M):
         "Pour ranger et changer hameçons et appâts.", "To store and swap hooks and bait.")
     c.a("hamecon", "Des hameçons spéciaux", "Special Hooks", ["aquaculture:double_hook", "aquaculture:heavy_hook"], "boite", 1,
         "Deux poissons d'un coup, ou les plus lourds qui ne s'échappent pas.", "Two fish at once, or the heaviest ones that never get away.")
-    c.a("hamecon_lumineux", "L'hameçon lumineux", "The Glowstone Hook", "aquaculture:glowstone_hook", "hamecon", 1,
+    c.a("hamecon_lumineux", "L'hameçon de redstone", "The Redstone Hook", "aquaculture:redstone_hook", "hamecon", 1,
         "La nuit, les poissons rares sont curieux.", "At night, rare fish are curious.", opt=True)
     c.a("canne_or", "La canne en or", "The Gold Fishing Rod", "aquaculture:gold_fishing_rod", "canne_fer", 1,
         "Plus de chances de trésors.", "Better odds of treasure.")

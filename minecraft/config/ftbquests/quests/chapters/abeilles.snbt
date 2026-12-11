@@ -7,59 +7,59 @@
 	id: "7768AF9555136396"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec0}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 2.95d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec1}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 7.25d
+			width: 1.1d
+			x: 6.1d
+			y: 2.95d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec2}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.0d
+			width: 1.1d
+			x: 12.05d
+			y: 2.95d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec3}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 20.25d
+			width: 1.1d
+			x: 19.6d
+			y: 2.95d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec4}"
 			]
 			image: "eternalcraft:textures/quests/equinoxe_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 27.5d
+			width: 1.1d
+			x: -1.45d
+			y: 9.825d
 		}
 	]
 	order_index: 1
@@ -94,7 +94,7 @@
 			]
 			title: "{eternalcraft.q.abeilles.miel.title}"
 			x: 0.0d
-			y: 1.5d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -125,8 +125,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.rayon.title}"
-			x: 1.75d
-			y: 1.5d
+			x: 1.6d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -158,8 +158,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.cage.title}"
-			x: 3.5d
-			y: 0.75d
+			x: 3.2d
+			y: 1.938d
 		}
 		{
 			dependencies: [
@@ -191,8 +191,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.ruche_avancee.title}"
-			x: 3.5d
-			y: 2.25d
+			x: 3.2d
+			y: 3.963d
 		}
 		{
 			dependencies: [
@@ -222,8 +222,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.extension.title}"
-			x: 5.25d
-			y: 3.0d
+			x: 4.8d
+			y: 3.963d
 		}
 		{
 			dependencies: [
@@ -253,8 +253,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.localisateur.title}"
-			x: 5.25d
-			y: 0.0d
+			x: 4.8d
+			y: 1.263d
 		}
 		{
 			dependencies: [
@@ -285,8 +285,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.friandise.title}"
-			x: 5.25d
-			y: 1.5d
+			x: 4.8d
+			y: 2.613d
 		}
 		{
 			dependencies: [
@@ -295,6 +295,7 @@
 			description: [
 				"{eternalcraft.q.abeilles.centrifugeuse.f}"
 			]
+			hide_dependency_lines: true
 			id: "16116A413FC218B5"
 			rewards: [
 				{
@@ -318,8 +319,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.centrifugeuse.title}"
-			x: 0.0d
-			y: 7.25d
+			x: 7.55d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -350,8 +351,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.cire.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 9.15d
+			y: 1.475d
 		}
 		{
 			dependencies: [
@@ -383,8 +384,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.centrifugeuse_elec.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 9.15d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -414,8 +415,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.embouteilleur.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 9.15d
+			y: 4.425d
 		}
 		{
 			dependencies: [
@@ -447,8 +448,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.generateur_miel.title}"
-			x: 3.5d
-			y: 7.25d
+			x: 10.75d
+			y: 4.425d
 		}
 		{
 			dependencies: [
@@ -457,6 +458,7 @@
 			description: [
 				"{eternalcraft.q.abeilles.incubateur.f}"
 			]
+			hide_dependency_lines: true
 			id: "625A0DBE60D8F86B"
 			rewards: [
 				{
@@ -480,8 +482,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.incubateur.title}"
-			x: 0.0d
-			y: 12.25d
+			x: 13.5d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -513,8 +515,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.chambre_reprod.title}"
-			x: 1.75d
-			y: 11.5d
+			x: 15.1d
+			y: 1.413d
 		}
 		{
 			dependencies: [
@@ -544,16 +546,18 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.gene.title}"
-			x: 1.75d
-			y: 13.0d
+			x: 15.1d
+			y: 2.888d
 		}
 		{
 			dependencies: [
+				"625A0DBE60D8F86B"
 				"676195F1B68E1431"
 			]
 			description: [
 				"{eternalcraft.q.abeilles.amelio_prod.f}"
 			]
+			hide_dependency_lines: true
 			id: "42FC197FB05B8A83"
 			rewards: [
 				{
@@ -575,8 +579,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.amelio_prod.title}"
-			x: 0.0d
-			y: 13.75d
+			x: 15.1d
+			y: 4.488d
 		}
 		{
 			dependencies: [
@@ -608,8 +612,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.amelio_prod4.title}"
-			x: 1.75d
-			y: 14.5d
+			x: 16.7d
+			y: 4.488d
 		}
 		{
 			dependencies: [
@@ -620,6 +624,7 @@
 			description: [
 				"{eternalcraft.q.abeilles.ruche_reine.f}"
 			]
+			hide_dependency_lines: true
 			id: "11DD015EB898313C"
 			rewards: [
 				{
@@ -643,8 +648,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.ruche_reine.title}"
-			x: 3.5d
-			y: 13.0d
+			x: 18.3d
+			y: 4.488d
 		}
 		{
 			description: [
@@ -673,8 +678,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.pollen.title}"
-			x: 0.0d
-			y: 20.25d
+			x: 21.05d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -704,8 +709,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.tamis.title}"
-			x: 1.75d
-			y: 17.25d
+			x: 22.65d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -740,8 +745,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.pomme.title}"
-			x: 1.75d
-			y: 18.75d
+			x: 22.65d
+			y: 1.35d
 		}
 		{
 			dependencies: [
@@ -781,8 +786,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.agrumes.title}"
-			x: 1.75d
-			y: 20.25d
+			x: 22.65d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -822,8 +827,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.noix.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 22.65d
+			y: 4.55d
 		}
 		{
 			dependencies: [
@@ -863,8 +868,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.exotiques.title}"
-			x: 3.5d
-			y: 19.5d
+			x: 24.25d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -894,8 +899,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.cafe.title}"
-			x: 5.25d
-			y: 20.25d
+			x: 25.85d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -925,8 +930,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.scierie.title}"
-			x: 1.75d
-			y: 23.25d
+			x: 22.65d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -956,8 +961,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.sirop.title}"
-			x: 3.5d
-			y: 21.0d
+			x: 24.25d
+			y: 5.9d
 		}
 		{
 			dependencies: [
@@ -992,8 +997,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.verger.title}"
-			x: 7.0d
-			y: 20.25d
+			x: 27.45d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -1002,6 +1007,7 @@
 			description: [
 				"{eternalcraft.q.abeilles.lampe_miel.f}"
 			]
+			hide_dependency_lines: true
 			id: "113C2BD467FEE9D0"
 			rewards: [
 				{
@@ -1024,15 +1030,17 @@
 			]
 			title: "{eternalcraft.q.abeilles.lampe_miel.title}"
 			x: 0.0d
-			y: 26.0d
+			y: 9.825d
 		}
 		{
 			dependencies: [
+				"113C2BD467FEE9D0"
 				"1A5CB311CE56C491"
 			]
 			description: [
 				"{eternalcraft.q.abeilles.trefle.f}"
 			]
+			hide_dependency_lines: true
 			id: "69B334BEE92E9A5B"
 			optional: true
 			rewards: [
@@ -1056,16 +1064,18 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.trefle.title}"
-			x: 0.0d
-			y: 27.5d
+			x: 1.6d
+			y: 9.15d
 		}
 		{
 			dependencies: [
+				"113C2BD467FEE9D0"
 				"1A5CB311CE56C491"
 			]
 			description: [
 				"{eternalcraft.q.abeilles.pomme_miel.f}"
 			]
+			hide_dependency_lines: true
 			id: "451220AD97EF6C23"
 			rewards: [
 				{
@@ -1087,8 +1097,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.pomme_miel.title}"
-			x: 0.0d
-			y: 29.0d
+			x: 1.6d
+			y: 10.5d
 		}
 	]
 	subtitle: [

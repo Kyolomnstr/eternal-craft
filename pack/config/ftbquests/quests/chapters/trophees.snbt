@@ -1,0 +1,729 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trophees"
+	group: "1633EFBEBD05FBDF"
+	icon: "twilightforest:hydra_trophy"
+	id: "1619C3A54FC6B29C"
+	images: [
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.trophees.sec0}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 0.525d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.trophees.sec1}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 8.7d
+			y: 0.525d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{eternalcraft.q.trophees.intro.f}"
+				""
+				"{eternalcraft.q.trophees.intro.i}"
+			]
+			icon: "minecraft:item_frame"
+			id: "1C67052F34A06A3F"
+			rewards: [
+				{
+					id: "11D86103E5EA6030"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "194DE01FA83F0734"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.trophees.intro.title}"
+			x: 0.0d
+			y: 0.525d
+		}
+		{
+			dependencies: [
+				"1C67052F34A06A3F"
+			]
+			description: [
+				"{eternalcraft.q.trophees.crepuscule.f}"
+			]
+			id: "12C80D6FD1FE952E"
+			rewards: [
+				{
+					id: "11882A02A064ADE0"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "16BC64359D83F5E3"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "37A6E6FEF79400CD"
+					item: "twilightforest:naga_trophy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.trophees.crepuscule.title}"
+			x: 1.6d
+			y: 0.525d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1804EF6177E3D85F"
+			optional: true
+			rewards: [
+				{
+					id: "7565F5F0367B2855"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "43A83DEC40AAD7E5"
+					item: "twilightforest:naga_trophy"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "521A4F36ADCF071C"
+			optional: true
+			rewards: [
+				{
+					id: "4FC29F822A98C85D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17DAC60E52BE4D84"
+					item: "twilightforest:lich_trophy"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "34C69111EDB74884"
+			optional: true
+			rewards: [
+				{
+					id: "75D8AF359590B68D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E0CEC18CF559722"
+					item: "twilightforest:minoshroom_trophy"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "124980B8CD0C767D"
+			optional: true
+			rewards: [
+				{
+					id: "1EA2337324E6146E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1915E23BFF65C538"
+					item: "twilightforest:hydra_trophy"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14F72C37DC843D2E"
+			optional: true
+			rewards: [
+				{
+					id: "17132F780048AD85"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1768DF2E2576E438"
+					item: "twilightforest:knight_phantom_trophy"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2A64F3622B1C8317"
+			optional: true
+			rewards: [
+				{
+					id: "16154117F23C5BC9"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B27FE3B0DE92423"
+					item: "twilightforest:ur_ghast_trophy"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1563138F98795752"
+			optional: true
+			rewards: [
+				{
+					id: "5B5767DFB75AC38A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1014873E6EF34E80"
+					item: "twilightforest:alpha_yeti_trophy"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A733493CC0F4632"
+			optional: true
+			rewards: [
+				{
+					id: "1AC25B458FCBB820"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "33F8AAA0C84B1897"
+					item: "twilightforest:snow_queen_trophy"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B3669BDB3249A22"
+			optional: true
+			rewards: [
+				{
+					id: "18C2991CCC08DE33"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15EBD96FC192CEBB"
+					item: "twilightforest:quest_ram_trophy"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"1C67052F34A06A3F"
+			]
+			description: [
+				"{eternalcraft.q.trophees.reliques.f}"
+			]
+			hide_dependency_lines: true
+			id: "683515C8888BAC90"
+			rewards: [
+				{
+					id: "4CB9467008117308"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1A8968E63070B38C"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "511D1D57CC102C1F"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.trophees.reliques.title}"
+			x: 10.15d
+			y: 0.525d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16BAD3B3E133D4D3"
+			optional: true
+			rewards: [
+				{
+					id: "11E252AB2606BFB4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "175CC637D6091279"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17F58E98D0574886"
+			optional: true
+			rewards: [
+				{
+					id: "4AB69FAC4EF27EFC"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "159784A73E043766"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "137A26DFB3FF5585"
+			optional: true
+			rewards: [
+				{
+					id: "45E0C37B2E9072ED"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17E9FA436FD85DFE"
+					item: "minecraft:dragon_head"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "168ADF181F8FC88B"
+			optional: true
+			rewards: [
+				{
+					id: "36C1ABEEFDE04145"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "145BFDBDB1CF3AF5"
+					item: "minecraft:elytra"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F232848FE4A718E"
+			optional: true
+			rewards: [
+				{
+					id: "160387D2D769AC57"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C65202E3895C406"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F0623645DC47072"
+			optional: true
+			rewards: [
+				{
+					id: "14FACA924749212E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10D690AC9A413ED0"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "150871A7FDC7FB3E"
+			optional: true
+			rewards: [
+				{
+					id: "550B4D5768A84A38"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E1610B60B656CB2"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "172073F243496210"
+			optional: true
+			rewards: [
+				{
+					id: "13075A1E80E0B80A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "61E2F0EC8831A423"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "69074190BC0E4C5E"
+			optional: true
+			rewards: [
+				{
+					id: "17BC6FC4ECAF1B39"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "69299C6BDD9E0666"
+					item: "minecraft:trident"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3AA4FD434BA9CBF8"
+			optional: true
+			rewards: [
+				{
+					id: "174233380D68D232"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1188780ABC56D7F4"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"683515C8888BAC90"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7ACB93FB117E6FD7"
+			optional: true
+			rewards: [
+				{
+					id: "14A784460AE6D860"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1252FCA8CCA7AD5F"
+					item: "nethersdelight:hoglin_trophy"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"12C80D6FD1FE952E"
+				"683515C8888BAC90"
+			]
+			description: [
+				"{eternalcraft.q.trophees.fin.f}"
+			]
+			hide_dependency_lines: true
+			id: "1DC92E1B43443925"
+			rewards: [
+				{
+					id: "1F07C7C7C4FFDFCD"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4C4DA5F29415512E"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1633316AECFB5C4F"
+					title: "{eternalcraft.txt.917473226b}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.trophees.fin.title}"
+			x: 11.75d
+			y: 3.25d
+		}
+	]
+	subtitle: [
+		"{eternalcraft.ch.trophees.sub}"
+	]
+	title: "{eternalcraft.ch.trophees.title}"
+}

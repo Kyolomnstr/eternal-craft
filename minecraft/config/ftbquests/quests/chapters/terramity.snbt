@@ -7,59 +7,59 @@
 	id: "3CB07889EE410CBD"
 	images: [
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.terramity.sec0}"
 			]
 			image: "eternalcraft:textures/quests/lune_1.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 1.5d
+			width: 1.1d
+			x: -1.45d
+			y: 3.2d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.terramity.sec1}"
 			]
 			image: "eternalcraft:textures/quests/lune_2.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 8.0d
+			width: 1.1d
+			x: 7.7d
+			y: 3.2d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.terramity.sec2}"
 			]
 			image: "eternalcraft:textures/quests/lune_3.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 13.75d
+			width: 1.1d
+			x: 15.25d
+			y: 3.2d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.terramity.sec3}"
 			]
 			image: "eternalcraft:textures/quests/lune_4.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 20.25d
+			width: 1.1d
+			x: 22.8d
+			y: 3.2d
 		}
 		{
-			height: 1.25d
+			height: 1.1d
 			hover: [
 				"{eternalcraft.ch.terramity.sec4}"
 			]
 			image: "eternalcraft:textures/quests/lune_5.png"
 			rotation: 0.0d
-			width: 1.25d
-			x: -1.75d
-			y: 28.25d
+			width: 1.1d
+			x: -1.45d
+			y: 12.363d
 		}
 	]
 	order_index: 0
@@ -94,9 +94,12 @@
 			]
 			title: "{eternalcraft.q.terramity.rubis.title}"
 			x: 0.0d
-			y: 0.0d
+			y: 3.2d
 		}
 		{
+			dependencies: [
+				"5F02576E21661CD5"
+			]
 			description: [
 				"{eternalcraft.q.terramity.saphir.f}"
 			]
@@ -122,10 +125,13 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.saphir.title}"
-			x: 0.0d
-			y: 1.5d
+			x: 1.6d
+			y: 2.062d
 		}
 		{
+			dependencies: [
+				"5F02576E21661CD5"
+			]
 			description: [
 				"{eternalcraft.q.terramity.topaze.f}"
 			]
@@ -151,8 +157,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.topaze.title}"
-			x: 0.0d
-			y: 3.0d
+			x: 1.6d
+			y: 4.338d
 		}
 		{
 			dependencies: [
@@ -188,8 +194,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.outils_gemmes.title}"
-			x: 1.75d
-			y: 0.75d
+			x: 3.2d
+			y: 2.062d
 		}
 		{
 			dependencies: [
@@ -236,8 +242,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.armure_topaze.title}"
-			x: 1.75d
-			y: 2.25d
+			x: 3.2d
+			y: 4.338d
 		}
 		{
 			dependencies: [
@@ -268,8 +274,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.iridium.title}"
-			x: 3.5d
-			y: 1.5d
+			x: 4.8d
+			y: 2.062d
 		}
 		{
 			dependencies: [
@@ -302,8 +308,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.onyx.title}"
-			x: 5.25d
-			y: 0.75d
+			x: 6.4d
+			y: 1.263d
 		}
 		{
 			dependencies: [
@@ -336,8 +342,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.dimlite.title}"
-			x: 5.25d
-			y: 2.25d
+			x: 6.4d
+			y: 2.863d
 		}
 		{
 			dependencies: [
@@ -348,6 +354,7 @@
 				""
 				"{eternalcraft.q.terramity.anneau.i}"
 			]
+			hide_dependency_lines: true
 			id: "13B5FDDDADAB1289"
 			rewards: [
 				{
@@ -369,8 +376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.anneau.title}"
-			x: 0.0d
-			y: 8.0d
+			x: 9.15d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -400,8 +407,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.nuage.title}"
-			x: 1.75d
-			y: 5.75d
+			x: 10.75d
+			y: 1.175d
 		}
 		{
 			dependencies: [
@@ -431,8 +438,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.ceinture.title}"
-			x: 3.5d
-			y: 8.0d
+			x: 12.35d
+			y: 1.175d
 		}
 		{
 			dependencies: [
@@ -462,8 +469,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.puissance.title}"
-			x: 1.75d
-			y: 7.25d
+			x: 10.75d
+			y: 2.525d
 		}
 		{
 			dependencies: [
@@ -495,8 +502,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.agilite.title}"
-			x: 1.75d
-			y: 8.75d
+			x: 10.75d
+			y: 3.875d
 		}
 		{
 			dependencies: [
@@ -528,8 +535,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.charme.title}"
-			x: 5.25d
-			y: 8.0d
+			x: 13.95d
+			y: 1.175d
 		}
 		{
 			dependencies: [
@@ -561,8 +568,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.de.title}"
-			x: 1.75d
-			y: 10.25d
+			x: 10.75d
+			y: 5.225d
 		}
 		{
 			dependencies: [
@@ -571,6 +578,7 @@
 			description: [
 				"{eternalcraft.q.terramity.armurier.f}"
 			]
+			hide_dependency_lines: true
 			id: "16E61A3DC93B3EE0"
 			rewards: [
 				{
@@ -592,8 +600,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.armurier.title}"
-			x: 0.0d
-			y: 13.75d
+			x: 16.7d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -629,8 +637,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.pistolet.title}"
-			x: 1.75d
-			y: 13.75d
+			x: 18.3d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -660,8 +668,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.fusil.title}"
-			x: 3.5d
-			y: 13.0d
+			x: 19.9d
+			y: 2.094d
 		}
 		{
 			dependencies: [
@@ -693,8 +701,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.sac_munitions.title}"
-			x: 3.5d
-			y: 14.5d
+			x: 19.9d
+			y: 4.306d
 		}
 		{
 			dependencies: [
@@ -726,8 +734,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.six_coups.title}"
-			x: 5.25d
-			y: 13.0d
+			x: 21.5d
+			y: 1.356d
 		}
 		{
 			dependencies: [
@@ -759,8 +767,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.lance_roquette.title}"
-			x: 5.25d
-			y: 14.5d
+			x: 21.5d
+			y: 2.831d
 		}
 		{
 			description: [
@@ -790,10 +798,13 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.gnome.title}"
-			x: 0.0d
-			y: 18.75d
+			x: 24.25d
+			y: 3.2d
 		}
 		{
+			dependencies: [
+				"1626403A0D573518"
+			]
 			description: [
 				"{eternalcraft.q.terramity.fees.f}"
 				""
@@ -821,8 +832,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.fees.title}"
-			x: 0.0d
-			y: 20.25d
+			x: 25.85d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -856,8 +867,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.roi_gnome.title}"
-			x: 1.75d
-			y: 18.75d
+			x: 25.85d
+			y: 3.138d
 		}
 		{
 			dependencies: [
@@ -889,8 +900,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.statue.title}"
-			x: 3.5d
-			y: 17.25d
+			x: 27.45d
+			y: 1.6d
 		}
 		{
 			dependencies: [
@@ -925,8 +936,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.super_renifleur.title}"
-			x: 1.75d
-			y: 20.25d
+			x: 27.45d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -961,8 +972,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.gob.title}"
-			x: 3.5d
-			y: 18.75d
+			x: 27.45d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -997,16 +1008,18 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.gundalf.title}"
-			x: 3.5d
-			y: 20.25d
+			x: 27.45d
+			y: 4.675d
 		}
 		{
 			dependencies: [
+				"1626403A0D573518"
 				"754E081F3BB769BA"
 			]
 			description: [
 				"{eternalcraft.q.terramity.duskrok.f}"
 			]
+			hide_dependency_lines: true
 			id: "121C687D47E1709B"
 			rewards: [
 				{
@@ -1032,8 +1045,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.duskrok.title}"
-			x: 0.0d
-			y: 21.75d
+			x: 25.85d
+			y: 6.4d
 		}
 		{
 			dependencies: [
@@ -1067,8 +1080,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.hellrok.title}"
-			x: 1.75d
-			y: 21.75d
+			x: 27.45d
+			y: 6.4d
 		}
 		{
 			dependencies: [
@@ -1103,8 +1116,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.ultra_renifleur.title}"
-			x: 3.5d
-			y: 21.75d
+			x: 29.05d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1138,8 +1151,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.gardien.title}"
-			x: 3.5d
-			y: 23.25d
+			x: 29.05d
+			y: 6.4d
 		}
 		{
 			dependencies: [
@@ -1148,6 +1161,7 @@
 			description: [
 				"{eternalcraft.q.terramity.cosmilite.f}"
 			]
+			hide_dependency_lines: true
 			id: "3BD5995013251352"
 			rewards: [
 				{
@@ -1173,15 +1187,17 @@
 			]
 			title: "{eternalcraft.q.terramity.cosmilite.title}"
 			x: 0.0d
-			y: 26.75d
+			y: 12.363d
 		}
 		{
 			dependencies: [
+				"3BD5995013251352"
 				"14E5D413C3A04651"
 			]
 			description: [
 				"{eternalcraft.q.terramity.hellspec.f}"
 			]
+			hide_dependency_lines: true
 			id: "14077C004ECD8862"
 			rewards: [
 				{
@@ -1206,16 +1222,18 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.hellspec.title}"
-			x: 0.0d
-			y: 28.25d
+			x: 1.6d
+			y: 9.65d
 		}
 		{
 			dependencies: [
+				"3BD5995013251352"
 				"1C64F51B594A23B7"
 			]
 			description: [
 				"{eternalcraft.q.terramity.nyxium.f}"
 			]
+			hide_dependency_lines: true
 			id: "7832A84D47E9B820"
 			rewards: [
 				{
@@ -1240,8 +1258,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.nyxium.title}"
-			x: 0.0d
-			y: 29.75d
+			x: 1.6d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -1288,8 +1306,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.armure_nyxium.title}"
-			x: 1.75d
-			y: 30.5d
+			x: 3.2d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -1323,8 +1341,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.reverium.title}"
-			x: 1.75d
-			y: 26.0d
+			x: 1.6d
+			y: 13.475d
 		}
 		{
 			dependencies: [
@@ -1358,8 +1376,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.virentium.title}"
-			x: 1.75d
-			y: 27.5d
+			x: 1.6d
+			y: 15.075d
 		}
 		{
 			dependencies: [
@@ -1393,8 +1411,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.vide.title}"
-			x: 1.75d
-			y: 29.0d
+			x: 3.2d
+			y: 9.65d
 		}
 		{
 			dependencies: [
@@ -1427,8 +1445,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.exodium.title}"
-			x: 3.5d
-			y: 28.25d
+			x: 4.8d
+			y: 9.65d
 		}
 		{
 			dependencies: [
@@ -1475,8 +1493,8 @@
 				}
 			]
 			title: "{eternalcraft.q.terramity.sorcier_exodium.title}"
-			x: 5.25d
-			y: 28.25d
+			x: 6.4d
+			y: 9.65d
 		}
 	]
 	subtitle: [
