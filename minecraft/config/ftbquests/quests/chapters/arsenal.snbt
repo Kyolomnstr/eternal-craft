@@ -15,7 +15,7 @@
 			rotation: 0.0d
 			width: 1.1d
 			x: -1.45d
-			y: 8.925d
+			y: 2.625d
 		}
 		{
 			height: 1.1d
@@ -25,8 +25,8 @@
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
 			width: 1.1d
-			x: 8.7d
-			y: 8.925d
+			x: 9.75d
+			y: 2.625d
 		}
 		{
 			height: 1.1d
@@ -36,8 +36,8 @@
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
 			width: 1.1d
-			x: 17.25d
-			y: 8.925d
+			x: 19.35d
+			y: 2.625d
 		}
 		{
 			height: 1.1d
@@ -48,7 +48,7 @@
 			rotation: 0.0d
 			width: 1.1d
 			x: -1.45d
-			y: 27.925d
+			y: 10.6d
 		}
 	]
 	order_index: 1
@@ -84,7 +84,7 @@
 			]
 			title: "{eternalcraft.q.arsenal.intro.title}"
 			x: 0.0d
-			y: 8.925d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -123,7 +123,7 @@
 			]
 			title: "{eternalcraft.q.arsenal.p1.title}"
 			x: 1.6d
-			y: 8.925d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -156,7 +156,7 @@
 				}
 			]
 			x: 3.2d
-			y: 2.625d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -171,124 +171,56 @@
 				{
 					id: "19D09D77639A6907"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2761ABE0001A2CC4"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1327DF39B074F16C"
-					item: "minecraft:wooden_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A267872B316480D"
-			optional: true
-			rewards: [
-				{
-					id: "7A43458FFBA733E5"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "167D2961CA306C99"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B72CD0A1C7E7160"
-					item: "minecraft:wooden_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3D295944FA3CBCC8"
-			optional: true
-			rewards: [
-				{
-					id: "32FC4DF5232BDF97"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1222288B55711E09"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B75D68EE0A5B063"
-					item: "minecraft:wooden_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "147A7239BBB8F3BA"
-			optional: true
-			rewards: [
-				{
-					id: "1C3A62E5B5C7A0AB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1FB4C742D6298E67"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1BAD84370443CB4E"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1327DF39B074F16C"
+					item: "minecraft:wooden_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1B72CD0A1C7E7160"
+					item: "minecraft:wooden_axe"
+					type: "item"
+				}
+				{
+					id: "1B75D68EE0A5B063"
+					item: "minecraft:wooden_shovel"
+					type: "item"
+				}
 				{
 					id: "121D4271F32D0B1E"
 					item: "minecraft:wooden_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 2.625d
+			title: "{eternalcraft.q.arsenal.ensemble.minecraft.wooden.outils}"
+			x: 4.25d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -320,8 +252,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 3.675d
+			x: 5.3d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -336,124 +268,56 @@
 				{
 					id: "474C4F3E04B8908C"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E160009604739F5"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19EDBBE7FF02F3AA"
-					item: "minecraft:stone_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "64A2B88B098E1FB8"
-			optional: true
-			rewards: [
-				{
-					id: "2034984F97EBB2DF"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "3B2B0BDDAB237F40"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "130A61499716FB8E"
-					item: "minecraft:stone_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12988E36F63C1AA8"
-			optional: true
-			rewards: [
-				{
-					id: "19B2968B1F04B8A9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1CC5B38731979D92"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D87CADE5A2691B6"
-					item: "minecraft:stone_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19E7212EF26E8C31"
-			optional: true
-			rewards: [
-				{
-					id: "13C1BD5C5E399594"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "10A6A2AAD6DF344A"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "2AC1F80F85D717F5"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "19EDBBE7FF02F3AA"
+					item: "minecraft:stone_pickaxe"
+					type: "item"
+				}
+				{
+					id: "130A61499716FB8E"
+					item: "minecraft:stone_axe"
+					type: "item"
+				}
+				{
+					id: "1D87CADE5A2691B6"
+					item: "minecraft:stone_shovel"
+					type: "item"
+				}
 				{
 					id: "1A312D0BA829230F"
 					item: "minecraft:stone_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 3.675d
+			title: "{eternalcraft.q.arsenal.ensemble.minecraft.stone.outils}"
+			x: 6.35d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -485,8 +349,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 4.725d
+			x: 7.4d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -501,124 +365,56 @@
 				{
 					id: "18FF8E2AA36BB6AF"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14A271AC17A68A3F"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1AF73258FF1C3CBE"
-					item: "minecraft:iron_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 4.725d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "78BB06A80D3F465B"
-			optional: true
-			rewards: [
-				{
-					id: "1C28B6E589BC9D13"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "23895314A27A1EF8"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "122F468C54E573B0"
-					item: "minecraft:iron_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 4.725d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5BA96E16F75834AA"
-			optional: true
-			rewards: [
-				{
-					id: "19F3A916B426F741"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "18005A986EF77837"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3B5B975EAC3943C5"
-					item: "minecraft:iron_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 4.725d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B97D78F12742896"
-			optional: true
-			rewards: [
-				{
-					id: "473C7E2F23CEF996"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "143F6183131EECFF"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "53C3ACA57649FA23"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1AF73258FF1C3CBE"
+					item: "minecraft:iron_pickaxe"
+					type: "item"
+				}
+				{
+					id: "122F468C54E573B0"
+					item: "minecraft:iron_axe"
+					type: "item"
+				}
+				{
+					id: "3B5B975EAC3943C5"
+					item: "minecraft:iron_shovel"
+					type: "item"
+				}
 				{
 					id: "406947657C284D93"
 					item: "minecraft:iron_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 4.725d
+			title: "{eternalcraft.q.arsenal.ensemble.minecraft.iron.outils}"
+			x: 8.45d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -651,7 +447,7 @@
 				}
 			]
 			x: 3.2d
-			y: 5.775d
+			y: 1.575d
 		}
 		{
 			dependencies: [
@@ -666,124 +462,56 @@
 				{
 					id: "12E63160D05AC61A"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6AF24248466CDF48"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12140A61065E3F28"
-					item: "minecraft:golden_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 5.775d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AFF1C2F233F2908"
-			optional: true
-			rewards: [
-				{
-					id: "1EEFBF0375835B6E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "11FADF1EF59A70AE"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "29E62D648C83C6E9"
-					item: "minecraft:golden_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 5.775d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "579323A633B62609"
-			optional: true
-			rewards: [
-				{
-					id: "3A1447336C153888"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1FC737C9E31C26E5"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1507BB9B4F1DE607"
-					item: "minecraft:golden_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 5.775d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "153AADE7A957CFF9"
-			optional: true
-			rewards: [
-				{
-					id: "19A35091628E7B20"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "19B9B72BDA67D88D"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "77402337CB1916FC"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "12140A61065E3F28"
+					item: "minecraft:golden_pickaxe"
+					type: "item"
+				}
+				{
+					id: "29E62D648C83C6E9"
+					item: "minecraft:golden_axe"
+					type: "item"
+				}
+				{
+					id: "1507BB9B4F1DE607"
+					item: "minecraft:golden_shovel"
+					type: "item"
+				}
 				{
 					id: "61FBED408B1111F0"
 					item: "minecraft:golden_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 5.775d
+			title: "{eternalcraft.q.arsenal.ensemble.minecraft.golden.outils}"
+			x: 4.25d
+			y: 1.575d
 		}
 		{
 			dependencies: [
@@ -815,8 +543,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 6.825d
+			x: 5.3d
+			y: 1.575d
 		}
 		{
 			dependencies: [
@@ -831,124 +559,56 @@
 				{
 					id: "1762A961DFFB71E2"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "102CDA76209175EC"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1021099E6329BCB5"
-					item: "aether:skyroot_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 6.825d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "184DBD6D8ECEE172"
-			optional: true
-			rewards: [
-				{
-					id: "581D4B068385051E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "185275BCAA748558"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19DCE43ECBFFFE51"
-					item: "aether:skyroot_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 6.825d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14CE4103B0A78A5D"
-			optional: true
-			rewards: [
-				{
-					id: "10DEDC5A3EA57F94"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "13F618BB7BE30A5D"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A91CF096306E130"
-					item: "aether:skyroot_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 6.825d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1826A7CE1E8AE28E"
-			optional: true
-			rewards: [
-				{
-					id: "184C281A689306E7"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1A9B0B84C23EBDB2"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1382C8EC47356ADA"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1021099E6329BCB5"
+					item: "aether:skyroot_pickaxe"
+					type: "item"
+				}
+				{
+					id: "19DCE43ECBFFFE51"
+					item: "aether:skyroot_axe"
+					type: "item"
+				}
+				{
+					id: "1A91CF096306E130"
+					item: "aether:skyroot_shovel"
+					type: "item"
+				}
 				{
 					id: "2992B91545CF3470"
 					item: "aether:skyroot_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 6.825d
+			title: "{eternalcraft.q.arsenal.ensemble.aether.skyroot.outils}"
+			x: 6.35d
+			y: 1.575d
 		}
 		{
 			dependencies: [
@@ -980,8 +640,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 7.875d
+			x: 7.4d
+			y: 1.575d
 		}
 		{
 			dependencies: [
@@ -996,124 +656,56 @@
 				{
 					id: "1796728D363B590D"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F9E64DE5E8CE1DD"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "74F392669020303D"
-					item: "aether:holystone_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 7.875d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15C9795E463EA136"
-			optional: true
-			rewards: [
-				{
-					id: "19E427493676BB4E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "4BB859A41C7BFBF7"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E848528AECB4750"
-					item: "aether:holystone_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 7.875d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "54FBDC9CB9AE52FF"
-			optional: true
-			rewards: [
-				{
-					id: "1FF6E9238F1409C4"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "6D871A59AB88EF44"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F249C61E3AFBBBB"
-					item: "aether:holystone_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 7.875d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2BA6200BF82615DA"
-			optional: true
-			rewards: [
-				{
-					id: "1DA84EE3D24A338A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "11EBC636BCDFF0D7"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "11772707D1D273E9"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "74F392669020303D"
+					item: "aether:holystone_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1E848528AECB4750"
+					item: "aether:holystone_axe"
+					type: "item"
+				}
+				{
+					id: "1F249C61E3AFBBBB"
+					item: "aether:holystone_shovel"
+					type: "item"
+				}
 				{
 					id: "1EA83DB9A65055A8"
 					item: "aether:holystone_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 7.875d
+			title: "{eternalcraft.q.arsenal.ensemble.aether.holystone.outils}"
+			x: 8.45d
+			y: 1.575d
 		}
 		{
 			dependencies: [
@@ -1146,7 +738,7 @@
 				}
 			]
 			x: 3.2d
-			y: 8.925d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -1161,124 +753,56 @@
 				{
 					id: "723EA7ED18D0B472"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "151B44AF85083C1E"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5ECCB8770F269682"
-					item: "embers:lead_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 8.925d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5F1FF08A3C44D56B"
-			optional: true
-			rewards: [
-				{
-					id: "1E4CEDD1A4F08B52"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1BF6CEE1EC126787"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E3AA73E44F8AA4D"
-					item: "embers:lead_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 8.925d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "576C7EBBAA827D6E"
-			optional: true
-			rewards: [
-				{
-					id: "39B7EF9A1A778ACD"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "34521E42D8D7116C"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EF9D3383331F3C1"
-					item: "embers:lead_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 8.925d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5588A006E36E4229"
-			optional: true
-			rewards: [
-				{
-					id: "48D5D5E68461485B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F3C1E18C55AE78E"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "2E041CBD7D635870"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "5ECCB8770F269682"
+					item: "embers:lead_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1E3AA73E44F8AA4D"
+					item: "embers:lead_axe"
+					type: "item"
+				}
+				{
+					id: "1EF9D3383331F3C1"
+					item: "embers:lead_shovel"
+					type: "item"
+				}
 				{
 					id: "1A602BA095B3406D"
 					item: "embers:lead_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 8.925d
+			title: "{eternalcraft.q.arsenal.ensemble.embers.lead.outils}"
+			x: 4.25d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -1310,8 +834,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 9.975d
+			x: 5.3d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -1326,124 +850,56 @@
 				{
 					id: "618E3FC5D64AC271"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EB35243CE8650F5"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D729ED7EAF3A516"
-					item: "embers:silver_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 9.975d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5F44F741725DF827"
-			optional: true
-			rewards: [
-				{
-					id: "2E664BB712F1A2CC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "133D4B654704D4A5"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12077E668509373D"
-					item: "embers:silver_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 9.975d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "29E5009DD69096ED"
-			optional: true
-			rewards: [
-				{
-					id: "16623EC4B4019BFC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1F3108D7FA921810"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3732CD5CEA6B71A2"
-					item: "embers:silver_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 9.975d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1856E6DAB12DCF35"
-			optional: true
-			rewards: [
-				{
-					id: "175AFF958C14F81F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "5E88F6C8BF8BE697"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "2CC99366AE85E87C"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1D729ED7EAF3A516"
+					item: "embers:silver_pickaxe"
+					type: "item"
+				}
+				{
+					id: "12077E668509373D"
+					item: "embers:silver_axe"
+					type: "item"
+				}
+				{
+					id: "3732CD5CEA6B71A2"
+					item: "embers:silver_shovel"
+					type: "item"
+				}
 				{
 					id: "19A57ADA98CA1968"
 					item: "embers:silver_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 9.975d
+			title: "{eternalcraft.q.arsenal.ensemble.embers.silver.outils}"
+			x: 6.35d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -1475,8 +931,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 11.025d
+			x: 7.4d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -1491,124 +947,56 @@
 				{
 					id: "58F9A03105E904E0"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "548A5B5B0EFE2037"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "137B5B1C4D0C01A5"
-					item: "mekanismtools:bronze_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 11.025d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1514F87114C99811"
-			optional: true
-			rewards: [
-				{
-					id: "1A25231B29EB2239"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1F7014DF3B2ADACA"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F9DBD20E86493A9"
-					item: "mekanismtools:bronze_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 11.025d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "60A9E7F832C819F1"
-			optional: true
-			rewards: [
-				{
-					id: "1A38191749885E64"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "107073C90DC55CEE"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4159E1A785C02203"
-					item: "mekanismtools:bronze_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 11.025d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "75866724D7162ACD"
-			optional: true
-			rewards: [
-				{
-					id: "1F9455E13135D541"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "7D566A15EDF599BA"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "2D2C0A9D992E0999"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "137B5B1C4D0C01A5"
+					item: "mekanismtools:bronze_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1F9DBD20E86493A9"
+					item: "mekanismtools:bronze_axe"
+					type: "item"
+				}
+				{
+					id: "4159E1A785C02203"
+					item: "mekanismtools:bronze_shovel"
+					type: "item"
+				}
 				{
 					id: "1196E641D800AEF0"
 					item: "mekanismtools:bronze_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 11.025d
+			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.bronze.outils}"
+			x: 8.45d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -1641,7 +1029,7 @@
 				}
 			]
 			x: 3.2d
-			y: 12.075d
+			y: 3.675d
 		}
 		{
 			dependencies: [
@@ -1656,124 +1044,56 @@
 				{
 					id: "13588F9C10F2D9DC"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1035295F86A9B09C"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17227C872771BD33"
-					item: "ae2:certus_quartz_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 12.075d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5674BBCC78BC2DC3"
-			optional: true
-			rewards: [
-				{
-					id: "1FBE0B2EB8586F55"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "13CEA787BE783141"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "639468A5B8D4CC72"
-					item: "ae2:certus_quartz_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 12.075d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A91C6221DB0E87"
-			optional: true
-			rewards: [
-				{
-					id: "1C9C6192428041E8"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C9693C3436DD95C"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19C409F63B218DF2"
-					item: "ae2:certus_quartz_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 12.075d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D189A294ECDC1A3"
-			optional: true
-			rewards: [
-				{
-					id: "1E95E0FC354D7C1A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1C108B2D5B3FB959"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1EBD8AB0866D94D7"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "17227C872771BD33"
+					item: "ae2:certus_quartz_pickaxe"
+					type: "item"
+				}
+				{
+					id: "639468A5B8D4CC72"
+					item: "ae2:certus_quartz_axe"
+					type: "item"
+				}
+				{
+					id: "19C409F63B218DF2"
+					item: "ae2:certus_quartz_shovel"
+					type: "item"
+				}
 				{
 					id: "6A3EF8FD2420FB0A"
 					item: "ae2:certus_quartz_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 12.075d
+			title: "{eternalcraft.q.arsenal.ensemble.ae2.certus_quartz.outils}"
+			x: 4.25d
+			y: 3.675d
 		}
 		{
 			dependencies: [
@@ -1805,8 +1125,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 13.125d
+			x: 5.3d
+			y: 3.675d
 		}
 		{
 			dependencies: [
@@ -1821,124 +1141,56 @@
 				{
 					id: "2F2390D84206FD0B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11B3D6355464962F"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5D8F29F76415EEF8"
-					item: "ae2:nether_quartz_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 13.125d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "712085AD63223BD4"
-			optional: true
-			rewards: [
-				{
-					id: "1923C294C929501E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "167C4E5C48DF622D"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "637F5BE295D5B4FA"
-					item: "ae2:nether_quartz_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 13.125d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CE96667DB44FD88"
-			optional: true
-			rewards: [
-				{
-					id: "4B31CD9D8920A583"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "4CF3A66252815560"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2321016A7B9AC316"
-					item: "ae2:nether_quartz_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 13.125d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7685367625B0CC9F"
-			optional: true
-			rewards: [
-				{
-					id: "1A11C56CACC8428E"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1A6423CDBBED9390"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "27128B2470A562AC"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "5D8F29F76415EEF8"
+					item: "ae2:nether_quartz_pickaxe"
+					type: "item"
+				}
+				{
+					id: "637F5BE295D5B4FA"
+					item: "ae2:nether_quartz_axe"
+					type: "item"
+				}
+				{
+					id: "2321016A7B9AC316"
+					item: "ae2:nether_quartz_shovel"
+					type: "item"
+				}
 				{
 					id: "3A168CC8A5585FE5"
 					item: "ae2:nether_quartz_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 13.125d
+			title: "{eternalcraft.q.arsenal.ensemble.ae2.nether_quartz.outils}"
+			x: 6.35d
+			y: 3.675d
 		}
 		{
 			dependencies: [
@@ -1970,8 +1222,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 14.175d
+			x: 7.4d
+			y: 3.675d
 		}
 		{
 			dependencies: [
@@ -1986,124 +1238,56 @@
 				{
 					id: "4A5F3D284822287D"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3FFDCE41E4C37A76"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E0463BBEF96EFFC"
-					item: "ae2:fluix_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 14.175d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "188447559E43A588"
-			optional: true
-			rewards: [
-				{
-					id: "139A6FF10B2FFA45"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "11B7760DBC06A0CD"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "157447772EFFC174"
-					item: "ae2:fluix_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 14.175d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1040F0E171A5B8F4"
-			optional: true
-			rewards: [
-				{
-					id: "2ABEE5B8022AC67E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "61414F2FA7E94AD9"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17650D5955C3D80D"
-					item: "ae2:fluix_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 14.175d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7D12FA87D1AA7059"
-			optional: true
-			rewards: [
-				{
-					id: "138CD67CD6AF045B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "42D2E0083A993197"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1AB4E01472EAA274"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1E0463BBEF96EFFC"
+					item: "ae2:fluix_pickaxe"
+					type: "item"
+				}
+				{
+					id: "157447772EFFC174"
+					item: "ae2:fluix_axe"
+					type: "item"
+				}
+				{
+					id: "17650D5955C3D80D"
+					item: "ae2:fluix_shovel"
+					type: "item"
+				}
 				{
 					id: "24E9B504D5FE632D"
 					item: "ae2:fluix_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 14.175d
+			title: "{eternalcraft.q.arsenal.ensemble.ae2.fluix.outils}"
+			x: 8.45d
+			y: 3.675d
 		}
 		{
 			dependencies: [
@@ -2136,7 +1320,7 @@
 				}
 			]
 			x: 3.2d
-			y: 15.225d
+			y: 4.725d
 		}
 		{
 			dependencies: [
@@ -2151,124 +1335,56 @@
 				{
 					id: "7E9E54BB2FB152A4"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F5C7129D14F8BFE"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "148DC00C3D019291"
-					item: "undergarden:cloggrum_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 15.225d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C235714C8FD39FD"
-			optional: true
-			rewards: [
-				{
-					id: "46105C24EB87CFE6"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "33433F40EB9F39E7"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F12C59EC40DF9B5"
-					item: "undergarden:cloggrum_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 15.225d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C9B1FF94822DB8C"
-			optional: true
-			rewards: [
-				{
-					id: "2E48EC2FC1C38A64"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "4ED3380EE3F9F7AF"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "111D83FE11DFBE0E"
-					item: "undergarden:cloggrum_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 15.225d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "45C05A0376CC2460"
-			optional: true
-			rewards: [
-				{
-					id: "115236D0BC7F907D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "3FF53F7EDBDEBE64"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "4A0B4E016F144FB8"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "148DC00C3D019291"
+					item: "undergarden:cloggrum_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1F12C59EC40DF9B5"
+					item: "undergarden:cloggrum_axe"
+					type: "item"
+				}
+				{
+					id: "111D83FE11DFBE0E"
+					item: "undergarden:cloggrum_shovel"
+					type: "item"
+				}
 				{
 					id: "604C249BF9940017"
 					item: "undergarden:cloggrum_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 15.225d
+			title: "{eternalcraft.q.arsenal.ensemble.undergarden.cloggrum.outils}"
+			x: 4.25d
+			y: 4.725d
 		}
 		{
 			dependencies: [
@@ -2307,8 +1423,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.p2.title}"
-			x: 10.15d
-			y: 8.925d
+			x: 11.2d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -2340,8 +1456,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 3.15d
+			x: 12.8d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2356,124 +1472,56 @@
 				{
 					id: "11414B6C92A017D9"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "64866BC183085758"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C3560A7DBF53657"
-					item: "minecraft:diamond_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "41BA7C55C2C075A5"
-			optional: true
-			rewards: [
-				{
-					id: "36819231D683F54C"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "163023E983D44411"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5E5439E95C466B17"
-					item: "minecraft:diamond_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4EB8BE0614F3913C"
-			optional: true
-			rewards: [
-				{
-					id: "5D6932F4BEC84B63"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3BAC09535FBA22FB"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "180321BBEAB6B4F0"
-					item: "minecraft:diamond_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18040B0BDE04BF5D"
-			optional: true
-			rewards: [
-				{
-					id: "1EF355E331A1DEB6"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "23250DBFCDE39E7F"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "13444D0369BB8886"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C3560A7DBF53657"
+					item: "minecraft:diamond_pickaxe"
+					type: "item"
+				}
+				{
+					id: "5E5439E95C466B17"
+					item: "minecraft:diamond_axe"
+					type: "item"
+				}
+				{
+					id: "180321BBEAB6B4F0"
+					item: "minecraft:diamond_shovel"
+					type: "item"
+				}
 				{
 					id: "7F58AD1DCE69BC28"
 					item: "minecraft:diamond_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 3.15d
+			title: "{eternalcraft.q.arsenal.ensemble.minecraft.diamond.outils}"
+			x: 13.85d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2505,8 +1553,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 4.2d
+			x: 14.9d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2521,124 +1569,56 @@
 				{
 					id: "1C76CC6640C04379"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C1D704D789AECE5"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14064DF72D96C89A"
-					item: "mekanismtools:osmium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "202951C246196DB7"
-			optional: true
-			rewards: [
-				{
-					id: "212571EEB783AA65"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "20FCBD606DE86858"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11FC59B970819C1D"
-					item: "mekanismtools:osmium_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6EF3A23553AA4F8C"
-			optional: true
-			rewards: [
-				{
-					id: "1F9FF7DDFFC49475"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "151E85F2DC106F9E"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1785079C3B0F1AB3"
-					item: "mekanismtools:osmium_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "108A2FC34C828727"
-			optional: true
-			rewards: [
-				{
-					id: "1AF6C19E11B16812"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "13FF78268340C1AA"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "5E9040D4D69BE244"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "14064DF72D96C89A"
+					item: "mekanismtools:osmium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "11FC59B970819C1D"
+					item: "mekanismtools:osmium_axe"
+					type: "item"
+				}
+				{
+					id: "1785079C3B0F1AB3"
+					item: "mekanismtools:osmium_shovel"
+					type: "item"
+				}
 				{
 					id: "292A25377F720A33"
 					item: "mekanismtools:osmium_hoe"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.osmium.outils}"
 			x: 15.95d
-			y: 4.2d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2670,8 +1650,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 5.25d
+			x: 17.0d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2686,124 +1666,56 @@
 				{
 					id: "5A3CD5DB94B19733"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5A9E0EAB3E54FCEA"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5842C66C75511922"
-					item: "twilightforest:ironwood_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "108B526B4A4B1CFE"
-			optional: true
-			rewards: [
-				{
-					id: "1F3EA542EDE50326"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "29653A83537CF935"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "314754FE9EA0E2DB"
-					item: "twilightforest:ironwood_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2AB84D2BA9686666"
-			optional: true
-			rewards: [
-				{
-					id: "1D82EC9AC9CBFC38"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "77589873882B5D5E"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E18080A0BADB627"
-					item: "twilightforest:ironwood_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A27CE0BCF18A3FB"
-			optional: true
-			rewards: [
-				{
-					id: "1ED03CA444B85AED"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "100C67E64B8A28F5"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "405EFC4154CEDFDE"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "5842C66C75511922"
+					item: "twilightforest:ironwood_pickaxe"
+					type: "item"
+				}
+				{
+					id: "314754FE9EA0E2DB"
+					item: "twilightforest:ironwood_axe"
+					type: "item"
+				}
+				{
+					id: "1E18080A0BADB627"
+					item: "twilightforest:ironwood_shovel"
+					type: "item"
+				}
 				{
 					id: "70E79C260F91A855"
 					item: "twilightforest:ironwood_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 5.25d
+			title: "{eternalcraft.q.arsenal.ensemble.twilightforest.ironwood.outils}"
+			x: 18.05d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2835,8 +1747,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 6.3d
+			x: 12.8d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -2851,124 +1763,56 @@
 				{
 					id: "1A42FFF4D6C05D0F"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7FF41E17DC52F68D"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13AA273368D11374"
-					item: "twilightforest:steeleaf_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A1875DD0CE48EC"
-			optional: true
-			rewards: [
-				{
-					id: "3BC02A3B40854980"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "7A539ABDCEAE0CE1"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C8636C791ED6108"
-					item: "twilightforest:steeleaf_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "116181C127B907C8"
-			optional: true
-			rewards: [
-				{
-					id: "1A5E02908013C06E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "125ED7472A3C385A"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14E23DA773F858F2"
-					item: "twilightforest:steeleaf_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1388EB2C1C987BB9"
-			optional: true
-			rewards: [
-				{
-					id: "1D8D30E6427C9C3D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1291D6B696555BA4"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "13B4428F21B1503F"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "13AA273368D11374"
+					item: "twilightforest:steeleaf_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1C8636C791ED6108"
+					item: "twilightforest:steeleaf_axe"
+					type: "item"
+				}
+				{
+					id: "14E23DA773F858F2"
+					item: "twilightforest:steeleaf_shovel"
+					type: "item"
+				}
 				{
 					id: "11493BCC62B05991"
 					item: "twilightforest:steeleaf_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 6.3d
+			title: "{eternalcraft.q.arsenal.ensemble.twilightforest.steeleaf.outils}"
+			x: 13.85d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -3000,8 +1844,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 7.35d
+			x: 14.9d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -3016,124 +1860,56 @@
 				{
 					id: "1B92058B9F7885E0"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E4F7E18971CCB37"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "30F0A0D448472490"
-					item: "aether:zanite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 7.35d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3B1E34B844ECA273"
-			optional: true
-			rewards: [
-				{
-					id: "13E83A82ED63F701"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "18B6F072C244FBB6"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A03DC7C1E86708D"
-					item: "aether:zanite_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 7.35d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E9B4F0A3D58BD1D"
-			optional: true
-			rewards: [
-				{
-					id: "19A7256587017930"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C096830234EFC34"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15BD38F73EBEBC2C"
-					item: "aether:zanite_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 7.35d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EFE24A02D5FC385"
-			optional: true
-			rewards: [
-				{
-					id: "15C0199A8D29E865"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1247BC61C3C29658"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "13A42FE5F234EA54"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "30F0A0D448472490"
+					item: "aether:zanite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1A03DC7C1E86708D"
+					item: "aether:zanite_axe"
+					type: "item"
+				}
+				{
+					id: "15BD38F73EBEBC2C"
+					item: "aether:zanite_shovel"
+					type: "item"
+				}
 				{
 					id: "1874D3BDADE01795"
 					item: "aether:zanite_hoe"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.arsenal.ensemble.aether.zanite.outils}"
 			x: 15.95d
-			y: 7.35d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -3165,8 +1941,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 8.4d
+			x: 17.0d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -3181,124 +1957,56 @@
 				{
 					id: "24FC77B6CBAD3A8E"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "145B02EC5DD16B10"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1548BF8C5C4A3A6A"
-					item: "deep_aether:skyjade_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 8.4d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3CF5989108DADE3E"
-			optional: true
-			rewards: [
-				{
-					id: "53D266C620EC5CDE"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1E9589EC036D8F3C"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16D14C9B46CBFF71"
-					item: "deep_aether:skyjade_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 8.4d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "128629C62C31181A"
-			optional: true
-			rewards: [
-				{
-					id: "6489A02A7F0FD5F6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "38A67BD88744A4A2"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "782767316B819439"
-					item: "deep_aether:skyjade_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 8.4d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16AA56C113773ED5"
-			optional: true
-			rewards: [
-				{
-					id: "11092680F7F7F033"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "5ABAB646D6A766DB"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "76319AA8B65F28AE"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1548BF8C5C4A3A6A"
+					item: "deep_aether:skyjade_pickaxe"
+					type: "item"
+				}
+				{
+					id: "16D14C9B46CBFF71"
+					item: "deep_aether:skyjade_axe"
+					type: "item"
+				}
+				{
+					id: "782767316B819439"
+					item: "deep_aether:skyjade_shovel"
+					type: "item"
+				}
 				{
 					id: "37B2A31C15453EC8"
 					item: "deep_aether:skyjade_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 8.4d
+			title: "{eternalcraft.q.arsenal.ensemble.deep_aether.skyjade.outils}"
+			x: 18.05d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -3330,8 +2038,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 9.45d
+			x: 12.8d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -3346,124 +2054,56 @@
 				{
 					id: "39D17CCF55FB9DBC"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15A52E7AF78A2C72"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F829BF129AD12A2"
-					item: "deep_aether:stratus_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18AF82B9B1A03B2B"
-			optional: true
-			rewards: [
-				{
-					id: "2C4BA94D42613A74"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1AFB9D5205CB512D"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16EDBD430DA2EED2"
-					item: "deep_aether:stratus_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "750BA3E37A5D88F7"
-			optional: true
-			rewards: [
-				{
-					id: "50AC28CDBF8835E2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "4F6E90ED4AF113A8"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6AFE755E4481568C"
-					item: "deep_aether:stratus_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "513C89CA901B2665"
-			optional: true
-			rewards: [
-				{
-					id: "19B40B890CF0C9B7"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F4C8D445105640D"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1EE2116F52E10B80"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F829BF129AD12A2"
+					item: "deep_aether:stratus_pickaxe"
+					type: "item"
+				}
+				{
+					id: "16EDBD430DA2EED2"
+					item: "deep_aether:stratus_axe"
+					type: "item"
+				}
+				{
+					id: "6AFE755E4481568C"
+					item: "deep_aether:stratus_shovel"
+					type: "item"
+				}
 				{
 					id: "142EAA428EB36646"
 					item: "deep_aether:stratus_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 9.45d
+			title: "{eternalcraft.q.arsenal.ensemble.deep_aether.stratus.outils}"
+			x: 13.85d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -3495,8 +2135,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 10.5d
+			x: 14.9d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -3511,124 +2151,56 @@
 				{
 					id: "757A69625519FF1C"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "74607CF08DE4D92E"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C52B916D130C4EE"
-					item: "botania:manasteel_pick"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 10.5d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1940C208602CBAF8"
-			optional: true
-			rewards: [
-				{
-					id: "16AB12C38AC90912"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1C72468D9B2ABF9E"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CB67FCD6CAC5AB4"
-					item: "botania:manasteel_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 10.5d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "792BA842681014D7"
-			optional: true
-			rewards: [
-				{
-					id: "485055BEAE32A4D4"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "462A544244E16C09"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1353E199F1AB09A1"
-					item: "botania:manasteel_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 10.5d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1151E12419C618B3"
-			optional: true
-			rewards: [
-				{
-					id: "1B1479D34D76A4F1"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "322A62774852097B"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1AF89FCF4D4D4B11"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C52B916D130C4EE"
+					item: "botania:manasteel_pick"
+					type: "item"
+				}
+				{
+					id: "1CB67FCD6CAC5AB4"
+					item: "botania:manasteel_axe"
+					type: "item"
+				}
+				{
+					id: "1353E199F1AB09A1"
+					item: "botania:manasteel_shovel"
+					type: "item"
+				}
 				{
 					id: "117399D299158B5B"
 					item: "botania:manasteel_hoe"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.arsenal.ensemble.botania.manasteel.outils}"
 			x: 15.95d
-			y: 10.5d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -3660,8 +2232,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 11.55d
+			x: 17.0d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -3676,124 +2248,56 @@
 				{
 					id: "17E100F45CE5E3AB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10BC409224F50A72"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12A668EAC1A9E02C"
-					item: "undergarden:froststeel_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 11.55d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1437A1A8A4096097"
-			optional: true
-			rewards: [
-				{
-					id: "397FE352B6A6BD1D"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1518E6C3ED910CC3"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12A0BDEB662594DF"
-					item: "undergarden:froststeel_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 11.55d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "171D5ED0FF15441A"
-			optional: true
-			rewards: [
-				{
-					id: "147B186D2D72CBB1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3C4C1A7855F6DFC8"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EA3F4743FC575DE"
-					item: "undergarden:froststeel_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 11.55d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "50A560F337147EB6"
-			optional: true
-			rewards: [
-				{
-					id: "3BED3196EB7C2170"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "118C9BC0BD111C94"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "6FD42FD8CEC1AF5B"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "12A668EAC1A9E02C"
+					item: "undergarden:froststeel_pickaxe"
+					type: "item"
+				}
+				{
+					id: "12A0BDEB662594DF"
+					item: "undergarden:froststeel_axe"
+					type: "item"
+				}
+				{
+					id: "1EA3F4743FC575DE"
+					item: "undergarden:froststeel_shovel"
+					type: "item"
+				}
 				{
 					id: "1FA9CA874ABE99FC"
 					item: "undergarden:froststeel_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 11.55d
+			title: "{eternalcraft.q.arsenal.ensemble.undergarden.froststeel.outils}"
+			x: 18.05d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -3825,8 +2329,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 12.6d
+			x: 12.8d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -3841,124 +2345,56 @@
 				{
 					id: "1CC7466AD8F3B53B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1678D0D498F9AD74"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C91FB841AF1B88A"
-					item: "embers:dawnstone_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 12.6d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D5DCAB3D0DC7A07"
-			optional: true
-			rewards: [
-				{
-					id: "1BA903600A6BEB2A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1CB370F4DB5533EB"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "49A8ED4A414B8336"
-					item: "embers:dawnstone_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 12.6d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "762203D5DE0FF086"
-			optional: true
-			rewards: [
-				{
-					id: "1FBB94155F5368AC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "147959BFDDC29EE7"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C15BF6DB8F9121A"
-					item: "embers:dawnstone_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 12.6d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1086DD3AF285762C"
-			optional: true
-			rewards: [
-				{
-					id: "1FBE79EB5F8F4DD3"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1DDA336958310465"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "75F35F9FE106BBA3"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C91FB841AF1B88A"
+					item: "embers:dawnstone_pickaxe"
+					type: "item"
+				}
+				{
+					id: "49A8ED4A414B8336"
+					item: "embers:dawnstone_axe"
+					type: "item"
+				}
+				{
+					id: "1C15BF6DB8F9121A"
+					item: "embers:dawnstone_shovel"
+					type: "item"
+				}
 				{
 					id: "125AD12FA0C23082"
 					item: "embers:dawnstone_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 12.6d
+			title: "{eternalcraft.q.arsenal.ensemble.embers.dawnstone.outils}"
+			x: 13.85d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -3990,8 +2426,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 13.65d
+			x: 14.9d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -4006,124 +2442,56 @@
 				{
 					id: "1B641111FA0A5380"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BE418970BACB407"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "152C065692772D29"
-					item: "sons_of_sins:flesh_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 13.65d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2EA53770E28588AD"
-			optional: true
-			rewards: [
-				{
-					id: "1DA3B35A24F9BE53"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1F9EAC28F0200880"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "24CF2D0C181F42F9"
-					item: "sons_of_sins:flesh_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 13.65d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "29072DD6A782015E"
-			optional: true
-			rewards: [
-				{
-					id: "40871CFC083AD6E1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3DDA80D2CE9ABEAD"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10255ED537A37CB5"
-					item: "sons_of_sins:flesh_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 13.65d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B8E5FCEDFAC272E"
-			optional: true
-			rewards: [
-				{
-					id: "7C79ADEA4338F8F8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "17E02D1B237A6F9B"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "47EA2B516AFB9CD8"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "152C065692772D29"
+					item: "sons_of_sins:flesh_pickaxe"
+					type: "item"
+				}
+				{
+					id: "24CF2D0C181F42F9"
+					item: "sons_of_sins:flesh_axe"
+					type: "item"
+				}
+				{
+					id: "10255ED537A37CB5"
+					item: "sons_of_sins:flesh_shovel"
+					type: "item"
+				}
 				{
 					id: "30E6313EE7D2BB33"
 					item: "sons_of_sins:flesh_hoe"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.arsenal.ensemble.sons_of_sins.flesh.outils}"
 			x: 15.95d
-			y: 13.65d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -4155,8 +2523,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 14.7d
+			x: 17.0d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -4171,124 +2539,56 @@
 				{
 					id: "185360FBAD1DE342"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B96534FD3384242"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "167F438CF96E4462"
-					item: "sons_of_sins:osseous_pickaxe"
-					type: "item"
-				}
-			]
-			x: 12.8d
-			y: 14.7d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5F4F431FD2940C2D"
-			optional: true
-			rewards: [
-				{
-					id: "4E734935520FA5CF"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "6322ABB526A1BE95"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15F5EDAE92EA737B"
-					item: "sons_of_sins:osseous_axe"
-					type: "item"
-				}
-			]
-			x: 13.85d
-			y: 14.7d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EC67382CAE9BAD0"
-			optional: true
-			rewards: [
-				{
-					id: "1304B5665350A808"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C0B45B5C33D7188"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1400B12F4FE0209B"
-					item: "sons_of_sins:osseous_shovel"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 14.7d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19A807A4BFE9B05B"
-			optional: true
-			rewards: [
-				{
-					id: "1F40FC8D672F36E5"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "2E6297F764D7119A"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "62E6F8D62814169C"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "167F438CF96E4462"
+					item: "sons_of_sins:osseous_pickaxe"
+					type: "item"
+				}
+				{
+					id: "15F5EDAE92EA737B"
+					item: "sons_of_sins:osseous_axe"
+					type: "item"
+				}
+				{
+					id: "1400B12F4FE0209B"
+					item: "sons_of_sins:osseous_shovel"
+					type: "item"
+				}
 				{
 					id: "24D53FD0A68A581B"
 					item: "sons_of_sins:osseous_hoe"
 					type: "item"
 				}
 			]
-			x: 15.95d
-			y: 14.7d
+			title: "{eternalcraft.q.arsenal.ensemble.sons_of_sins.osseous.outils}"
+			x: 18.05d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -4327,8 +2627,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.p3.title}"
-			x: 18.7d
-			y: 8.925d
+			x: 20.8d
+			y: 2.625d
 		}
 		{
 			dependencies: [
@@ -4360,7 +2660,7 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
+			x: 22.4d
 			y: 0.0d
 		}
 		{
@@ -4376,123 +2676,55 @@
 				{
 					id: "1871CBD9BE329C51"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12074C516616ACBB"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "123043A0AFCDDA92"
-					item: "minecraft:netherite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "33D3CEC6D079EB99"
-			optional: true
-			rewards: [
-				{
-					id: "13435BB2AD207BF7"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "7AF2B793D311AA1E"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6EF9358A519A7723"
-					item: "minecraft:netherite_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "138F8488F594834C"
-			optional: true
-			rewards: [
-				{
-					id: "3CA9E2C525175A2F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1B8AC6AFD942DA32"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CDEE789BCC09D1B"
-					item: "minecraft:netherite_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EC8C26A3381D998"
-			optional: true
-			rewards: [
-				{
-					id: "129968C63F730460"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "164CAF8512EBD769"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1034D5AC2A4D2494"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "123043A0AFCDDA92"
+					item: "minecraft:netherite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "6EF9358A519A7723"
+					item: "minecraft:netherite_axe"
+					type: "item"
+				}
+				{
+					id: "1CDEE789BCC09D1B"
+					item: "minecraft:netherite_shovel"
+					type: "item"
+				}
 				{
 					id: "7DF0A7CE85FE0A13"
 					item: "minecraft:netherite_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
+			title: "{eternalcraft.q.arsenal.ensemble.minecraft.netherite.outils}"
+			x: 23.45d
 			y: 0.0d
 		}
 		{
@@ -4525,8 +2757,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 1.05d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -4541,124 +2773,56 @@
 				{
 					id: "2016EEF5DB31599B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "170BA5E66A1596B0"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "612E3D9F13E304C8"
-					item: "mekanismtools:refined_glowstone_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1666417E1F8FF16D"
-			optional: true
-			rewards: [
-				{
-					id: "65E246E31554BEDC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "123D61D2A540B2C6"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A62139ED3E41C4D"
-					item: "mekanismtools:refined_glowstone_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "180DBA3DD2353CC0"
-			optional: true
-			rewards: [
-				{
-					id: "14F24B6B97703C4C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "7577DADBB20C579E"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DB9E7B1DED1E3F5"
-					item: "mekanismtools:refined_glowstone_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10B421024343A6F2"
-			optional: true
-			rewards: [
-				{
-					id: "48FBCF96628E2FF8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "109B6FDAB2135CE0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1A267014559870E4"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "612E3D9F13E304C8"
+					item: "mekanismtools:refined_glowstone_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1A62139ED3E41C4D"
+					item: "mekanismtools:refined_glowstone_axe"
+					type: "item"
+				}
+				{
+					id: "1DB9E7B1DED1E3F5"
+					item: "mekanismtools:refined_glowstone_shovel"
+					type: "item"
+				}
 				{
 					id: "6A4437029D1D5320"
 					item: "mekanismtools:refined_glowstone_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 1.05d
+			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.refined_glowstone.outils}"
+			x: 25.55d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -4690,8 +2854,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 2.1d
+			x: 26.6d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -4706,124 +2870,56 @@
 				{
 					id: "19DB6126B4D67128"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BD5782D3F6F7F8E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "411E625ACE2DA4EA"
-					item: "mekanismtools:refined_obsidian_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "541D652278C5ADA6"
-			optional: true
-			rewards: [
-				{
-					id: "1664E7E09B79DF71"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1BE98E341B2E1BAF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14AAE5E43AD71EDE"
-					item: "mekanismtools:refined_obsidian_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1915246A9515DA01"
-			optional: true
-			rewards: [
-				{
-					id: "11B83E70BB7A4868"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "40352FE3CBF26224"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7904F5782DEF044A"
-					item: "mekanismtools:refined_obsidian_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4AD0C984E94E26C1"
-			optional: true
-			rewards: [
-				{
-					id: "1FEEBD3F068F230D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1ADFACC47F5029BD"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "7498965C1A862B18"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "411E625ACE2DA4EA"
+					item: "mekanismtools:refined_obsidian_pickaxe"
+					type: "item"
+				}
+				{
+					id: "14AAE5E43AD71EDE"
+					item: "mekanismtools:refined_obsidian_axe"
+					type: "item"
+				}
+				{
+					id: "7904F5782DEF044A"
+					item: "mekanismtools:refined_obsidian_shovel"
+					type: "item"
+				}
 				{
 					id: "568FF3F43F2FB691"
 					item: "mekanismtools:refined_obsidian_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 2.1d
+			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.refined_obsidian.outils}"
+			x: 27.65d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -4855,8 +2951,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 3.15d
+			x: 22.4d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -4871,124 +2967,56 @@
 				{
 					id: "5D086ECD0200B1B3"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "545FB8E6D7D3352E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CAEEB7A3746054E"
-					item: "aether:gravitite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "634E6E8FF3270E49"
-			optional: true
-			rewards: [
-				{
-					id: "1C8870FE91E73427"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "452A1C9B529304FB"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "25125AA070DE34F3"
-					item: "aether:gravitite_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F8CDAB37CA547C0"
-			optional: true
-			rewards: [
-				{
-					id: "30D05E6F7D2B5ECC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "5D124720D0036335"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D86A545947624AB"
-					item: "aether:gravitite_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4062B7002CBDBCD3"
-			optional: true
-			rewards: [
-				{
-					id: "217EC06ECE15F044"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "57FAA528F2BECBAF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1585CD281CE739CB"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1CAEEB7A3746054E"
+					item: "aether:gravitite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "25125AA070DE34F3"
+					item: "aether:gravitite_axe"
+					type: "item"
+				}
+				{
+					id: "1D86A545947624AB"
+					item: "aether:gravitite_shovel"
+					type: "item"
+				}
 				{
 					id: "15D28D530BE978C9"
 					item: "aether:gravitite_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 3.15d
+			title: "{eternalcraft.q.arsenal.ensemble.aether.gravitite.outils}"
+			x: 23.45d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -5020,8 +3048,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 4.2d
+			x: 24.5d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -5036,124 +3064,56 @@
 				{
 					id: "17E717EE22831886"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5427BD896B429200"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D941E7B35E7B54C"
-					item: "aether:valkyrie_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "192AF558E4CC4873"
-			optional: true
-			rewards: [
-				{
-					id: "15BC998B42EBB17C"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "15EF7E9C68618ED3"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "146660A240E39254"
-					item: "aether:valkyrie_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2BE68B1CDBB0B9CE"
-			optional: true
-			rewards: [
-				{
-					id: "13806711F78CE3CA"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1AD96F705A573CC5"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F386B62E4E357EF"
-					item: "aether:valkyrie_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B5F05BA0B35175D"
-			optional: true
-			rewards: [
-				{
-					id: "1F7C7E1346D2C26C"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "78CFC6D0C45077CA"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "6B8D270AAA04FEC5"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1D941E7B35E7B54C"
+					item: "aether:valkyrie_pickaxe"
+					type: "item"
+				}
+				{
+					id: "146660A240E39254"
+					item: "aether:valkyrie_axe"
+					type: "item"
+				}
+				{
+					id: "1F386B62E4E357EF"
+					item: "aether:valkyrie_shovel"
+					type: "item"
+				}
 				{
 					id: "578EEB49BB7F51AE"
 					item: "aether:valkyrie_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 4.2d
+			title: "{eternalcraft.q.arsenal.ensemble.aether.valkyrie.outils}"
+			x: 25.55d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -5185,8 +3145,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 5.25d
+			x: 26.6d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -5201,124 +3161,56 @@
 				{
 					id: "1B6B866932126AFE"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E11B37D7F203965"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "144C9117C4FBEC4A"
-					item: "lost_aether_content:phoenix_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "163B5FDD6F9E3C9A"
-			optional: true
-			rewards: [
-				{
-					id: "1DACD7365902D12F"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "17B2A35FCB31429C"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3A5ED64BDB8232EE"
-					item: "lost_aether_content:phoenix_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DAC3C4B57DF1A3F"
-			optional: true
-			rewards: [
-				{
-					id: "4E051395AB773419"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1A2B43C70F4313F3"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A03FA93BC527B09"
-					item: "lost_aether_content:phoenix_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "112BA0C2D743B1E6"
-			optional: true
-			rewards: [
-				{
-					id: "15B87FCFDEF34A97"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "54678B8EEFB4C4E1"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1C8CE3FD96B0B73C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "144C9117C4FBEC4A"
+					item: "lost_aether_content:phoenix_pickaxe"
+					type: "item"
+				}
+				{
+					id: "3A5ED64BDB8232EE"
+					item: "lost_aether_content:phoenix_axe"
+					type: "item"
+				}
+				{
+					id: "1A03FA93BC527B09"
+					item: "lost_aether_content:phoenix_shovel"
+					type: "item"
+				}
 				{
 					id: "1687A16560E96DB3"
 					item: "lost_aether_content:phoenix_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 5.25d
+			title: "{eternalcraft.q.arsenal.ensemble.lost_aether_content.phoenix.outils}"
+			x: 27.65d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -5350,8 +3242,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 6.3d
+			x: 22.4d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -5366,124 +3258,56 @@
 				{
 					id: "1AFC7E3DF5599D0B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3B9F58F7F11FE76B"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "106D8781A504637F"
-					item: "botania:elementium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B04C525CEAF260E"
-			optional: true
-			rewards: [
-				{
-					id: "72A439953F17A9E7"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1EF664DAFEEDBD17"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19A2B572EEF30239"
-					item: "botania:elementium_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2C5BDA5DF93E2C57"
-			optional: true
-			rewards: [
-				{
-					id: "1914578B63D20029"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1F2FEEF187976B5B"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16C7551080FD722C"
-					item: "botania:elementium_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1185C3F5553D172D"
-			optional: true
-			rewards: [
-				{
-					id: "7F4683D09F89A9B5"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "16F675715D418DC6"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "59A7E3AB264F17BE"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "106D8781A504637F"
+					item: "botania:elementium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "19A2B572EEF30239"
+					item: "botania:elementium_axe"
+					type: "item"
+				}
+				{
+					id: "16C7551080FD722C"
+					item: "botania:elementium_shovel"
+					type: "item"
+				}
 				{
 					id: "15F8894939BAD74A"
 					item: "botania:elementium_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 6.3d
+			title: "{eternalcraft.q.arsenal.ensemble.botania.elementium.outils}"
+			x: 23.45d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -5515,8 +3339,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 7.35d
+			x: 24.5d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -5531,124 +3355,56 @@
 				{
 					id: "7041AEB935E0F00F"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18696EA5905A808A"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5645C4C9756B5BB5"
-					item: "malum:soul_stained_steel_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 7.35d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A729E8D5FD3C9DA"
-			optional: true
-			rewards: [
-				{
-					id: "19A5A505305FA120"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "3E47B761D876A7F1"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DCC21AE3E41DEB1"
-					item: "malum:soul_stained_steel_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 7.35d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "46E290D5A36E5688"
-			optional: true
-			rewards: [
-				{
-					id: "14929DAF0C45E2C1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "329D62DD2C4E269F"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4D474F227E22EC8B"
-					item: "malum:soul_stained_steel_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 7.35d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "25FACD42B4E4912A"
-			optional: true
-			rewards: [
-				{
-					id: "163760B4F66E8ED8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "17B076DAE514BCBE"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "56594C141543106D"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "5645C4C9756B5BB5"
+					item: "malum:soul_stained_steel_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1DCC21AE3E41DEB1"
+					item: "malum:soul_stained_steel_axe"
+					type: "item"
+				}
+				{
+					id: "4D474F227E22EC8B"
+					item: "malum:soul_stained_steel_shovel"
+					type: "item"
+				}
 				{
 					id: "1A0B5AC70E1F4F18"
 					item: "malum:soul_stained_steel_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 7.35d
+			title: "{eternalcraft.q.arsenal.ensemble.malum.soul_stained_steel.outils}"
+			x: 25.55d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -5680,8 +3436,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 8.4d
+			x: 26.6d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -5696,124 +3452,56 @@
 				{
 					id: "15A6F39DFEF261A5"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6C5B5F83AB082577"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11946B9AC0C4092E"
-					item: "undergarden:utherium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 8.4d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "35492B71D1501F2D"
-			optional: true
-			rewards: [
-				{
-					id: "15A9C5618092D222"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1D6717EE25B6DC53"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B9FB654B5DCA3AD"
-					item: "undergarden:utherium_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 8.4d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "613605FCFDC6080B"
-			optional: true
-			rewards: [
-				{
-					id: "443B5D1BB7B62E74"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "18F256E6668B6C95"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "385E232220C6802D"
-					item: "undergarden:utherium_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 8.4d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12599938127EC84E"
-			optional: true
-			rewards: [
-				{
-					id: "141E7C7681B491C2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1008E4D03D636B15"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1241C0D70244C03B"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "11946B9AC0C4092E"
+					item: "undergarden:utherium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1B9FB654B5DCA3AD"
+					item: "undergarden:utherium_axe"
+					type: "item"
+				}
+				{
+					id: "385E232220C6802D"
+					item: "undergarden:utherium_shovel"
+					type: "item"
+				}
 				{
 					id: "7249186B13F134DB"
 					item: "undergarden:utherium_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 8.4d
+			title: "{eternalcraft.q.arsenal.ensemble.undergarden.utherium.outils}"
+			x: 27.65d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -5845,8 +3533,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 9.45d
+			x: 22.4d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -5861,124 +3549,56 @@
 				{
 					id: "7776126CFF22D222"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4713F0EEBCA8D4B2"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C6A2DA2D4628AC8"
-					item: "undergarden:forgotten_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "47071E4C6729739C"
-			optional: true
-			rewards: [
-				{
-					id: "633F0582F06FE623"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1D6DB804D0486127"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "693854F66688C96C"
-					item: "undergarden:forgotten_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1950A4FD66739E52"
-			optional: true
-			rewards: [
-				{
-					id: "2DBFD3BF3AA86B7F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "681444C5FC319F97"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "793962BD0B5DB722"
-					item: "undergarden:forgotten_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6B16F326440AD65D"
-			optional: true
-			rewards: [
-				{
-					id: "18CADDDDD3AC1C32"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "17A373AC580ECA1E"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "12D96B9198727B73"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C6A2DA2D4628AC8"
+					item: "undergarden:forgotten_pickaxe"
+					type: "item"
+				}
+				{
+					id: "693854F66688C96C"
+					item: "undergarden:forgotten_axe"
+					type: "item"
+				}
+				{
+					id: "793962BD0B5DB722"
+					item: "undergarden:forgotten_shovel"
+					type: "item"
+				}
 				{
 					id: "15EF19D786DC4CAD"
 					item: "undergarden:forgotten_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 9.45d
+			title: "{eternalcraft.q.arsenal.ensemble.undergarden.forgotten.outils}"
+			x: 23.45d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -6010,8 +3630,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 10.5d
+			x: 24.5d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -6026,124 +3646,56 @@
 				{
 					id: "1F14030EEE96C60B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "123D24CFD0D55752"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3548D7AF85A2BBF0"
-					item: "deeperdarker:resonarium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 10.5d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CC1BE11CEE48217"
-			optional: true
-			rewards: [
-				{
-					id: "1F70DEA8AACACCB6"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1E179BBA9546948F"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4E040B1CA2FF43E1"
-					item: "deeperdarker:resonarium_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 10.5d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5F49A5654FE3F9B1"
-			optional: true
-			rewards: [
-				{
-					id: "4A8A4A6296B39597"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "15B400884D1495E4"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "59C7178F4B8C94B8"
-					item: "deeperdarker:resonarium_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 10.5d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "56F9286F27A2D93B"
-			optional: true
-			rewards: [
-				{
-					id: "12DB8373179381F6"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "4BC02166C993744A"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "2D84236891C45308"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "3548D7AF85A2BBF0"
+					item: "deeperdarker:resonarium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "4E040B1CA2FF43E1"
+					item: "deeperdarker:resonarium_axe"
+					type: "item"
+				}
+				{
+					id: "59C7178F4B8C94B8"
+					item: "deeperdarker:resonarium_shovel"
+					type: "item"
+				}
 				{
 					id: "16E7A66D80947BBE"
 					item: "deeperdarker:resonarium_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 10.5d
+			title: "{eternalcraft.q.arsenal.ensemble.deeperdarker.resonarium.outils}"
+			x: 25.55d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -6175,8 +3727,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 11.55d
+			x: 26.6d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -6191,124 +3743,56 @@
 				{
 					id: "11B2789B73EDEDE3"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "53A2EBBAAD0E091C"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2940EDB7D2160DDC"
-					item: "deeperdarker:warden_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 11.55d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A59D4076174C584"
-			optional: true
-			rewards: [
-				{
-					id: "201F4137920913F8"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1350C7F7D8C79059"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "64C0B8C84D8685EA"
-					item: "deeperdarker:warden_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 11.55d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AC3444921E9E70C"
-			optional: true
-			rewards: [
-				{
-					id: "4908FF9EE6DB837E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1CDA719E02A914D7"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D9368FCD862F5EF"
-					item: "deeperdarker:warden_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 11.55d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6A236CA3E8538FC8"
-			optional: true
-			rewards: [
-				{
-					id: "43E81C91F0FF3493"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1156067F08D51ADC"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "146111057A8EE112"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "2940EDB7D2160DDC"
+					item: "deeperdarker:warden_pickaxe"
+					type: "item"
+				}
+				{
+					id: "64C0B8C84D8685EA"
+					item: "deeperdarker:warden_axe"
+					type: "item"
+				}
+				{
+					id: "1D9368FCD862F5EF"
+					item: "deeperdarker:warden_shovel"
+					type: "item"
+				}
 				{
 					id: "2F2F1866F732D70F"
 					item: "deeperdarker:warden_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 11.55d
+			title: "{eternalcraft.q.arsenal.ensemble.deeperdarker.warden.outils}"
+			x: 27.65d
+			y: 3.15d
 		}
 		{
 			dependencies: [
@@ -6340,8 +3824,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 12.6d
+			x: 22.4d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -6356,124 +3840,56 @@
 				{
 					id: "23B0EA5CD7DD426A"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "106214D5E16DE918"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1967967434002BDF"
-					item: "forbidden_arcanus:reinforced_deorum_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 12.6d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "107651588D231D65"
-			optional: true
-			rewards: [
-				{
-					id: "17FCF94D3C8EB8B7"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1BB68CDC359EFF02"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "75E2319BA41AE596"
-					item: "forbidden_arcanus:reinforced_deorum_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 12.6d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FAA7631657F1771"
-			optional: true
-			rewards: [
-				{
-					id: "1EA79D5B93AE6585"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C6FE57AB5152D4B"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4D3DCB92AF17560C"
-					item: "forbidden_arcanus:reinforced_deorum_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 12.6d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C949B90B50DEB93"
-			optional: true
-			rewards: [
-				{
-					id: "169F0E86509E36BA"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "10C598BFD6300F7D"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1403DB4CCDB69B60"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1967967434002BDF"
+					item: "forbidden_arcanus:reinforced_deorum_pickaxe"
+					type: "item"
+				}
+				{
+					id: "75E2319BA41AE596"
+					item: "forbidden_arcanus:reinforced_deorum_axe"
+					type: "item"
+				}
+				{
+					id: "4D3DCB92AF17560C"
+					item: "forbidden_arcanus:reinforced_deorum_shovel"
+					type: "item"
+				}
 				{
 					id: "43360307952AF047"
 					item: "forbidden_arcanus:reinforced_deorum_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 12.6d
+			title: "{eternalcraft.q.arsenal.ensemble.forbidden_arcanus.reinforced_deorum.outils}"
+			x: 23.45d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -6505,8 +3921,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 13.65d
+			x: 24.5d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -6521,124 +3937,56 @@
 				{
 					id: "10B07BF8D6111B2F"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1DE14B6F22222789"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "32DEC9AC50DF2217"
-					item: "forbidden_arcanus:draco_arcanus_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 13.65d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17861172EB8449E0"
-			optional: true
-			rewards: [
-				{
-					id: "1683B869BFE67D0F"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "22DC96CE8749C3C3"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5300C2ED6D2FA6BE"
-					item: "forbidden_arcanus:draco_arcanus_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 13.65d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15097DA6169EAB1A"
-			optional: true
-			rewards: [
-				{
-					id: "1FDEC4E4E8ED4A45"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1AB68196357F2D66"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12E76CB12D30E607"
-					item: "forbidden_arcanus:draco_arcanus_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 13.65d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "413FB45AB4C57EC7"
-			optional: true
-			rewards: [
-				{
-					id: "58CB7525C9F66AE9"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F22C327499A819B"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "5D0523800C573682"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "32DEC9AC50DF2217"
+					item: "forbidden_arcanus:draco_arcanus_pickaxe"
+					type: "item"
+				}
+				{
+					id: "5300C2ED6D2FA6BE"
+					item: "forbidden_arcanus:draco_arcanus_axe"
+					type: "item"
+				}
+				{
+					id: "12E76CB12D30E607"
+					item: "forbidden_arcanus:draco_arcanus_shovel"
+					type: "item"
+				}
 				{
 					id: "1126430B4885625E"
 					item: "forbidden_arcanus:draco_arcanus_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 13.65d
+			title: "{eternalcraft.q.arsenal.ensemble.forbidden_arcanus.draco_arcanus.outils}"
+			x: 25.55d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -6670,8 +4018,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 14.7d
+			x: 26.6d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -6686,124 +4034,56 @@
 				{
 					id: "5D1762E07F49A7A8"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12F60892E276834E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1671F79C54ECEE33"
-					item: "aquaculture:neptunium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 14.7d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2906ED50F65BF3E0"
-			optional: true
-			rewards: [
-				{
-					id: "18967C4B7A138C3E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1F02028EFA4341AE"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F06E96DBE66C617"
-					item: "aquaculture:neptunium_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 14.7d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F84C73540F52285"
-			optional: true
-			rewards: [
-				{
-					id: "6AC4EFFA025BC3E8"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "46B4485D77FB672E"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "37930D4F673F1A75"
-					item: "aquaculture:neptunium_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 14.7d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "72FC2EB834A8D3BC"
-			optional: true
-			rewards: [
-				{
-					id: "308C7D2974AAAB4F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "11E853C8223DC8B0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "15E4448C9421D632"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1671F79C54ECEE33"
+					item: "aquaculture:neptunium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1F06E96DBE66C617"
+					item: "aquaculture:neptunium_axe"
+					type: "item"
+				}
+				{
+					id: "37930D4F673F1A75"
+					item: "aquaculture:neptunium_shovel"
+					type: "item"
+				}
 				{
 					id: "17A54672526DD7C4"
 					item: "aquaculture:neptunium_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 14.7d
+			title: "{eternalcraft.q.arsenal.ensemble.aquaculture.neptunium.outils}"
+			x: 27.65d
+			y: 4.2d
 		}
 		{
 			dependencies: [
@@ -6835,8 +4115,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 15.75d
+			x: 22.4d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -6851,124 +4131,56 @@
 				{
 					id: "13948480D43C8118"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "743B6F079EEC511C"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15F61D2599310583"
-					item: "enlightened_end:adamantite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 15.75d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "179B8ADE7064EB05"
-			optional: true
-			rewards: [
-				{
-					id: "1C415766BDD17CF0"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1F271CB535C80D7D"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B31CBBF0F545E9B"
-					item: "enlightened_end:adamantite_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 15.75d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E255B543922F408"
-			optional: true
-			rewards: [
-				{
-					id: "13195C5C83BED053"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "120BA54BD4038B40"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D95BF6E13C4D514"
-					item: "enlightened_end:adamantite_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 15.75d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7F363B35CA9910F7"
-			optional: true
-			rewards: [
-				{
-					id: "17ABDEFCEB6A8396"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "180D619B82B1C03E"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1EA7FADA927E74BB"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "15F61D2599310583"
+					item: "enlightened_end:adamantite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1B31CBBF0F545E9B"
+					item: "enlightened_end:adamantite_axe"
+					type: "item"
+				}
+				{
+					id: "1D95BF6E13C4D514"
+					item: "enlightened_end:adamantite_shovel"
+					type: "item"
+				}
 				{
 					id: "1FCF83D6078645D0"
 					item: "enlightened_end:adamantite_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 15.75d
+			title: "{eternalcraft.q.arsenal.ensemble.enlightened_end.adamantite.outils}"
+			x: 23.45d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -7000,8 +4212,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 16.8d
+			x: 24.5d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -7016,124 +4228,56 @@
 				{
 					id: "36ABF4E24083EC90"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F4DD6A6DF7648C3"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "131734575191F318"
-					item: "nourished_nether:necronium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 16.8d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1678A19BC66A034D"
-			optional: true
-			rewards: [
-				{
-					id: "581B9FA0ECCBA563"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "47C25EC1F459C281"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E5EEDDA6181FFFB"
-					item: "nourished_nether:necronium_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 16.8d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13DF6D4DD8A10F10"
-			optional: true
-			rewards: [
-				{
-					id: "11A5C81CB3FF3712"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "12ACC40672119700"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1320CE9904D144B1"
-					item: "nourished_nether:necronium_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 16.8d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A010A75C532C941"
-			optional: true
-			rewards: [
-				{
-					id: "7540E80FEEDE6F0F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "15BBBD3E27E31535"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "12027B7938B3D7B5"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "131734575191F318"
+					item: "nourished_nether:necronium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1E5EEDDA6181FFFB"
+					item: "nourished_nether:necronium_axe"
+					type: "item"
+				}
+				{
+					id: "1320CE9904D144B1"
+					item: "nourished_nether:necronium_shovel"
+					type: "item"
+				}
 				{
 					id: "1783BD349BC92C60"
 					item: "nourished_nether:necronium_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 16.8d
+			title: "{eternalcraft.q.arsenal.ensemble.nourished_nether.necronium.outils}"
+			x: 25.55d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -7165,8 +4309,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3d
-			y: 17.85d
+			x: 26.6d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -7181,124 +4325,56 @@
 				{
 					id: "1743394E878576FB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "157153C9F4F2D32F"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6DF22CF7D660DBD1"
-					item: "sons_of_sins:sinful_pickaxe"
-					type: "item"
-				}
-			]
-			x: 21.35d
-			y: 17.85d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7538A2E47BC6E492"
-			optional: true
-			rewards: [
-				{
-					id: "1C59BCFCB9309DD3"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1928FE69722AA261"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7AC927933F22770D"
-					item: "sons_of_sins:sinful_axe"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 17.85d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E001BF42F7D69E5"
-			optional: true
-			rewards: [
-				{
-					id: "1B4E07E02D039A6D"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "47964726BDC7517C"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12E915B76D8DE6EF"
-					item: "sons_of_sins:sinful_shovel"
-					type: "item"
-				}
-			]
-			x: 23.45d
-			y: 17.85d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5155678D4BEF34F9"
-			optional: true
-			rewards: [
-				{
-					id: "492259D6EA42DC88"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "19DAECECFF648597"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1C71C1F528C44666"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "6DF22CF7D660DBD1"
+					item: "sons_of_sins:sinful_pickaxe"
+					type: "item"
+				}
+				{
+					id: "7AC927933F22770D"
+					item: "sons_of_sins:sinful_axe"
+					type: "item"
+				}
+				{
+					id: "12E915B76D8DE6EF"
+					item: "sons_of_sins:sinful_shovel"
+					type: "item"
+				}
 				{
 					id: "122A34A44E30D43B"
 					item: "sons_of_sins:sinful_hoe"
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 17.85d
+			title: "{eternalcraft.q.arsenal.ensemble.sons_of_sins.sinful.outils}"
+			x: 27.65d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -7338,7 +4414,7 @@
 			]
 			title: "{eternalcraft.q.arsenal.p4.title}"
 			x: 0.0d
-			y: 27.925d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -7371,7 +4447,7 @@
 				}
 			]
 			x: 1.6d
-			y: 21.1d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -7386,124 +4462,56 @@
 				{
 					id: "15059944358E894A"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "107075FE38B122A3"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16694369F7D1BA96"
-					item: "terramity:ruby_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 21.1d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EAD94CB7D8118F8"
-			optional: true
-			rewards: [
-				{
-					id: "165D377111B91A8A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "6F74B4DC0AE7C3FA"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13A83D92C5F41418"
-					item: "terramity:ruby_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 21.1d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "126E2ADB642CC96F"
-			optional: true
-			rewards: [
-				{
-					id: "59A8FCF54C2EDC20"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1E5665D8AEF5D999"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F81DEFC1936B983"
-					item: "terramity:ruby_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 21.1d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E78815491CBA998"
-			optional: true
-			rewards: [
-				{
-					id: "18CAA1A100FDA226"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "5CD8BDE5906C8473"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1CBF17D576E04197"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "16694369F7D1BA96"
+					item: "terramity:ruby_pickaxe"
+					type: "item"
+				}
+				{
+					id: "13A83D92C5F41418"
+					item: "terramity:ruby_axe"
+					type: "item"
+				}
+				{
+					id: "1F81DEFC1936B983"
+					item: "terramity:ruby_shovel"
+					type: "item"
+				}
 				{
 					id: "2C52868A4A49623C"
 					item: "terramity:ruby_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 21.1d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.ruby.outils}"
+			x: 2.65d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -7535,8 +4543,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 22.15d
+			x: 3.7d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -7551,124 +4559,56 @@
 				{
 					id: "33F5042878FEFAB1"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "702F7E18A26D99E3"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DC0772F582CEC7B"
-					item: "terramity:sapphire_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 22.15d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C82FAB8F870AA36"
-			optional: true
-			rewards: [
-				{
-					id: "17F8313C9D7E5FA4"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "57B039AE82034A5D"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1246BE942DD4060B"
-					item: "terramity:sapphire_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 22.15d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6186CD28878D792A"
-			optional: true
-			rewards: [
-				{
-					id: "1CAF820B117FC74A"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "104A3BD776B59A6B"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1ADC866A69F632E5"
-					item: "terramity:sapphire_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 22.15d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "142CC23DC1901CD8"
-			optional: true
-			rewards: [
-				{
-					id: "1CFC173065AA1C1C"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "652F8E67657B0444"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "17EE108DE306F06F"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1DC0772F582CEC7B"
+					item: "terramity:sapphire_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1246BE942DD4060B"
+					item: "terramity:sapphire_axe"
+					type: "item"
+				}
+				{
+					id: "1ADC866A69F632E5"
+					item: "terramity:sapphire_shovel"
+					type: "item"
+				}
 				{
 					id: "198F75EC8786D41B"
 					item: "terramity:sapphire_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 22.15d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.sapphire.outils}"
+			x: 4.75d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -7700,8 +4640,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 23.2d
+			x: 5.8d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -7716,124 +4656,56 @@
 				{
 					id: "17EB11C6874803C1"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2C96D9A4CEB56CCD"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "106C54E5333D977E"
-					item: "terramity:topaz_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 23.2d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11431EB2D2C07C62"
-			optional: true
-			rewards: [
-				{
-					id: "11F2AFF99C9EEC2F"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1AE06DC3D495ED63"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3171176A8C1B75AA"
-					item: "terramity:topaz_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 23.2d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B892C4F054C70BA"
-			optional: true
-			rewards: [
-				{
-					id: "3814F5D1E24C7B4C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "11565241B4AA7E20"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18E8F1F4F480BE29"
-					item: "terramity:topaz_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 23.2d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17FFFEA3B9CEF368"
-			optional: true
-			rewards: [
-				{
-					id: "147688D1A418C820"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6D8611F4530B5310"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1A040A6CA18F3008"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "106C54E5333D977E"
+					item: "terramity:topaz_pickaxe"
+					type: "item"
+				}
+				{
+					id: "3171176A8C1B75AA"
+					item: "terramity:topaz_axe"
+					type: "item"
+				}
+				{
+					id: "18E8F1F4F480BE29"
+					item: "terramity:topaz_shovel"
+					type: "item"
+				}
 				{
 					id: "6BD57AA43DC3605B"
 					item: "terramity:topaz_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 23.2d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.topaz.outils}"
+			x: 6.85d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -7866,7 +4738,7 @@
 				}
 			]
 			x: 1.6d
-			y: 24.25d
+			y: 9.55d
 		}
 		{
 			dependencies: [
@@ -7881,124 +4753,56 @@
 				{
 					id: "34098BD66D710ED2"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18B445D1D5A7DA0D"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13B30E51D59AB6FE"
-					item: "terramity:iridium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 24.25d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13FA6A6C6B378833"
-			optional: true
-			rewards: [
-				{
-					id: "179897FA2270C7A2"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "2A5A4CE3DD5EC338"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1828FDD9EAF53233"
-					item: "terramity:iridium_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 24.25d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CFB993A2767B907"
-			optional: true
-			rewards: [
-				{
-					id: "19056A3F6A18D858"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3B635996517F3A1E"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "30D921169FBB5F7E"
-					item: "terramity:iridium_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 24.25d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1731E148A6F4502C"
-			optional: true
-			rewards: [
-				{
-					id: "1166B482E8D35939"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "53D6F2AEC191C99C"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "191CB4B918E1C0A3"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "13B30E51D59AB6FE"
+					item: "terramity:iridium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1828FDD9EAF53233"
+					item: "terramity:iridium_axe"
+					type: "item"
+				}
+				{
+					id: "30D921169FBB5F7E"
+					item: "terramity:iridium_shovel"
+					type: "item"
+				}
 				{
 					id: "14A05537C4D44898"
 					item: "terramity:iridium_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 24.25d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.iridium.outils}"
+			x: 2.65d
+			y: 9.55d
 		}
 		{
 			dependencies: [
@@ -8030,8 +4834,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 25.3d
+			x: 3.7d
+			y: 9.55d
 		}
 		{
 			dependencies: [
@@ -8046,124 +4850,56 @@
 				{
 					id: "1E94700BB5702903"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1234F67C98055EDD"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1BA88F1FB5D4F931"
-					item: "terramity:onyx_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 25.3d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FCF41F9D6356AD7"
-			optional: true
-			rewards: [
-				{
-					id: "526698299E12140B"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "588EB558DA0DD2D3"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10F493EB4287EA3E"
-					item: "terramity:onyx_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 25.3d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "78CCE4DA2FCE38F9"
-			optional: true
-			rewards: [
-				{
-					id: "1C6044AB05C46FB2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1B0715D469F8796A"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FB7ED33136E2B8F"
-					item: "terramity:onyx_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 25.3d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12DC9EE4F3C97479"
-			optional: true
-			rewards: [
-				{
-					id: "5C373CF050190543"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "19BDE779DF00ADA7"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "65302347AFD23C21"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1BA88F1FB5D4F931"
+					item: "terramity:onyx_pickaxe"
+					type: "item"
+				}
+				{
+					id: "10F493EB4287EA3E"
+					item: "terramity:onyx_axe"
+					type: "item"
+				}
+				{
+					id: "1FB7ED33136E2B8F"
+					item: "terramity:onyx_shovel"
+					type: "item"
+				}
 				{
 					id: "17C9F368E08BD2C2"
 					item: "terramity:onyx_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 25.3d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.onyx.outils}"
+			x: 4.75d
+			y: 9.55d
 		}
 		{
 			dependencies: [
@@ -8195,8 +4931,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 26.35d
+			x: 5.8d
+			y: 9.55d
 		}
 		{
 			dependencies: [
@@ -8211,124 +4947,56 @@
 				{
 					id: "37BE2F969D7A75DB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "19268EDFE3038634"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19A649109905A268"
-					item: "terramity:dimlite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 26.35d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11421C19A7056E6D"
-			optional: true
-			rewards: [
-				{
-					id: "7E0C456DB9ADEF91"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "189214C06E50C597"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "150F08B51EC7B450"
-					item: "terramity:dimlite_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 26.35d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12DDD9E7E1682249"
-			optional: true
-			rewards: [
-				{
-					id: "19203C6A065EC5BE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "13FA3F911BAF75FC"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1331AD2C925EA7CC"
-					item: "terramity:dimlite_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 26.35d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "22C0CFDC31CE71B2"
-			optional: true
-			rewards: [
-				{
-					id: "1D6E8A9290CD19B6"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6498B2AEC5946065"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "16DC9D737BE32DD6"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "19A649109905A268"
+					item: "terramity:dimlite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "150F08B51EC7B450"
+					item: "terramity:dimlite_axe"
+					type: "item"
+				}
+				{
+					id: "1331AD2C925EA7CC"
+					item: "terramity:dimlite_shovel"
+					type: "item"
+				}
 				{
 					id: "72A3E80D56713F7B"
 					item: "terramity:dimlite_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 26.35d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.dimlite.outils}"
+			x: 6.85d
+			y: 9.55d
 		}
 		{
 			dependencies: [
@@ -8361,7 +5029,7 @@
 				}
 			]
 			x: 1.6d
-			y: 27.4d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -8376,124 +5044,56 @@
 				{
 					id: "10E517E63E56ABC0"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13F4066F9C78EB8A"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F2C9992B16CD9A6"
-					item: "terramity:conductite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 27.4d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6C3D91FFB54FAC46"
-			optional: true
-			rewards: [
-				{
-					id: "18E4908C2EDECD93"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "10B0962BC8F2DBE8"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1766FDA531188B31"
-					item: "terramity:conductite_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 27.4d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7C12DDE639847F58"
-			optional: true
-			rewards: [
-				{
-					id: "13221166B99B5FEF"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "14586372B1A73202"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "162F5FCA1BBB5746"
-					item: "terramity:conductite_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 27.4d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13C75A77553EFE5F"
-			optional: true
-			rewards: [
-				{
-					id: "564ADBD5F36DCE69"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "3A9E2025CE066A49"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "186ACDDC90554DEA"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F2C9992B16CD9A6"
+					item: "terramity:conductite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1766FDA531188B31"
+					item: "terramity:conductite_axe"
+					type: "item"
+				}
+				{
+					id: "162F5FCA1BBB5746"
+					item: "terramity:conductite_shovel"
+					type: "item"
+				}
 				{
 					id: "1168E71D20C877E1"
 					item: "terramity:conductite_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 27.4d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.conductite.outils}"
+			x: 2.65d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -8525,8 +5125,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 28.45d
+			x: 3.7d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -8541,124 +5141,56 @@
 				{
 					id: "32F67588EF796D95"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F65E3710CB610C4"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "22A5B96FD5604C95"
-					item: "terramity:cosmilite_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 28.45d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12664C0A1D83C247"
-			optional: true
-			rewards: [
-				{
-					id: "411413A4E7567D9C"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "16828520D035780D"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6C8295A5DBC852AD"
-					item: "terramity:cosmilite_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 28.45d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1369B85565B018C7"
-			optional: true
-			rewards: [
-				{
-					id: "174A8BF46171E819"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1B9808C7AE6C8106"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "113F453E7E356499"
-					item: "terramity:cosmilite_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 28.45d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "156862562E3587DC"
-			optional: true
-			rewards: [
-				{
-					id: "1F0CE51767486EFA"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6C3371960AE04DDF"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1D37677B622DBC43"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "22A5B96FD5604C95"
+					item: "terramity:cosmilite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "6C8295A5DBC852AD"
+					item: "terramity:cosmilite_axe"
+					type: "item"
+				}
+				{
+					id: "113F453E7E356499"
+					item: "terramity:cosmilite_shovel"
+					type: "item"
+				}
 				{
 					id: "17D25D3EF0E87FAA"
 					item: "terramity:cosmilite_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 28.45d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.cosmilite.outils}"
+			x: 4.75d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -8690,8 +5222,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 29.5d
+			x: 5.8d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -8706,124 +5238,56 @@
 				{
 					id: "242597F0E2FDA7FA"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3296C3578FCC18E7"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19750B49902FA184"
-					item: "terramity:hellspec_pickaxe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 29.5d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "46FCBF6A6B9C2B02"
-			optional: true
-			rewards: [
-				{
-					id: "1C8F1EC0DDE216B7"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1556BFBAEF7CE1D2"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "61D40F3B4E2E9587"
-					item: "terramity:hellspec_axe"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 29.5d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "561635F8968DCF81"
-			optional: true
-			rewards: [
-				{
-					id: "10CEF085E07FD2D5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "14F370A7FF4D927E"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "59F0156E28A9165B"
-					item: "terramity:hellspec_shovel"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 29.5d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12A98B61FC0FF96E"
-			optional: true
-			rewards: [
-				{
-					id: "6CDA18851DF42C49"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1DFEB39C0AE602B8"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "2DC74E9EC5CC98F9"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "19750B49902FA184"
+					item: "terramity:hellspec_pickaxe"
+					type: "item"
+				}
+				{
+					id: "61D40F3B4E2E9587"
+					item: "terramity:hellspec_axe"
+					type: "item"
+				}
+				{
+					id: "59F0156E28A9165B"
+					item: "terramity:hellspec_shovel"
+					type: "item"
+				}
 				{
 					id: "147814A10D5B9CB6"
 					item: "terramity:hellspec_hoe"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 29.5d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.hellspec.outils}"
+			x: 6.85d
+			y: 10.6d
 		}
 		{
 			dependencies: [
@@ -8838,124 +5302,56 @@
 				{
 					id: "78B80FBBAC3C9AB1"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E0A68C99076A50"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "63435DD792C9EE33"
-					item: "terramity:nyxium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 30.55d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "67E9215C8033AF22"
-			optional: true
-			rewards: [
-				{
-					id: "67E9635362348D60"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "22D8F57300E1F6E2"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19320B867F67BFE2"
-					item: "terramity:nyxium_axe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 30.55d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E4F3B0C638FBF21"
-			optional: true
-			rewards: [
-				{
-					id: "378A2BE1FDE78888"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1294EAB24620E6C3"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "158EAF5F81A2CAC8"
-					item: "terramity:nyxium_shovel"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 30.55d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11DD3D2C58ADFF8E"
-			optional: true
-			rewards: [
-				{
-					id: "1905F140E2026E46"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F489170BC7B22A8"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1D60AA74CAFA737E"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "63435DD792C9EE33"
+					item: "terramity:nyxium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "19320B867F67BFE2"
+					item: "terramity:nyxium_axe"
+					type: "item"
+				}
+				{
+					id: "158EAF5F81A2CAC8"
+					item: "terramity:nyxium_shovel"
+					type: "item"
+				}
 				{
 					id: "37923067791F8B5F"
 					item: "terramity:nyxium_hoe"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 30.55d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.nyxium.outils}"
+			x: 1.6d
+			y: 11.65d
 		}
 		{
 			dependencies: [
@@ -8987,8 +5383,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 30.55d
+			x: 2.65d
+			y: 11.65d
 		}
 		{
 			dependencies: [
@@ -9003,124 +5399,56 @@
 				{
 					id: "16DAFA6B3FA65804"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E953B874766CDA5"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "189B510FB7AEBDED"
-					item: "terramity:reverium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 31.6d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10B4F8C0A33447A3"
-			optional: true
-			rewards: [
-				{
-					id: "49CE6B9C159009E7"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1E426B0CA6086B88"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1BCD04B614A2832A"
-					item: "terramity:reverium_axe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 31.6d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DF168ABCCFA9B05"
-			optional: true
-			rewards: [
-				{
-					id: "101C12654B473342"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "141AC879DC53FA80"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DB59D101546F105"
-					item: "terramity:reverium_shovel"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 31.6d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "109FBF08A2A487F8"
-			optional: true
-			rewards: [
-				{
-					id: "1499B63F82F6D721"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1AF7E90B5EDE2376"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "2A19C16A107CE758"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "189B510FB7AEBDED"
+					item: "terramity:reverium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1BCD04B614A2832A"
+					item: "terramity:reverium_axe"
+					type: "item"
+				}
+				{
+					id: "1DB59D101546F105"
+					item: "terramity:reverium_shovel"
+					type: "item"
+				}
 				{
 					id: "1AD6DD2E8C6BBDAC"
 					item: "terramity:reverium_hoe"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 31.6d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.reverium.outils}"
+			x: 3.7d
+			y: 11.65d
 		}
 		{
 			dependencies: [
@@ -9152,8 +5480,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 31.6d
+			x: 4.75d
+			y: 11.65d
 		}
 		{
 			dependencies: [
@@ -9168,124 +5496,56 @@
 				{
 					id: "5B5E4AFC5E48925C"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1AA9468640E84336"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F4FFE9313637572"
-					item: "terramity:virentium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 32.65d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B4D62D5777314B1"
-			optional: true
-			rewards: [
-				{
-					id: "1EAE5AA281A9D526"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "7E4547032B782F09"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11FD7B93B5D916A5"
-					item: "terramity:virentium_axe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 32.65d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "157BB2DCF6AF6616"
-			optional: true
-			rewards: [
-				{
-					id: "7995B3446FDE5436"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1B966D7E1AD31E18"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DA21BA6DFF1CB38"
-					item: "terramity:virentium_shovel"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 32.65d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FAC8CE2C4E2C3AB"
-			optional: true
-			rewards: [
-				{
-					id: "1A1DF1EBF754C89D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1021E5EEF516067C"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "143A985A339D5B78"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F4FFE9313637572"
+					item: "terramity:virentium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "11FD7B93B5D916A5"
+					item: "terramity:virentium_axe"
+					type: "item"
+				}
+				{
+					id: "1DA21BA6DFF1CB38"
+					item: "terramity:virentium_shovel"
+					type: "item"
+				}
 				{
 					id: "391FFE68C63E94D5"
 					item: "terramity:virentium_hoe"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 32.65d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.virentium.outils}"
+			x: 5.8d
+			y: 11.65d
 		}
 		{
 			dependencies: [
@@ -9317,8 +5577,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 32.65d
+			x: 6.85d
+			y: 11.65d
 		}
 		{
 			dependencies: [
@@ -9333,124 +5593,56 @@
 				{
 					id: "16FCFD69ADB11D8B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4AB863EF5CB7FC64"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10E088AE4DC74FD5"
-					item: "terramity:void_pickaxe"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 33.7d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CFBFD8A4C50C879"
-			optional: true
-			rewards: [
-				{
-					id: "1F1C291DFBA589C1"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "19B82FC312A8102B"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7A8CDEE658790F7E"
-					item: "terramity:void_axe"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 33.7d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "124F0EAC17AE8007"
-			optional: true
-			rewards: [
-				{
-					id: "1A83FC61108D94E7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1EBF770E87247511"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D5DFE7BFEB39E73"
-					item: "terramity:void_shovel"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 33.7d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14C4CAAC3CD3F9E9"
-			optional: true
-			rewards: [
-				{
-					id: "167B781FF5164C42"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6125791D7422CBA9"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "13C1B4F0BF4987C7"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "10E088AE4DC74FD5"
+					item: "terramity:void_pickaxe"
+					type: "item"
+				}
+				{
+					id: "7A8CDEE658790F7E"
+					item: "terramity:void_axe"
+					type: "item"
+				}
+				{
+					id: "1D5DFE7BFEB39E73"
+					item: "terramity:void_shovel"
+					type: "item"
+				}
 				{
 					id: "7EC89B9C69A74E0F"
 					item: "terramity:void_hoe"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 33.7d
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.void.outils}"
+			x: 1.6d
+			y: 12.7d
 		}
 		{
 			dependencies: [
@@ -9482,8 +5674,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 33.7d
+			x: 2.65d
+			y: 12.7d
 		}
 		{
 			dependencies: [
@@ -9498,91 +5690,46 @@
 				{
 					id: "26B6757BB74C59B3"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "59801E29EE0075D5"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4C0236BF2711222E"
-					item: "terramity:exodium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 34.75d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "676F920319364698"
-			optional: true
-			rewards: [
-				{
-					id: "63C120EDBFE51ECA"
-					type: "xp"
-					xp: 5
+					xp: 30
 				}
 				{
 					id: "11F1CF9891F4E87D"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "140B3D2B71E2FDBF"
-					item: "terramity:exodium_shovel"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 34.75d
-		}
-		{
-			dependencies: [
-				"7803A29BBE02C9F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F1432ED81A277DA"
-			optional: true
-			rewards: [
-				{
-					id: "7FB0BF8A6BE3733B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "19FED8C73BED0587"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "156C9F3A0460152B"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "4C0236BF2711222E"
+					item: "terramity:exodium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "140B3D2B71E2FDBF"
+					item: "terramity:exodium_shovel"
+					type: "item"
+				}
 				{
 					id: "12E298498E2AD238"
 					item: "terramity:exodium_hoe"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.arsenal.ensemble.terramity.exodium.outils}"
 			x: 3.7d
-			y: 34.75d
+			y: 12.7d
 		}
 		{
 			dependencies: [
@@ -9621,7 +5768,7 @@
 			]
 			title: "{eternalcraft.q.arsenal.fin.title}"
 			x: 1.6d
-			y: 36.95d
+			y: 14.9d
 		}
 	]
 	subtitle: [

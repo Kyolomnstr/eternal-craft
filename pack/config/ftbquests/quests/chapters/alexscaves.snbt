@@ -1298,57 +1298,40 @@
 				{
 					id: "17248B025CAE5D92"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "193084EF2100BAE6"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "171381CB4E15713F"
-					item: "alexscaves:primordial_helmet"
-					type: "item"
-				}
-			]
-			x: 9.15d
-			y: 9.35d
-		}
-		{
-			dependencies: [
-				"1B2FA8F2C493C1CC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6EBD1D92D8A0DE32"
-			optional: true
-			rewards: [
-				{
-					id: "154A1CB9E9E48BF9"
-					type: "xp"
-					xp: 5
+					xp: 30
 				}
 				{
 					id: "18AD711D57DCAE5E"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "136FD070255EED64"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "171381CB4E15713F"
+					item: "alexscaves:primordial_helmet"
+					type: "item"
+				}
+				{
+					id: "1E9EE098B2E807E1"
+					item: "alexscaves:primordial_tunic"
+					type: "item"
+				}
 				{
 					id: "1973C4FD36F95A20"
 					item: "alexscaves:primordial_pants"
 					type: "item"
 				}
 			]
-			x: 10.2d
+			title: "{eternalcraft.q.alexscaves.ensemble.alexscaves.primordial_helmet.special}"
+			x: 9.15d
 			y: 9.35d
 		}
 		{
@@ -1381,7 +1364,7 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
+			x: 10.2d
 			y: 9.35d
 		}
 		{
@@ -1414,7 +1397,7 @@
 					type: "item"
 				}
 			]
-			x: 12.3d
+			x: 11.25d
 			y: 9.35d
 		}
 		{
@@ -1447,7 +1430,7 @@
 					type: "item"
 				}
 			]
-			x: 13.35d
+			x: 12.3d
 			y: 9.35d
 		}
 		{
@@ -1480,8 +1463,8 @@
 					type: "item"
 				}
 			]
-			x: 9.15d
-			y: 10.4d
+			x: 13.35d
+			y: 9.35d
 		}
 		{
 			dependencies: [
@@ -1513,7 +1496,7 @@
 					type: "item"
 				}
 			]
-			x: 10.2d
+			x: 9.15d
 			y: 10.4d
 		}
 		{
@@ -1546,7 +1529,7 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
+			x: 10.2d
 			y: 10.4d
 		}
 		{

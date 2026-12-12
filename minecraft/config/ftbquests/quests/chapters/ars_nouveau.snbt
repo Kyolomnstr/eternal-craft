@@ -7425,7 +7425,7 @@
 			]
 			title: "{eternalcraft.q.ars_nouveau.x_robes.title}"
 			x: 18.6d
-			y: 20.475d
+			y: 19.95d
 		}
 		{
 			dependencies: [
@@ -7440,90 +7440,50 @@
 				{
 					id: "3D7D67B5DEF944CD"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "20898D3B7E3F2662"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "22B74CEC0122CEAF"
-					item: "ars_nouveau:arcanist_hood"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 19.95d
-		}
-		{
-			dependencies: [
-				"785D1988C8A7385F"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B26EEC02BA12F43"
-			optional: true
-			rewards: [
-				{
-					id: "54BDDC20539E51E2"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "19D0486167BC0C90"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1BCF53DC5FDCBF46"
-					item: "ars_nouveau:arcanist_leggings"
-					type: "item"
-				}
-			]
-			x: 21.25d
-			y: 19.95d
-		}
-		{
-			dependencies: [
-				"785D1988C8A7385F"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "64E663F202D5FD28"
-			optional: true
-			rewards: [
-				{
-					id: "54484E5A35E02758"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "34BA5E896DFB9B85"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "16F3495ACFE5F15F"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "22B74CEC0122CEAF"
+					item: "ars_nouveau:arcanist_hood"
+					type: "item"
+				}
+				{
+					id: "7F2263F99E809048"
+					item: "ars_nouveau:arcanist_robes"
+					type: "item"
+				}
+				{
+					id: "1BCF53DC5FDCBF46"
+					item: "ars_nouveau:arcanist_leggings"
+					type: "item"
+				}
 				{
 					id: "1162E2E0ACC82A9D"
 					item: "ars_nouveau:arcanist_boots"
 					type: "item"
 				}
 			]
-			x: 22.3d
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_nouveau.arcanist_hood.special}"
+			x: 20.2d
 			y: 19.95d
 		}
 		{
@@ -7539,124 +7499,56 @@
 				{
 					id: "1B579F0F45BD70FF"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BD0176BE37A738E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F2B38B0BA5B8CA1"
-					item: "ars_nouveau:battlemage_robes"
-					type: "item"
-				}
-			]
-			x: 23.35d
-			y: 19.95d
-		}
-		{
-			dependencies: [
-				"785D1988C8A7385F"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F8211BC2408A341"
-			optional: true
-			rewards: [
-				{
-					id: "1F6F4DE686028CDC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1CC57479405257EB"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1614C2382DE75C25"
-					item: "ars_nouveau:battlemage_hood"
-					type: "item"
-				}
-			]
-			x: 24.4d
-			y: 19.95d
-		}
-		{
-			dependencies: [
-				"785D1988C8A7385F"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16BE74404C777955"
-			optional: true
-			rewards: [
-				{
-					id: "16D5B4B871FB67B1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "171AA4892A979715"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15F6038BC1E3CE5D"
-					item: "ars_nouveau:battlemage_leggings"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 21.0d
-		}
-		{
-			dependencies: [
-				"785D1988C8A7385F"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ED7BF985416F767"
-			optional: true
-			rewards: [
-				{
-					id: "11C9E0C33B73DD18"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F1473E132328151"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "66F423B65175A098"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F2B38B0BA5B8CA1"
+					item: "ars_nouveau:battlemage_robes"
+					type: "item"
+				}
+				{
+					id: "1614C2382DE75C25"
+					item: "ars_nouveau:battlemage_hood"
+					type: "item"
+				}
+				{
+					id: "15F6038BC1E3CE5D"
+					item: "ars_nouveau:battlemage_leggings"
+					type: "item"
+				}
 				{
 					id: "1BA96A3BA191A012"
 					item: "ars_nouveau:battlemage_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_nouveau.battlemage.armure}"
 			x: 21.25d
-			y: 21.0d
+			y: 19.95d
 		}
 		{
 			dependencies: [
@@ -7671,58 +7563,46 @@
 				{
 					id: "166174E0A10EC6FA"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1465293B916623B8"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1280D183D69FA917"
-					item: "ars_nouveau:sorcerer_leggings"
-					type: "item"
-				}
-			]
-			x: 22.3d
-			y: 21.0d
-		}
-		{
-			dependencies: [
-				"785D1988C8A7385F"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5730CFC9AEF82DEF"
-			optional: true
-			rewards: [
-				{
-					id: "6585A32248655085"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "15E69A615691C6FF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "15E7004CD6573A46"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1BD7F5772B519F84"
+					item: "ars_nouveau:sorcerer_hood"
+					type: "item"
+				}
+				{
+					id: "1D57933CA762BF6D"
+					item: "ars_nouveau:sorcerer_robes"
+					type: "item"
+				}
+				{
+					id: "1280D183D69FA917"
+					item: "ars_nouveau:sorcerer_leggings"
+					type: "item"
+				}
 				{
 					id: "1F855A8916D9B986"
 					item: "ars_nouveau:sorcerer_boots"
 					type: "item"
 				}
 			]
-			x: 23.35d
-			y: 21.0d
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_nouveau.sorcerer_hood.special}"
+			x: 22.3d
+			y: 19.95d
 		}
 		{
 			dependencies: [
@@ -7761,7 +7641,7 @@
 			]
 			title: "{eternalcraft.q.ars_nouveau.x_elements.title}"
 			x: 20.2d
-			y: 24.275d
+			y: 21.65d
 		}
 		{
 			dependencies: [
@@ -7776,91 +7656,51 @@
 				{
 					id: "18C821FEC6EEEE97"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1FCE084426139663"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17FDCD3EEFB9FBA2"
-					item: "ars_elemental:fire_hat"
-					type: "item"
-				}
-			]
-			x: 21.8d
-			y: 22.7d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18351DD1DF93EA15"
-			optional: true
-			rewards: [
-				{
-					id: "6108B632BE0D3394"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1515A23ECDCAB4D3"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2B27B7597E3D690E"
-					item: "ars_elemental:fire_leggings"
-					type: "item"
-				}
-			]
-			x: 22.85d
-			y: 22.7d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "177B7BA340C78F97"
-			optional: true
-			rewards: [
-				{
-					id: "54C84BB5878CDD4A"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1D6DC625D2C71739"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1620A285FE9760D8"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "17FDCD3EEFB9FBA2"
+					item: "ars_elemental:fire_hat"
+					type: "item"
+				}
+				{
+					id: "1A3405726593D4F7"
+					item: "ars_elemental:fire_robes"
+					type: "item"
+				}
+				{
+					id: "2B27B7597E3D690E"
+					item: "ars_elemental:fire_leggings"
+					type: "item"
+				}
 				{
 					id: "30B51A22D829F6C3"
 					item: "ars_elemental:fire_boots"
 					type: "item"
 				}
 			]
-			x: 23.9d
-			y: 22.7d
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_elemental.fire_hat.special}"
+			x: 21.8d
+			y: 21.65d
 		}
 		{
 			dependencies: [
@@ -7875,124 +7715,56 @@
 				{
 					id: "3C4A1001A4F6AB19"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "58F5B49588E955DD"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1008D0E7F19779BE"
-					item: "ars_elemental:aqua_robes"
-					type: "item"
-				}
-			]
-			x: 24.95d
-			y: 22.7d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ACB238BDFD37B2E"
-			optional: true
-			rewards: [
-				{
-					id: "1087D486924E655A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1B2F00C69C815F1A"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19074BE82A9A7D3D"
-					item: "ars_elemental:aqua_hat"
-					type: "item"
-				}
-			]
-			x: 21.8d
-			y: 23.75d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BED2D086C5DAC58"
-			optional: true
-			rewards: [
-				{
-					id: "2FE028632AC10753"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "17E6448241F70B9B"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "546C1DA29F4BC615"
-					item: "ars_elemental:aqua_leggings"
-					type: "item"
-				}
-			]
-			x: 22.85d
-			y: 23.75d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "174A5C765BDBD8C0"
-			optional: true
-			rewards: [
-				{
-					id: "101B0A86ADF24CD5"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1E20B7FB0502ECE4"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "14A2AF22385DA1D2"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1008D0E7F19779BE"
+					item: "ars_elemental:aqua_robes"
+					type: "item"
+				}
+				{
+					id: "19074BE82A9A7D3D"
+					item: "ars_elemental:aqua_hat"
+					type: "item"
+				}
+				{
+					id: "546C1DA29F4BC615"
+					item: "ars_elemental:aqua_leggings"
+					type: "item"
+				}
 				{
 					id: "2A1101F51631E923"
 					item: "ars_elemental:aqua_boots"
 					type: "item"
 				}
 			]
-			x: 23.9d
-			y: 23.75d
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_elemental.aqua.armure}"
+			x: 22.85d
+			y: 21.65d
 		}
 		{
 			dependencies: [
@@ -8007,124 +7779,56 @@
 				{
 					id: "11064C1B27844C20"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B7BFA9D7C100AE7"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F2A6BAC716B7219"
-					item: "ars_elemental:air_robes"
-					type: "item"
-				}
-			]
-			x: 24.95d
-			y: 23.75d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11C06F80BE9E8640"
-			optional: true
-			rewards: [
-				{
-					id: "1668C74260EBF019"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1D2551A81ECFF2A5"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3D56D61636F0037E"
-					item: "ars_elemental:air_hat"
-					type: "item"
-				}
-			]
-			x: 21.8d
-			y: 24.8d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1180FFE2852F893E"
-			optional: true
-			rewards: [
-				{
-					id: "1CAAEB86896F8E34"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "17ADCCA6AD2A913A"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1310F22FFBB6F432"
-					item: "ars_elemental:air_leggings"
-					type: "item"
-				}
-			]
-			x: 22.85d
-			y: 24.8d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3CC8493DD0D8EC72"
-			optional: true
-			rewards: [
-				{
-					id: "1F4D1BC268A99420"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "17D2B37F1DD7AD12"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1221490A643F127E"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F2A6BAC716B7219"
+					item: "ars_elemental:air_robes"
+					type: "item"
+				}
+				{
+					id: "3D56D61636F0037E"
+					item: "ars_elemental:air_hat"
+					type: "item"
+				}
+				{
+					id: "1310F22FFBB6F432"
+					item: "ars_elemental:air_leggings"
+					type: "item"
+				}
 				{
 					id: "13B2EA209BDF3B03"
 					item: "ars_elemental:air_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_elemental.air.armure}"
 			x: 23.9d
-			y: 24.8d
+			y: 21.65d
 		}
 		{
 			dependencies: [
@@ -8139,124 +7843,56 @@
 				{
 					id: "15446162E0D4BAD4"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2A9E755E5CDEFAC4"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C665C68B2BD0B89"
-					item: "ars_elemental:earth_robes"
-					type: "item"
-				}
-			]
-			x: 24.95d
-			y: 24.8d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "407FF72B73F97DE1"
-			optional: true
-			rewards: [
-				{
-					id: "1D2814B274F411A2"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "2D3EA68B38795CA1"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10557820F72342B1"
-					item: "ars_elemental:earth_hat"
-					type: "item"
-				}
-			]
-			x: 21.8d
-			y: 25.85d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6F34FE2D84452D04"
-			optional: true
-			rewards: [
-				{
-					id: "5183678BBBA23099"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C2FBF9102E9B365"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3BEB5FAAC820DAF9"
-					item: "ars_elemental:earth_leggings"
-					type: "item"
-				}
-			]
-			x: 22.85d
-			y: 25.85d
-		}
-		{
-			dependencies: [
-				"1050ECBDA58C2644"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7A3E05945A3C5F99"
-			optional: true
-			rewards: [
-				{
-					id: "184E88C7B5F504D3"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "3C17A8BAB34063C0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "155AE2E3DE40AE35"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C665C68B2BD0B89"
+					item: "ars_elemental:earth_robes"
+					type: "item"
+				}
+				{
+					id: "10557820F72342B1"
+					item: "ars_elemental:earth_hat"
+					type: "item"
+				}
+				{
+					id: "3BEB5FAAC820DAF9"
+					item: "ars_elemental:earth_leggings"
+					type: "item"
+				}
 				{
 					id: "1A4394EC02BC7411"
 					item: "ars_elemental:earth_boots"
 					type: "item"
 				}
 			]
-			x: 23.9d
-			y: 25.85d
+			title: "{eternalcraft.q.ars_nouveau.ensemble.ars_elemental.earth.armure}"
+			x: 24.95d
+			y: 21.65d
 		}
 		{
 			dependencies: [
@@ -8295,7 +7931,7 @@
 			]
 			title: "{eternalcraft.q.ars_nouveau.x_outils.title}"
 			x: 17.0d
-			y: 29.125d
+			y: 24.925d
 		}
 		{
 			dependencies: [
@@ -8328,7 +7964,7 @@
 				}
 			]
 			x: 18.6d
-			y: 27.55d
+			y: 23.35d
 		}
 		{
 			dependencies: [
@@ -8361,7 +7997,7 @@
 				}
 			]
 			x: 19.65d
-			y: 27.55d
+			y: 23.35d
 		}
 		{
 			dependencies: [
@@ -8394,7 +8030,7 @@
 				}
 			]
 			x: 20.7d
-			y: 27.55d
+			y: 23.35d
 		}
 		{
 			dependencies: [
@@ -8427,7 +8063,7 @@
 				}
 			]
 			x: 21.75d
-			y: 27.55d
+			y: 23.35d
 		}
 		{
 			dependencies: [
@@ -8460,7 +8096,7 @@
 				}
 			]
 			x: 22.8d
-			y: 27.55d
+			y: 23.35d
 		}
 		{
 			dependencies: [
@@ -8493,7 +8129,7 @@
 				}
 			]
 			x: 23.85d
-			y: 27.55d
+			y: 23.35d
 		}
 		{
 			dependencies: [
@@ -8526,7 +8162,7 @@
 				}
 			]
 			x: 18.6d
-			y: 28.6d
+			y: 24.4d
 		}
 		{
 			dependencies: [
@@ -8559,7 +8195,7 @@
 				}
 			]
 			x: 19.65d
-			y: 28.6d
+			y: 24.4d
 		}
 		{
 			dependencies: [
@@ -8592,7 +8228,7 @@
 				}
 			]
 			x: 20.7d
-			y: 28.6d
+			y: 24.4d
 		}
 		{
 			dependencies: [
@@ -8625,7 +8261,7 @@
 				}
 			]
 			x: 21.75d
-			y: 28.6d
+			y: 24.4d
 		}
 		{
 			dependencies: [
@@ -8658,7 +8294,7 @@
 				}
 			]
 			x: 22.8d
-			y: 28.6d
+			y: 24.4d
 		}
 		{
 			dependencies: [
@@ -8691,7 +8327,7 @@
 				}
 			]
 			x: 23.85d
-			y: 28.6d
+			y: 24.4d
 		}
 		{
 			dependencies: [
@@ -8724,7 +8360,7 @@
 				}
 			]
 			x: 18.6d
-			y: 29.65d
+			y: 25.45d
 		}
 		{
 			dependencies: [
@@ -8757,7 +8393,7 @@
 				}
 			]
 			x: 19.65d
-			y: 29.65d
+			y: 25.45d
 		}
 		{
 			dependencies: [
@@ -8790,7 +8426,7 @@
 				}
 			]
 			x: 20.7d
-			y: 29.65d
+			y: 25.45d
 		}
 		{
 			dependencies: [
@@ -8823,7 +8459,7 @@
 				}
 			]
 			x: 21.75d
-			y: 29.65d
+			y: 25.45d
 		}
 		{
 			dependencies: [
@@ -8856,7 +8492,7 @@
 				}
 			]
 			x: 22.8d
-			y: 29.65d
+			y: 25.45d
 		}
 		{
 			dependencies: [
@@ -8889,7 +8525,7 @@
 				}
 			]
 			x: 23.85d
-			y: 29.65d
+			y: 25.45d
 		}
 		{
 			dependencies: [
@@ -8922,7 +8558,7 @@
 				}
 			]
 			x: 18.6d
-			y: 30.7d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -8955,7 +8591,7 @@
 				}
 			]
 			x: 19.65d
-			y: 30.7d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -8988,7 +8624,7 @@
 				}
 			]
 			x: 20.7d
-			y: 30.7d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -9021,7 +8657,7 @@
 				}
 			]
 			x: 21.75d
-			y: 30.7d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -9060,7 +8696,7 @@
 			]
 			title: "{eternalcraft.q.ars_nouveau.x_essences.title}"
 			x: 18.6d
-			y: 32.925d
+			y: 28.725d
 		}
 		{
 			dependencies: [
@@ -9093,7 +8729,7 @@
 				}
 			]
 			x: 20.2d
-			y: 32.4d
+			y: 28.2d
 		}
 		{
 			dependencies: [
@@ -9126,7 +8762,7 @@
 				}
 			]
 			x: 21.25d
-			y: 32.4d
+			y: 28.2d
 		}
 		{
 			dependencies: [
@@ -9159,7 +8795,7 @@
 				}
 			]
 			x: 22.3d
-			y: 32.4d
+			y: 28.2d
 		}
 		{
 			dependencies: [
@@ -9192,7 +8828,7 @@
 				}
 			]
 			x: 23.35d
-			y: 32.4d
+			y: 28.2d
 		}
 		{
 			dependencies: [
@@ -9225,7 +8861,7 @@
 				}
 			]
 			x: 24.4d
-			y: 32.4d
+			y: 28.2d
 		}
 		{
 			dependencies: [
@@ -9258,7 +8894,7 @@
 				}
 			]
 			x: 20.2d
-			y: 33.45d
+			y: 29.25d
 		}
 		{
 			dependencies: [
@@ -9291,7 +8927,7 @@
 				}
 			]
 			x: 21.25d
-			y: 33.45d
+			y: 29.25d
 		}
 		{
 			dependencies: [
@@ -9324,7 +8960,7 @@
 				}
 			]
 			x: 22.3d
-			y: 33.45d
+			y: 29.25d
 		}
 		{
 			dependencies: [
@@ -9357,7 +8993,7 @@
 				}
 			]
 			x: 23.35d
-			y: 33.45d
+			y: 29.25d
 		}
 		{
 			dependencies: [
@@ -9396,7 +9032,7 @@
 			]
 			title: "{eternalcraft.q.ars_nouveau.x_prismes.title}"
 			x: 20.2d
-			y: 35.675d
+			y: 31.475d
 		}
 		{
 			dependencies: [
@@ -9429,7 +9065,7 @@
 				}
 			]
 			x: 21.8d
-			y: 35.15d
+			y: 30.95d
 		}
 		{
 			dependencies: [
@@ -9462,7 +9098,7 @@
 				}
 			]
 			x: 22.85d
-			y: 35.15d
+			y: 30.95d
 		}
 		{
 			dependencies: [
@@ -9495,7 +9131,7 @@
 				}
 			]
 			x: 23.9d
-			y: 35.15d
+			y: 30.95d
 		}
 		{
 			dependencies: [
@@ -9528,7 +9164,7 @@
 				}
 			]
 			x: 24.95d
-			y: 35.15d
+			y: 30.95d
 		}
 		{
 			dependencies: [
@@ -9561,7 +9197,7 @@
 				}
 			]
 			x: 26.0d
-			y: 35.15d
+			y: 30.95d
 		}
 		{
 			dependencies: [
@@ -9594,7 +9230,7 @@
 				}
 			]
 			x: 21.8d
-			y: 36.2d
+			y: 32.0d
 		}
 		{
 			dependencies: [
@@ -9627,7 +9263,7 @@
 				}
 			]
 			x: 22.85d
-			y: 36.2d
+			y: 32.0d
 		}
 		{
 			dependencies: [
@@ -9660,7 +9296,7 @@
 				}
 			]
 			x: 23.9d
-			y: 36.2d
+			y: 32.0d
 		}
 		{
 			dependencies: [
@@ -9693,7 +9329,7 @@
 				}
 			]
 			x: 24.95d
-			y: 36.2d
+			y: 32.0d
 		}
 	]
 	subtitle: [

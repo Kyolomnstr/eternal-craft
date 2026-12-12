@@ -1555,90 +1555,50 @@
 				{
 					id: "18B4DB2A91DBEEA9"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "50C13E99F691BB1B"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B66D89258553538"
-					item: "aquamirae:three_bolt_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 2.75d
-		}
-		{
-			dependencies: [
-				"1C152CC6A311FE67"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1943B8A3A23DDE8B"
-			optional: true
-			rewards: [
-				{
-					id: "3210845A995A40F6"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "6F029B8F0990D699"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5145D79618E80033"
-					item: "aquamirae:three_bolt_leggings"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 2.75d
-		}
-		{
-			dependencies: [
-				"1C152CC6A311FE67"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7B8E5A54C32B8B0E"
-			optional: true
-			rewards: [
-				{
-					id: "3E48BBF5617A708F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1D82A121FE552344"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1EF5683CA0F0E58E"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1B66D89258553538"
+					item: "aquamirae:three_bolt_helmet"
+					type: "item"
+				}
+				{
+					id: "1114BE7225E78798"
+					item: "aquamirae:three_bolt_suit"
+					type: "item"
+				}
+				{
+					id: "5145D79618E80033"
+					item: "aquamirae:three_bolt_leggings"
+					type: "item"
+				}
 				{
 					id: "3485B8C5D137D6FF"
 					item: "aquamirae:three_bolt_boots"
 					type: "item"
 				}
 			]
-			x: 16.0d
+			title: "{eternalcraft.q.reliques.ensemble.aquamirae.three_bolt_helmet.special}"
+			x: 13.9d
 			y: 2.75d
 		}
 		{
@@ -1996,57 +1956,45 @@
 				{
 					id: "44EC9CA82FD6E71E"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "66C09A55DCFBB242"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "133FDE86777AEB3A"
-					item: "aquamirae:abyssal_leggings"
-					type: "item"
-				}
-			]
-			x: 18.15d
-			y: 7.2d
-		}
-		{
-			dependencies: [
-				"76DE0DB166B94712"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "79E9C72D84C76097"
-			optional: true
-			rewards: [
-				{
-					id: "1A950E90CF55C9C9"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "7CDF4573088B6AF8"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "2571BE56430EAAC1"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "5721ACF3EFBAC1DC"
+					item: "aquamirae:abyssal_heaume"
+					type: "item"
+				}
+				{
+					id: "1512470BF9CD887F"
+					item: "aquamirae:abyssal_brigantine"
+					type: "item"
+				}
+				{
+					id: "133FDE86777AEB3A"
+					item: "aquamirae:abyssal_leggings"
+					type: "item"
+				}
 				{
 					id: "1B89E86F46A7CDF7"
 					item: "aquamirae:abyssal_boots"
 					type: "item"
 				}
 			]
-			x: 19.2d
+			title: "{eternalcraft.q.reliques.ensemble.aquamirae.abyssal_heaume.special}"
+			x: 18.15d
 			y: 7.2d
 		}
 		{
@@ -2079,7 +2027,7 @@
 					type: "item"
 				}
 			]
-			x: 20.25d
+			x: 19.2d
 			y: 7.2d
 		}
 		{
@@ -2112,8 +2060,8 @@
 					type: "item"
 				}
 			]
-			x: 17.1d
-			y: 8.25d
+			x: 20.25d
+			y: 7.2d
 		}
 		{
 			dependencies: [
@@ -2145,7 +2093,7 @@
 					type: "item"
 				}
 			]
-			x: 18.15d
+			x: 17.1d
 			y: 8.25d
 		}
 		{

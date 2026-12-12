@@ -2,7 +2,7 @@
 
 Chaque palier a une quete centrale ; autour d'elle, une grille de petits carres optionnels, un par objet.
 Les carres n'ont pas de titre : le jeu affiche le nom de l'objet dans la langue du joueur.
-Armures : une ligne de 4 carres par panoplie. Outils : une ligne de 5 carres par materiau."""
+Armures : un carre par panoplie. Outils : un carre par materiau, l'epee a part (voir quetes_ensembles.py)."""
 
 PIECES = ("helmet", "chestplate", "leggings", "boots")
 OUTILS = ("sword", "pickaxe", "axe", "shovel", "hoe")
@@ -30,14 +30,14 @@ def intro(c, key, fr, en, icon, dfr, den):
 
 def armurerie(M):
     c = M.chap("armurerie", "equinoxe_recueil", "L'armurerie", "The Armory", "minecraft:iron_chestplate",
-               "Toutes les armures du monde, palier par palier : une ligne par panoplie.",
-               "Every armor in the world, tier by tier: one row per set.")
+               "Toutes les armures du monde, palier par palier : une quête par armure complète.",
+               "Every armor in the world, tier by tier: one quest per full set.")
     c.M = M
     c.sec("Palier I : les premières protections", "Tier I: First Protection")
     c.butin, c.choix = "forge_1", "choix_forge_1"
     intro(c, "intro", "Le mur des armures", "The Armor Wall", "minecraft:armor_stand",
-          "Chaque panoplie a sa ligne. Coche-les toutes, une pièce après l'autre.|Les petits carrés sont optionnels : ils se valident dès que tu as la pièce dans ton inventaire.",
-          "Every set has its row. Tick them all, one piece after another.|The small squares are optional: they complete as soon as the piece is in your inventory.")
+          "Chaque armure complète a sa case.|Les petits carrés sont optionnels. Chaque pièce est retenue dès qu'elle passe dans ton inventaire, dans l'ordre que tu veux. La coche apparaît quand l'étape d'avant est faite.",
+          "Every full set has its square.|The small squares are optional. Each piece is remembered as soon as it enters your inventory, in any order. The tick shows once the step before is done.")
     c.a("p1", "Cuir, mailles et fer", "Leather, Chain and Iron", "minecraft:iron_chestplate", "intro", 2,
         "Les armures du début : de quoi survivre à la première nuit.", "Early armor: enough to survive the first night.")
     c.grid("p1", "a1", panoplies("minecraft:leather", "minecraft:chainmail", "minecraft:iron", "minecraft:golden",
@@ -110,20 +110,20 @@ def armurerie(M):
 
 def arsenal(M):
     c = M.chap("arsenal", "equinoxe_recueil", "L'arsenal", "The Arsenal", "minecraft:diamond_pickaxe",
-               "Outils et armes de chaque matériau : une ligne par matériau, de l'épée à la houe.",
-               "Tools and weapons of every material: one row per material, from sword to hoe.")
+               "Pour chaque matériau : une case pour l'épée, et une case pour les outils.",
+               "For every material: one square for the sword, and one for the tools.")
     c.M = M
     c.sec("Palier I : l'âge de pierre et de fer", "Tier I: Stone and Iron")
     c.butin, c.choix = "forge_1", "choix_forge_1"
     intro(c, "intro", "Le râtelier", "The Tool Rack", "minecraft:crafting_table",
-          "Épée, pioche, hache, pelle, houe : une ligne par matériau.|Les petits carrés sont optionnels et se valident dès que l'outil est dans ton inventaire.",
-          "Sword, pickaxe, axe, shovel, hoe: one row per material.|The small squares are optional and complete as soon as the tool is in your inventory.")
+          "L'épée a sa case. Pioche, hache, pelle et houe partagent la leur.|Les petits carrés sont optionnels. Chaque outil est retenu dès qu'il passe dans ton inventaire, dans l'ordre que tu veux. La coche apparaît quand l'étape d'avant est faite.",
+          "The sword has its own square. Pickaxe, axe, shovel and hoe share one.|The small squares are optional. Each tool is remembered as soon as it enters your inventory, in any order. The tick shows once the step before is done.")
     c.a("p1", "Les premiers outils", "First Tools", "minecraft:iron_pickaxe", "intro", 2,
         "Bois, pierre, fer, or : la base de toute aventure.", "Wood, stone, iron, gold: the base of every adventure.")
     c.grid("p1", "o1", outils("minecraft:wooden", "minecraft:stone", "minecraft:iron", "minecraft:golden",
                               "aether:skyroot", "aether:holystone", "embers:lead", "embers:silver", "mekanismtools:bronze",
                               "ae2:certus_quartz", "ae2:nether_quartz", "ae2:fluix",
-                              "undergarden:cloggrum"), cols=5)
+                              "undergarden:cloggrum"), cols=6)
     c.sec("Palier II : les bons matériaux", "Tier II: Good Materials")
     c.butin, c.choix = "forge_2", "choix_forge_2"
     c.a("p2", "Diamant et métaux rares", "Diamond and Rare Metals", "minecraft:diamond_pickaxe", "p1", 2,
@@ -132,7 +132,7 @@ def arsenal(M):
                               "twilightforest:steeleaf", "aether:zanite", "deep_aether:skyjade", "deep_aether:stratus",
                               "botania:manasteel", "undergarden:froststeel", "embers:dawnstone",
                               "sons_of_sins:flesh", "sons_of_sins:osseous",
-                              manque={"botania:manasteel": {"pickaxe": "botania:manasteel_pick"}}), cols=5)
+                              manque={"botania:manasteel": {"pickaxe": "botania:manasteel_pick"}}), cols=6)
     c.sec("Palier III : les armes de légende", "Tier III: Legendary Weapons")
     c.butin, c.choix = "forge_3", "choix_forge_3"
     c.a("p3", "Les outils de légende", "Legendary Tools", "minecraft:netherite_pickaxe", "p2", 3,
@@ -145,7 +145,7 @@ def arsenal(M):
                               "forbidden_arcanus:draco_arcanus", "aquaculture:neptunium", "enlightened_end:adamantite",
                               "nourished_nether:necronium", "sons_of_sins:sinful",
                               manque={"aether:valkyrie": {"sword": "aether:valkyrie_lance"},
-                                      "botania:elementium": {"pickaxe": "botania:elementium_pickaxe"}}), cols=5)
+                                      "botania:elementium": {"pickaxe": "botania:elementium_pickaxe"}}), cols=6)
     c.sec("Palier IV : Terramity", "Tier IV: Terramity")
     c.butin, c.choix = "forge_4", "choix_forge_4"
     c.a("p4", "L'arsenal de Terramity", "Terramity's Arsenal", "terramity:ruby_pickaxe", "p3", 3,
@@ -155,7 +155,7 @@ def arsenal(M):
                               "terramity:onyx", "terramity:dimlite", "terramity:conductite", "terramity:cosmilite",
                               "terramity:hellspec", "terramity:nyxium", "terramity:reverium", "terramity:virentium",
                               "terramity:void", "terramity:exodium",
-                              manque={"terramity:nyxium": {"sword": None}, "terramity:exodium": {"axe": None}}), cols=5)
+                              manque={"terramity:nyxium": {"sword": None}, "terramity:exodium": {"axe": None}}), cols=6)
     c.a("fin", "Le maître d'armes", "Master at Arms", M.t_check("Mon râtelier est plein", "My tool rack is full"), "p4", 4,
         "Un outil pour chaque matériau du monde. Aucun bloc ne te résiste.", "A tool for every material in the world. No block can resist you.")
     return c

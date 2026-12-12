@@ -1490,7 +1490,7 @@
 			]
 			title: "{eternalcraft.q.profondeurs.outils_resonarium.title}"
 			x: 1.6d
-			y: 12.3d
+			y: 11.775d
 		}
 		{
 			dependencies: [
@@ -1538,123 +1538,55 @@
 				{
 					id: "7B2EB295267AC8CE"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15391BAD83A38E56"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15049D79D3C5DA58"
-					item: "deeperdarker:resonarium_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 11.775d
-		}
-		{
-			dependencies: [
-				"1BCDAAB50316C85A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "116FD95F980B1674"
-			optional: true
-			rewards: [
-				{
-					id: "1CD9901740989F40"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "19F0949A2B4E509A"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "192B0602EEB87C88"
-					item: "deeperdarker:resonarium_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 11.775d
-		}
-		{
-			dependencies: [
-				"1BCDAAB50316C85A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BE7443976657625"
-			optional: true
-			rewards: [
-				{
-					id: "275E8646B8CF6B87"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "101B721C26039DFB"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19B292B7AAB998A7"
-					item: "deeperdarker:resonarium_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 11.775d
-		}
-		{
-			dependencies: [
-				"1BCDAAB50316C85A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "192A49B659940123"
-			optional: true
-			rewards: [
-				{
-					id: "3180E3C67C3B2AD3"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1CA85B2749DED2BC"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1FBE98265D4BF5BC"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "15049D79D3C5DA58"
+					item: "deeperdarker:resonarium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "192B0602EEB87C88"
+					item: "deeperdarker:resonarium_axe"
+					type: "item"
+				}
+				{
+					id: "19B292B7AAB998A7"
+					item: "deeperdarker:resonarium_shovel"
+					type: "item"
+				}
 				{
 					id: "127D4A2BA0EE9714"
 					item: "deeperdarker:resonarium_hoe"
 					type: "item"
 				}
 			]
-			x: 7.4d
+			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.resonarium.outils}"
+			x: 4.25d
 			y: 11.775d
 		}
 		{
@@ -1670,124 +1602,56 @@
 				{
 					id: "1756D80745416E04"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "170C3F6A815820E7"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10F0A009DB9CB10C"
-					item: "deeperdarker:resonarium_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 12.825d
-		}
-		{
-			dependencies: [
-				"1BCDAAB50316C85A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "41FF8E76E8EBAB93"
-			optional: true
-			rewards: [
-				{
-					id: "3404D1A8DC6017AE"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "5451B9725F4B043F"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15BFD46FB2E29795"
-					item: "deeperdarker:resonarium_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 12.825d
-		}
-		{
-			dependencies: [
-				"1BCDAAB50316C85A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "198B21DF69C1E00D"
-			optional: true
-			rewards: [
-				{
-					id: "16F32139E879254B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "146A2C02CFF57132"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12FFB6CEA6714414"
-					item: "deeperdarker:resonarium_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 12.825d
-		}
-		{
-			dependencies: [
-				"1BCDAAB50316C85A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B9D98F4D7E2F6E9"
-			optional: true
-			rewards: [
-				{
-					id: "12D36E498A5EF6B7"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "4351FC0107D55E13"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "4ACD1C35A8B78F7A"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "10F0A009DB9CB10C"
+					item: "deeperdarker:resonarium_helmet"
+					type: "item"
+				}
+				{
+					id: "15BFD46FB2E29795"
+					item: "deeperdarker:resonarium_chestplate"
+					type: "item"
+				}
+				{
+					id: "12FFB6CEA6714414"
+					item: "deeperdarker:resonarium_leggings"
+					type: "item"
+				}
 				{
 					id: "1C1B42CF8F3B815C"
 					item: "deeperdarker:resonarium_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 12.825d
+			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.resonarium.armure}"
+			x: 5.3d
+			y: 11.775d
 		}
 		{
 			dependencies: [
@@ -1828,7 +1692,7 @@
 			]
 			title: "{eternalcraft.q.profondeurs.outils_warden.title}"
 			x: 1.6d
-			y: 15.05d
+			y: 13.475d
 		}
 		{
 			dependencies: [
@@ -1861,7 +1725,7 @@
 				}
 			]
 			x: 3.2d
-			y: 14.525d
+			y: 13.475d
 		}
 		{
 			dependencies: [
@@ -1876,124 +1740,56 @@
 				{
 					id: "12CDBAC5BF503276"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "25C0DD9CC671F58E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "65B8E7939DD828C3"
-					item: "deeperdarker:warden_pickaxe"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 14.525d
-		}
-		{
-			dependencies: [
-				"3AF625EC253604DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "31B283085FC65C6A"
-			optional: true
-			rewards: [
-				{
-					id: "763FDEE237224C96"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1CBCE5370F084A11"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13838F31259156DF"
-					item: "deeperdarker:warden_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 14.525d
-		}
-		{
-			dependencies: [
-				"3AF625EC253604DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14501987DE1B6318"
-			optional: true
-			rewards: [
-				{
-					id: "122ADC5E9465DC18"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1D26099B4213ED31"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E632867A9EDC908"
-					item: "deeperdarker:warden_shovel"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 14.525d
-		}
-		{
-			dependencies: [
-				"3AF625EC253604DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "121C56FBE15BB7E3"
-			optional: true
-			rewards: [
-				{
-					id: "12E6927BF63B2E5C"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "2FF0BB8ED091F973"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "6C7CABFE03E6F374"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "65B8E7939DD828C3"
+					item: "deeperdarker:warden_pickaxe"
+					type: "item"
+				}
+				{
+					id: "13838F31259156DF"
+					item: "deeperdarker:warden_axe"
+					type: "item"
+				}
+				{
+					id: "1E632867A9EDC908"
+					item: "deeperdarker:warden_shovel"
+					type: "item"
+				}
 				{
 					id: "1B2974AF269567D8"
 					item: "deeperdarker:warden_hoe"
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 15.575d
+			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.warden.outils}"
+			x: 4.25d
+			y: 13.475d
 		}
 		{
 			dependencies: [
@@ -2008,58 +1804,46 @@
 				{
 					id: "15B373BD812FEA93"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BAA6A6E03097A9B"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12C65546CD207E95"
-					item: "deeperdarker:warden_leggings"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 15.575d
-		}
-		{
-			dependencies: [
-				"3AF625EC253604DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "117745F492A19EFB"
-			optional: true
-			rewards: [
-				{
-					id: "5B0DA4A46577FDAC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "158C7B8C33038F1A"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "66DFF803AF9C96F0"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1AECEF7FD6D1AD31"
+					item: "deeperdarker:warden_helmet"
+					type: "item"
+				}
+				{
+					id: "146A9AB7FA4B7316"
+					item: "deeperdarker:warden_chestplate"
+					type: "item"
+				}
+				{
+					id: "12C65546CD207E95"
+					item: "deeperdarker:warden_leggings"
+					type: "item"
+				}
 				{
 					id: "1E43178ACFC2C972"
 					item: "deeperdarker:warden_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.warden_helmet.special}"
 			x: 5.3d
-			y: 15.575d
+			y: 13.475d
 		}
 	]
 	subtitle: [

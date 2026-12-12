@@ -1885,90 +1885,50 @@
 				{
 					id: "70F16BE7028FF2F2"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1FC019FFE5D2E01A"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "61D1ED375946B3E5"
-					item: "embers:ashen_goggles"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 19.284d
-		}
-		{
-			dependencies: [
-				"13E56E984FEB5AEA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18F426EBCDA5E83D"
-			optional: true
-			rewards: [
-				{
-					id: "1EFA76E376F938D3"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "16D0808869D724A0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "188EC166C5706845"
-					item: "embers:ashen_leggings"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 19.284d
-		}
-		{
-			dependencies: [
-				"13E56E984FEB5AEA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "311DC0D65C3ECE2E"
-			optional: true
-			rewards: [
-				{
-					id: "1037FD378DDD83D7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "5FDC3899958AB3F9"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "6386E1EC9066BCB1"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "61D1ED375946B3E5"
+					item: "embers:ashen_goggles"
+					type: "item"
+				}
+				{
+					id: "326F5317158174F5"
+					item: "embers:ashen_cloak"
+					type: "item"
+				}
+				{
+					id: "188EC166C5706845"
+					item: "embers:ashen_leggings"
+					type: "item"
+				}
 				{
 					id: "151B2AB8314BF8E2"
 					item: "embers:ashen_boots"
 					type: "item"
 				}
 			]
-			x: 7.95d
+			title: "{eternalcraft.q.embers.ensemble.embers.ashen_goggles.special}"
+			x: 5.85d
 			y: 19.284d
 		}
 		{
@@ -2001,7 +1961,7 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
+			x: 6.9d
 			y: 19.284d
 		}
 		{

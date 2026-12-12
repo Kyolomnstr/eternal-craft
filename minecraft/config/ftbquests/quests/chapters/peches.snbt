@@ -1179,7 +1179,7 @@
 			]
 			title: "{eternalcraft.q.peches.pecheur.title}"
 			x: 21.05d
-			y: 7.275d
+			y: 6.75d
 		}
 		{
 			dependencies: [
@@ -1227,123 +1227,55 @@
 				{
 					id: "59CFACD81E5566E3"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "64C593B23C44405D"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A6FF30DBD6E0D6B"
-					item: "sons_of_sins:flesh_pickaxe"
-					type: "item"
-				}
-			]
-			x: 23.7d
-			y: 6.225d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1642CADB80002687"
-			optional: true
-			rewards: [
-				{
-					id: "7B16AB617DD0BD81"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "64D875616AC4B5EF"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4D3623C345D0A5CE"
-					item: "sons_of_sins:flesh_axe"
-					type: "item"
-				}
-			]
-			x: 24.75d
-			y: 6.225d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2122FDAF913AFA15"
-			optional: true
-			rewards: [
-				{
-					id: "12FFCFAD31A52D5E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3852AF6DBB28027B"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2C942F83D6D069D8"
-					item: "sons_of_sins:flesh_shovel"
-					type: "item"
-				}
-			]
-			x: 25.8d
-			y: 6.225d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D53F779A3E536E4"
-			optional: true
-			rewards: [
-				{
-					id: "1229584DEEF130EF"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "230E76A4C9BA2131"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "230477E2202F96AA"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1A6FF30DBD6E0D6B"
+					item: "sons_of_sins:flesh_pickaxe"
+					type: "item"
+				}
+				{
+					id: "4D3623C345D0A5CE"
+					item: "sons_of_sins:flesh_axe"
+					type: "item"
+				}
+				{
+					id: "2C942F83D6D069D8"
+					item: "sons_of_sins:flesh_shovel"
+					type: "item"
+				}
 				{
 					id: "322B6D19A0215A7D"
 					item: "sons_of_sins:flesh_hoe"
 					type: "item"
 				}
 			]
-			x: 26.85d
+			title: "{eternalcraft.q.peches.ensemble.sons_of_sins.flesh.outils}"
+			x: 23.7d
 			y: 6.225d
 		}
 		{
@@ -1376,8 +1308,8 @@
 					type: "item"
 				}
 			]
-			x: 22.65d
-			y: 7.275d
+			x: 24.75d
+			y: 6.225d
 		}
 		{
 			dependencies: [
@@ -1392,124 +1324,56 @@
 				{
 					id: "61C948E8DF8B6997"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13BF33D11C05E30D"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "31B634F739195A64"
-					item: "sons_of_sins:osseous_pickaxe"
-					type: "item"
-				}
-			]
-			x: 23.7d
-			y: 7.275d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19FBA192C4E2DB5B"
-			optional: true
-			rewards: [
-				{
-					id: "1C1735B17B1D2744"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "13508D3386248D44"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B5F1EC31EF195B7"
-					item: "sons_of_sins:osseous_axe"
-					type: "item"
-				}
-			]
-			x: 24.75d
-			y: 7.275d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B93772281A51C99"
-			optional: true
-			rewards: [
-				{
-					id: "18EA6D39A13A5CA4"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "16D4F848B5FAD87F"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13F6B9F9CF224090"
-					item: "sons_of_sins:osseous_shovel"
-					type: "item"
-				}
-			]
-			x: 25.8d
-			y: 7.275d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A2E34EAB12FE644"
-			optional: true
-			rewards: [
-				{
-					id: "590B8FD6A610AEC8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1CEE2916F54860C1"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1E85F7379C1FBDB2"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "31B634F739195A64"
+					item: "sons_of_sins:osseous_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1B5F1EC31EF195B7"
+					item: "sons_of_sins:osseous_axe"
+					type: "item"
+				}
+				{
+					id: "13F6B9F9CF224090"
+					item: "sons_of_sins:osseous_shovel"
+					type: "item"
+				}
 				{
 					id: "18F4DF7F6224684E"
 					item: "sons_of_sins:osseous_hoe"
 					type: "item"
 				}
 			]
-			x: 26.85d
-			y: 7.275d
+			title: "{eternalcraft.q.peches.ensemble.sons_of_sins.osseous.outils}"
+			x: 25.8d
+			y: 6.225d
 		}
 		{
 			dependencies: [
@@ -1541,8 +1405,8 @@
 					type: "item"
 				}
 			]
-			x: 22.65d
-			y: 8.325d
+			x: 26.85d
+			y: 6.225d
 		}
 		{
 			dependencies: [
@@ -1557,124 +1421,56 @@
 				{
 					id: "1B00316D3C1B4D1F"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "32FC61496155538B"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A98C57D8B46116B"
-					item: "sons_of_sins:sinful_pickaxe"
-					type: "item"
-				}
-			]
-			x: 23.7d
-			y: 8.325d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CE391816A864999"
-			optional: true
-			rewards: [
-				{
-					id: "22B82C6F65FBBF5E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "100A3849FEED1998"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E602387DAC69993"
-					item: "sons_of_sins:sinful_axe"
-					type: "item"
-				}
-			]
-			x: 24.75d
-			y: 8.325d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A11E328A6A6851C"
-			optional: true
-			rewards: [
-				{
-					id: "1E1A1AB5435ACA27"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "18D121C6AB650D7B"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10D05C9A591CABBD"
-					item: "sons_of_sins:sinful_shovel"
-					type: "item"
-				}
-			]
-			x: 25.8d
-			y: 8.325d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "635F5E30B38AD7DC"
-			optional: true
-			rewards: [
-				{
-					id: "4D37520518CE86E2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1598B5EA6E73D2FE"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "3B4AC0160B670254"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1A98C57D8B46116B"
+					item: "sons_of_sins:sinful_pickaxe"
+					type: "item"
+				}
+				{
+					id: "1E602387DAC69993"
+					item: "sons_of_sins:sinful_axe"
+					type: "item"
+				}
+				{
+					id: "10D05C9A591CABBD"
+					item: "sons_of_sins:sinful_shovel"
+					type: "item"
+				}
 				{
 					id: "5C3BEDAA5822E44B"
 					item: "sons_of_sins:sinful_hoe"
 					type: "item"
 				}
 			]
-			x: 26.85d
-			y: 8.325d
+			title: "{eternalcraft.q.peches.ensemble.sons_of_sins.sinful.outils}"
+			x: 22.65d
+			y: 7.275d
 		}
 		{
 			dependencies: [
@@ -1708,7 +1504,7 @@
 			]
 			title: "{eternalcraft.q.peches.demise.title}"
 			x: 21.05d
-			y: 12.0d
+			y: 10.95d
 		}
 		{
 			dependencies: [
@@ -1747,7 +1543,7 @@
 			]
 			title: "{eternalcraft.q.peches.outil_changeant.title}"
 			x: 22.65d
-			y: 10.275d
+			y: 9.225d
 		}
 		{
 			dependencies: [
@@ -1788,7 +1584,7 @@
 			]
 			title: "{eternalcraft.q.peches.marionnette.title}"
 			x: 21.05d
-			y: 13.725d
+			y: 12.675d
 		}
 		{
 			dependencies: [
@@ -1824,7 +1620,7 @@
 			]
 			title: "{eternalcraft.q.peches.disque_peches.title}"
 			x: 21.05d
-			y: 15.45d
+			y: 14.4d
 		}
 	]
 	subtitle: [

@@ -1248,57 +1248,35 @@
 				{
 					id: "5EC2C2E9422D5BB7"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "143FC0A4B7CC0DA1"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1378363365A9EFEE"
-					item: "twilightforest:knightmetal_axe"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 9.538d
-		}
-		{
-			dependencies: [
-				"2AC4EA348BB1D56A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "526027FEF5688156"
-			optional: true
-			rewards: [
-				{
-					id: "7306D192F5CB7985"
-					type: "xp"
-					xp: 5
+					xp: 20
 				}
 				{
 					id: "192CE2B54E5048EF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1D43BDA31B7C4A58"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1378363365A9EFEE"
+					item: "twilightforest:knightmetal_axe"
+					type: "item"
+				}
 				{
 					id: "17E82788CA335AAF"
 					item: "twilightforest:knightmetal_pickaxe"
 					type: "item"
 				}
 			]
-			x: 6.35d
+			title: "{eternalcraft.q.crepuscule.ensemble.twilightforest.knightmetal.outils}"
+			x: 5.3d
 			y: 9.538d
 		}
 		{
@@ -1331,7 +1309,7 @@
 					type: "item"
 				}
 			]
-			x: 7.4d
+			x: 6.35d
 			y: 9.538d
 		}
 		{
@@ -1364,8 +1342,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 10.588d
+			x: 7.4d
+			y: 9.538d
 		}
 		{
 			dependencies: [
@@ -1397,7 +1375,7 @@
 					type: "item"
 				}
 			]
-			x: 4.25d
+			x: 3.2d
 			y: 10.588d
 		}
 		{
@@ -1430,7 +1408,7 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
+			x: 4.25d
 			y: 10.588d
 		}
 		{
@@ -1463,7 +1441,7 @@
 					type: "item"
 				}
 			]
-			x: 6.35d
+			x: 5.3d
 			y: 10.588d
 		}
 		{
@@ -1496,7 +1474,7 @@
 					type: "item"
 				}
 			]
-			x: 7.4d
+			x: 6.35d
 			y: 10.588d
 		}
 		{

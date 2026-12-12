@@ -15,7 +15,7 @@
 			rotation: 0.0d
 			width: 1.1d
 			x: -1.45d
-			y: 3.15d
+			y: 0.525d
 		}
 		{
 			height: 1.1d
@@ -25,8 +25,8 @@
 			image: "eternalcraft:textures/quests/equinoxe_2.png"
 			rotation: 0.0d
 			width: 1.1d
-			x: 9.25d
-			y: 3.15d
+			x: 7.65d
+			y: 0.525d
 		}
 		{
 			height: 1.1d
@@ -36,8 +36,8 @@
 			image: "eternalcraft:textures/quests/equinoxe_3.png"
 			rotation: 0.0d
 			width: 1.1d
-			x: 18.35d
-			y: 3.15d
+			x: 16.75d
+			y: 0.525d
 		}
 		{
 			height: 1.1d
@@ -48,7 +48,7 @@
 			rotation: 0.0d
 			width: 1.1d
 			x: -1.45d
-			y: 37.1d
+			y: 12.425d
 		}
 	]
 	order_index: 0
@@ -84,7 +84,7 @@
 			]
 			title: "{eternalcraft.q.armurerie.intro.title}"
 			x: 0.0d
-			y: 3.15d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -123,7 +123,7 @@
 			]
 			title: "{eternalcraft.q.armurerie.p1.title}"
 			x: 1.6d
-			y: 3.15d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -138,124 +138,56 @@
 				{
 					id: "5098607F4C42E349"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12DB7D9C0955C2EE"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "505CA632418A8026"
-					item: "minecraft:leather_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F09CC753FF3B0FD"
-			optional: true
-			rewards: [
-				{
-					id: "1E11411C7F58E059"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1877B98CE26BF92C"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10F774D20BC908F7"
-					item: "minecraft:leather_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "176EA73E6A8B4DAA"
-			optional: true
-			rewards: [
-				{
-					id: "7FF6F054B827A180"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "12D9AEC271DC2D1A"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15D53F6A57416937"
-					item: "minecraft:leather_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13FCBFDCB87CE983"
-			optional: true
-			rewards: [
-				{
-					id: "1FAD5C6C45D265C4"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "17B3A40BC4290FE8"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "5B5BB087B59956AE"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "505CA632418A8026"
+					item: "minecraft:leather_helmet"
+					type: "item"
+				}
+				{
+					id: "10F774D20BC908F7"
+					item: "minecraft:leather_chestplate"
+					type: "item"
+				}
+				{
+					id: "15D53F6A57416937"
+					item: "minecraft:leather_leggings"
+					type: "item"
+				}
 				{
 					id: "65EF9DE5BCBC541E"
 					item: "minecraft:leather_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 1.05d
+			title: "{eternalcraft.q.armurerie.ensemble.minecraft.leather.armure}"
+			x: 3.2d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -270,124 +202,56 @@
 				{
 					id: "55D529D1D9700E32"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1252D2F15BC4B6A8"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11939748515D68D8"
-					item: "minecraft:chainmail_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C1AA29E1883665D"
-			optional: true
-			rewards: [
-				{
-					id: "71539CF52165CF62"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1AB5B3BBAD5795DE"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F3C311BB68E77FA"
-					item: "minecraft:chainmail_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17DB34C8946C210C"
-			optional: true
-			rewards: [
-				{
-					id: "77AB8478ECA21DA6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1529D3958889BC28"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19114A9AA9FCBE78"
-					item: "minecraft:chainmail_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FA7025764B8BE4F"
-			optional: true
-			rewards: [
-				{
-					id: "23953D9A90997775"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F53950A4AA846F6"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1ADBA24D0523F46E"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "11939748515D68D8"
+					item: "minecraft:chainmail_helmet"
+					type: "item"
+				}
+				{
+					id: "1F3C311BB68E77FA"
+					item: "minecraft:chainmail_chestplate"
+					type: "item"
+				}
+				{
+					id: "19114A9AA9FCBE78"
+					item: "minecraft:chainmail_leggings"
+					type: "item"
+				}
 				{
 					id: "1CDFB9CD64A23225"
 					item: "minecraft:chainmail_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 2.1d
+			title: "{eternalcraft.q.armurerie.ensemble.minecraft.chainmail.armure}"
+			x: 4.25d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -402,124 +266,56 @@
 				{
 					id: "1C5084FA507DA23C"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BDD0CDFAF894EDF"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "54E0446ADAF03D5D"
-					item: "minecraft:iron_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "184B95B0F5F21D9A"
-			optional: true
-			rewards: [
-				{
-					id: "3C7C7B4CB659632E"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "39126BC1A5B43491"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1070719DB6314948"
-					item: "minecraft:iron_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1180FC65AB6B5700"
-			optional: true
-			rewards: [
-				{
-					id: "73B831B0A8671EC7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "62B7E37D9EB9178A"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13F50DB389BA12CF"
-					item: "minecraft:iron_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "47A3D8A4DCED96EE"
-			optional: true
-			rewards: [
-				{
-					id: "3CB02BC995869997"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1E8B94CC6A300D09"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "19B6080E551ACBC4"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "54E0446ADAF03D5D"
+					item: "minecraft:iron_helmet"
+					type: "item"
+				}
+				{
+					id: "1070719DB6314948"
+					item: "minecraft:iron_chestplate"
+					type: "item"
+				}
+				{
+					id: "13F50DB389BA12CF"
+					item: "minecraft:iron_leggings"
+					type: "item"
+				}
 				{
 					id: "18D1765C54F0CF84"
 					item: "minecraft:iron_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 3.15d
+			title: "{eternalcraft.q.armurerie.ensemble.minecraft.iron.armure}"
+			x: 5.3d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -534,124 +330,56 @@
 				{
 					id: "10E6A18D8700B242"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "113067A664C867B0"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6A70B9BBCABA5201"
-					item: "minecraft:golden_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12DD455B383B9C31"
-			optional: true
-			rewards: [
-				{
-					id: "1F23EEF1C05769B4"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "16A9EE7C97430BE4"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A1A00B4AF700D47"
-					item: "minecraft:golden_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E8F222398FC7CED"
-			optional: true
-			rewards: [
-				{
-					id: "5CCDF448A5744D9B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "5EE0DBF343E61ECD"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EC8B34732F3FA70"
-					item: "minecraft:golden_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "479B47199C4E0D0D"
-			optional: true
-			rewards: [
-				{
-					id: "532283823819C4B8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "168A7A43503169D9"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "47B6D2B2EC5235CB"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "6A70B9BBCABA5201"
+					item: "minecraft:golden_helmet"
+					type: "item"
+				}
+				{
+					id: "1A1A00B4AF700D47"
+					item: "minecraft:golden_chestplate"
+					type: "item"
+				}
+				{
+					id: "1EC8B34732F3FA70"
+					item: "minecraft:golden_leggings"
+					type: "item"
+				}
 				{
 					id: "198FF47B89DE6BF0"
 					item: "minecraft:golden_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.armurerie.ensemble.minecraft.golden.armure}"
 			x: 6.35d
-			y: 4.2d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -666,124 +394,56 @@
 				{
 					id: "3BE9A66F704AF9FB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10FFB1135098DCB1"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D8A0D95C27F0459"
-					item: "meadow:fur_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BDF467FF98F10FE"
-			optional: true
-			rewards: [
-				{
-					id: "10019800D2AA41E0"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "121DEC8EB8133A2E"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E9AC6182DDB0D2D"
-					item: "meadow:fur_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1495B2103C37CE8F"
-			optional: true
-			rewards: [
-				{
-					id: "181F3C93946EE343"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "2AB6AE7089B04742"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "103F5FAA6175F24C"
-					item: "meadow:fur_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"1FA576326694822C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "23ED16889D37CE47"
-			optional: true
-			rewards: [
-				{
-					id: "73010E28DA63A608"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6B7309220C1854BF"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "59C71F329A5F3426"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1D8A0D95C27F0459"
+					item: "meadow:fur_helmet"
+					type: "item"
+				}
+				{
+					id: "1E9AC6182DDB0D2D"
+					item: "meadow:fur_chestplate"
+					type: "item"
+				}
+				{
+					id: "103F5FAA6175F24C"
+					item: "meadow:fur_leggings"
+					type: "item"
+				}
 				{
 					id: "1C29261C147447A4"
 					item: "meadow:fur_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 5.25d
+			title: "{eternalcraft.q.armurerie.ensemble.meadow.fur.armure}"
+			x: 3.2d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -822,7 +482,7 @@
 			]
 			title: "{eternalcraft.q.armurerie.p1_drole.title}"
 			x: 3.2d
-			y: 7.475d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -837,124 +497,56 @@
 				{
 					id: "7ACF2899F442E2E1"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "624EB0DB8411FD9F"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CB98B5BF721A703"
-					item: "create:cardboard_helmet"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"3027E759F41C6FB7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12E4ED1B5A6AF28E"
-			optional: true
-			rewards: [
-				{
-					id: "1562EE51C32AA19A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "706672F161FD4F99"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5AA00F4FA1B39C21"
-					item: "create:cardboard_chestplate"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"3027E759F41C6FB7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A49BC80AD3F06E4"
-			optional: true
-			rewards: [
-				{
-					id: "1240B7CF1EEF8ACC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C0E8616647B0C64"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2085CBFF4780BDEA"
-					item: "create:cardboard_leggings"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"3027E759F41C6FB7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A03D02417B306AF"
-			optional: true
-			rewards: [
-				{
-					id: "2D7CEE765E125BE8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "139E1549F522A989"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "3B406DCF8A2B21E3"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1CB98B5BF721A703"
+					item: "create:cardboard_helmet"
+					type: "item"
+				}
+				{
+					id: "5AA00F4FA1B39C21"
+					item: "create:cardboard_chestplate"
+					type: "item"
+				}
+				{
+					id: "2085CBFF4780BDEA"
+					item: "create:cardboard_leggings"
+					type: "item"
+				}
 				{
 					id: "1922C12ADACB340B"
 					item: "create:cardboard_boots"
 					type: "item"
 				}
 			]
-			x: 7.95d
-			y: 6.95d
+			title: "{eternalcraft.q.armurerie.ensemble.create.cardboard.armure}"
+			x: 4.8d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -969,124 +561,56 @@
 				{
 					id: "339588F6868647D6"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "59EE85381E8EF717"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F3DF557A7D60F8A"
-					item: "alexscaves:gingerbread_helmet"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"3027E759F41C6FB7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FC5E884C430A6AE"
-			optional: true
-			rewards: [
-				{
-					id: "6F9D35BFE6D244E1"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1878E04A81C93AC9"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "147370EA3A115732"
-					item: "alexscaves:gingerbread_chestplate"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"3027E759F41C6FB7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F353607E48FEA88"
-			optional: true
-			rewards: [
-				{
-					id: "1D8CFBB9D8479548"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "464F6626DD982EAF"
 					table_id: 6459308281414717732L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5BE92DA4D66A1AA9"
-					item: "alexscaves:gingerbread_leggings"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"3027E759F41C6FB7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E7C290F895784F0"
-			optional: true
-			rewards: [
-				{
-					id: "1DF3B38B112B50F4"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "66150FAD65210313"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1620632A7BD2591D"
+					table_id: 6459308281414717732L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F3DF557A7D60F8A"
+					item: "alexscaves:gingerbread_helmet"
+					type: "item"
+				}
+				{
+					id: "147370EA3A115732"
+					item: "alexscaves:gingerbread_chestplate"
+					type: "item"
+				}
+				{
+					id: "5BE92DA4D66A1AA9"
+					item: "alexscaves:gingerbread_leggings"
+					type: "item"
+				}
 				{
 					id: "2BA08A4194775CDB"
 					item: "alexscaves:gingerbread_boots"
 					type: "item"
 				}
 			]
-			x: 7.95d
-			y: 8.0d
+			title: "{eternalcraft.q.armurerie.ensemble.alexscaves.gingerbread.armure}"
+			x: 5.85d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -1125,8 +649,8 @@
 				}
 			]
 			title: "{eternalcraft.q.armurerie.p2_tech.title}"
-			x: 10.7d
-			y: 3.15d
+			x: 9.1d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -1141,123 +665,55 @@
 				{
 					id: "18D1479894A5D2FA"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17BA1CE74A18F5C4"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "382A99116FB6B933"
-					item: "minecraft:diamond_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4B72D3B300E251CF"
-			optional: true
-			rewards: [
-				{
-					id: "1EBB10E9A6DAF189"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1B8F5181B863482B"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18D26EB31C80237F"
-					item: "minecraft:diamond_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5233131FD9D9DDF4"
-			optional: true
-			rewards: [
-				{
-					id: "65313876B6EC4546"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1B48EBA4AFE05513"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "153EB41556B5634E"
-					item: "minecraft:diamond_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "167DB92178BF74F1"
-			optional: true
-			rewards: [
-				{
-					id: "1D0DA378B590633B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "7ED180AECF40139A"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "553D8F96E8F354D4"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "382A99116FB6B933"
+					item: "minecraft:diamond_helmet"
+					type: "item"
+				}
+				{
+					id: "18D26EB31C80237F"
+					item: "minecraft:diamond_chestplate"
+					type: "item"
+				}
+				{
+					id: "153EB41556B5634E"
+					item: "minecraft:diamond_leggings"
+					type: "item"
+				}
 				{
 					id: "16C5B38B854BFD56"
 					item: "minecraft:diamond_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
+			title: "{eternalcraft.q.armurerie.ensemble.minecraft.diamond.armure}"
+			x: 10.7d
 			y: 0.0d
 		}
 		{
@@ -1273,124 +729,56 @@
 				{
 					id: "69B5916EA50D6E2F"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B7BE32C7CBFFBA7"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "144B6159E310F4EC"
-					item: "mekanismtools:bronze_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10B7E9631BA2D908"
-			optional: true
-			rewards: [
-				{
-					id: "3C4182C69AA18100"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "41D3A8FAA4545EF3"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18C9462733F0FDDC"
-					item: "mekanismtools:bronze_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DF31837BA33321D"
-			optional: true
-			rewards: [
-				{
-					id: "160F9F22CFEB8927"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1A58309C413A3F67"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17AAC3764AC47697"
-					item: "mekanismtools:bronze_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "235C68E7BA1D9285"
-			optional: true
-			rewards: [
-				{
-					id: "2A59798493ABC283"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "139F2298969E40EE"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1A59F5B6BE0E6443"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "144B6159E310F4EC"
+					item: "mekanismtools:bronze_helmet"
+					type: "item"
+				}
+				{
+					id: "18C9462733F0FDDC"
+					item: "mekanismtools:bronze_chestplate"
+					type: "item"
+				}
+				{
+					id: "17AAC3764AC47697"
+					item: "mekanismtools:bronze_leggings"
+					type: "item"
+				}
 				{
 					id: "1F05C2477822D057"
 					item: "mekanismtools:bronze_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 1.05d
+			title: "{eternalcraft.q.armurerie.ensemble.mekanismtools.bronze.armure}"
+			x: 11.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1405,124 +793,56 @@
 				{
 					id: "148351EFE08C714D"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2466A217CB85C7D7"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F32B7763950BC67"
-					item: "mekanismtools:osmium_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18E83969DF2EE45A"
-			optional: true
-			rewards: [
-				{
-					id: "1F6B96FDD98104E0"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "5D0AC11A3EE598BD"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11B52BA28CDD126E"
-					item: "mekanismtools:osmium_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5D8DA6DE466B0F90"
-			optional: true
-			rewards: [
-				{
-					id: "77C48678BD15718E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "12BAA49AAAF988FF"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3596648EA21DD3C8"
-					item: "mekanismtools:osmium_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14B7E9E2886CCC1F"
-			optional: true
-			rewards: [
-				{
-					id: "784C8C45ACD9B85A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "382731B1E0C58163"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "7B6DF09A07FC09AE"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1F32B7763950BC67"
+					item: "mekanismtools:osmium_helmet"
+					type: "item"
+				}
+				{
+					id: "11B52BA28CDD126E"
+					item: "mekanismtools:osmium_chestplate"
+					type: "item"
+				}
+				{
+					id: "3596648EA21DD3C8"
+					item: "mekanismtools:osmium_leggings"
+					type: "item"
+				}
 				{
 					id: "1082954CF66544AC"
 					item: "mekanismtools:osmium_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 2.1d
+			title: "{eternalcraft.q.armurerie.ensemble.mekanismtools.osmium.armure}"
+			x: 12.8d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1537,124 +857,56 @@
 				{
 					id: "6BCCC0FDE1EF4AC7"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2D334C0A02C02699"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "144528945D8707B4"
-					item: "immersiveengineering:armor_steel_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "491F990B5FEAED25"
-			optional: true
-			rewards: [
-				{
-					id: "6CD77B214CD25596"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1699BD296719CA84"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5CD9EF6D17130F87"
-					item: "immersiveengineering:armor_steel_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1298E9FA1DFA3343"
-			optional: true
-			rewards: [
-				{
-					id: "1DD8B0EE5339909C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1A915E131618772F"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E994FEA80D5A8CB"
-					item: "immersiveengineering:armor_steel_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3D76EFEF94BCF204"
-			optional: true
-			rewards: [
-				{
-					id: "1C1AD9A8E5D6FED3"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F33D9B8A2E8F7B2"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "10A7086B8B223977"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "144528945D8707B4"
+					item: "immersiveengineering:armor_steel_helmet"
+					type: "item"
+				}
+				{
+					id: "5CD9EF6D17130F87"
+					item: "immersiveengineering:armor_steel_chestplate"
+					type: "item"
+				}
+				{
+					id: "1E994FEA80D5A8CB"
+					item: "immersiveengineering:armor_steel_leggings"
+					type: "item"
+				}
 				{
 					id: "1E5D97E825F9E741"
 					item: "immersiveengineering:armor_steel_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 3.15d
+			title: "{eternalcraft.q.armurerie.ensemble.immersiveengineering.armor_steel.armure}"
+			x: 13.85d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -1669,124 +921,56 @@
 				{
 					id: "14667C5B09A95BC8"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "139036147D9B8A0B"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17774B51E80C2C2B"
-					item: "pneumaticcraft:compressed_iron_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D9C76E5EDCF8BE0"
-			optional: true
-			rewards: [
-				{
-					id: "4CB3F7CFC767C1EE"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1877B6461527A032"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FB01E2F56698203"
-					item: "pneumaticcraft:compressed_iron_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2ECC19C80C7E3C14"
-			optional: true
-			rewards: [
-				{
-					id: "138978052D148414"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "297F931249ACDE57"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "78D4ACEA565EEF62"
-					item: "pneumaticcraft:compressed_iron_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1919223028FB1FD3"
-			optional: true
-			rewards: [
-				{
-					id: "21F57E2BA4C30C61"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "2AC6D1919DC20B05"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "10D6927565838A3E"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "17774B51E80C2C2B"
+					item: "pneumaticcraft:compressed_iron_helmet"
+					type: "item"
+				}
+				{
+					id: "1FB01E2F56698203"
+					item: "pneumaticcraft:compressed_iron_chestplate"
+					type: "item"
+				}
+				{
+					id: "78D4ACEA565EEF62"
+					item: "pneumaticcraft:compressed_iron_leggings"
+					type: "item"
+				}
 				{
 					id: "185919FF8593BED3"
 					item: "pneumaticcraft:compressed_iron_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 4.2d
+			title: "{eternalcraft.q.armurerie.ensemble.pneumaticcraft.compressed_iron.armure}"
+			x: 10.7d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -1801,124 +985,56 @@
 				{
 					id: "5A8348559B2BECBB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1FD196B398948832"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A317D85195841DA"
-					item: "galosphere:sterling_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D24E8796BB254DB"
-			optional: true
-			rewards: [
-				{
-					id: "197686751C829E4A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "2195A4FFCA559A06"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E9AE896662BE4E9"
-					item: "galosphere:sterling_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11DD3BDE7AE50F5B"
-			optional: true
-			rewards: [
-				{
-					id: "5438E6ED6CBB5CA6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "76F51461703CAFCF"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3B3168A981E49AC4"
-					item: "galosphere:sterling_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "487EE2AF2DD7A371"
-			optional: true
-			rewards: [
-				{
-					id: "1678F5BE5B7AFF60"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "2F4B4527FC0AE274"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "2B3AFA1F382FB6E9"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1A317D85195841DA"
+					item: "galosphere:sterling_helmet"
+					type: "item"
+				}
+				{
+					id: "1E9AE896662BE4E9"
+					item: "galosphere:sterling_chestplate"
+					type: "item"
+				}
+				{
+					id: "3B3168A981E49AC4"
+					item: "galosphere:sterling_leggings"
+					type: "item"
+				}
 				{
 					id: "191875C892971E7C"
 					item: "galosphere:sterling_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 5.25d
+			title: "{eternalcraft.q.armurerie.ensemble.galosphere.sterling.armure}"
+			x: 11.75d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -1933,124 +1049,56 @@
 				{
 					id: "38C88A7FFB793322"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1812EC7EB9FB8048"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "62CD78ED8DCFDD3C"
-					item: "alexscaves:diving_helmet"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4B045C7E6C87656E"
-			optional: true
-			rewards: [
-				{
-					id: "179135C35FA0F8CE"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "4D40BB34C393D010"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10EB3E5C0410136A"
-					item: "alexscaves:diving_chestplate"
-					type: "item"
-				}
-			]
-			x: 13.35d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FD40F0292669CE2"
-			optional: true
-			rewards: [
-				{
-					id: "1A4F2B2B558ACA2D"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1715486EA68F23B6"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3A786C1C8B17E15F"
-					item: "alexscaves:diving_leggings"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"300BC53CF854256A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BF2168497C48BF1"
-			optional: true
-			rewards: [
-				{
-					id: "1E1811233CAE3B25"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "14862CD60EFF0615"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "2CF248D2742E3AB1"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "62CD78ED8DCFDD3C"
+					item: "alexscaves:diving_helmet"
+					type: "item"
+				}
+				{
+					id: "10EB3E5C0410136A"
+					item: "alexscaves:diving_chestplate"
+					type: "item"
+				}
+				{
+					id: "3A786C1C8B17E15F"
+					item: "alexscaves:diving_leggings"
+					type: "item"
+				}
 				{
 					id: "1F2B167743CC78A3"
 					item: "alexscaves:diving_boots"
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 6.3d
+			title: "{eternalcraft.q.armurerie.ensemble.alexscaves.diving.armure}"
+			x: 12.8d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -2088,8 +1136,8 @@
 				}
 			]
 			title: "{eternalcraft.q.armurerie.p2_mondes.title}"
-			x: 12.3d
-			y: 12.2d
+			x: 10.7d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -2104,124 +1152,56 @@
 				{
 					id: "667D1DB3E3AF974B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B9E71325CEE47FC"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "346BB0CD480BD317"
-					item: "twilightforest:ironwood_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EED779642FA698E"
-			optional: true
-			rewards: [
-				{
-					id: "11D2915BF93CA231"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "30623EC17D5697F3"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2B01FBFBEDCE0F9E"
-					item: "twilightforest:ironwood_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "110481AFE934DCB4"
-			optional: true
-			rewards: [
-				{
-					id: "5EDE14A8BBD65CE6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "481F65111D3AAE52"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B76F3E577E30B69"
-					item: "twilightforest:ironwood_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C735F5BCD0434E8"
-			optional: true
-			rewards: [
-				{
-					id: "578ED233633A8C19"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F323DDFE36256D4"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "48F0D1EFB51514E3"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "346BB0CD480BD317"
+					item: "twilightforest:ironwood_helmet"
+					type: "item"
+				}
+				{
+					id: "2B01FBFBEDCE0F9E"
+					item: "twilightforest:ironwood_chestplate"
+					type: "item"
+				}
+				{
+					id: "1B76F3E577E30B69"
+					item: "twilightforest:ironwood_leggings"
+					type: "item"
+				}
 				{
 					id: "1850F1640F82741C"
 					item: "twilightforest:ironwood_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 8.0d
+			title: "{eternalcraft.q.armurerie.ensemble.twilightforest.ironwood.armure}"
+			x: 12.3d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -2236,124 +1216,56 @@
 				{
 					id: "17645125FC86D7FB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E3BA1B24A4FCCD0"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2B217216C9D874E3"
-					item: "twilightforest:steeleaf_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16BF3F9ACE9AD185"
-			optional: true
-			rewards: [
-				{
-					id: "1D9BE6DB0A51539A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "11ABC792D153386F"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FAABC153DA9980D"
-					item: "twilightforest:steeleaf_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "160F51A12215A215"
-			optional: true
-			rewards: [
-				{
-					id: "1DA68972415594C2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "2D1F352E32FFC472"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "47C6B3D161A9ED13"
-					item: "twilightforest:steeleaf_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FC5132B48FC096A"
-			optional: true
-			rewards: [
-				{
-					id: "4A918FC92DE33DC8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "7DA1B69C260D26E9"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1175E517537AB8EA"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "2B217216C9D874E3"
+					item: "twilightforest:steeleaf_helmet"
+					type: "item"
+				}
+				{
+					id: "1FAABC153DA9980D"
+					item: "twilightforest:steeleaf_chestplate"
+					type: "item"
+				}
+				{
+					id: "47C6B3D161A9ED13"
+					item: "twilightforest:steeleaf_leggings"
+					type: "item"
+				}
 				{
 					id: "1392A3AFAD861F2C"
 					item: "twilightforest:steeleaf_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 9.05d
+			title: "{eternalcraft.q.armurerie.ensemble.twilightforest.steeleaf.armure}"
+			x: 13.35d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -2368,124 +1280,56 @@
 				{
 					id: "60098C30C6A2DE68"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "199756DB12412E84"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12DD1505D1197C03"
-					item: "twilightforest:arctic_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "124118D936401135"
-			optional: true
-			rewards: [
-				{
-					id: "4700BA0C88F034E3"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1901C8212BDA9F9D"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C1F4ECCCF68D61F"
-					item: "twilightforest:arctic_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12E9D8024485D236"
-			optional: true
-			rewards: [
-				{
-					id: "1B16B15CEA5A09C1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "35E8D7C04E617742"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4B427CE87B714E4B"
-					item: "twilightforest:arctic_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3960ED0172B09761"
-			optional: true
-			rewards: [
-				{
-					id: "1D7DAC6667B950FC"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1ABF81227E349726"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "438C96E358A604A6"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "12DD1505D1197C03"
+					item: "twilightforest:arctic_helmet"
+					type: "item"
+				}
+				{
+					id: "1C1F4ECCCF68D61F"
+					item: "twilightforest:arctic_chestplate"
+					type: "item"
+				}
+				{
+					id: "4B427CE87B714E4B"
+					item: "twilightforest:arctic_leggings"
+					type: "item"
+				}
 				{
 					id: "17483DB13D423979"
 					item: "twilightforest:arctic_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 10.1d
+			title: "{eternalcraft.q.armurerie.ensemble.twilightforest.arctic.armure}"
+			x: 14.4d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -2500,124 +1344,56 @@
 				{
 					id: "1C37FE291A98AB18"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2D22C09EEDC3FA1A"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1138BDD08ACD84C0"
-					item: "twilightforest:yeti_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "122D7D874FBA1500"
-			optional: true
-			rewards: [
-				{
-					id: "1404B4FA7397E738"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "690B7E53EF66BBB6"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17C90A0F0F032684"
-					item: "twilightforest:yeti_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6BAFA8CB113A13A2"
-			optional: true
-			rewards: [
-				{
-					id: "2917CF0495A53CF0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1504A8173BBE2792"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "787364EA82DEB5B4"
-					item: "twilightforest:yeti_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "433942E07C60EB1E"
-			optional: true
-			rewards: [
-				{
-					id: "1EC12F07A903849D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "455930A7DB66F7D6"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1EE2DA7B94D8500F"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1138BDD08ACD84C0"
+					item: "twilightforest:yeti_helmet"
+					type: "item"
+				}
+				{
+					id: "17C90A0F0F032684"
+					item: "twilightforest:yeti_chestplate"
+					type: "item"
+				}
+				{
+					id: "787364EA82DEB5B4"
+					item: "twilightforest:yeti_leggings"
+					type: "item"
+				}
 				{
 					id: "37F91E74FEA961DB"
 					item: "twilightforest:yeti_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 11.15d
+			title: "{eternalcraft.q.armurerie.ensemble.twilightforest.yeti.armure}"
+			x: 15.45d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -2632,124 +1408,56 @@
 				{
 					id: "186DED9C32D6CF94"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10E16FD3F39AA552"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18EA21B84A2B7E7D"
-					item: "aether:zanite_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DD3357DE2DE5EFE"
-			optional: true
-			rewards: [
-				{
-					id: "17AAEA0F41BE957C"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "637C068A1A28AD30"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C1B49F25F7CBD3C"
-					item: "aether:zanite_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "69B971ECCDF44081"
-			optional: true
-			rewards: [
-				{
-					id: "1F77CEF8A2C82690"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "7351C7CD0569081D"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1222A4DDE5628AED"
-					item: "aether:zanite_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4FD020F4C25DDB45"
-			optional: true
-			rewards: [
-				{
-					id: "1E04616D1844A7AC"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "15609B918FDCDD1C"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "67E783E566CE04B4"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "18EA21B84A2B7E7D"
+					item: "aether:zanite_helmet"
+					type: "item"
+				}
+				{
+					id: "1C1B49F25F7CBD3C"
+					item: "aether:zanite_chestplate"
+					type: "item"
+				}
+				{
+					id: "1222A4DDE5628AED"
+					item: "aether:zanite_leggings"
+					type: "item"
+				}
 				{
 					id: "167535D44CE5C688"
 					item: "aether:zanite_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 12.2d
+			title: "{eternalcraft.q.armurerie.ensemble.aether.zanite.armure}"
+			x: 12.3d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -2764,124 +1472,56 @@
 				{
 					id: "4018F1AB9BB99230"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6FA3C1F85B4DCD84"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "156E398E5B1DF660"
-					item: "deep_aether:skyjade_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 13.25d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11C8E59E4DBCD1E2"
-			optional: true
-			rewards: [
-				{
-					id: "1ACA6B0418F2F158"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "7BEFCF0F0DF35B64"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "552C02E026FA7DC4"
-					item: "deep_aether:skyjade_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 13.25d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19B802CA5D1DDC10"
-			optional: true
-			rewards: [
-				{
-					id: "15EDEDE402CD1AD8"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "12511DCB3204F049"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2BEB6610AB3131AA"
-					item: "deep_aether:skyjade_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 13.25d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "106D45924929D1E5"
-			optional: true
-			rewards: [
-				{
-					id: "16E63339D9D42D4D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F1AD0BB8A0117BA"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1F3DE32389AD618B"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "156E398E5B1DF660"
+					item: "deep_aether:skyjade_helmet"
+					type: "item"
+				}
+				{
+					id: "552C02E026FA7DC4"
+					item: "deep_aether:skyjade_chestplate"
+					type: "item"
+				}
+				{
+					id: "2BEB6610AB3131AA"
+					item: "deep_aether:skyjade_leggings"
+					type: "item"
+				}
 				{
 					id: "1DCC9515FE7FCB77"
 					item: "deep_aether:skyjade_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 13.25d
+			title: "{eternalcraft.q.armurerie.ensemble.deep_aether.skyjade.armure}"
+			x: 13.35d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -2896,124 +1536,56 @@
 				{
 					id: "14629AEEA109BF66"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7C4A2C6D15478A52"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "45F3BB50751D181C"
-					item: "deep_aether:stratus_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 14.3d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F30C15C3FA01FDF"
-			optional: true
-			rewards: [
-				{
-					id: "1047DD6B1AAE882C"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1BD2BD5CC00B96BE"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18042D6F007F574A"
-					item: "deep_aether:stratus_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 14.3d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2479AC6EF3F0CFED"
-			optional: true
-			rewards: [
-				{
-					id: "1A54C9DF0DA0F5FF"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "16200581A42F7BC7"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D574740123CC7AD"
-					item: "deep_aether:stratus_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 14.3d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17D31A9A23E69C1C"
-			optional: true
-			rewards: [
-				{
-					id: "3390C0460A2DE054"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1608A03983874669"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "5986215A514DCA36"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "45F3BB50751D181C"
+					item: "deep_aether:stratus_helmet"
+					type: "item"
+				}
+				{
+					id: "18042D6F007F574A"
+					item: "deep_aether:stratus_chestplate"
+					type: "item"
+				}
+				{
+					id: "1D574740123CC7AD"
+					item: "deep_aether:stratus_leggings"
+					type: "item"
+				}
 				{
 					id: "5840F9A393171048"
 					item: "deep_aether:stratus_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 14.3d
+			title: "{eternalcraft.q.armurerie.ensemble.deep_aether.stratus.armure}"
+			x: 14.4d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -3028,124 +1600,56 @@
 				{
 					id: "5B0AEDEA54C210E0"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1CDBE4F2CADB3CAC"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "522C9582444EE6C0"
-					item: "undergarden:cloggrum_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 15.35d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18D3D13440324917"
-			optional: true
-			rewards: [
-				{
-					id: "170100B95BA115F4"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1EF91BA8E6586D86"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "347BA141853734B9"
-					item: "undergarden:cloggrum_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 15.35d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C9EA20FD13CE3ED"
-			optional: true
-			rewards: [
-				{
-					id: "1947D92A242D86A8"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "114FA3888DB6CE2A"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "74675B2A7BC5333B"
-					item: "undergarden:cloggrum_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 15.35d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6029E2745D6CDA17"
-			optional: true
-			rewards: [
-				{
-					id: "69329B7B36D83270"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "169F0ACE8A842925"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "122B25876C453729"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "522C9582444EE6C0"
+					item: "undergarden:cloggrum_helmet"
+					type: "item"
+				}
+				{
+					id: "347BA141853734B9"
+					item: "undergarden:cloggrum_chestplate"
+					type: "item"
+				}
+				{
+					id: "74675B2A7BC5333B"
+					item: "undergarden:cloggrum_leggings"
+					type: "item"
+				}
 				{
 					id: "74866DAFEF16C12D"
 					item: "undergarden:cloggrum_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 15.35d
+			title: "{eternalcraft.q.armurerie.ensemble.undergarden.cloggrum.armure}"
+			x: 15.45d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -3160,124 +1664,56 @@
 				{
 					id: "1738FA4CA9BDC8A9"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1562C76A0165570F"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17952204FB4E0369"
-					item: "undergarden:froststeel_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 16.4d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5404FACC9AB9B710"
-			optional: true
-			rewards: [
-				{
-					id: "1B4DB9AF281CD45D"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "11B007358B4677C5"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DDA0380DABF6DBE"
-					item: "undergarden:froststeel_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 16.4d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6BB5B7AC6F8105A7"
-			optional: true
-			rewards: [
-				{
-					id: "6027E66EBD13644C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "11D3BA17EFDFCE85"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1395957E5089DCDF"
-					item: "undergarden:froststeel_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 16.4d
-		}
-		{
-			dependencies: [
-				"1340D0022D1EB5FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "764DDF86F44EF0D2"
-			optional: true
-			rewards: [
-				{
-					id: "12B49538AAA7128D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1D6B2DC18905F713"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "15978D24595E0378"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "17952204FB4E0369"
+					item: "undergarden:froststeel_helmet"
+					type: "item"
+				}
+				{
+					id: "1DDA0380DABF6DBE"
+					item: "undergarden:froststeel_chestplate"
+					type: "item"
+				}
+				{
+					id: "1395957E5089DCDF"
+					item: "undergarden:froststeel_leggings"
+					type: "item"
+				}
 				{
 					id: "19BEA7EB9E38A3AD"
 					item: "undergarden:froststeel_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 16.4d
+			title: "{eternalcraft.q.armurerie.ensemble.undergarden.froststeel.armure}"
+			x: 12.3d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -3315,8 +1751,8 @@
 				}
 			]
 			title: "{eternalcraft.q.armurerie.p2_magie.title}"
-			x: 12.3d
-			y: 19.15d
+			x: 10.7d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -3331,124 +1767,56 @@
 				{
 					id: "1638EA0524FCF41A"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "308F85652BC55B55"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1ABFD4137F1CF93F"
-					item: "botania:manasteel_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 18.1d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15A679D3D5375AD8"
-			optional: true
-			rewards: [
-				{
-					id: "16297A12D0BA4A8B"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1844399F717AC6DC"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "774CCD40107C8064"
-					item: "botania:manasteel_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 18.1d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D4E364730931EDA"
-			optional: true
-			rewards: [
-				{
-					id: "79DF5A34B315619E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "791856A60EF8E40C"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1894431BC4F3C4B4"
-					item: "botania:manasteel_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 18.1d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "72B0C852E3DEAFED"
-			optional: true
-			rewards: [
-				{
-					id: "301C380325ADEBC2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "41D2CBF96258ABF8"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1F0DB9E2361870C3"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1ABFD4137F1CF93F"
+					item: "botania:manasteel_helmet"
+					type: "item"
+				}
+				{
+					id: "774CCD40107C8064"
+					item: "botania:manasteel_chestplate"
+					type: "item"
+				}
+				{
+					id: "1894431BC4F3C4B4"
+					item: "botania:manasteel_leggings"
+					type: "item"
+				}
 				{
 					id: "30AF64429B6909F3"
 					item: "botania:manasteel_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 18.1d
+			title: "{eternalcraft.q.armurerie.ensemble.botania.manasteel.armure}"
+			x: 12.3d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -3463,124 +1831,56 @@
 				{
 					id: "198A6EED3203F579"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1600E39D60BC227A"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6ECE056C0B26CF97"
-					item: "botania:manaweave_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 19.15d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3AAED1EFC7B5BE15"
-			optional: true
-			rewards: [
-				{
-					id: "468AE8BA86136718"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "12F0067F5602C9B7"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "189FE979C8671131"
-					item: "botania:manaweave_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 19.15d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1099C3158CE1404B"
-			optional: true
-			rewards: [
-				{
-					id: "7CD43064F4CEA074"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "7F298F074AA1784A"
 					table_id: 1742013479971241108L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6007F8E47475C8A3"
-					item: "botania:manaweave_leggings"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 19.15d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7B0572F6DB830F3E"
-			optional: true
-			rewards: [
-				{
-					id: "113C06D8B3B805B9"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "5893931F396A0B74"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "1A5CAD96C406967A"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "6ECE056C0B26CF97"
+					item: "botania:manaweave_helmet"
+					type: "item"
+				}
+				{
+					id: "189FE979C8671131"
+					item: "botania:manaweave_chestplate"
+					type: "item"
+				}
+				{
+					id: "6007F8E47475C8A3"
+					item: "botania:manaweave_leggings"
+					type: "item"
+				}
 				{
 					id: "7EDE1689FE57F900"
 					item: "botania:manaweave_boots"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 19.15d
+			title: "{eternalcraft.q.armurerie.ensemble.botania.manaweave.armure}"
+			x: 13.35d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -3595,91 +1895,46 @@
 				{
 					id: "409CD25D65FCC028"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6A15A6FD3CC0D9A1"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "290E093871192C5F"
-					item: "hexerei:witch_helmet"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 20.2d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "114B699996F7DBAD"
-			optional: true
-			rewards: [
-				{
-					id: "7794AE6B1649919B"
-					type: "xp"
-					xp: 5
+					xp: 30
 				}
 				{
 					id: "119D09006B2147F7"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "146B3051BF8EA074"
-					item: "hexerei:witch_chestplate"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 20.2d
-		}
-		{
-			dependencies: [
-				"519CCAC2005BAEB8"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "20FA103E6AED6AAD"
-			optional: true
-			rewards: [
-				{
-					id: "2695556CAE0337F6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "19417103FB991AD3"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "17B72D1DB1D3701B"
+					table_id: 1742013479971241108L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "290E093871192C5F"
+					item: "hexerei:witch_helmet"
+					type: "item"
+				}
+				{
+					id: "146B3051BF8EA074"
+					item: "hexerei:witch_chestplate"
+					type: "item"
+				}
 				{
 					id: "755C48649CD77CB1"
 					item: "hexerei:witch_boots"
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 20.2d
+			title: "{eternalcraft.q.armurerie.ensemble.hexerei.witch.armure}"
+			x: 14.4d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -3718,8 +1973,8 @@
 				}
 			]
 			title: "{eternalcraft.q.armurerie.p3_tech.title}"
-			x: 19.8d
-			y: 3.15d
+			x: 18.2d
+			y: 0.525d
 		}
 		{
 			dependencies: [
@@ -3734,123 +1989,55 @@
 				{
 					id: "15AA38AEA44CC9B8"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12C8D87E034F1E02"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C5B682106FC0F62"
-					item: "minecraft:netherite_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "697E0F9BA0FF5F9F"
-			optional: true
-			rewards: [
-				{
-					id: "72F5FACC409CE3A6"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1480C216C73F9CC0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16A67A0654163577"
-					item: "minecraft:netherite_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5E79B7A3A02F85F3"
-			optional: true
-			rewards: [
-				{
-					id: "3825FD4627FDB5F7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1EAF38D548EE0197"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1025370CD59049A8"
-					item: "minecraft:netherite_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17298F6E73275F08"
-			optional: true
-			rewards: [
-				{
-					id: "738B612BB7D66A07"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "197B311AE3B88EBD"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1455BD44B0F2D3FB"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C5B682106FC0F62"
+					item: "minecraft:netherite_helmet"
+					type: "item"
+				}
+				{
+					id: "16A67A0654163577"
+					item: "minecraft:netherite_chestplate"
+					type: "item"
+				}
+				{
+					id: "1025370CD59049A8"
+					item: "minecraft:netherite_leggings"
+					type: "item"
+				}
 				{
 					id: "75EA9D7E7BF485FC"
 					item: "minecraft:netherite_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
+			title: "{eternalcraft.q.armurerie.ensemble.minecraft.netherite.armure}"
+			x: 19.8d
 			y: 0.0d
 		}
 		{
@@ -3866,124 +2053,56 @@
 				{
 					id: "1FE67B73540072FE"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2BF75F6973C36155"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "58A9F9B2FFB79B37"
-					item: "mekanismtools:refined_glowstone_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "67AB96435FEBFF57"
-			optional: true
-			rewards: [
-				{
-					id: "13883D96736A1925"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "163403797EE99398"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "697110E41E994BDC"
-					item: "mekanismtools:refined_glowstone_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "43E878D241178FAB"
-			optional: true
-			rewards: [
-				{
-					id: "18C6AEDB0CA08CA5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "5A47B8223556FDDC"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DF7BC46E43B10CC"
-					item: "mekanismtools:refined_glowstone_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ADB622EBA28988B"
-			optional: true
-			rewards: [
-				{
-					id: "1B8745FBC4FADC37"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "19546DB366915DE7"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1E1ADF788E0F4562"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "58A9F9B2FFB79B37"
+					item: "mekanismtools:refined_glowstone_helmet"
+					type: "item"
+				}
+				{
+					id: "697110E41E994BDC"
+					item: "mekanismtools:refined_glowstone_chestplate"
+					type: "item"
+				}
+				{
+					id: "1DF7BC46E43B10CC"
+					item: "mekanismtools:refined_glowstone_leggings"
+					type: "item"
+				}
 				{
 					id: "1950AF51D9B36E8A"
 					item: "mekanismtools:refined_glowstone_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
-			y: 1.05d
+			title: "{eternalcraft.q.armurerie.ensemble.mekanismtools.refined_glowstone.armure}"
+			x: 20.85d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -3998,124 +2117,56 @@
 				{
 					id: "1A2A3090FB757C48"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6AD97FE49D319305"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15250CA30815BDC2"
-					item: "mekanismtools:refined_obsidian_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "185B1C3BC39EE893"
-			optional: true
-			rewards: [
-				{
-					id: "6BBDD967A528CED6"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1F223B1EF9DA96DB"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2A3B7F8FB1EBD3AA"
-					item: "mekanismtools:refined_obsidian_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18B0BEFCD222390C"
-			optional: true
-			rewards: [
-				{
-					id: "1190A60D9B7FCCA1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1549246DA0F04806"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A3A40D4957BED16"
-					item: "mekanismtools:refined_obsidian_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1079BD1E8A9B61EC"
-			optional: true
-			rewards: [
-				{
-					id: "15E231F605839978"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "3C541689A8529DEF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "48FA723BEA7DC6C5"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "15250CA30815BDC2"
+					item: "mekanismtools:refined_obsidian_helmet"
+					type: "item"
+				}
+				{
+					id: "2A3B7F8FB1EBD3AA"
+					item: "mekanismtools:refined_obsidian_chestplate"
+					type: "item"
+				}
+				{
+					id: "1A3A40D4957BED16"
+					item: "mekanismtools:refined_obsidian_leggings"
+					type: "item"
+				}
 				{
 					id: "354EFF3113D63B8B"
 					item: "mekanismtools:refined_obsidian_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
-			y: 2.1d
+			title: "{eternalcraft.q.armurerie.ensemble.mekanismtools.refined_obsidian.armure}"
+			x: 21.9d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -4130,124 +2181,56 @@
 				{
 					id: "233243E1D1978840"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "27310B75E8128B45"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3F024AEE1BA892C4"
-					item: "pneumaticcraft:pneumatic_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17E95241797D1BF6"
-			optional: true
-			rewards: [
-				{
-					id: "1970054445CB7C39"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "232C18609FCE948D"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DA635FB954BE1D9"
-					item: "pneumaticcraft:pneumatic_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11101D725CC4AAEF"
-			optional: true
-			rewards: [
-				{
-					id: "3D84E8A47AAF3AA9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1EAB040F4EC07961"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "173AB16443F7AD72"
-					item: "pneumaticcraft:pneumatic_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10A9B9178D79D392"
-			optional: true
-			rewards: [
-				{
-					id: "1247D51629D94ED0"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6FA2330BFB4730A1"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "171C0F6738F2079D"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "3F024AEE1BA892C4"
+					item: "pneumaticcraft:pneumatic_helmet"
+					type: "item"
+				}
+				{
+					id: "1DA635FB954BE1D9"
+					item: "pneumaticcraft:pneumatic_chestplate"
+					type: "item"
+				}
+				{
+					id: "173AB16443F7AD72"
+					item: "pneumaticcraft:pneumatic_leggings"
+					type: "item"
+				}
 				{
 					id: "673AD69E11CB5ED0"
 					item: "pneumaticcraft:pneumatic_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
-			y: 3.15d
+			title: "{eternalcraft.q.armurerie.ensemble.pneumaticcraft.pneumatic.armure}"
+			x: 22.95d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -4262,124 +2245,56 @@
 				{
 					id: "2F08BD02F6280212"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6546A9FCBF921ECE"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DE5134C0254F58F"
-					item: "immersiveengineering:armor_faraday_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6D5944D327BB6C00"
-			optional: true
-			rewards: [
-				{
-					id: "1F3F1D3AE5DB87AD"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "102E238B28499B37"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B65C5A1B3AC89AB"
-					item: "immersiveengineering:armor_faraday_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EB792C85B96D335"
-			optional: true
-			rewards: [
-				{
-					id: "13F6F2CFA7609D51"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1EB5839644FF728A"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "115B935173147DC7"
-					item: "immersiveengineering:armor_faraday_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C71D0BD406D9163"
-			optional: true
-			rewards: [
-				{
-					id: "17A4389106A33E56"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F61D5266950C022"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1F7A5EE3F4117142"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1DE5134C0254F58F"
+					item: "immersiveengineering:armor_faraday_helmet"
+					type: "item"
+				}
+				{
+					id: "1B65C5A1B3AC89AB"
+					item: "immersiveengineering:armor_faraday_chestplate"
+					type: "item"
+				}
+				{
+					id: "115B935173147DC7"
+					item: "immersiveengineering:armor_faraday_leggings"
+					type: "item"
+				}
 				{
 					id: "18FCA6811BC4E934"
 					item: "immersiveengineering:armor_faraday_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
-			y: 4.2d
+			title: "{eternalcraft.q.armurerie.ensemble.immersiveengineering.armor_faraday.armure}"
+			x: 19.8d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -4394,124 +2309,56 @@
 				{
 					id: "5032948CF19856C1"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "68CDE67415CB931F"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "70D6FA5EDD67ECF4"
-					item: "aquaculture:neptunium_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CCEE629D7ED6D8F"
-			optional: true
-			rewards: [
-				{
-					id: "754526B4033D7291"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "74CC6990F8A4ACB5"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10B8CAD525FA2310"
-					item: "aquaculture:neptunium_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A3DFE3833D57D3"
-			optional: true
-			rewards: [
-				{
-					id: "1F3C3EF23CA38CD9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1583EE0C23B46366"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "174B29AEEBF343C2"
-					item: "aquaculture:neptunium_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "181C01893BAA8755"
-			optional: true
-			rewards: [
-				{
-					id: "1533BC9982140DEB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1BC389E9C99F1928"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "161951DF6D3B534F"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "70D6FA5EDD67ECF4"
+					item: "aquaculture:neptunium_helmet"
+					type: "item"
+				}
+				{
+					id: "10B8CAD525FA2310"
+					item: "aquaculture:neptunium_chestplate"
+					type: "item"
+				}
+				{
+					id: "174B29AEEBF343C2"
+					item: "aquaculture:neptunium_leggings"
+					type: "item"
+				}
 				{
 					id: "4EA769B38076E6E0"
 					item: "aquaculture:neptunium_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
-			y: 5.25d
+			title: "{eternalcraft.q.armurerie.ensemble.aquaculture.neptunium.armure}"
+			x: 20.85d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -4526,124 +2373,56 @@
 				{
 					id: "4765DA9BB6C8C732"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6CC6EBF048ACFF75"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "527DE31D1DB19A1A"
-					item: "aquamirae:terrible_helmet"
-					type: "item"
-				}
-			]
-			x: 21.4d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BF351F241AD66DC"
-			optional: true
-			rewards: [
-				{
-					id: "3F8185EF205545C5"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "68B81030928EBCD7"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F6C945001C7BEA9"
-					item: "aquamirae:terrible_chestplate"
-					type: "item"
-				}
-			]
-			x: 22.45d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AE9008F6FE2C1CB"
-			optional: true
-			rewards: [
-				{
-					id: "14F44369F4A815DE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1AEC6DD5F859828A"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12E7864E1A1EB4FE"
-					item: "aquamirae:terrible_leggings"
-					type: "item"
-				}
-			]
-			x: 23.5d
-			y: 6.3d
-		}
-		{
-			dependencies: [
-				"5C1FE49967B6E018"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7798DBF300B10214"
-			optional: true
-			rewards: [
-				{
-					id: "3EB23B7CCA525AC1"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "2E936471469CD1B3"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "4371EE9094B90E3A"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "527DE31D1DB19A1A"
+					item: "aquamirae:terrible_helmet"
+					type: "item"
+				}
+				{
+					id: "1F6C945001C7BEA9"
+					item: "aquamirae:terrible_chestplate"
+					type: "item"
+				}
+				{
+					id: "12E7864E1A1EB4FE"
+					item: "aquamirae:terrible_leggings"
+					type: "item"
+				}
 				{
 					id: "1286DC145E5F9331"
 					item: "aquamirae:terrible_boots"
 					type: "item"
 				}
 			]
-			x: 24.55d
-			y: 6.3d
+			title: "{eternalcraft.q.armurerie.ensemble.aquamirae.terrible.armure}"
+			x: 21.9d
+			y: 1.05d
 		}
 		{
 			dependencies: [
@@ -4683,8 +2462,8 @@
 				}
 			]
 			title: "{eternalcraft.q.armurerie.p3_mondes.title}"
-			x: 21.4d
-			y: 13.775d
+			x: 19.8d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -4699,124 +2478,56 @@
 				{
 					id: "1D88B94997A549C3"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "647211E99489FE62"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "193554623A7F3EDF"
-					item: "twilightforest:fiery_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13DFA1E4E44548E0"
-			optional: true
-			rewards: [
-				{
-					id: "679BE15B0E4B9A51"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1DCD5895AC2E9FCB"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "68542DF1672F6629"
-					item: "twilightforest:fiery_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1569FE37D3557C67"
-			optional: true
-			rewards: [
-				{
-					id: "1098B7CCD8072631"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "14F5E6957997BE4A"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2FD03501DB332385"
-					item: "twilightforest:fiery_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F0E665D780B6F9D"
-			optional: true
-			rewards: [
-				{
-					id: "744DC09391B905BB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "6D0F945562514BE0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1C45760AD0BCD273"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "193554623A7F3EDF"
+					item: "twilightforest:fiery_helmet"
+					type: "item"
+				}
+				{
+					id: "68542DF1672F6629"
+					item: "twilightforest:fiery_chestplate"
+					type: "item"
+				}
+				{
+					id: "2FD03501DB332385"
+					item: "twilightforest:fiery_leggings"
+					type: "item"
+				}
 				{
 					id: "31C81CFA5AA64FDC"
 					item: "twilightforest:fiery_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 8.0d
+			title: "{eternalcraft.q.armurerie.ensemble.twilightforest.fiery.armure}"
+			x: 21.4d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -4831,124 +2542,56 @@
 				{
 					id: "1E4767E2651DA9CD"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "58960D242FC2D47E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E6D667AA6D14E54"
-					item: "twilightforest:knightmetal_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A40D9267623F92"
-			optional: true
-			rewards: [
-				{
-					id: "186C2DB74A50149C"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "15522A44D65429BB"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14B53105B83B4F51"
-					item: "twilightforest:knightmetal_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4279C0300CA46F61"
-			optional: true
-			rewards: [
-				{
-					id: "53EE1D5B2610D985"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1592DB14303EB3CE"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6028114AF6162E69"
-					item: "twilightforest:knightmetal_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2730275F88625DCA"
-			optional: true
-			rewards: [
-				{
-					id: "1701695AED72CBAE"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "16BBAD0684633733"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1029D90469FD0095"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1E6D667AA6D14E54"
+					item: "twilightforest:knightmetal_helmet"
+					type: "item"
+				}
+				{
+					id: "14B53105B83B4F51"
+					item: "twilightforest:knightmetal_chestplate"
+					type: "item"
+				}
+				{
+					id: "6028114AF6162E69"
+					item: "twilightforest:knightmetal_leggings"
+					type: "item"
+				}
 				{
 					id: "162E177C0752F693"
 					item: "twilightforest:knightmetal_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 9.05d
+			title: "{eternalcraft.q.armurerie.ensemble.twilightforest.knightmetal.armure}"
+			x: 22.45d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -4963,124 +2606,56 @@
 				{
 					id: "1A4F72B65D195AD0"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "133B7EDBD8139B86"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6FF61B7F8F73774C"
-					item: "aether:gravitite_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1915E6876F1F06E5"
-			optional: true
-			rewards: [
-				{
-					id: "43CB1FDEBFF49D07"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1A54DE38D69BF9E9"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E8541BF91A0CEA7"
-					item: "aether:gravitite_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "256800A4AF4BF7E5"
-			optional: true
-			rewards: [
-				{
-					id: "68065998D6B209F4"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3D8185C4CE2FD676"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14C8A3DA648B38F5"
-					item: "aether:gravitite_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AA0E0D9450DF712"
-			optional: true
-			rewards: [
-				{
-					id: "18D8EBBB8CAA4D0E"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "13FC77ED010C599A"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "15B5E00BF07AE792"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "6FF61B7F8F73774C"
+					item: "aether:gravitite_helmet"
+					type: "item"
+				}
+				{
+					id: "1E8541BF91A0CEA7"
+					item: "aether:gravitite_chestplate"
+					type: "item"
+				}
+				{
+					id: "14C8A3DA648B38F5"
+					item: "aether:gravitite_leggings"
+					type: "item"
+				}
 				{
 					id: "1E2ECF65DDDB9D32"
 					item: "aether:gravitite_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 10.1d
+			title: "{eternalcraft.q.armurerie.ensemble.aether.gravitite.armure}"
+			x: 23.5d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -5095,124 +2670,56 @@
 				{
 					id: "378328B803220ECE"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "64C7328240463D73"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "39BAAD79C3575773"
-					item: "aether:obsidian_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "33A2B3EB52591CCA"
-			optional: true
-			rewards: [
-				{
-					id: "68C94FAA2F7AE017"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "402D446F34F47D2E"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FF36A0D0E8CD37F"
-					item: "aether:obsidian_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D2887EBCFEA1976"
-			optional: true
-			rewards: [
-				{
-					id: "71DBC53C83E163AC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "160F0BEFDBC564AD"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "729EAF99206E0850"
-					item: "aether:obsidian_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "129EA8E5050144B4"
-			optional: true
-			rewards: [
-				{
-					id: "4697AA41C313762E"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1C3A3DD8EBDC4BA8"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1C9FF961B088AB59"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "39BAAD79C3575773"
+					item: "aether:obsidian_helmet"
+					type: "item"
+				}
+				{
+					id: "1FF36A0D0E8CD37F"
+					item: "aether:obsidian_chestplate"
+					type: "item"
+				}
+				{
+					id: "729EAF99206E0850"
+					item: "aether:obsidian_leggings"
+					type: "item"
+				}
 				{
 					id: "1023EE3CC2DC9B09"
 					item: "aether:obsidian_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 11.15d
+			title: "{eternalcraft.q.armurerie.ensemble.aether.obsidian.armure}"
+			x: 24.55d
+			y: 2.75d
 		}
 		{
 			dependencies: [
@@ -5227,124 +2734,56 @@
 				{
 					id: "654C3D62223275F2"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "22E42B4E3CFCCFF8"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6988FA1153906DDB"
-					item: "aether:neptune_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F818783F480D78B"
-			optional: true
-			rewards: [
-				{
-					id: "1BB1D7ED475BD388"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "189B9D24BD597E7B"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "467886F372AE947B"
-					item: "aether:neptune_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "755E10CA5F3C8632"
-			optional: true
-			rewards: [
-				{
-					id: "1D3A1782D7054ED3"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1173F82F2CCD18C5"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19164F14E351CFA6"
-					item: "aether:neptune_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "190F5EA84C9F063C"
-			optional: true
-			rewards: [
-				{
-					id: "6BD5E21344B4AD47"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "144FB7E4046EA802"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "11DF155A6565CA1D"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "6988FA1153906DDB"
+					item: "aether:neptune_helmet"
+					type: "item"
+				}
+				{
+					id: "467886F372AE947B"
+					item: "aether:neptune_chestplate"
+					type: "item"
+				}
+				{
+					id: "19164F14E351CFA6"
+					item: "aether:neptune_leggings"
+					type: "item"
+				}
 				{
 					id: "2189F0919E25BA2F"
 					item: "aether:neptune_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 12.2d
+			title: "{eternalcraft.q.armurerie.ensemble.aether.neptune.armure}"
+			x: 21.4d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -5359,124 +2798,56 @@
 				{
 					id: "302E5E7B3985443B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "129C0FC8B9AEC6D9"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4542B6699E9BA4AB"
-					item: "aether:phoenix_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 13.25d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17A63CCD1786698E"
-			optional: true
-			rewards: [
-				{
-					id: "312C0F30FBE67E7F"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "37380B19A6F865D5"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6E230E27208E8933"
-					item: "aether:phoenix_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 13.25d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15F75CAE6BD4FE7E"
-			optional: true
-			rewards: [
-				{
-					id: "1F1E5BC2C32CB986"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "16F9F59E912CDB74"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "118D34871045222A"
-					item: "aether:phoenix_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 13.25d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14EF8C5FDAB88BF8"
-			optional: true
-			rewards: [
-				{
-					id: "184D749557EF9208"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "50BFEC71CACE89D7"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "19E257AC7FDCE724"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "4542B6699E9BA4AB"
+					item: "aether:phoenix_helmet"
+					type: "item"
+				}
+				{
+					id: "6E230E27208E8933"
+					item: "aether:phoenix_chestplate"
+					type: "item"
+				}
+				{
+					id: "118D34871045222A"
+					item: "aether:phoenix_leggings"
+					type: "item"
+				}
 				{
 					id: "28758EEB52A87C8F"
 					item: "aether:phoenix_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 13.25d
+			title: "{eternalcraft.q.armurerie.ensemble.aether.phoenix.armure}"
+			x: 22.45d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -5491,124 +2862,56 @@
 				{
 					id: "5FE252B460857FD4"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3C441D248ECD75A3"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "168F3AC1A46F23A0"
-					item: "aether:valkyrie_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 14.3d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16F6B1B2116583E6"
-			optional: true
-			rewards: [
-				{
-					id: "1590334141479501"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "30CA8982C3BB34A3"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5B78FF86F1F7F8E2"
-					item: "aether:valkyrie_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 14.3d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DDB9772F74D6B66"
-			optional: true
-			rewards: [
-				{
-					id: "52B8EFC012E54181"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "532F34E29B634CC2"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16AFCC518FBEB3A6"
-					item: "aether:valkyrie_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 14.3d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10C6D1E260C0E55D"
-			optional: true
-			rewards: [
-				{
-					id: "1B99F108C0CC9B55"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "33CF2133223D8A6A"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1038BAA18854CC2C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "168F3AC1A46F23A0"
+					item: "aether:valkyrie_helmet"
+					type: "item"
+				}
+				{
+					id: "5B78FF86F1F7F8E2"
+					item: "aether:valkyrie_chestplate"
+					type: "item"
+				}
+				{
+					id: "16AFCC518FBEB3A6"
+					item: "aether:valkyrie_leggings"
+					type: "item"
+				}
 				{
 					id: "68742CEFC387D935"
 					item: "aether:valkyrie_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 14.3d
+			title: "{eternalcraft.q.armurerie.ensemble.aether.valkyrie.armure}"
+			x: 23.5d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -5623,124 +2926,56 @@
 				{
 					id: "3E41FA9CA01370AB"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "171F76026AC4DDE8"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B2E742B7120F78B"
-					item: "deep_aether:stormforged_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 15.35d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15FDB7D826B31959"
-			optional: true
-			rewards: [
-				{
-					id: "1DD532D92654F548"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1E40AFEC49FA8943"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4B8E1D04B35FE50C"
-					item: "deep_aether:stormforged_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 15.35d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "60A6FAB414DC3FB9"
-			optional: true
-			rewards: [
-				{
-					id: "1B0B846BC7AC16CD"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "2740BD074200191B"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "78048C6A2B6DCBA8"
-					item: "deep_aether:stormforged_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 15.35d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1723C4D0310E1D14"
-			optional: true
-			rewards: [
-				{
-					id: "6C81C0657E9AAEBF"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "18ABFC0F0BC750FF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "740F00D4AAEB4DFF"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1B2E742B7120F78B"
+					item: "deep_aether:stormforged_helmet"
+					type: "item"
+				}
+				{
+					id: "4B8E1D04B35FE50C"
+					item: "deep_aether:stormforged_chestplate"
+					type: "item"
+				}
+				{
+					id: "78048C6A2B6DCBA8"
+					item: "deep_aether:stormforged_leggings"
+					type: "item"
+				}
 				{
 					id: "1F5994846CFB9077"
 					item: "deep_aether:stormforged_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 15.35d
+			title: "{eternalcraft.q.armurerie.ensemble.deep_aether.stormforged.armure}"
+			x: 24.55d
+			y: 3.8d
 		}
 		{
 			dependencies: [
@@ -5755,124 +2990,56 @@
 				{
 					id: "2760C0A01A751EF3"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BA7B9261B2B3A71"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19E4174183E09852"
-					item: "undergarden:utherium_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 16.4d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "65EEDF731D5BFA4E"
-			optional: true
-			rewards: [
-				{
-					id: "1DCEF5FF4F0B8654"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "3DF754CE56D272C3"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17BB59352FF42CFE"
-					item: "undergarden:utherium_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 16.4d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "141ED37810C50EF0"
-			optional: true
-			rewards: [
-				{
-					id: "45FB2E7B5A1200C4"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "5E4068FB08F6D78B"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1244C4C67D888EFB"
-					item: "undergarden:utherium_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 16.4d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3B5ABF84D9F057F0"
-			optional: true
-			rewards: [
-				{
-					id: "1344B6998856DE6B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "126B3A24C9C3073F"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "152F52B63BFC539A"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "19E4174183E09852"
+					item: "undergarden:utherium_helmet"
+					type: "item"
+				}
+				{
+					id: "17BB59352FF42CFE"
+					item: "undergarden:utherium_chestplate"
+					type: "item"
+				}
+				{
+					id: "1244C4C67D888EFB"
+					item: "undergarden:utherium_leggings"
+					type: "item"
+				}
 				{
 					id: "1E4296D249B55E2E"
 					item: "undergarden:utherium_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 16.4d
+			title: "{eternalcraft.q.armurerie.ensemble.undergarden.utherium.armure}"
+			x: 21.4d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -5887,124 +3054,56 @@
 				{
 					id: "6609DA12B8ED3129"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5690D1767F36762D"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16727BE73A1DDAA1"
-					item: "deeperdarker:resonarium_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 17.45d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "140C2E0B03BB9E1E"
-			optional: true
-			rewards: [
-				{
-					id: "12D31F231DF932A7"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "17814411DFC13666"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A540F6298C4E159"
-					item: "deeperdarker:resonarium_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 17.45d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2289EA2D490BE9A7"
-			optional: true
-			rewards: [
-				{
-					id: "66C412A6C6FB8ADA"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1839E61F8617A1DB"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18D6DA56AF0F31C3"
-					item: "deeperdarker:resonarium_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 17.45d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10F14015414251A3"
-			optional: true
-			rewards: [
-				{
-					id: "73B21EE02283595D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "144561248016B128"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "19FF107C0908B6F2"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "16727BE73A1DDAA1"
+					item: "deeperdarker:resonarium_helmet"
+					type: "item"
+				}
+				{
+					id: "1A540F6298C4E159"
+					item: "deeperdarker:resonarium_chestplate"
+					type: "item"
+				}
+				{
+					id: "18D6DA56AF0F31C3"
+					item: "deeperdarker:resonarium_leggings"
+					type: "item"
+				}
 				{
 					id: "180FD996FA73555B"
 					item: "deeperdarker:resonarium_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 17.45d
+			title: "{eternalcraft.q.armurerie.ensemble.deeperdarker.resonarium.armure}"
+			x: 22.45d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -6019,124 +3118,56 @@
 				{
 					id: "16E091E8FC06C671"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B94F4225CB66C9F"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B3FB621CAB20D93"
-					item: "deeperdarker:warden_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 18.5d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3418921ED35818B1"
-			optional: true
-			rewards: [
-				{
-					id: "1046C1BBEDE8E731"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "15EC65FEB7F433D6"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14675C0308FE6597"
-					item: "deeperdarker:warden_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 18.5d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "74B39962A8B3329C"
-			optional: true
-			rewards: [
-				{
-					id: "6CF510FF228C860F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "7734039C637F3C4C"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1246D080D4581C26"
-					item: "deeperdarker:warden_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 18.5d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C482E4E86E560CE"
-			optional: true
-			rewards: [
-				{
-					id: "12CA7EA8C236BCD2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1BC2CB16AD6D899D"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "607B12D73A8FF647"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1B3FB621CAB20D93"
+					item: "deeperdarker:warden_helmet"
+					type: "item"
+				}
+				{
+					id: "14675C0308FE6597"
+					item: "deeperdarker:warden_chestplate"
+					type: "item"
+				}
+				{
+					id: "1246D080D4581C26"
+					item: "deeperdarker:warden_leggings"
+					type: "item"
+				}
 				{
 					id: "13BCF8A6B6060BC6"
 					item: "deeperdarker:warden_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 18.5d
+			title: "{eternalcraft.q.armurerie.ensemble.deeperdarker.warden_helmet.special}"
+			x: 23.5d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -6151,124 +3182,56 @@
 				{
 					id: "1900DFF1A45983A4"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17366179BB83468C"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "112FEC5FF5BF4062"
-					item: "enlightened_end:adamantite_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 19.55d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E769E0CCB717F34"
-			optional: true
-			rewards: [
-				{
-					id: "3B2EF46FF87B7D28"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "18A60B2DFEF4FFB1"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1596992240C82385"
-					item: "enlightened_end:adamantite_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 19.55d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "27546E45B0025CCD"
-			optional: true
-			rewards: [
-				{
-					id: "13C43D1E9955DEFF"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "51CD33D2AB915762"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5080DD502AC8C424"
-					item: "enlightened_end:adamantite_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 19.55d
-		}
-		{
-			dependencies: [
-				"144146DB4F228F5D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16BD31E4CC04978F"
-			optional: true
-			rewards: [
-				{
-					id: "12E328ACD15953AE"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1855572A48E667C2"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "5CF94B642C5B18A0"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "112FEC5FF5BF4062"
+					item: "enlightened_end:adamantite_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "1596992240C82385"
+					item: "enlightened_end:adamantite_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "5080DD502AC8C424"
+					item: "enlightened_end:adamantite_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "12E92224CCD1C8FF"
 					item: "enlightened_end:adamantite_armor_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 19.55d
+			title: "{eternalcraft.q.armurerie.ensemble.enlightened_end.adamantite.armure}"
+			x: 24.55d
+			y: 4.85d
 		}
 		{
 			dependencies: [
@@ -6308,8 +3271,8 @@
 				}
 			]
 			title: "{eternalcraft.q.armurerie.p3_magie.title}"
-			x: 21.4d
-			y: 25.975d
+			x: 19.8d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -6324,124 +3287,56 @@
 				{
 					id: "53A4E8C5061C4977"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E1B2111D191EBE"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "357E8633C099B2CE"
-					item: "botania:terrasteel_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 21.25d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "647FC1C429AECA42"
-			optional: true
-			rewards: [
-				{
-					id: "539BB41F4A8E07F1"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1397F6C627D66512"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "38582A87F739FD22"
-					item: "botania:terrasteel_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 21.25d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4B5B72D0AE6D1C69"
-			optional: true
-			rewards: [
-				{
-					id: "24423E22BED37522"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1187DB26072A6D31"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "136CDC3AC26B5498"
-					item: "botania:terrasteel_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 21.25d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "42BCBF6A66819EF2"
-			optional: true
-			rewards: [
-				{
-					id: "19F3EE2AA80ABE60"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "503D5A2BBBA59192"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "5AC940A90BFE9258"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "357E8633C099B2CE"
+					item: "botania:terrasteel_helmet"
+					type: "item"
+				}
+				{
+					id: "38582A87F739FD22"
+					item: "botania:terrasteel_chestplate"
+					type: "item"
+				}
+				{
+					id: "136CDC3AC26B5498"
+					item: "botania:terrasteel_leggings"
+					type: "item"
+				}
 				{
 					id: "1F80981084CEC003"
 					item: "botania:terrasteel_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 21.25d
+			title: "{eternalcraft.q.armurerie.ensemble.botania.terrasteel.armure}"
+			x: 21.4d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -6456,124 +3351,56 @@
 				{
 					id: "1A321AB08A194765"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1586C154C76BA567"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "153D17F49D8B5BB5"
-					item: "botania:elementium_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 22.3d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A9D789EBF629AE5"
-			optional: true
-			rewards: [
-				{
-					id: "1A9B6440FCF9BAAA"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1FAA50C8B1FD8B5E"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13441B07003EC706"
-					item: "botania:elementium_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 22.3d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15F35BCCEB5FBB79"
-			optional: true
-			rewards: [
-				{
-					id: "16E41AB363B1B901"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "17CA04F2D9837895"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10CD16D7FAE5468C"
-					item: "botania:elementium_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 22.3d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "153BA0E593805AB9"
-			optional: true
-			rewards: [
-				{
-					id: "188516D0154C7785"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "11CCE1C390AEE219"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "13A3F49794BDBFEE"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "153D17F49D8B5BB5"
+					item: "botania:elementium_helmet"
+					type: "item"
+				}
+				{
+					id: "13441B07003EC706"
+					item: "botania:elementium_chestplate"
+					type: "item"
+				}
+				{
+					id: "10CD16D7FAE5468C"
+					item: "botania:elementium_leggings"
+					type: "item"
+				}
 				{
 					id: "474D37CC91C16741"
 					item: "botania:elementium_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 22.3d
+			title: "{eternalcraft.q.armurerie.ensemble.botania.elementium.armure}"
+			x: 22.45d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -6588,124 +3415,56 @@
 				{
 					id: "53E108A56ADAE768"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C2EB4425337BC94"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D23ACECC0331BB9"
-					item: "malum:soul_stained_steel_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 23.35d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A6FAA97A3D5BD5"
-			optional: true
-			rewards: [
-				{
-					id: "775C82A254B792F4"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "23243AC3C8D2FB65"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1306778FB7DB5654"
-					item: "malum:soul_stained_steel_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 23.35d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "68664E85430C4643"
-			optional: true
-			rewards: [
-				{
-					id: "129F0BD349FB60D7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1805501020B3B40A"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B0D0740C84720CA"
-					item: "malum:soul_stained_steel_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 23.35d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1971E7B11B5FF7D4"
-			optional: true
-			rewards: [
-				{
-					id: "1FA20C469830C3B9"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "22FBF9E08F5D0B24"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "7889A35F1DF9666A"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1D23ACECC0331BB9"
+					item: "malum:soul_stained_steel_helmet"
+					type: "item"
+				}
+				{
+					id: "1306778FB7DB5654"
+					item: "malum:soul_stained_steel_chestplate"
+					type: "item"
+				}
+				{
+					id: "1B0D0740C84720CA"
+					item: "malum:soul_stained_steel_leggings"
+					type: "item"
+				}
 				{
 					id: "4F40A36B1A00BBBE"
 					item: "malum:soul_stained_steel_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 23.35d
+			title: "{eternalcraft.q.armurerie.ensemble.malum.soul_stained_steel.armure}"
+			x: 23.5d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -6720,124 +3479,56 @@
 				{
 					id: "390100C00E9CDF36"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14A64ECDB0A0704B"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C1527C8C0F55D5F"
-					item: "malum:malignant_stronghold_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 24.4d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C8A7C6DDF49A094"
-			optional: true
-			rewards: [
-				{
-					id: "42178338026714A1"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1ED32A4996C82E73"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B7673A055A9F5A7"
-					item: "malum:malignant_stronghold_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 24.4d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "591E2C581E3E4EE9"
-			optional: true
-			rewards: [
-				{
-					id: "54CB04E1421E94F0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1679E6EBFADB84C0"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "196970390C0B34D4"
-					item: "malum:malignant_stronghold_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 24.4d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "527891579E5E08E5"
-			optional: true
-			rewards: [
-				{
-					id: "7DCDAE7E920FEECF"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "2CE041F832471E18"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1A1A16409938A79C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1C1527C8C0F55D5F"
+					item: "malum:malignant_stronghold_helmet"
+					type: "item"
+				}
+				{
+					id: "1B7673A055A9F5A7"
+					item: "malum:malignant_stronghold_chestplate"
+					type: "item"
+				}
+				{
+					id: "196970390C0B34D4"
+					item: "malum:malignant_stronghold_leggings"
+					type: "item"
+				}
 				{
 					id: "196E7D82A1A74FC5"
 					item: "malum:malignant_stronghold_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 24.4d
+			title: "{eternalcraft.q.armurerie.ensemble.malum.malignant_stronghold.armure}"
+			x: 24.55d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -6852,124 +3543,56 @@
 				{
 					id: "201C5A4C29E33510"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "291A13F91E64BE67"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1900E1BB7FB4BE00"
-					item: "forbidden_arcanus:tyr_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 25.45d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4AE4DA9860038793"
-			optional: true
-			rewards: [
-				{
-					id: "64978B30E9F1445D"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "13E1F83BD61B5CF0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2A3DA7AD177C63FC"
-					item: "forbidden_arcanus:tyr_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 25.45d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C33BBDB84CA9C63"
-			optional: true
-			rewards: [
-				{
-					id: "6C1531966FA2162B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1F9788D5CE711553"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7E6C29AE57DBD64E"
-					item: "forbidden_arcanus:tyr_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 25.45d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "160E6197C2BC875B"
-			optional: true
-			rewards: [
-				{
-					id: "4414BC67950A5ECB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "22CF0AB7830253D9"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "6F5A447713FDB46C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1900E1BB7FB4BE00"
+					item: "forbidden_arcanus:tyr_helmet"
+					type: "item"
+				}
+				{
+					id: "2A3DA7AD177C63FC"
+					item: "forbidden_arcanus:tyr_chestplate"
+					type: "item"
+				}
+				{
+					id: "7E6C29AE57DBD64E"
+					item: "forbidden_arcanus:tyr_leggings"
+					type: "item"
+				}
 				{
 					id: "24EAD93AC9072974"
 					item: "forbidden_arcanus:tyr_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 25.45d
+			title: "{eternalcraft.q.armurerie.ensemble.forbidden_arcanus.tyr.armure}"
+			x: 21.4d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -6984,124 +3607,56 @@
 				{
 					id: "154C506F08FAF28D"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1AB7372C041DDC11"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5555A03EC05BA242"
-					item: "forbidden_arcanus:mortem_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 26.5d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "720ABABA0D3420B1"
-			optional: true
-			rewards: [
-				{
-					id: "4390DFBB86C443BF"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "72D25448A9DF2F86"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "50DA1F9CE1B7BE03"
-					item: "forbidden_arcanus:mortem_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 26.5d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DC740EAD48AE082"
-			optional: true
-			rewards: [
-				{
-					id: "68441635A968DE4F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "49D1F2A5FDA05263"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4F50CCF935AEF61C"
-					item: "forbidden_arcanus:mortem_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 26.5d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B6D862A2E7AED9B"
-			optional: true
-			rewards: [
-				{
-					id: "6EFF30EB0F45D735"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "12CF8C47A87DFEA4"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "7CE6F5953314DD33"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "5555A03EC05BA242"
+					item: "forbidden_arcanus:mortem_helmet"
+					type: "item"
+				}
+				{
+					id: "50DA1F9CE1B7BE03"
+					item: "forbidden_arcanus:mortem_chestplate"
+					type: "item"
+				}
+				{
+					id: "4F50CCF935AEF61C"
+					item: "forbidden_arcanus:mortem_leggings"
+					type: "item"
+				}
 				{
 					id: "33D682695A95CB1D"
 					item: "forbidden_arcanus:mortem_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 26.5d
+			title: "{eternalcraft.q.armurerie.ensemble.forbidden_arcanus.mortem.armure}"
+			x: 22.45d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -7116,124 +3671,56 @@
 				{
 					id: "118EEBAA16A2F7B9"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7D4603E09006E1DC"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15E8C902D3A0496D"
-					item: "forbidden_arcanus:draco_arcanus_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 27.55d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "61AD19F6CAD14A91"
-			optional: true
-			rewards: [
-				{
-					id: "1CBDAD8DEE995633"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "13449CFE180BE5B0"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EBAB67FBD068EB4"
-					item: "forbidden_arcanus:draco_arcanus_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 27.55d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2769324BE9D0C606"
-			optional: true
-			rewards: [
-				{
-					id: "49EE9FC98FFFF7D4"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "2FE62BD136CD64C7"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10658397AA381EBB"
-					item: "forbidden_arcanus:draco_arcanus_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 27.55d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7896A547EAE43838"
-			optional: true
-			rewards: [
-				{
-					id: "1E017FE1EB2D89CB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "16D10B01A758B1EF"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "732F4FB87CF42CBE"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "15E8C902D3A0496D"
+					item: "forbidden_arcanus:draco_arcanus_helmet"
+					type: "item"
+				}
+				{
+					id: "1EBAB67FBD068EB4"
+					item: "forbidden_arcanus:draco_arcanus_chestplate"
+					type: "item"
+				}
+				{
+					id: "10658397AA381EBB"
+					item: "forbidden_arcanus:draco_arcanus_leggings"
+					type: "item"
+				}
 				{
 					id: "18970250B2204983"
 					item: "forbidden_arcanus:draco_arcanus_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 27.55d
+			title: "{eternalcraft.q.armurerie.ensemble.forbidden_arcanus.draco_arcanus.armure}"
+			x: 23.5d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -7248,124 +3735,56 @@
 				{
 					id: "68934BC06F708762"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "54923045F2AE8057"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14D3C952DD1B2E88"
-					item: "sons_of_sins:remnant_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 28.6d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6C3C0D803FCC63BC"
-			optional: true
-			rewards: [
-				{
-					id: "1B127EB1E3A6F457"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "102413D8CFBF1DF2"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19F33D6DFD8CD708"
-					item: "sons_of_sins:remnant_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 28.6d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3EC62367C2762478"
-			optional: true
-			rewards: [
-				{
-					id: "16773B0DD0C1437E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "19412ACA7649A8E3"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "41546E1705D40B0C"
-					item: "sons_of_sins:remnant_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 28.6d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "53FA76C34524BE2E"
-			optional: true
-			rewards: [
-				{
-					id: "1E1D8389945CFAB5"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1A1BFA741A44ECAC"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "1E73B60278195B3C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "14D3C952DD1B2E88"
+					item: "sons_of_sins:remnant_helmet"
+					type: "item"
+				}
+				{
+					id: "19F33D6DFD8CD708"
+					item: "sons_of_sins:remnant_chestplate"
+					type: "item"
+				}
+				{
+					id: "41546E1705D40B0C"
+					item: "sons_of_sins:remnant_leggings"
+					type: "item"
+				}
 				{
 					id: "1933627E66FF767A"
 					item: "sons_of_sins:remnant_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 28.6d
+			title: "{eternalcraft.q.armurerie.ensemble.sons_of_sins.remnant.armure}"
+			x: 24.55d
+			y: 7.6d
 		}
 		{
 			dependencies: [
@@ -7380,124 +3799,56 @@
 				{
 					id: "7B05E13617EE9C33"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A6ACE1234CA60F8"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EC6EEE0A6C69C83"
-					item: "savage_and_ravage:griefer_helmet"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 29.65d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14EBFD55D2D82FB1"
-			optional: true
-			rewards: [
-				{
-					id: "2D56D75CCDA060A8"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "284F29C2CCE7BC27"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3C87F6F82D4DD16A"
-					item: "savage_and_ravage:griefer_chestplate"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 29.65d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "171DAF905A5D51CB"
-			optional: true
-			rewards: [
-				{
-					id: "14C5EC8F822E10C6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "29F6CFFD1B841B09"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F3223E972623F48"
-					item: "savage_and_ravage:griefer_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 29.65d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "138F4504636ECCD9"
-			optional: true
-			rewards: [
-				{
-					id: "1E723DC80D67C4A1"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "51871C8B85182A51"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "55FAE7DC797A7ED0"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1EC6EEE0A6C69C83"
+					item: "savage_and_ravage:griefer_helmet"
+					type: "item"
+				}
+				{
+					id: "3C87F6F82D4DD16A"
+					item: "savage_and_ravage:griefer_chestplate"
+					type: "item"
+				}
+				{
+					id: "1F3223E972623F48"
+					item: "savage_and_ravage:griefer_leggings"
+					type: "item"
+				}
 				{
 					id: "352C78E5893FDBA2"
 					item: "savage_and_ravage:griefer_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 29.65d
+			title: "{eternalcraft.q.armurerie.ensemble.savage_and_ravage.griefer.armure}"
+			x: 21.4d
+			y: 8.65d
 		}
 		{
 			dependencies: [
@@ -7512,124 +3863,56 @@
 				{
 					id: "1FFE554245E0E283"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "138B1F8CE7CA5C33"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16F002A1838A973B"
-					item: "malum:soul_hunter_cloak"
-					type: "item"
-				}
-			]
-			x: 23.0d
-			y: 30.7d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14A3FA5929C45AB8"
-			optional: true
-			rewards: [
-				{
-					id: "1D5F2C5DE2C875D6"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "156B0BB03B52A6DA"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10961EE3EC79EC7A"
-					item: "malum:soul_hunter_robe"
-					type: "item"
-				}
-			]
-			x: 24.05d
-			y: 30.7d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "129F27906C99A3AB"
-			optional: true
-			rewards: [
-				{
-					id: "1435EFC0F8FAADD0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "14CBA285D5D0B2FE"
 					table_id: 3233979279527920330L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "231936E7A34083EC"
-					item: "malum:soul_hunter_leggings"
-					type: "item"
-				}
-			]
-			x: 25.1d
-			y: 30.7d
-		}
-		{
-			dependencies: [
-				"106209693BB1A882"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "109333B001D813AC"
-			optional: true
-			rewards: [
-				{
-					id: "49BFF2A912B874A0"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1A50FBA2BB7609D2"
 					table_id: 3233979279527920330L
 					type: "random"
 				}
+				{
+					id: "7E89705CE2581B3D"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "16F002A1838A973B"
+					item: "malum:soul_hunter_cloak"
+					type: "item"
+				}
+				{
+					id: "10961EE3EC79EC7A"
+					item: "malum:soul_hunter_robe"
+					type: "item"
+				}
+				{
+					id: "231936E7A34083EC"
+					item: "malum:soul_hunter_leggings"
+					type: "item"
+				}
 				{
 					id: "122126EB7C4B13D4"
 					item: "malum:soul_hunter_boots"
 					type: "item"
 				}
 			]
-			x: 26.15d
-			y: 30.7d
+			title: "{eternalcraft.q.armurerie.ensemble.malum.soul_hunter.armure}"
+			x: 22.45d
+			y: 8.65d
 		}
 		{
 			dependencies: [
@@ -7669,7 +3952,7 @@
 			]
 			title: "{eternalcraft.q.armurerie.p4_gemmes.title}"
 			x: 0.0d
-			y: 37.1d
+			y: 12.425d
 		}
 		{
 			dependencies: [
@@ -7684,124 +3967,56 @@
 				{
 					id: "16C1E4B0ECD8DFAF"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13BA93AF9469100F"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14E5CE60ADDEB7B1"
-					item: "terramity:ruby_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 33.95d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7D14EA2E256F7575"
-			optional: true
-			rewards: [
-				{
-					id: "2999DB6B3EF1F857"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "18F0981FBDA937FA"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19D98DB4C02A48B3"
-					item: "terramity:ruby_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 33.95d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15BE0730905A7368"
-			optional: true
-			rewards: [
-				{
-					id: "1A390981F214A4B7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "13E0C14986310CB2"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16A50B72E4DDB0B5"
-					item: "terramity:ruby_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 33.95d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3408EEAE4D5F570A"
-			optional: true
-			rewards: [
-				{
-					id: "143B919C9487BE79"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "18DD8FCF6AD3E237"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1CDC78A848D5A5C4"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "14E5CE60ADDEB7B1"
+					item: "terramity:ruby_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "19D98DB4C02A48B3"
+					item: "terramity:ruby_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "16A50B72E4DDB0B5"
+					item: "terramity:ruby_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "1023E2BDFE1CF41E"
 					item: "terramity:ruby_armor_boots"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 33.95d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.ruby.armure}"
+			x: 1.6d
+			y: 11.9d
 		}
 		{
 			dependencies: [
@@ -7816,124 +4031,56 @@
 				{
 					id: "1773F85FCEE066F8"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "23CE8E215BE9E7ED"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "635E61B622B8D314"
-					item: "terramity:sapphire_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 35.0d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A7AF6229AFEEF5E"
-			optional: true
-			rewards: [
-				{
-					id: "166CFB6A3D4B0968"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1EFDC327DECD80B3"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "33352FE4FA57FA18"
-					item: "terramity:sapphire_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 35.0d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "64F6CD7FEA6B8730"
-			optional: true
-			rewards: [
-				{
-					id: "1F855ED3087C5343"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "196E9FE1C89A2C07"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "72AE3F6707B1CEE8"
-					item: "terramity:sapphire_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 35.0d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18B9A06CE55475F3"
-			optional: true
-			rewards: [
-				{
-					id: "34B47F77C356F097"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F7354BFBB527552"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1C9214ECC198CA50"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "635E61B622B8D314"
+					item: "terramity:sapphire_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "33352FE4FA57FA18"
+					item: "terramity:sapphire_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "72AE3F6707B1CEE8"
+					item: "terramity:sapphire_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "11714E958087344C"
 					item: "terramity:sapphire_armor_boots"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 35.0d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.sapphire.armure}"
+			x: 2.65d
+			y: 11.9d
 		}
 		{
 			dependencies: [
@@ -7948,124 +4095,56 @@
 				{
 					id: "134AB6E1D3216B2C"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BC8911B449A962A"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "184701A1511958F3"
-					item: "terramity:topaz_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 36.05d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19E5305E47907F0D"
-			optional: true
-			rewards: [
-				{
-					id: "1F72CA06AA95E031"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "7E308445B95E8A7E"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1BC45CC690848A4C"
-					item: "terramity:topaz_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 36.05d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B454578FA8C6DF6"
-			optional: true
-			rewards: [
-				{
-					id: "1442625FA0D3F376"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "2B900A1F7C5D810A"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "161EE4D3A2CE0683"
-					item: "terramity:topaz_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 36.05d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16C53BBD018F7F1B"
-			optional: true
-			rewards: [
-				{
-					id: "608961A277335DA5"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1385C5095EBC2D24"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "125D5ABB4ED40D71"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "184701A1511958F3"
+					item: "terramity:topaz_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "1BC45CC690848A4C"
+					item: "terramity:topaz_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "161EE4D3A2CE0683"
+					item: "terramity:topaz_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "157981D5D67781F2"
 					item: "terramity:topaz_armor_boots"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 36.05d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.topaz.armure}"
+			x: 3.7d
+			y: 11.9d
 		}
 		{
 			dependencies: [
@@ -8080,124 +4159,56 @@
 				{
 					id: "19ECF3FBA459F043"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1633126B310B379B"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1725F6A1CCBEACC3"
-					item: "terramity:iridium_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 37.1d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "173CA29228A0D651"
-			optional: true
-			rewards: [
-				{
-					id: "128F71BCFE1C8896"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "12A9E2BD889A3B45"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DA629FDEBE69687"
-					item: "terramity:iridium_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 37.1d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10B1C2CAA1F6884E"
-			optional: true
-			rewards: [
-				{
-					id: "1EDE01C2BFDC7CC3"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "59355A0F2D5AD9F7"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1875D7CB808478B1"
-					item: "terramity:iridium_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 37.1d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ABB6E4326090F4B"
-			optional: true
-			rewards: [
-				{
-					id: "1EE3D8DAFC814C05"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1FF7218D3C9FD39B"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "132D434405B35981"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1725F6A1CCBEACC3"
+					item: "terramity:iridium_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "1DA629FDEBE69687"
+					item: "terramity:iridium_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "1875D7CB808478B1"
+					item: "terramity:iridium_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "1B901FDB19B39A78"
 					item: "terramity:iridium_armor_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.iridium.armure}"
 			x: 4.75d
-			y: 37.1d
+			y: 11.9d
 		}
 		{
 			dependencies: [
@@ -8212,124 +4223,56 @@
 				{
 					id: "1F9AE147BF4AD2E8"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "157A2DCFF5C0A8ED"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "121E80739A251472"
-					item: "terramity:onyx_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 38.15d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1858707DD4DDD9B6"
-			optional: true
-			rewards: [
-				{
-					id: "10BA6B840B19EC75"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1235B8522C2162B6"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FF9AD15D7D9DD8B"
-					item: "terramity:onyx_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 38.15d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16FB089F7536A0E4"
-			optional: true
-			rewards: [
-				{
-					id: "160C0767E16D03E9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1C158088687F8943"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "415797E0FA60BB8B"
-					item: "terramity:onyx_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 38.15d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7FE9DCF4FB00309E"
-			optional: true
-			rewards: [
-				{
-					id: "1CC79A7ABD9B3870"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "133D713AA5DEA562"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "6C9F0FF433B752D3"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "121E80739A251472"
+					item: "terramity:onyx_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "1FF9AD15D7D9DD8B"
+					item: "terramity:onyx_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "415797E0FA60BB8B"
+					item: "terramity:onyx_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "1F6B0574149391DA"
 					item: "terramity:onyx_armor_boots"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 38.15d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.onyx.armure}"
+			x: 1.6d
+			y: 12.95d
 		}
 		{
 			dependencies: [
@@ -8344,124 +4287,56 @@
 				{
 					id: "1342E448836248ED"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7EF71AB3C06A2474"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13A62A7CBF487072"
-					item: "terramity:dimlite_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 39.2d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "274CCFC0D43090B8"
-			optional: true
-			rewards: [
-				{
-					id: "13361F15785DAF33"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "16FCFA95A1CA406F"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E8BEA8FBBECFAE6"
-					item: "terramity:dimlite_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 39.2d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14BCD8FC8E1C42D1"
-			optional: true
-			rewards: [
-				{
-					id: "116B3C8D264B4B95"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "15183040A5E24F34"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "433592672D6F7DA1"
-					item: "terramity:dimlite_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 39.2d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5D21638253EB4C6B"
-			optional: true
-			rewards: [
-				{
-					id: "3447F198AD54CC1B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1C9F7D938AFFEA75"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "15C4530F1AC00B58"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "13A62A7CBF487072"
+					item: "terramity:dimlite_helmet"
+					type: "item"
+				}
+				{
+					id: "1E8BEA8FBBECFAE6"
+					item: "terramity:dimlite_chestplate"
+					type: "item"
+				}
+				{
+					id: "433592672D6F7DA1"
+					item: "terramity:dimlite_leggings"
+					type: "item"
+				}
 				{
 					id: "122BD574D0163DF2"
 					item: "terramity:dimlite_boots"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 39.2d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.dimlite.armure}"
+			x: 2.65d
+			y: 12.95d
 		}
 		{
 			dependencies: [
@@ -8476,124 +4351,56 @@
 				{
 					id: "6DBD9CFA743BA02B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "29A71B983484CD32"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FA0BBC79B68AA97"
-					item: "terramity:conductite_scouter_helmet"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 40.25d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "179E91903FBFE12D"
-			optional: true
-			rewards: [
-				{
-					id: "47882B6C146AF4DC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "2B25BB7ABA0BF3A3"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4531C8CE6C861EF5"
-					item: "terramity:conductite_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 40.25d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3E4B446E381440C6"
-			optional: true
-			rewards: [
-				{
-					id: "28F5029077A07195"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1E51A2894A91162B"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "188E18CBE00CAAE2"
-					item: "terramity:conductite_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 40.25d
-		}
-		{
-			dependencies: [
-				"179852A7B604B9CF"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10891C65AD1302D4"
-			optional: true
-			rewards: [
-				{
-					id: "4B40918191B0466A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "225AEEA84073A1D3"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "5CFF8E28A8F18C9B"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1FA0BBC79B68AA97"
+					item: "terramity:conductite_scouter_helmet"
+					type: "item"
+				}
+				{
+					id: "4531C8CE6C861EF5"
+					item: "terramity:conductite_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "188E18CBE00CAAE2"
+					item: "terramity:conductite_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "1CF81F98752592EB"
 					item: "terramity:conductite_armor_boots"
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 40.25d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.conductite.armure}"
+			x: 3.7d
+			y: 12.95d
 		}
 		{
 			dependencies: [
@@ -8632,7 +4439,7 @@
 			]
 			title: "{eternalcraft.q.armurerie.p4_alliages.title}"
 			x: 1.6d
-			y: 46.15d
+			y: 15.7d
 		}
 		{
 			dependencies: [
@@ -8647,124 +4454,56 @@
 				{
 					id: "17F3C17671C7AEEF"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16C5229446CA8B73"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2A68C00A997C46B8"
-					item: "terramity:cosmilite_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 41.95d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17B15BA06E8F614E"
-			optional: true
-			rewards: [
-				{
-					id: "1D883B3003B77358"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1309C28E739E9C15"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1546814A342BE5FF"
-					item: "terramity:cosmilite_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 41.95d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17412718CD2DD885"
-			optional: true
-			rewards: [
-				{
-					id: "19883B978F06AC1A"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "107065779CBB0B6E"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1284744224AC9C7E"
-					item: "terramity:cosmilite_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 41.95d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17678E1DC5ED32E4"
-			optional: true
-			rewards: [
-				{
-					id: "1C7CD79A4428E57A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "10756007C939DA1C"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "6D1A60B51BE7A87A"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "2A68C00A997C46B8"
+					item: "terramity:cosmilite_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "1546814A342BE5FF"
+					item: "terramity:cosmilite_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "1284744224AC9C7E"
+					item: "terramity:cosmilite_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "1561607E24B13703"
 					item: "terramity:cosmilite_armor_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 41.95d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.cosmilite.armure}"
+			x: 3.2d
+			y: 14.65d
 		}
 		{
 			dependencies: [
@@ -8779,124 +4518,56 @@
 				{
 					id: "11EF4EC52509026A"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "184BADBC554D0ECF"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19374837E0F25A91"
-					item: "terramity:hellspec_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 43.0d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18C8FD031E304994"
-			optional: true
-			rewards: [
-				{
-					id: "1619A7C3BF9233CC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "112A10962747AF39"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2474FBC44EB3059E"
-					item: "terramity:hellspec_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 43.0d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E744186D7D087B3"
-			optional: true
-			rewards: [
-				{
-					id: "11AB5B99FFCED199"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "3ACC1A392B20C073"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "31F90882BA5E5ED6"
-					item: "terramity:hellspec_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 43.0d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AFCC0E0247A68AD"
-			optional: true
-			rewards: [
-				{
-					id: "1A1765391321C2D7"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "105212596073609B"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1FC3A4F4559DEC35"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "19374837E0F25A91"
+					item: "terramity:hellspec_helmet"
+					type: "item"
+				}
+				{
+					id: "2474FBC44EB3059E"
+					item: "terramity:hellspec_chestplate"
+					type: "item"
+				}
+				{
+					id: "31F90882BA5E5ED6"
+					item: "terramity:hellspec_leggings"
+					type: "item"
+				}
 				{
 					id: "11C9467111E5D0CC"
 					item: "terramity:hellspec_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 43.0d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.hellspec.armure}"
+			x: 4.25d
+			y: 14.65d
 		}
 		{
 			dependencies: [
@@ -8911,124 +4582,56 @@
 				{
 					id: "1845AC4F1293634B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12322A873535FB6F"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B691A42C79F1C6E"
-					item: "terramity:nyxium_knight_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 44.05d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1100A4CBE33A673B"
-			optional: true
-			rewards: [
-				{
-					id: "14A3A0BCACC26747"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "782409866896A8A7"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1016A051AF681737"
-					item: "terramity:nyxium_knight_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 44.05d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7E5D4A71D31309CC"
-			optional: true
-			rewards: [
-				{
-					id: "1EFAF1799E365C6D"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "1677EA54737514DD"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DCB07CF7C67348B"
-					item: "terramity:nyxium_knight_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 44.05d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "150C69891F749E0F"
-			optional: true
-			rewards: [
-				{
-					id: "14FFDB44C710651F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "168A0671C0C58590"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1F7650CA912C1DC6"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1B691A42C79F1C6E"
+					item: "terramity:nyxium_knight_helmet"
+					type: "item"
+				}
+				{
+					id: "1016A051AF681737"
+					item: "terramity:nyxium_knight_chestplate"
+					type: "item"
+				}
+				{
+					id: "1DCB07CF7C67348B"
+					item: "terramity:nyxium_knight_leggings"
+					type: "item"
+				}
 				{
 					id: "392246EDC9085D4E"
 					item: "terramity:nyxium_knight_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 44.05d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.nyxium_knight.armure}"
+			x: 5.3d
+			y: 14.65d
 		}
 		{
 			dependencies: [
@@ -9043,124 +4646,56 @@
 				{
 					id: "7D5F1E956BC75C79"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "191DA235474798F2"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "789F83DE00797607"
-					item: "terramity:reverium_paladin_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 45.1d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "132C043110F58C1E"
-			optional: true
-			rewards: [
-				{
-					id: "748C3B6E60A67287"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1E8106AEC9F04CAE"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "48C5DF00B840BB68"
-					item: "terramity:reverium_paladin_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 45.1d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17F95177F1DD809D"
-			optional: true
-			rewards: [
-				{
-					id: "170FBCEBD27A8160"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "479AC7E0176672F8"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "190CAAE9BB0E9D68"
-					item: "terramity:reverium_paladin_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 45.1d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DFCDB69B5F6E599"
-			optional: true
-			rewards: [
-				{
-					id: "2D1A88F855DC93F8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1B53596EBEF592CA"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "37D13ACC0D6D60F0"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "789F83DE00797607"
+					item: "terramity:reverium_paladin_helmet"
+					type: "item"
+				}
+				{
+					id: "48C5DF00B840BB68"
+					item: "terramity:reverium_paladin_chestplate"
+					type: "item"
+				}
+				{
+					id: "190CAAE9BB0E9D68"
+					item: "terramity:reverium_paladin_leggings"
+					type: "item"
+				}
 				{
 					id: "4684CBD8184215ED"
 					item: "terramity:reverium_paladin_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.reverium_paladin.armure}"
 			x: 6.35d
-			y: 45.1d
+			y: 14.65d
 		}
 		{
 			dependencies: [
@@ -9175,124 +4710,56 @@
 				{
 					id: "1FA5F064E6C8559F"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B1376357735CD3C"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CA8284049D8789D"
-					item: "terramity:virentium_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 46.15d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19B009555CBDA471"
-			optional: true
-			rewards: [
-				{
-					id: "214AAAEF6E229436"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "60EE6576A8C09ED5"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6766E5A069F9DAD5"
-					item: "terramity:virentium_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 46.15d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3B7AC1E83F6ECF43"
-			optional: true
-			rewards: [
-				{
-					id: "45E2829BA76C4CDD"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "74CCDD983370220D"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6C1BE6135D729702"
-					item: "terramity:virentium_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 46.15d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13205BC32E14A500"
-			optional: true
-			rewards: [
-				{
-					id: "1643A1DCB5F9DB10"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "10675FBCCE0AC10F"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "48C2E0C186CB7F0C"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1CA8284049D8789D"
+					item: "terramity:virentium_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "6766E5A069F9DAD5"
+					item: "terramity:virentium_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "6C1BE6135D729702"
+					item: "terramity:virentium_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "5E4D4AFEDF780B6E"
 					item: "terramity:virentium_armor_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 46.15d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.virentium.armure}"
+			x: 3.2d
+			y: 15.7d
 		}
 		{
 			dependencies: [
@@ -9307,124 +4774,56 @@
 				{
 					id: "1638E40EDC636A89"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16723A2307EBDE56"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7D2A57263C36D9DA"
-					item: "terramity:void_mage_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 47.2d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "71847005F44042E5"
-			optional: true
-			rewards: [
-				{
-					id: "467F286F743F9E65"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "1BAA787FBE90926E"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13369A2C9AC00E6A"
-					item: "terramity:void_mage_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 47.2d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F2CA59FCC62E29F"
-			optional: true
-			rewards: [
-				{
-					id: "1DC63E7125A600CA"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "2F05C8A7FC2721C6"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14538E50E41BC38D"
-					item: "terramity:void_mage_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 47.2d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E50AF680A9C10C0"
-			optional: true
-			rewards: [
-				{
-					id: "1D88989349876C74"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1250553785605992"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "17C6F0A7F11A0272"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "7D2A57263C36D9DA"
+					item: "terramity:void_mage_helmet"
+					type: "item"
+				}
+				{
+					id: "13369A2C9AC00E6A"
+					item: "terramity:void_mage_chestplate"
+					type: "item"
+				}
+				{
+					id: "14538E50E41BC38D"
+					item: "terramity:void_mage_leggings"
+					type: "item"
+				}
 				{
 					id: "6BD38C57DF65802D"
 					item: "terramity:void_mage_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 47.2d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.void_mage.armure}"
+			x: 4.25d
+			y: 15.7d
 		}
 		{
 			dependencies: [
@@ -9439,124 +4838,56 @@
 				{
 					id: "31196A0723058C7B"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "19DC189CF9BAC4EB"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "29BD73B6CB9E8B15"
-					item: "terramity:exodium_warlock_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 48.25d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A02BD4175B6FD8C"
-			optional: true
-			rewards: [
-				{
-					id: "3DEF1166E6607707"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "58D091FB5522D157"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "474305CD23E11126"
-					item: "terramity:exodium_warlock_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 48.25d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17F974000BD43B58"
-			optional: true
-			rewards: [
-				{
-					id: "6071615B824F62AF"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "6B9B8549AF565CD1"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16AFFC6482207942"
-					item: "terramity:exodium_warlock_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 48.25d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3E65690B505A8779"
-			optional: true
-			rewards: [
-				{
-					id: "3FBF6CEEA68E236B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1979D747E92E7A1B"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "556FF5E7FA846062"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "29BD73B6CB9E8B15"
+					item: "terramity:exodium_warlock_helmet"
+					type: "item"
+				}
+				{
+					id: "474305CD23E11126"
+					item: "terramity:exodium_warlock_chestplate"
+					type: "item"
+				}
+				{
+					id: "16AFFC6482207942"
+					item: "terramity:exodium_warlock_leggings"
+					type: "item"
+				}
 				{
 					id: "113A8910A376478A"
 					item: "terramity:exodium_warlock_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 48.25d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.exodium_warlock.armure}"
+			x: 5.3d
+			y: 15.7d
 		}
 		{
 			dependencies: [
@@ -9571,124 +4902,56 @@
 				{
 					id: "3DFD1BB19EE586C8"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "61F8D8949E8E14C4"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "404320751D5D50A1"
-					item: "terramity:conjuror_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 49.3d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "469A144EDD4F00E6"
-			optional: true
-			rewards: [
-				{
-					id: "1FDBD609AE5EB1BC"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "11E8255A5922F01A"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1906BEFBD0667DEA"
-					item: "terramity:conjuror_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 49.3d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D2D4D30FD226BDB"
-			optional: true
-			rewards: [
-				{
-					id: "798E85D430ACD193"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "15BBAE0E109AC0FB"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5F390C83C89E36C8"
-					item: "terramity:conjuror_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 49.3d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1048F53E8763A84B"
-			optional: true
-			rewards: [
-				{
-					id: "700C4B63E91F3894"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "48D0DA0088ABE296"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "1FDC4D2F02EBAF7F"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "404320751D5D50A1"
+					item: "terramity:conjuror_helmet"
+					type: "item"
+				}
+				{
+					id: "1906BEFBD0667DEA"
+					item: "terramity:conjuror_chestplate"
+					type: "item"
+				}
+				{
+					id: "5F390C83C89E36C8"
+					item: "terramity:conjuror_leggings"
+					type: "item"
+				}
 				{
 					id: "500281EEDE078D52"
 					item: "terramity:conjuror_boots"
 					type: "item"
 				}
 			]
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.conjuror.armure}"
 			x: 6.35d
-			y: 49.3d
+			y: 15.7d
 		}
 		{
 			dependencies: [
@@ -9703,124 +4966,56 @@
 				{
 					id: "221A911B26557DC0"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "24A8815359FE572D"
-					table_id: 1623622403634116193L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1031AA75EA9BB5AB"
-					item: "terramity:evil_king_armor_helmet"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 50.35d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "67086097629E5B5B"
-			optional: true
-			rewards: [
-				{
-					id: "11177CF74932F8DA"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "4165C9DB0A88A198"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E5293DA669255C8"
-					item: "terramity:evil_king_armor_chestplate"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 50.35d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "63BA75B2BE3033ED"
-			optional: true
-			rewards: [
-				{
-					id: "17F80B38B7470EBB"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "219E8AAB00139C0A"
 					table_id: 1623622403634116193L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3242F1605DD737E1"
-					item: "terramity:evil_king_armor_leggings"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 50.35d
-		}
-		{
-			dependencies: [
-				"3540211E1DAC09FB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16931D99482B0356"
-			optional: true
-			rewards: [
-				{
-					id: "13ADA5CC1429C20C"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "72A0A6BF5A81DC95"
 					table_id: 1623622403634116193L
 					type: "random"
 				}
+				{
+					id: "10C2DE868AC9F625"
+					table_id: 1623622403634116193L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1031AA75EA9BB5AB"
+					item: "terramity:evil_king_armor_helmet"
+					type: "item"
+				}
+				{
+					id: "1E5293DA669255C8"
+					item: "terramity:evil_king_armor_chestplate"
+					type: "item"
+				}
+				{
+					id: "3242F1605DD737E1"
+					item: "terramity:evil_king_armor_leggings"
+					type: "item"
+				}
 				{
 					id: "50BC302B344CA4D2"
 					item: "terramity:evil_king_armor_boots"
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 50.35d
+			title: "{eternalcraft.q.armurerie.ensemble.terramity.evil_king.armure}"
+			x: 3.2d
+			y: 16.75d
 		}
 		{
 			dependencies: [
@@ -9862,7 +5057,7 @@
 			]
 			title: "{eternalcraft.q.armurerie.fin.title}"
 			x: 3.2d
-			y: 52.55d
+			y: 18.95d
 		}
 	]
 	subtitle: [

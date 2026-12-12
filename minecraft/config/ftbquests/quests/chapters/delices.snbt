@@ -6159,7 +6159,7 @@
 			]
 			title: "{eternalcraft.q.delices.di_service.title}"
 			x: 12.8d
-			y: 29.725d
+			y: 29.2d
 		}
 		{
 			dependencies: [
@@ -6174,90 +6174,50 @@
 				{
 					id: "1B986563373751CF"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6589F5EFFDB946DE"
-					table_id: 1905331410261077795L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "100A6E42766BB439"
-					item: "candlelight:chefs_jacket"
-					type: "item"
-				}
-			]
-			x: 14.4d
-			y: 28.675d
-		}
-		{
-			dependencies: [
-				"1312D85F7107142A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AA5D6C671381AE8"
-			optional: true
-			rewards: [
-				{
-					id: "196C62DDA3C5172A"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "19B9E975A780F47A"
 					table_id: 1905331410261077795L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6A8846D54E6AF1DD"
-					item: "candlelight:chefs_pants"
-					type: "item"
-				}
-			]
-			x: 15.45d
-			y: 28.675d
-		}
-		{
-			dependencies: [
-				"1312D85F7107142A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CCC6F37CCF29420"
-			optional: true
-			rewards: [
-				{
-					id: "1CC2133FAADD3CA2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "54A8A981021E0DBD"
 					table_id: 1905331410261077795L
 					type: "random"
 				}
+				{
+					id: "1973FAF4F221A656"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1ECD39C9998DAE15"
+					item: "candlelight:cooking_hat"
+					type: "item"
+				}
+				{
+					id: "100A6E42766BB439"
+					item: "candlelight:chefs_jacket"
+					type: "item"
+				}
+				{
+					id: "6A8846D54E6AF1DD"
+					item: "candlelight:chefs_pants"
+					type: "item"
+				}
 				{
 					id: "1C50AAE5B336B9C5"
 					item: "candlelight:chefs_boots"
 					type: "item"
 				}
 			]
-			x: 16.5d
+			title: "{eternalcraft.q.delices.ensemble.candlelight.cooking_hat.special}"
+			x: 14.4d
 			y: 28.675d
 		}
 		{
@@ -6290,7 +6250,7 @@
 					type: "item"
 				}
 			]
-			x: 17.55d
+			x: 15.45d
 			y: 28.675d
 		}
 		{
@@ -6323,7 +6283,7 @@
 					type: "item"
 				}
 			]
-			x: 18.6d
+			x: 16.5d
 			y: 28.675d
 		}
 		{
@@ -6356,8 +6316,8 @@
 					type: "item"
 				}
 			]
-			x: 14.4d
-			y: 29.725d
+			x: 17.55d
+			y: 28.675d
 		}
 		{
 			dependencies: [
@@ -6389,8 +6349,8 @@
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 29.725d
+			x: 18.6d
+			y: 28.675d
 		}
 		{
 			dependencies: [
@@ -6422,7 +6382,7 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
+			x: 14.4d
 			y: 29.725d
 		}
 		{
@@ -6455,7 +6415,7 @@
 					type: "item"
 				}
 			]
-			x: 17.55d
+			x: 15.45d
 			y: 29.725d
 		}
 		{
@@ -6488,7 +6448,7 @@
 					type: "item"
 				}
 			]
-			x: 18.6d
+			x: 16.5d
 			y: 29.725d
 		}
 		{
@@ -6521,8 +6481,8 @@
 					type: "item"
 				}
 			]
-			x: 14.4d
-			y: 30.775d
+			x: 17.55d
+			y: 29.725d
 		}
 		{
 			dependencies: [
@@ -6554,8 +6514,8 @@
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: 30.775d
+			x: 18.6d
+			y: 29.725d
 		}
 		{
 			dependencies: [
@@ -6594,7 +6554,7 @@
 			]
 			title: "{eternalcraft.q.delices.di_ferme.title}"
 			x: 12.8d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -6627,7 +6587,7 @@
 				}
 			]
 			x: 14.4d
-			y: 36.275d
+			y: 33.125d
 		}
 		{
 			dependencies: [
@@ -6660,7 +6620,7 @@
 				}
 			]
 			x: 15.45d
-			y: 36.275d
+			y: 33.125d
 		}
 		{
 			dependencies: [
@@ -6693,7 +6653,7 @@
 				}
 			]
 			x: 16.5d
-			y: 36.275d
+			y: 33.125d
 		}
 		{
 			dependencies: [
@@ -6726,7 +6686,7 @@
 				}
 			]
 			x: 17.55d
-			y: 36.275d
+			y: 33.125d
 		}
 		{
 			dependencies: [
@@ -6759,7 +6719,7 @@
 				}
 			]
 			x: 18.6d
-			y: 36.275d
+			y: 33.125d
 		}
 		{
 			dependencies: [
@@ -6792,7 +6752,7 @@
 				}
 			]
 			x: 19.65d
-			y: 36.275d
+			y: 33.125d
 		}
 		{
 			dependencies: [
@@ -6825,7 +6785,7 @@
 				}
 			]
 			x: 14.4d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -6858,7 +6818,7 @@
 				}
 			]
 			x: 15.45d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -6891,7 +6851,7 @@
 				}
 			]
 			x: 16.5d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -6924,7 +6884,7 @@
 				}
 			]
 			x: 17.55d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -6957,7 +6917,7 @@
 				}
 			]
 			x: 18.6d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -6990,7 +6950,7 @@
 				}
 			]
 			x: 19.65d
-			y: 37.325d
+			y: 34.175d
 		}
 		{
 			dependencies: [
@@ -7023,7 +6983,7 @@
 				}
 			]
 			x: 14.4d
-			y: 38.375d
+			y: 35.225d
 		}
 		{
 			dependencies: [
@@ -7056,7 +7016,7 @@
 				}
 			]
 			x: 15.45d
-			y: 38.375d
+			y: 35.225d
 		}
 		{
 			dependencies: [
@@ -7089,7 +7049,7 @@
 				}
 			]
 			x: 16.5d
-			y: 38.375d
+			y: 35.225d
 		}
 		{
 			dependencies: [
@@ -7128,7 +7088,7 @@
 			]
 			title: "{eternalcraft.q.delices.di_colonie.title}"
 			x: 14.4d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7161,7 +7121,7 @@
 				}
 			]
 			x: 16.0d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7194,7 +7154,7 @@
 				}
 			]
 			x: 17.05d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7227,7 +7187,7 @@
 				}
 			]
 			x: 18.1d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7260,7 +7220,7 @@
 				}
 			]
 			x: 19.15d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7293,7 +7253,7 @@
 				}
 			]
 			x: 20.2d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7326,7 +7286,7 @@
 				}
 			]
 			x: 21.25d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7359,7 +7319,7 @@
 				}
 			]
 			x: 22.3d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7392,7 +7352,7 @@
 				}
 			]
 			x: 23.35d
-			y: 40.075d
+			y: 36.925d
 		}
 		{
 			dependencies: [
@@ -7425,7 +7385,7 @@
 				}
 			]
 			x: 16.0d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7458,7 +7418,7 @@
 				}
 			]
 			x: 17.05d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7491,7 +7451,7 @@
 				}
 			]
 			x: 18.1d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7524,7 +7484,7 @@
 				}
 			]
 			x: 19.15d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7557,7 +7517,7 @@
 				}
 			]
 			x: 20.2d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7590,7 +7550,7 @@
 				}
 			]
 			x: 21.25d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7623,7 +7583,7 @@
 				}
 			]
 			x: 22.3d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7656,7 +7616,7 @@
 				}
 			]
 			x: 23.35d
-			y: 41.125d
+			y: 37.975d
 		}
 		{
 			dependencies: [
@@ -7689,7 +7649,7 @@
 				}
 			]
 			x: 16.0d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7722,7 +7682,7 @@
 				}
 			]
 			x: 17.05d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7755,7 +7715,7 @@
 				}
 			]
 			x: 18.1d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7788,7 +7748,7 @@
 				}
 			]
 			x: 19.15d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7821,7 +7781,7 @@
 				}
 			]
 			x: 20.2d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7854,7 +7814,7 @@
 				}
 			]
 			x: 21.25d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7887,7 +7847,7 @@
 				}
 			]
 			x: 22.3d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7920,7 +7880,7 @@
 				}
 			]
 			x: 23.35d
-			y: 42.175d
+			y: 39.025d
 		}
 		{
 			dependencies: [
@@ -7953,7 +7913,7 @@
 				}
 			]
 			x: 16.0d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -7986,7 +7946,7 @@
 				}
 			]
 			x: 17.05d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8019,7 +7979,7 @@
 				}
 			]
 			x: 18.1d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8052,7 +8012,7 @@
 				}
 			]
 			x: 19.15d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8085,7 +8045,7 @@
 				}
 			]
 			x: 20.2d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8118,7 +8078,7 @@
 				}
 			]
 			x: 21.25d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8151,7 +8111,7 @@
 				}
 			]
 			x: 22.3d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8184,7 +8144,7 @@
 				}
 			]
 			x: 23.35d
-			y: 43.225d
+			y: 40.075d
 		}
 		{
 			dependencies: [
@@ -8217,7 +8177,7 @@
 				}
 			]
 			x: 16.0d
-			y: 44.275d
+			y: 41.125d
 		}
 		{
 			dependencies: [
@@ -8250,7 +8210,7 @@
 				}
 			]
 			x: 17.05d
-			y: 44.275d
+			y: 41.125d
 		}
 		{
 			dependencies: [
@@ -8283,7 +8243,7 @@
 				}
 			]
 			x: 18.1d
-			y: 44.275d
+			y: 41.125d
 		}
 		{
 			dependencies: [
@@ -8316,7 +8276,7 @@
 				}
 			]
 			x: 19.15d
-			y: 44.275d
+			y: 41.125d
 		}
 		{
 			dependencies: [
@@ -8355,7 +8315,7 @@
 			]
 			title: "{eternalcraft.q.delices.di_fromages.title}"
 			x: 12.8d
-			y: 51.875d
+			y: 48.725d
 		}
 		{
 			dependencies: [
@@ -8388,7 +8348,7 @@
 				}
 			]
 			x: 14.4d
-			y: 50.825d
+			y: 47.675d
 		}
 		{
 			dependencies: [
@@ -8421,7 +8381,7 @@
 				}
 			]
 			x: 15.45d
-			y: 50.825d
+			y: 47.675d
 		}
 		{
 			dependencies: [
@@ -8454,7 +8414,7 @@
 				}
 			]
 			x: 16.5d
-			y: 50.825d
+			y: 47.675d
 		}
 		{
 			dependencies: [
@@ -8487,7 +8447,7 @@
 				}
 			]
 			x: 17.55d
-			y: 50.825d
+			y: 47.675d
 		}
 		{
 			dependencies: [
@@ -8520,7 +8480,7 @@
 				}
 			]
 			x: 18.6d
-			y: 50.825d
+			y: 47.675d
 		}
 		{
 			dependencies: [
@@ -8553,7 +8513,7 @@
 				}
 			]
 			x: 14.4d
-			y: 51.875d
+			y: 48.725d
 		}
 		{
 			dependencies: [
@@ -8586,7 +8546,7 @@
 				}
 			]
 			x: 15.45d
-			y: 51.875d
+			y: 48.725d
 		}
 		{
 			dependencies: [
@@ -8619,7 +8579,7 @@
 				}
 			]
 			x: 16.5d
-			y: 51.875d
+			y: 48.725d
 		}
 		{
 			dependencies: [
@@ -8652,7 +8612,7 @@
 				}
 			]
 			x: 17.55d
-			y: 51.875d
+			y: 48.725d
 		}
 		{
 			dependencies: [
@@ -8685,7 +8645,7 @@
 				}
 			]
 			x: 18.6d
-			y: 51.875d
+			y: 48.725d
 		}
 		{
 			dependencies: [
@@ -8718,7 +8678,7 @@
 				}
 			]
 			x: 14.4d
-			y: 52.925d
+			y: 49.775d
 		}
 		{
 			dependencies: [
@@ -8751,7 +8711,7 @@
 				}
 			]
 			x: 15.45d
-			y: 52.925d
+			y: 49.775d
 		}
 		{
 			dependencies: [
@@ -8790,7 +8750,7 @@
 			]
 			title: "{eternalcraft.q.delices.di_biere.title}"
 			x: 14.4d
-			y: 33.525d
+			y: 31.425d
 		}
 		{
 			dependencies: [
@@ -8823,7 +8783,7 @@
 				}
 			]
 			x: 16.0d
-			y: 32.475d
+			y: 31.425d
 		}
 		{
 			dependencies: [
@@ -8856,7 +8816,7 @@
 				}
 			]
 			x: 17.05d
-			y: 32.475d
+			y: 31.425d
 		}
 		{
 			dependencies: [
@@ -8889,7 +8849,7 @@
 				}
 			]
 			x: 18.1d
-			y: 32.475d
+			y: 31.425d
 		}
 		{
 			dependencies: [
@@ -8904,25 +8864,56 @@
 				{
 					id: "1B3117B6CD5FFAEB"
 					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
-					id: "1C4EC5EC0E6D6D03"
+					id: "5D472DCA537E0448"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+				{
+					id: "1D3A4E258AAE0706"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+				{
+					id: "45C710A8D64A0B72"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+				{
+					id: "193DAAA787BC06E3"
 					table_id: 1905331410261077795L
 					type: "random"
 				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
 				{
 					id: "19630A71ED29F741"
 					item: "brewery:brewfest_hat"
 					type: "item"
 				}
+				{
+					id: "68C91A05C6F10B0B"
+					item: "brewery:brewfest_regalia"
+					type: "item"
+				}
+				{
+					id: "4F4845E3988E49A6"
+					item: "brewery:brewfest_trousers"
+					type: "item"
+				}
+				{
+					id: "104FBE0C44F45921"
+					item: "brewery:brewfest_boots"
+					type: "item"
+				}
 			]
+			title: "{eternalcraft.q.delices.ensemble.brewery.brewfest_hat.special}"
 			x: 19.15d
-			y: 32.475d
+			y: 31.425d
 		}
 		{
 			dependencies: [
@@ -8937,223 +8928,56 @@
 				{
 					id: "68584575DC03CD78"
 					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EC45B3E3273B439"
-					table_id: 1905331410261077795L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1827B992FF74FC80"
-					item: "brewery:brewfest_hat_red"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 32.475d
-		}
-		{
-			dependencies: [
-				"18E034443D4CE616"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "174C0F9A2DC8B89A"
-			optional: true
-			rewards: [
-				{
-					id: "1B4874479AE83570"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5D472DCA537E0448"
-					table_id: 1905331410261077795L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "68C91A05C6F10B0B"
-					item: "brewery:brewfest_regalia"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 33.525d
-		}
-		{
-			dependencies: [
-				"18E034443D4CE616"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7D23D1DB6F04A8FC"
-			optional: true
-			rewards: [
-				{
-					id: "582C30D8912E17F2"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D3A4E258AAE0706"
-					table_id: 1905331410261077795L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4F4845E3988E49A6"
-					item: "brewery:brewfest_trousers"
-					type: "item"
-				}
-			]
-			x: 17.05d
-			y: 33.525d
-		}
-		{
-			dependencies: [
-				"18E034443D4CE616"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1654F7C1835BA0B7"
-			optional: true
-			rewards: [
-				{
-					id: "22C981ACB398A664"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "45C710A8D64A0B72"
-					table_id: 1905331410261077795L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "104FBE0C44F45921"
-					item: "brewery:brewfest_boots"
-					type: "item"
-				}
-			]
-			x: 18.1d
-			y: 33.525d
-		}
-		{
-			dependencies: [
-				"18E034443D4CE616"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6E45DF095615C9E0"
-			optional: true
-			rewards: [
-				{
-					id: "1F6A0D29BD74A749"
-					type: "xp"
-					xp: 5
+					xp: 40
 				}
 				{
 					id: "726EA81BE128B03E"
 					table_id: 1905331410261077795L
 					type: "random"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "45C8F0C570FA0410"
-					item: "brewery:brewfest_dress"
-					type: "item"
-				}
-			]
-			x: 19.15d
-			y: 33.525d
-		}
-		{
-			dependencies: [
-				"18E034443D4CE616"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FE89FBB562C825B"
-			optional: true
-			rewards: [
-				{
-					id: "7AC9D723A99744DC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					id: "22A0BDC1EB50822E"
 					table_id: 1905331410261077795L
 					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14A6BBB3F4DDFE06"
-					item: "brewery:brewfest_blouse"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 33.525d
-		}
-		{
-			dependencies: [
-				"18E034443D4CE616"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E6A24835E315ED5"
-			optional: true
-			rewards: [
-				{
-					id: "1DB1BB32E0C97B83"
-					type: "xp"
-					xp: 5
 				}
 				{
 					id: "1F9CCCF3C92EFA30"
 					table_id: 1905331410261077795L
 					type: "random"
 				}
+				{
+					id: "14B6CC20EFB4F3B8"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
 			]
 			shape: "rsquare"
-			size: 0.9d
+			size: 1.0d
 			tasks: [
+				{
+					id: "1827B992FF74FC80"
+					item: "brewery:brewfest_hat_red"
+					type: "item"
+				}
+				{
+					id: "14A6BBB3F4DDFE06"
+					item: "brewery:brewfest_blouse"
+					type: "item"
+				}
+				{
+					id: "45C8F0C570FA0410"
+					item: "brewery:brewfest_dress"
+					type: "item"
+				}
 				{
 					id: "1CC340366289F071"
 					item: "brewery:brewfest_shoes"
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 34.575d
+			title: "{eternalcraft.q.delices.ensemble.brewery.brewfest_hat_red.special}"
+			x: 20.2d
+			y: 31.425d
 		}
 		{
 			dependencies: [
@@ -9192,7 +9016,7 @@
 			]
 			title: "{eternalcraft.q.delices.di_nature.title}"
 			x: 14.4d
-			y: 47.55d
+			y: 44.4d
 		}
 		{
 			dependencies: [
@@ -9225,7 +9049,7 @@
 				}
 			]
 			x: 16.0d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9258,7 +9082,7 @@
 				}
 			]
 			x: 17.05d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9291,7 +9115,7 @@
 				}
 			]
 			x: 18.1d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9324,7 +9148,7 @@
 				}
 			]
 			x: 19.15d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9357,7 +9181,7 @@
 				}
 			]
 			x: 20.2d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9390,7 +9214,7 @@
 				}
 			]
 			x: 21.25d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9423,7 +9247,7 @@
 				}
 			]
 			x: 22.3d
-			y: 45.975d
+			y: 42.825d
 		}
 		{
 			dependencies: [
@@ -9456,7 +9280,7 @@
 				}
 			]
 			x: 16.0d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9489,7 +9313,7 @@
 				}
 			]
 			x: 17.05d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9522,7 +9346,7 @@
 				}
 			]
 			x: 18.1d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9555,7 +9379,7 @@
 				}
 			]
 			x: 19.15d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9588,7 +9412,7 @@
 				}
 			]
 			x: 20.2d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9621,7 +9445,7 @@
 				}
 			]
 			x: 21.25d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9654,7 +9478,7 @@
 				}
 			]
 			x: 22.3d
-			y: 47.025d
+			y: 43.875d
 		}
 		{
 			dependencies: [
@@ -9687,7 +9511,7 @@
 				}
 			]
 			x: 16.0d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9720,7 +9544,7 @@
 				}
 			]
 			x: 17.05d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9753,7 +9577,7 @@
 				}
 			]
 			x: 18.1d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9786,7 +9610,7 @@
 				}
 			]
 			x: 19.15d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9819,7 +9643,7 @@
 				}
 			]
 			x: 20.2d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9852,7 +9676,7 @@
 				}
 			]
 			x: 21.25d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9885,7 +9709,7 @@
 				}
 			]
 			x: 22.3d
-			y: 48.075d
+			y: 44.925d
 		}
 		{
 			dependencies: [
@@ -9918,7 +9742,7 @@
 				}
 			]
 			x: 16.0d
-			y: 49.125d
+			y: 45.975d
 		}
 		{
 			dependencies: [
@@ -9951,7 +9775,7 @@
 				}
 			]
 			x: 17.05d
-			y: 49.125d
+			y: 45.975d
 		}
 		{
 			dependencies: [
@@ -9984,7 +9808,7 @@
 				}
 			]
 			x: 18.1d
-			y: 49.125d
+			y: 45.975d
 		}
 		{
 			dependencies: [
@@ -10017,7 +9841,7 @@
 				}
 			]
 			x: 19.15d
-			y: 49.125d
+			y: 45.975d
 		}
 		{
 			dependencies: [
@@ -10050,7 +9874,7 @@
 				}
 			]
 			x: 20.2d
-			y: 49.125d
+			y: 45.975d
 		}
 		{
 			dependencies: [
@@ -10083,7 +9907,7 @@
 				}
 			]
 			x: 21.25d
-			y: 49.125d
+			y: 45.975d
 		}
 	]
 	subtitle: [

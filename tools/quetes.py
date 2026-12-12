@@ -840,12 +840,14 @@ def chapters() -> list[Chapter]:
     import quetes_equinoxe as E
     import quetes_lune as Lu
     import quetes_soleil as S
+    from quetes_ensembles import regroupe
 
     me = sys.modules[__name__]
     out: list[Chapter] = []
     for mod in (E, S, Lu):
         for fn in mod.CHAPITRES:
             out.append(fn(me))
+            regroupe(me, out[-1])  # armures par set, outils par materiau
     return out
 
 
