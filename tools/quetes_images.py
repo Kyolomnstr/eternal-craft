@@ -293,12 +293,10 @@ class Images:
                 im = im.quantize(couleurs, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.FLOYDSTEINBERG)
             im.save(self.dest / "chapitres" / f"{nom}.png", optimize=True)
 
-    def pose(self, c, nom, x, y, w, h, ordre, tourne=0.0, survol=None, image=None):
+    def pose(self, c, nom, x, y, w, h, ordre, tourne=0.0):
         # dans FTB Quests, une case mesure 1,75 x zoom, mais une image de largeur 1 seulement 1,5 x zoom
         d = {"x": round(x, 3), "y": round(y, 3), "width": round(w * 7 / 6, 3), "height": round(h * 7 / 6, 3), "rotation": tourne,
-             "image": image or f"{self.M.NS}:textures/quests/chapitres/{nom}.png", "order": ordre}
-        if survol:
-            d["hover"] = [survol]
+             "image": f"{self.M.NS}:textures/quests/chapitres/{nom}.png", "order": ordre}
         c.images.append(d)
 
     def nu(self, texte, lang):
@@ -444,4 +442,4 @@ class Images:
         k = min(h * 0.74 / H, w * 0.66 / W)
         self.pose(c, f"decor_{theme}", 0.0, (bas + haut - 2.2 - h) / 2, (largeur + 5.0) * 1.06, (bas - haut + h + 5.6) * 1.1, -5)
         self.pose(c, nom, 0.0, y, w, h, 1)
-        self.pose(c, f"titre_{c.key}", 0.0, y, W * k, H * k, 2, survol=c.subtitle or None)
+        self.pose(c, f"titre_{c.key}", 0.0, y, W * k, H * k, 2)

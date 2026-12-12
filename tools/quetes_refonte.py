@@ -385,7 +385,7 @@ def mise_en_page(M, c, images):
             images.cadre(c, x, y, L, haut)
             tete = 2.3 if plaque else 0.9
             if plaque:
-                images.pose(c, plaque[0], x + 0.55 + plaque[1] / 2, y + 1.2, plaque[1], 1.7, 3, survol=c.sections[s])
+                images.pose(c, plaque[0], x + 0.55 + plaque[1] / 2, y + 1.2, plaque[1], 1.7, 3)
             ox = x + L / 2 - (g + d) / 2
             oy = y + tete + (haut - tete - 0.9) / 2 - (h + bas) / 2 + 0.1
             for i, (px, py) in pos.items():
