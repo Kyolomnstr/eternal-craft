@@ -50,6 +50,28 @@
 			x: 22.8d
 			y: 3.438d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.pneumaticcraft.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 10.65d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.pneumaticcraft.sec5}"
+			]
+			image: "eternalcraft:textures/quests/soleil_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 8.2d
+			y: 10.65d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -1175,6 +1197,3379 @@
 			title: "{eternalcraft.q.pneumaticcraft.amadron.title}"
 			x: 27.45d
 			y: 5.525d
+		}
+		{
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_drones.f}"
+			]
+			id: "28560BBDAE8ADB62"
+			rewards: [
+				{
+					id: "17B4010BED030C4D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6E90C138741CDFFA"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51B26640906A2C04"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DD445195E93ABD1"
+					item: "pneumaticcraft:harvesting_drone"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_drones.title}"
+			x: 0.0d
+			y: 10.65d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "53A06920904923B5"
+			optional: true
+			rewards: [
+				{
+					id: "43288FB06C0141AD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "421573FC2CD7CEC5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ECFC3E646249D5B"
+					item: "pneumaticcraft:guard_drone"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "50BDC69EFC85BE16"
+			optional: true
+			rewards: [
+				{
+					id: "118588376B015044"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A2A0DC349636B31"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "168DFD94A6BD152C"
+					item: "pneumaticcraft:collector_drone"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DCF9EADD4047FF1"
+			optional: true
+			rewards: [
+				{
+					id: "1F49B4B509564915"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D4B12B739021B98"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "171D918DEBD510B6"
+					item: "pneumaticcraft:programming_puzzle"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "24192330250C412D"
+			optional: true
+			rewards: [
+				{
+					id: "1BCEBE0B0DFF10AC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "796E9050FAAC0102"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E6625F6B2E36561"
+					item: "pneumaticcraft:network_api"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17C94021A0708D87"
+			optional: true
+			rewards: [
+				{
+					id: "1D66104D7D918846"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A9EEC3FD1A39303"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13FE47D7C9C3AD56"
+					item: "pneumaticcraft:network_data_storage"
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F2128237CDD5AA5"
+			optional: true
+			rewards: [
+				{
+					id: "18A3A2466A29931A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E0CBC9F7E42BFDB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ACF3FA0B31C4603"
+					item: "pneumaticcraft:network_io_port"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "142A7D5011434D22"
+			optional: true
+			rewards: [
+				{
+					id: "120AEBEDC63852B1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E17EAF63BA5DD1A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "289B48A2EC7B5080"
+					item: "pneumaticcraft:network_registry"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13FABAA312581CA5"
+			optional: true
+			rewards: [
+				{
+					id: "1224DD65E6057BCE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "43775241DEBEF78F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B386F8797E0710E"
+					item: "pneumaticcraft:network_node"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17A26D86B5021ACB"
+			optional: true
+			rewards: [
+				{
+					id: "14D9A51688397E7D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1797EAC7D5B81C93"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10ABEE5FFBA2F946"
+					item: "pneumaticcraft:diagnostic_subroutine"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"28560BBDAE8ADB62"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_armes.f}"
+			]
+			id: "3F6A300068004E01"
+			rewards: [
+				{
+					id: "384DFD6E196B40A9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "212C0F09C559250B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7139B661AC674070"
+					table_id: 2282356547246292141L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "101AF9C8DEDA40B7"
+					item: "pneumaticcraft:vortex_cannon"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_armes.title}"
+			x: 1.6d
+			y: 13.4d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6A917146AB29A9BA"
+			optional: true
+			rewards: [
+				{
+					id: "48A5FDB2CE84D255"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "332C493E7F6871E4"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F3C2D83BBEF4236"
+					item: "pneumaticcraft:micromissiles"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1EA8EF830CE6F357"
+			optional: true
+			rewards: [
+				{
+					id: "751FCDD26CDBB832"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B85A4D1C7EF711C"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C25FA6439544E2A"
+					item: "pneumaticcraft:gun_ammo_incendiary"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "34F89B2D06E5BB6F"
+			optional: true
+			rewards: [
+				{
+					id: "6AE4BB5A5249CF1D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "551D3F97D1B5424F"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2380FFD2D005FB88"
+					item: "pneumaticcraft:gun_ammo_weighted"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B20DA251C6A2161"
+			optional: true
+			rewards: [
+				{
+					id: "60C2796CF5163B10"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17FED641F090A4C9"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5ACBAA24CD1A9FB2"
+					item: "pneumaticcraft:gun_ammo_ap"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16A8096E7E7EC5F9"
+			optional: true
+			rewards: [
+				{
+					id: "145243D4E615CB9B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3CF4985BA51D98DA"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E1B46F91C26170B"
+					item: "pneumaticcraft:gun_ammo_explosive"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "658007086A8EC38C"
+			optional: true
+			rewards: [
+				{
+					id: "6FABA2DED84D0FF4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14BA3BD5C3FEE727"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1694FE12D0A22069"
+					item: "pneumaticcraft:gun_ammo_freezing"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"3F6A300068004E01"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_forets.f}"
+			]
+			id: "716C2E0BAC9DF3E5"
+			rewards: [
+				{
+					id: "13C5988B5ED2E0E1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A75560D6007F1A4"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3722BC72B5524707"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "123CC4E24BE5E5F6"
+					item: "pneumaticcraft:drill_bit_iron"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_forets.title}"
+			x: 3.2d
+			y: 15.625d
+		}
+		{
+			dependencies: [
+				"716C2E0BAC9DF3E5"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18A352C883208F4A"
+			optional: true
+			rewards: [
+				{
+					id: "17D6965D3F72E320"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "197EDAE6448670FC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1948F36A75EE9563"
+					item: "pneumaticcraft:drill_bit_compressed_iron"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 15.625d
+		}
+		{
+			dependencies: [
+				"716C2E0BAC9DF3E5"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2AA332BD6BB38879"
+			optional: true
+			rewards: [
+				{
+					id: "6924750672C047D8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FB47DE7549ED837"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "159F74A1C68E31E8"
+					item: "pneumaticcraft:drill_bit_diamond"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 15.625d
+		}
+		{
+			dependencies: [
+				"716C2E0BAC9DF3E5"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "55BB8D6FF5FA6AB6"
+			optional: true
+			rewards: [
+				{
+					id: "120B2435D51ABC70"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "198B06516B186375"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "21BABF388338F51F"
+					item: "pneumaticcraft:drill_bit_netherite"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 15.625d
+		}
+		{
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_modules.f}"
+			]
+			id: "142E077EE8AA7BED"
+			rewards: [
+				{
+					id: "1EEB098F07EC153E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "695F422C6DCE67AD"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15715F688E00824B"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1D4D67EAE44920A8"
+					item: "pneumaticcraft:safety_tube_module"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_modules.title}"
+			x: 9.65d
+			y: 10.65d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7E016A2C4EAB18F5"
+			optional: true
+			rewards: [
+				{
+					id: "3702BE803195E99D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C826474BBF96F65"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7959FA88B06F4606"
+					item: "pneumaticcraft:pressure_gauge_module"
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A19F055DAB25B4B"
+			optional: true
+			rewards: [
+				{
+					id: "1B63216096BF2146"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "345C4AFC1E32488F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A79C197A889D59C"
+					item: "pneumaticcraft:flow_detector_module"
+					type: "item"
+				}
+			]
+			x: 12.3d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10727EA76F9E849E"
+			optional: true
+			rewards: [
+				{
+					id: "1E185BC0430E6B48"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7041FBAFF66A7FEC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4D569C505EC78836"
+					item: "pneumaticcraft:air_grate_module"
+					type: "item"
+				}
+			]
+			x: 13.35d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "74FC4C4A07FBDF2E"
+			optional: true
+			rewards: [
+				{
+					id: "127EB24669806166"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "724B3C604A5CDDD1"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5EEC6570ACD194AB"
+					item: "pneumaticcraft:regulator_tube_module"
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16E36B60E89A04C7"
+			optional: true
+			rewards: [
+				{
+					id: "2E3995217D75699F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "158411091D074E68"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5A3726861C3B8EE8"
+					item: "pneumaticcraft:charging_module"
+					type: "item"
+				}
+			]
+			x: 15.45d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AF71666F2ADB28C"
+			optional: true
+			rewards: [
+				{
+					id: "157ABC2828D6049B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "37EB4E17B2E781A3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1469694E7BF1765D"
+					item: "pneumaticcraft:logistics_module"
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10C782FB42875CA4"
+			optional: true
+			rewards: [
+				{
+					id: "101BE40EA42B860E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BC9A4866C3A1B10"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "42D55C890B33F00D"
+					item: "pneumaticcraft:redstone_module"
+					type: "item"
+				}
+			]
+			x: 12.3d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5895B2DD3F55DEEE"
+			optional: true
+			rewards: [
+				{
+					id: "3C92F2B5266DE514"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6FA6DEAD2A01BA15"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C702C0680A71C97"
+					item: "pneumaticcraft:vacuum_module"
+					type: "item"
+				}
+			]
+			x: 13.35d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E061E4DD098F1B5"
+			optional: true
+			rewards: [
+				{
+					id: "711C5832314453C0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7F84440CC4CDEC3A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7F0E1AF8899C063F"
+					item: "pneumaticcraft:thermostat_module"
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "21A42F41737BE891"
+			optional: true
+			rewards: [
+				{
+					id: "1CDB47DABAA69ABF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F764B91A0DE3B29"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2373F5EE7835859D"
+					item: "pneumaticcraft:module_expansion_card"
+					type: "item"
+				}
+			]
+			x: 15.45d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_cartes.f}"
+			]
+			id: "727D1D08A7365B4A"
+			rewards: [
+				{
+					id: "61C11FDEDBAF0275"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "18D9FA77BFC31BFB"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "163CA255E617E878"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "709B33F61DF38331"
+					item: "pneumaticcraft:volume_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_cartes.title}"
+			x: 11.25d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6950566A04EC733B"
+			optional: true
+			rewards: [
+				{
+					id: "64FE090BE0BC477C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "662B604E1B6650E4"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EB138E3315C7395"
+					item: "pneumaticcraft:dispenser_upgrade"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "69274C8CB6AD12B0"
+			optional: true
+			rewards: [
+				{
+					id: "30BE688B5292D3C6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B7028A950889A3F"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EDA2E404FE91DCB"
+					item: "pneumaticcraft:item_life_upgrade"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2261638EF3ABC3F9"
+			optional: true
+			rewards: [
+				{
+					id: "28B3E61300B4A9AC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "107593E63491F6CE"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4B8EBF1DBD2B33DD"
+					item: "pneumaticcraft:entity_tracker_upgrade"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "412BFEF8E1222A80"
+			optional: true
+			rewards: [
+				{
+					id: "157527D6C3571C18"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4666336CB92B5F71"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A5CCD8AF7F0C624"
+					item: "pneumaticcraft:block_tracker_upgrade"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FCB9CA7BED9F175"
+			optional: true
+			rewards: [
+				{
+					id: "7DB8BA41FADC0388"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19E126B6996D4358"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17D2677C7217DCDD"
+					item: "pneumaticcraft:speed_upgrade"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7DD178E38925E170"
+			optional: true
+			rewards: [
+				{
+					id: "44D877518F8B7214"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A1A34F6DF6A6166"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "72B67EB8F2116EDC"
+					item: "pneumaticcraft:search_upgrade"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C5D6CA2AF2C63D9"
+			optional: true
+			rewards: [
+				{
+					id: "66A50B00C493C4FA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FC4261A3E389A7F"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1502EA45C8733697"
+					item: "pneumaticcraft:coordinate_tracker_upgrade"
+					type: "item"
+				}
+			]
+			x: 19.15d
+			y: 12.875d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "25C2CE018E90E6FA"
+			optional: true
+			rewards: [
+				{
+					id: "5A0A1922852A8048"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "196DD387695DBC80"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3D590399615F3DC7"
+					item: "pneumaticcraft:range_upgrade"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1927C640F196EAD9"
+			optional: true
+			rewards: [
+				{
+					id: "3B693A337D72028E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1AE3332BB990A5F8"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D28BCB46D5912A9"
+					item: "pneumaticcraft:security_upgrade"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E32FB6BDC5001E3"
+			optional: true
+			rewards: [
+				{
+					id: "68FF3ACF5E8DBB1E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "100D6C5C08FD7E2A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ED2CEB3E69E2124"
+					item: "pneumaticcraft:magnet_upgrade"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "27DDBDB13EE3C1FA"
+			optional: true
+			rewards: [
+				{
+					id: "1832427B8644AD40"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7F2863496B4CA69B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3C9355D44ED3388D"
+					item: "pneumaticcraft:charging_upgrade"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7A083CC6F2C52BFF"
+			optional: true
+			rewards: [
+				{
+					id: "7D053DF8588EFF7C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C1BE3C0BCC221F3"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F9CFF14A912D57A"
+					item: "pneumaticcraft:armor_upgrade"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6BF932FDF293E80A"
+			optional: true
+			rewards: [
+				{
+					id: "1997E97AE5CE5449"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7B95FEB7BFBF9C7B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5899908813ED637C"
+					item: "pneumaticcraft:night_vision_upgrade"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2A6364BA01F6EEF1"
+			optional: true
+			rewards: [
+				{
+					id: "19A583D6B4AD0B6C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1136744478820544"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DB76D5ECEEE0885"
+					item: "pneumaticcraft:scuba_upgrade"
+					type: "item"
+				}
+			]
+			x: 19.15d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "40B7D98CD68D296A"
+			optional: true
+			rewards: [
+				{
+					id: "19656937CFF7F650"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6B13D5F444236D70"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BB845480DC824CD"
+					item: "pneumaticcraft:inventory_upgrade"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11D0069F2719A3B8"
+			optional: true
+			rewards: [
+				{
+					id: "17D5AC8DA6253A34"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1917837490932259"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AEB4C3617C2D9CD"
+					item: "pneumaticcraft:flippers_upgrade"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "378EEEFD610FEB27"
+			optional: true
+			rewards: [
+				{
+					id: "5849A6CE4CEDAEB2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11DE9C4E18D3C773"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10B0ECC7806DECCA"
+					item: "pneumaticcraft:standby_upgrade"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1957B9CE641F8120"
+			optional: true
+			rewards: [
+				{
+					id: "14DA8D480539B578"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "55DEA70F4E8F5D18"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "43EFECD0AD2BA7E7"
+					item: "pneumaticcraft:minigun_upgrade"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6B9DC42F1BA996B5"
+			optional: true
+			rewards: [
+				{
+					id: "7F6137D59C9B2227"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "12FAEC5EA53F4FE1"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B003745FF97FA5F"
+					item: "pneumaticcraft:radiation_shielding_upgrade"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "128FD354CDC153DF"
+			optional: true
+			rewards: [
+				{
+					id: "748C982318707B2A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EA53051A1BE209E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6AEBE1056682E75B"
+					item: "pneumaticcraft:gilded_upgrade"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1EB9E5CF941128EE"
+			optional: true
+			rewards: [
+				{
+					id: "1A5E0A363CD0F361"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BDD0D42577CC77D"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10F44C1E9FFD5C8F"
+					item: "pneumaticcraft:ender_visor_upgrade"
+					type: "item"
+				}
+			]
+			x: 19.15d
+			y: 14.975d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B87619DA933D852"
+			optional: true
+			rewards: [
+				{
+					id: "7B856E62C8D88933"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "134EC62DD1F137AC"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15A071E29FD41E7E"
+					item: "pneumaticcraft:stomp_upgrade"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FAD8C6411B2B7FD"
+			optional: true
+			rewards: [
+				{
+					id: "107EA9F3B14AC7AF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A51198310EE898B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5D68026F9027B497"
+					item: "pneumaticcraft:elytra_upgrade"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2D8118E8FC78058C"
+			optional: true
+			rewards: [
+				{
+					id: "3922E106BFBE0F88"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2E15C37EFE5A9BC6"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F68CA19099D41A1"
+					item: "pneumaticcraft:chunkloader_upgrade"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A12E69A47566F13"
+			optional: true
+			rewards: [
+				{
+					id: "1E6E95CBD5225C1C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BBEEEE92BFD83E4"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14938570172170B7"
+					item: "pneumaticcraft:jumping_upgrade_1"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D6228D993DA8A3C"
+			optional: true
+			rewards: [
+				{
+					id: "3FD48DB4D088752C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "56CCB9451CC0D4CC"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "72DCDE830871B709"
+					item: "pneumaticcraft:jumping_upgrade_2"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F34D464FDC32A40"
+			optional: true
+			rewards: [
+				{
+					id: "46B4A4B193D4CF00"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EF4D1CDFDD07381"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1085FD573F224AD6"
+					item: "pneumaticcraft:jumping_upgrade_3"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D4D7CAB636A4136"
+			optional: true
+			rewards: [
+				{
+					id: "3355C90DF9E2A814"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5CD68FCAD0095E91"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "77F5F4DD35F45764"
+					item: "pneumaticcraft:jumping_upgrade_4"
+					type: "item"
+				}
+			]
+			x: 19.15d
+			y: 16.025d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "503836EF2E96D41A"
+			optional: true
+			rewards: [
+				{
+					id: "1F0183DA888CC544"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A5BC47C4927925B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1578CBFC8FB88524"
+					item: "pneumaticcraft:jet_boots_upgrade_2"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 17.075d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "138495F46CBF5CC5"
+			optional: true
+			rewards: [
+				{
+					id: "1B4C6B7A8106D08A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7FFE2FE13DFB566E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "101A8D2BB3EFFE23"
+					item: "pneumaticcraft:jet_boots_upgrade_3"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 17.075d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7483045A2D8E666E"
+			optional: true
+			rewards: [
+				{
+					id: "421BB26982D6D084"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "10653EC71DE82625"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "109F02C84EC7C743"
+					item: "pneumaticcraft:jet_boots_upgrade_4"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 17.075d
+		}
+		{
+			dependencies: [
+				"727D1D08A7365B4A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1949623ABD2A976C"
+			optional: true
+			rewards: [
+				{
+					id: "4B1372C465EACEB6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "50123D7CF57513CC"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "162DFE5D8D0638EA"
+					item: "pneumaticcraft:jet_boots_upgrade_5"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 17.075d
+		}
+		{
+			dependencies: [
+				"142E077EE8AA7BED"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_outils.f}"
+			]
+			id: "16F10D76F416BE66"
+			rewards: [
+				{
+					id: "23EA291492172F4F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3876D5A23B1D270F"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16A2008ABFF38D39"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "33E2EECBF322CE94"
+					item: "pneumaticcraft:air_canister"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_outils.title}"
+			x: 11.25d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18D9C2CC753F1C10"
+			optional: true
+			rewards: [
+				{
+					id: "1CD2FB9704BFDD3A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E68270A12F097B6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7DD8299CEDEFD9A9"
+					item: "pneumaticcraft:reinforced_air_canister"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 18.775d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "37AAAE3385EDB733"
+			optional: true
+			rewards: [
+				{
+					id: "489B144E0C752F32"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "557887901DB154D3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FA31199A6736E7E"
+					item: "pneumaticcraft:gps_tool"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 18.775d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CA1268943C9FC1A"
+			optional: true
+			rewards: [
+				{
+					id: "1CAE13FE1325ED70"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13C60C77A9B3C961"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4B14122EB8AC376A"
+					item: "pneumaticcraft:gps_area_tool"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 18.775d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A43A0FC45DAB17B"
+			optional: true
+			rewards: [
+				{
+					id: "1DE32F63E3E57552"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4AFC6BCEECB9B252"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CE8CBD3D16E09F2"
+					item: "pneumaticcraft:remote"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 18.775d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1BD6DBA782756454"
+			optional: true
+			rewards: [
+				{
+					id: "175A4AB1BC44B7FB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D5232D0C127B1CB"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DBC43D8BC197C2D"
+					item: "pneumaticcraft:seismic_sensor"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 18.775d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F2CDF8279CDF5D8"
+			optional: true
+			rewards: [
+				{
+					id: "6EC112FD753F41BB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C4FB6ECDD879E53"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15EF05A26A338108"
+					item: "pneumaticcraft:memory_stick"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 18.775d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F7D666A1DE55D81"
+			optional: true
+			rewards: [
+				{
+					id: "71F1F5106408BD55"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1866E00846D71406"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BCD9B1A577DB1C6"
+					item: "pneumaticcraft:classify_filter"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11F31D8C2CC73478"
+			optional: true
+			rewards: [
+				{
+					id: "1E04B0E9A644D162"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "10676449948B83D6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "20E6AD90241B077B"
+					item: "pneumaticcraft:logistics_configurator"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6AAFF007E8115DB1"
+			optional: true
+			rewards: [
+				{
+					id: "12B0D6E225957C1F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19E62EE261D5FC4C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11F19F8BEB7992D3"
+					item: "pneumaticcraft:camo_applicator"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "31BB95877A30462B"
+			optional: true
+			rewards: [
+				{
+					id: "1C1D37AF668CF80C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "57E88B40355E72D0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "630ACEDFDE4C3E41"
+					item: "pneumaticcraft:transfer_gadget"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4E5ED76CD6DDA20E"
+			optional: true
+			rewards: [
+				{
+					id: "12C2BB42D4E574B0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "396F9781FEC2377E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16E19247182C77E7"
+					item: "pneumaticcraft:heat_frame"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15189E728A8A4966"
+			optional: true
+			rewards: [
+				{
+					id: "1BA83F43F7804686"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7989514A863F0B07"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4F11DC90869BEB5D"
+					item: "pneumaticcraft:spawner_agitator"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 19.825d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "150E657F61800B26"
+			optional: true
+			rewards: [
+				{
+					id: "1269767DB11D0E20"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "114573DE0FEF00BC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7D9849C0897D91E0"
+					item: "pneumaticcraft:crop_support"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 20.875d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "51338932FC6EE0E8"
+			optional: true
+			rewards: [
+				{
+					id: "3C0C2DB52DED6DF5"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CA66E46AF677AF6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AB9028FB14E9098"
+					item: "pneumaticcraft:reinforced_chest_kit"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 20.875d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "188C64C4CC8DFF56"
+			optional: true
+			rewards: [
+				{
+					id: "1791624FFCF85448"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "108C315328B08D8B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13B7551B92A88FFB"
+					item: "pneumaticcraft:smart_chest_kit"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 20.875d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "159B37DBB5155561"
+			optional: true
+			rewards: [
+				{
+					id: "42EAD3697D7EAD5D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5A0EC58F57EE5C1D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5CDDEEBC4B9D5751"
+					item: "pneumaticcraft:bandage"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 20.875d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_pieces.f}"
+			]
+			id: "1CD2A9976CE09346"
+			rewards: [
+				{
+					id: "1EDF13899D740120"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "328C078FFC23B776"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17BD4F90CF86F388"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1EC0C36DB8943EB5"
+					item: "pneumaticcraft:pneumatic_cylinder"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_pieces.title}"
+			x: 12.85d
+			y: 23.625d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "185F2B92C333D52C"
+			optional: true
+			rewards: [
+				{
+					id: "16796A282BFA5BD3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "610EBE94CFFBF306"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FF5270E2C61C04F"
+					item: "pneumaticcraft:turbine_blade"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 22.575d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "126F161369BCAA21"
+			optional: true
+			rewards: [
+				{
+					id: "1385BEC75001BF7A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CC0366AE603BBB2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F42F1EF7680D7BD"
+					item: "pneumaticcraft:turbine_rotor"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 22.575d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B171B4615585195"
+			optional: true
+			rewards: [
+				{
+					id: "1DF5149A44DB04CB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F2B645C22350F6F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13B77F3EE7A78767"
+					item: "pneumaticcraft:cannon_barrel"
+					type: "item"
+				}
+			]
+			x: 16.55d
+			y: 22.575d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "167A7B1CABE17ADC"
+			optional: true
+			rewards: [
+				{
+					id: "31C24EEA509FCF4A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1532E0F72166F985"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "181F006F90039A93"
+					item: "pneumaticcraft:solar_wafer"
+					type: "item"
+				}
+			]
+			x: 17.6d
+			y: 22.575d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E57498974BE56E2"
+			optional: true
+			rewards: [
+				{
+					id: "19C794F2DECF91FB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1921FEE03279828B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C8F017C4F9684E4"
+					item: "pneumaticcraft:solar_cell"
+					type: "item"
+				}
+			]
+			x: 18.65d
+			y: 22.575d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1596F93054C763CF"
+			optional: true
+			rewards: [
+				{
+					id: "1190BB2A231C0790"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "77F5CF60612AAC85"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "23505973931F053C"
+					item: "pneumaticcraft:logistics_core"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 23.625d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3C0AE2D4B54EA188"
+			optional: true
+			rewards: [
+				{
+					id: "183D8BBE014A32A5"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14A1FF8E55A5FB54"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "777AF23E4E537BFF"
+					item: "pneumaticcraft:upgrade_matrix"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 23.625d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18AF84969E9441E8"
+			optional: true
+			rewards: [
+				{
+					id: "16D62F2F78C98AA3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D6421AA2FAC8363"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19B6FE69B88C429F"
+					item: "pneumaticcraft:spawner_core"
+					type: "item"
+				}
+			]
+			x: 16.55d
+			y: 23.625d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A334D7512756779"
+			optional: true
+			rewards: [
+				{
+					id: "1BAD63B467317DB9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D54AE7B3A6066B8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5B6A44954F320D75"
+					item: "pneumaticcraft:compressed_iron_gear"
+					type: "item"
+				}
+			]
+			x: 17.6d
+			y: 23.625d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1ECE6FA395E15A92"
+			optional: true
+			rewards: [
+				{
+					id: "10F2CF9A79E97EF9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "707A8C58581D0FC3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7A5A1682C8C64974"
+					item: "pneumaticcraft:pcb_blueprint"
+					type: "item"
+				}
+			]
+			x: 18.65d
+			y: 23.625d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13FD9A432FB28C64"
+			optional: true
+			rewards: [
+				{
+					id: "1AF9DC8883513AAC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6A397D7975906CD5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14D1D78A2AF2E899"
+					item: "pneumaticcraft:assembly_program_laser"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 24.675d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C652061B7871383"
+			optional: true
+			rewards: [
+				{
+					id: "5204FC9485556D75"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3BB30FABB1834A3C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14E00A4CF4223BE1"
+					item: "pneumaticcraft:assembly_program_drill"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 24.675d
+		}
+		{
+			dependencies: [
+				"1CD2A9976CE09346"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B6D4DCA3AE3710F"
+			optional: true
+			rewards: [
+				{
+					id: "1358C138981A271D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E19697548E99C4B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "101A5F81660EDDA4"
+					item: "pneumaticcraft:assembly_program_drill_laser"
+					type: "item"
+				}
+			]
+			x: 16.55d
+			y: 24.675d
+		}
+		{
+			dependencies: [
+				"16F10D76F416BE66"
+			]
+			description: [
+				"{eternalcraft.q.pneumaticcraft.x_cantine.f}"
+			]
+			id: "1582BEF232A3A9EE"
+			rewards: [
+				{
+					id: "3C1CF093CEE8FF26"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "33294A9CAB0AF3B9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "169F018CDD2B71CB"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "14D8AE8A2254EAA4"
+					item: "pneumaticcraft:salmon_tempura"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.pneumaticcraft.x_cantine.title}"
+			x: 12.85d
+			y: 26.375d
+		}
+		{
+			dependencies: [
+				"1582BEF232A3A9EE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3A4D72AA4FD41AD2"
+			optional: true
+			rewards: [
+				{
+					id: "1C53D51759AEB0B7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3943E7BEEBA10094"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13A4A4D6CE5CC2EB"
+					item: "pneumaticcraft:chips"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 26.375d
+		}
+		{
+			dependencies: [
+				"1582BEF232A3A9EE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12D59CE559450EC7"
+			optional: true
+			rewards: [
+				{
+					id: "674075181DFC0D45"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D0A4FEEF3D6A174"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "29C737C84B57F901"
+					item: "pneumaticcraft:cod_n_chips"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 26.375d
+		}
+		{
+			dependencies: [
+				"1582BEF232A3A9EE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "246E85280286540C"
+			optional: true
+			rewards: [
+				{
+					id: "64081FA28216FF62"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "16F134FA65EE820C"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11845FF0AAE7A632"
+					item: "pneumaticcraft:sourdough"
+					type: "item"
+				}
+			]
+			x: 16.55d
+			y: 26.375d
+		}
+		{
+			dependencies: [
+				"1582BEF232A3A9EE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1765E83D87687EF8"
+			optional: true
+			rewards: [
+				{
+					id: "17F23C70F0C95375"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B8297B3F94E5FD5"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7FF01C71AAA20F72"
+					item: "pneumaticcraft:sourdough_bread"
+					type: "item"
+				}
+			]
+			x: 17.6d
+			y: 26.375d
 		}
 	]
 	subtitle: [

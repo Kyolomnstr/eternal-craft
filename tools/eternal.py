@@ -45,7 +45,10 @@ OVERRIDE_DIRS = [
     "shaderpacks",
     "global_packs",
     "tacz",
+    "schematics",
 ]
+# Seuls ces plans Create sont publics : le reste de schematics/ est personnel.
+SCHEMATICS = ("schematics/aeronef_steampunk_final.nbt", "schematics/aeronef_final_programs/")
 OVERRIDE_FILES = ["icon.png"]
 # Contenu regenere par les mods : jamais copie.
 OVERRIDE_EXCLUDE = ["tacz/tacz_default_gun"]
@@ -364,8 +367,12 @@ def modlist_html(mods: list[dict]) -> str:
     return "<ul>\n" + "\n".join(items) + "\n</ul>\n"
 
 
+def prive(rel: str) -> bool:
+    return rel.startswith("schematics/") and not rel.startswith(SCHEMATICS)
+
+
 def excluded(rel: str) -> bool:
-    return any(rel == e or rel.startswith(e + "/") for e in OVERRIDE_EXCLUDE)
+    return prive(rel) or any(rel == e or rel.startswith(e + "/") for e in OVERRIDE_EXCLUDE)
 
 
 def build_zip(version: str, mods: list[dict]) -> Path:
@@ -475,7 +482,7 @@ def client_only() -> set[str]:
 
 
 def pack_excluded(rel: str) -> bool:
-    return any(rel == e or rel.startswith(e + "/") for e in PACK_EXCLUDE)
+    return prive(rel) or any(rel == e or rel.startswith(e + "/") for e in PACK_EXCLUDE)
 
 
 def modrinth_lookup(jar: Path) -> dict:

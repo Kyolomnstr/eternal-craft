@@ -39,6 +39,17 @@
 			x: 15.25d
 			y: 2.825d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.integrated.sec3}"
+			]
+			image: "eternalcraft:textures/quests/soleil_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 9.425d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -770,6 +781,1044 @@
 			title: "{eternalcraft.q.integrated.monde.title}"
 			x: 18.3d
 			y: 4.731d
+		}
+		{
+			description: [
+				"{eternalcraft.q.integrated.x_lecteurs.f}"
+			]
+			id: "586159482C8C8F53"
+			rewards: [
+				{
+					id: "6E5262784B6F8859"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "637E6C87903FD7CA"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "76037575D6B59C67"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "17811AE88816E2E4"
+					item: "integrateddynamics:part_block_reader"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.x_lecteurs.title}"
+			x: 0.0d
+			y: 9.425d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "105D750B94C8E358"
+			optional: true
+			rewards: [
+				{
+					id: "170F4F04BBA0686D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1309D939CCCF579A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FB18084EA1FB7C0"
+					item: "integrateddynamics:part_fluid_reader"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 8.9d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FBD46C1874E9031"
+			optional: true
+			rewards: [
+				{
+					id: "14F5D6939B9D7FCA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "51E8746293AEA68D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "57D0CF120574943A"
+					item: "integrateddynamics:part_machine_reader"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 8.9d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "153897697012A85B"
+			optional: true
+			rewards: [
+				{
+					id: "430AEAA505832AB3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3DA2AB2B1ACDB918"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "519B4DE46800AF33"
+					item: "integrateddynamics:part_audio_reader"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 8.9d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14A60A5A0C28FD6D"
+			optional: true
+			rewards: [
+				{
+					id: "19F493E93037C72D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "10E28BCF420EA5AC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18C9982F7A2C90ED"
+					item: "integrateddynamics:part_network_reader"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 8.9d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "34CA872618904AA8"
+			optional: true
+			rewards: [
+				{
+					id: "10F8EE212502AD45"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "26788367EFE7E46B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D05911048E94DED"
+					item: "integrateddynamics:part_extradimensional_reader"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "35C1B314E568AE93"
+			optional: true
+			rewards: [
+				{
+					id: "105BD61652ABC513"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5907CB6D0DBC0151"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5D4656A5F63C4647"
+					item: "integrateddynamics:labeller"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "42EB5A2EF958F458"
+			optional: true
+			rewards: [
+				{
+					id: "4B8CA5045B4188DF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18F5E2F9A12C183F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "159501A2D2AB4B27"
+					item: "integrateddynamics:wrench"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1505AC0314DCD39E"
+			optional: true
+			rewards: [
+				{
+					id: "79589B26D91F411D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "131A69EAA857E5FE"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "192DB495F008F5F5"
+					item: "integrateddynamics:facade"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"586159482C8C8F53"
+			]
+			description: [
+				"{eternalcraft.q.integrated.x_ecrivains.f}"
+			]
+			id: "1B5DBA3D1F99C6B1"
+			rewards: [
+				{
+					id: "1DBCCADED025FD66"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3B5954675729E770"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5105851DD68499D4"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6500FC300834D77B"
+					item: "integrateddynamics:part_inventory_writer"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.x_ecrivains.title}"
+			x: 1.6d
+			y: 12.175d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F1A6EFB1071A1FB"
+			optional: true
+			rewards: [
+				{
+					id: "737F7D937DB6E4F9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7C5F672A37B6048B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "515866EBD1FE6192"
+					item: "integrateddynamics:part_machine_writer"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 11.65d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "591E12D9EB1E78E2"
+			optional: true
+			rewards: [
+				{
+					id: "163C5CA11B936528"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "522137927A1DE2FC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "670C10B9BF4D0002"
+					item: "integrateddynamics:part_entity_writer"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 11.65d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6444008F68E292E9"
+			optional: true
+			rewards: [
+				{
+					id: "15046DAEDCFDF400"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1AE919C6641CDE46"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6F1A20AE4C534A42"
+					item: "integrateddynamics:part_effect_writer"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 11.65d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D04EAE3311BB3C2"
+			optional: true
+			rewards: [
+				{
+					id: "2925CFDCD2740980"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "304191FCC79ABB96"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "72EBF3DF906DEC55"
+					item: "integrateddynamics:part_audio_writer"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 11.65d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14B3449D85C96151"
+			optional: true
+			rewards: [
+				{
+					id: "1AF713A8DFF51195"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "144213BE1F00D32F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D385E542AC366F2"
+					item: "integrateddynamics:part_static_light_panel"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 11.65d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D94019F7B736C99"
+			optional: true
+			rewards: [
+				{
+					id: "17E150750FC841EE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17967E2B258ADB8D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12115272D1200040"
+					item: "integrateddynamics:part_dynamic_light_panel"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 12.7d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6ADE3D1E6BC18033"
+			optional: true
+			rewards: [
+				{
+					id: "14EEE75EF3A4D586"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FB25063B06F4162"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "150C426CF00EF800"
+					item: "integrateddynamics:portable_logic_programmer"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 12.7d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "59D24B1987719ED5"
+			optional: true
+			rewards: [
+				{
+					id: "736470ADF27EF656"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11399EEBCCE77413"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "588D08EC4CE88B57"
+					item: "integrateddynamics:variable_transformer_input"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 12.7d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CA17E72D2368C51"
+			optional: true
+			rewards: [
+				{
+					id: "12DE14C861B84E93"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "119BF12C729DB9E0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1896688885B99FFB"
+					item: "integrateddynamics:variable_transformer_output"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 12.7d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12215ECAFB6C42A2"
+			optional: true
+			rewards: [
+				{
+					id: "16D57A6EDE2F2E6D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "20E4C6B9591968B7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3E2C8757B1418013"
+					item: "integrateddynamics:logic_director"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 12.7d
+		}
+		{
+			dependencies: [
+				"1B5DBA3D1F99C6B1"
+			]
+			description: [
+				"{eternalcraft.q.integrated.x_tunnels.f}"
+			]
+			id: "119CBF58E9EEFE02"
+			rewards: [
+				{
+					id: "33EC921465192EDF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "62B3CD350E92B8F4"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "152B1B5EBAFDD5D9"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1CE219A46F2168CB"
+					item: "integratedtunnels:part_importer_energy"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.integrated.x_tunnels.title}"
+			x: 3.2d
+			y: 14.925d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10FB0B77EDFB4589"
+			optional: true
+			rewards: [
+				{
+					id: "1F21BDFDA09A4EA3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E337FBBAF9A6855"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1989BAD238E0486E"
+					item: "integratedtunnels:part_exporter_energy"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 14.4d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1ACA1BCBF0B885A4"
+			optional: true
+			rewards: [
+				{
+					id: "117AE73DF8E35701"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "52DBF8B105EF5F2C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1669F9F75C04289D"
+					item: "integratedtunnels:part_interface_energy"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 14.4d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10A0B923768C0D45"
+			optional: true
+			rewards: [
+				{
+					id: "1D0CD8E351086929"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5FBF5A199CC12FE3"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "47B92C2E7C21F766"
+					item: "integratedtunnels:part_importer_fluid"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 14.4d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14E5E5F27C7787E1"
+			optional: true
+			rewards: [
+				{
+					id: "170F3A4B84F88E9C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1AB0C49A6DB1BF2B"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10B1ADC84CA73A7E"
+					item: "integratedtunnels:part_exporter_fluid"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 14.4d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6EE697F3307C20E9"
+			optional: true
+			rewards: [
+				{
+					id: "374FAA9875B2439E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6C5E4E173EACA01C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "495F03F82F5326DA"
+					item: "integratedtunnels:part_importer_world_item"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 14.4d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16B0726190FB0408"
+			optional: true
+			rewards: [
+				{
+					id: "1FB8C6E8D3E3E26F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6A67E81C7DCDB285"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1994411FEBD4BB6A"
+					item: "integratedtunnels:part_exporter_world_item"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 15.45d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16D0847E6E3483AE"
+			optional: true
+			rewards: [
+				{
+					id: "1C8F6C4B6931D548"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7CB712229607ABD4"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2BE9E6AC6C1BDACC"
+					item: "integratedtunnels:part_importer_world_fluid"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 15.45d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17116E248A86B3BD"
+			optional: true
+			rewards: [
+				{
+					id: "78C902F52410A401"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A03DDDEE00C8D38"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DFABA399C40035E"
+					item: "integratedtunnels:part_exporter_world_fluid"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 15.45d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D39C86145A53392"
+			optional: true
+			rewards: [
+				{
+					id: "79843CBCA4CCAF14"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5FACAFCF79300CFE"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EDF9275D7748C72"
+					item: "integratedtunnels:part_importer_world_energy"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 15.45d
+		}
+		{
+			dependencies: [
+				"119CBF58E9EEFE02"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "114482A8239C189A"
+			optional: true
+			rewards: [
+				{
+					id: "143598BD270785BD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EAB1F722701224E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C42E237776B2010"
+					item: "integratedtunnels:part_exporter_world_energy"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 15.45d
 		}
 	]
 	subtitle: [

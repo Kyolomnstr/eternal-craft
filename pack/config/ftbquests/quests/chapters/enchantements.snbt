@@ -61,6 +61,17 @@
 			x: -1.45d
 			y: 10.7d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.enchantements.sec5}"
+			]
+			image: "eternalcraft:textures/quests/lune_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 10.25d
+			y: 10.7d
+		}
 	]
 	order_index: 1
 	quest_links: [ ]
@@ -2242,6 +2253,475 @@
 			]
 			x: 8.45d
 			y: 14.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.enchantements.x_fleches.f}"
+			]
+			id: "508FBC73573C29A1"
+			rewards: [
+				{
+					id: "45759B83A0ED3343"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3D662CF0BB8BC54D"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1725AB46413BBB60"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "1E7666D192AAC1C6"
+					item: "apotheosis:broadhead_arrow"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.x_fleches.title}"
+			x: 11.7d
+			y: 10.7d
+		}
+		{
+			dependencies: [
+				"508FBC73573C29A1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E3075E14D3D6C49"
+			optional: true
+			rewards: [
+				{
+					id: "72D2FBFA608822BB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C4136035B4C0844"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "104E620CDA9303BC"
+					item: "apotheosis:obsidian_arrow"
+					type: "item"
+				}
+			]
+			x: 13.3d
+			y: 10.7d
+		}
+		{
+			dependencies: [
+				"508FBC73573C29A1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14A0A2124B08F56A"
+			optional: true
+			rewards: [
+				{
+					id: "1F9A2939F73A704F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C5AC4DE7C683A42"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E20E926DA27DD64"
+					item: "apotheosis:explosive_arrow"
+					type: "item"
+				}
+			]
+			x: 14.35d
+			y: 10.7d
+		}
+		{
+			dependencies: [
+				"508FBC73573C29A1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C1D23A5A59092B0"
+			optional: true
+			rewards: [
+				{
+					id: "1B178430A7D6AA9C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17B79E327617AC32"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "439ABA47D863A939"
+					item: "apotheosis:iron_mining_arrow"
+					type: "item"
+				}
+			]
+			x: 15.4d
+			y: 10.7d
+		}
+		{
+			dependencies: [
+				"508FBC73573C29A1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "55508E61812066A5"
+			optional: true
+			rewards: [
+				{
+					id: "15168789E6AD8055"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "10497698C02CB0BE"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F4BD1A4755131DF"
+					item: "apotheosis:diamond_mining_arrow"
+					type: "item"
+				}
+			]
+			x: 16.45d
+			y: 10.7d
+		}
+		{
+			dependencies: [
+				"508FBC73573C29A1"
+			]
+			description: [
+				"{eternalcraft.q.enchantements.x_sceaux.f}"
+			]
+			id: "76325ECFA6A51186"
+			rewards: [
+				{
+					id: "45F35C5C8A244645"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4A645B5413EDB7F7"
+					table_id: 2031746556941228201L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "383CF238F79804E1"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1897BDCDF269A878"
+					item: "apotheosis:gem_fused_slate"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.enchantements.x_sceaux.title}"
+			x: 13.3d
+			y: 12.925d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "22DFDFF8EBBDF7C7"
+			optional: true
+			rewards: [
+				{
+					id: "17C9F908EFDBD1A4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15CB536758DFC417"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E8F3BE1707E9571"
+					item: "apotheosis:sigil_of_withdrawal"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "137923B3D1540C85"
+			optional: true
+			rewards: [
+				{
+					id: "191E5B7F02462B97"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "184CFD42647117FC"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18830BE400757E53"
+					item: "apotheosis:sigil_of_rebirth"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C75CA8B99388567"
+			optional: true
+			rewards: [
+				{
+					id: "19EBE307BB7ED20D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "110DF3F75E9C35FE"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "438AE12C7D97FB04"
+					item: "apotheosis:sigil_of_enhancement"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "141123DE61C04433"
+			optional: true
+			rewards: [
+				{
+					id: "13B01B3EEE1FFD29"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11BC08CDA4F9C4CD"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18EF371015703B93"
+					item: "apotheosis:sigil_of_unnaming"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "715387F11FD688AD"
+			optional: true
+			rewards: [
+				{
+					id: "13ACC6083C316968"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A011A52CDF112B1"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7632A64B8ABEF895"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "596F55590E7AA77A"
+			optional: true
+			rewards: [
+				{
+					id: "2152B7BF73E41A97"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11719C436E350201"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BE5DBB4A5ED61E5"
+					item: "apotheosis:inert_trident"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "128A1932C949A193"
+			optional: true
+			rewards: [
+				{
+					id: "5DB848C3EBED7FBC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E78982E20A5F109"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18CA1F20AF0D8DBB"
+					item: "apotheosis:infused_breath"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"76325ECFA6A51186"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16C799A19D3E4C9D"
+			optional: true
+			rewards: [
+				{
+					id: "75CEBC9714B008CB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "169CAF4B7971823A"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1456CFB64A3C0ADD"
+					item: "apotheosis:warden_tendril"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 13.45d
 		}
 	]
 	subtitle: [

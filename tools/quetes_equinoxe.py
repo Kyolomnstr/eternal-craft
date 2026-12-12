@@ -466,9 +466,11 @@ from quetes_so_plus import _armes  # noqa: E402
 from quetes_eq_recueil import CHAPITRES as RECUEIL  # noqa: E402
 from quetes_bestiaire import CHAPITRES as BESTIAIRE  # noqa: E402
 from quetes_eq_complements import biomes, plus, _bestiaire, _deco, _ferme, _qualite  # noqa: E402
+import quetes_audit as Q  # noqa: E402
 
-CHAPITRES = [accueil, premiers_pas, stockage, plus(qualite_vie, _qualite), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
-             abeilles, peche, elevage, colonies,
-             exploration, plus(biomes, _biomes), plus(nether, _nether), crepuscule, aether, plus(undergarden, _undergarden),
-             plus(bumblezone, _bumblezone), alexscaves, plus(profondeurs, _profondeurs), plus(fin, _fin),
-             plus(bestiaire, _bestiaire), boss, equipement, plus(armes, _armes), plus(eternite, _eternite)] + BESTIAIRE + RECUEIL
+CHAPITRES = [accueil, premiers_pas, plus(stockage, Q._stockage), plus(plus(qualite_vie, _qualite), Q._qualite2), plus(decoration, _deco), plus(ferme_cuisine, _ferme),
+             abeilles, peche, plus(elevage, Q._elevage), plus(colonies, Q._colonies),
+             exploration, plus(biomes, _biomes), plus(plus(nether, _nether), Q._nether3), plus(crepuscule, Q._crepuscule),
+             plus(aether, Q._aether), plus(plus(undergarden, _undergarden), Q._undergarden2),
+             plus(bumblezone, _bumblezone), plus(alexscaves, Q._alexscaves), plus(profondeurs, _profondeurs), plus(plus(fin, _fin), Q._fin2),
+             plus(bestiaire, _bestiaire), plus(boss, Q._boss), Q.alexsmobs, Q.reliques, plus(equipement, Q._equipement), plus(armes, _armes), plus(eternite, _eternite)] + BESTIAIRE + RECUEIL + [Q.delices]

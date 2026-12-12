@@ -39,6 +39,17 @@
 			x: 12.05d
 			y: 2.6d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.hexerei.sec3}"
+			]
+			image: "eternalcraft:textures/quests/lune_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 10.038d
+		}
 	]
 	order_index: 5
 	quest_links: [ ]
@@ -1031,6 +1042,1081 @@
 			title: "{eternalcraft.q.hexerei.grande_sorciere.title}"
 			x: 16.7d
 			y: 6.263d
+		}
+		{
+			description: [
+				"{eternalcraft.q.hexerei.x_balais.f}"
+			]
+			id: "11A99EB835D4D13E"
+			rewards: [
+				{
+					id: "3073CD058D810CE0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B5F9CAF17472AB3"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17A590E39D18FC99"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A2BAFF11B104644"
+					item: "hexerei:willow_broom"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.x_balais.title}"
+			x: 0.0d
+			y: 10.038d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5C29402FD70DB741"
+			optional: true
+			rewards: [
+				{
+					id: "194604844B7F6C24"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2269B8DFE02E203E"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17842E75844EE49D"
+					item: "hexerei:witch_hazel_broom"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 9.513d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "33E38F23269B7CEF"
+			optional: true
+			rewards: [
+				{
+					id: "13677BAD3C1C4008"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2004EF5464FF2399"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "147EE09E5B9E5ECE"
+					item: "hexerei:broom_seat"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 9.513d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E8F15A95D4E1A98"
+			optional: true
+			rewards: [
+				{
+					id: "12020A09B5832349"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "489A8D939AE728DB"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F6C2CE89B08E6A2"
+					item: "hexerei:broom_waterproof_tip"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 9.513d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "124135A27AAA4DB4"
+			optional: true
+			rewards: [
+				{
+					id: "162512A590F8F4DD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3AE5B6DBDEE17835"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1850534D5D6519F4"
+					item: "hexerei:broom_keychain"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 9.513d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "219BE6445DB1E37C"
+			optional: true
+			rewards: [
+				{
+					id: "16EA08A240F83087"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17222E8083BF4B98"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5CA9F0622EE8BF8F"
+					item: "hexerei:broom_whistle"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 10.563d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11DFC3CF23C4D5F1"
+			optional: true
+			rewards: [
+				{
+					id: "28C9DCEC68434B3F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "726EDE55F906C3BF"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "45A191DA2A8E11D5"
+					item: "hexerei:moon_dust_brush"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 10.563d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2E1BFD8B5853ECA0"
+			optional: true
+			rewards: [
+				{
+					id: "1E9D3D345211DC19"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EF43474D551C80A"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "29038E8525972356"
+					item: "hexerei:herb_enhanced_broom_brush"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 10.563d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18D525A91D67FEF5"
+			optional: true
+			rewards: [
+				{
+					id: "1AD8CA817FC11CB4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C179FC2DF26DA9E"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1799C167836DE6F1"
+					item: "hexerei:gold_rings"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 10.563d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.x_sacoches.f}"
+			]
+			id: "11E731B845C44F3C"
+			rewards: [
+				{
+					id: "6579FB1319857B49"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3A2B0BD088F48F2A"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "111FF3364AE8DBCE"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1C6C3FC1B05BC189"
+					item: "hexerei:small_satchel"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.x_sacoches.title}"
+			x: 1.6d
+			y: 12.263d
+		}
+		{
+			dependencies: [
+				"11E731B845C44F3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "41707CE7A55305B5"
+			optional: true
+			rewards: [
+				{
+					id: "19EDD37FC52D4E7A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "463AFFC0F527655B"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B14437D240A38EC"
+					item: "hexerei:medium_satchel"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 12.263d
+		}
+		{
+			dependencies: [
+				"11E731B845C44F3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13BF61B8EFA14A8C"
+			optional: true
+			rewards: [
+				{
+					id: "1E3F64BD8BCC1745"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C43329E13B0A57C"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "30AB05597FC2ECB4"
+					item: "hexerei:large_satchel"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 12.263d
+		}
+		{
+			dependencies: [
+				"11E731B845C44F3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "609E58224E6D3ACD"
+			optional: true
+			rewards: [
+				{
+					id: "1E1FCF0E95AF47CA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1452B6E50398CB89"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6B33242E9763021A"
+					item: "hexerei:replacer_satchel"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 12.263d
+		}
+		{
+			dependencies: [
+				"11E731B845C44F3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "173D882B0EB3AA9B"
+			optional: true
+			rewards: [
+				{
+					id: "1E293146966F5C09"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5BF0BB7CE1B30504"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "78AD15A9D6FAD1BB"
+					item: "hexerei:ender_satchel"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 12.263d
+		}
+		{
+			dependencies: [
+				"11A99EB835D4D13E"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.x_tenue.f}"
+			]
+			id: "30C11F61AED399A6"
+			rewards: [
+				{
+					id: "35CEA619239824DB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1AAECA8290F83792"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38CC37ECC64CB3EC"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "11E40140CE7283B4"
+					item: "hexerei:mushroom_witch_hat"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.x_tenue.title}"
+			x: 1.6d
+			y: 17.763d
+		}
+		{
+			dependencies: [
+				"30C11F61AED399A6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CC64D09044E3405"
+			optional: true
+			rewards: [
+				{
+					id: "5BD5E23F71EC2098"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "72AE60238BCE44DB"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "115656B72D60B97B"
+					item: "hexerei:reading_glasses"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 17.763d
+		}
+		{
+			dependencies: [
+				"30C11F61AED399A6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4A415D176CB4A9E8"
+			optional: true
+			rewards: [
+				{
+					id: "1D51A692DED66EDB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "61858530D5CC71F6"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15C353D5796A64EA"
+					item: "hexerei:crow_ankh_amulet"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 17.763d
+		}
+		{
+			dependencies: [
+				"30C11F61AED399A6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "194561E0650DA4FD"
+			optional: true
+			rewards: [
+				{
+					id: "7336A5E616921888"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "138F2DC992E0FDEF"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4BE9976104A5720A"
+					item: "hexerei:crow_blank_amulet"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 17.763d
+		}
+		{
+			dependencies: [
+				"30C11F61AED399A6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "114A6C0289380940"
+			optional: true
+			rewards: [
+				{
+					id: "2A2673806EA183CB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7CD933CACA24CF1D"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "64456E4F01244309"
+					item: "hexerei:warhammer"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 17.763d
+		}
+		{
+			dependencies: [
+				"11E731B845C44F3C"
+			]
+			description: [
+				"{eternalcraft.q.hexerei.x_flacons.f}"
+			]
+			id: "1FCE083017FFFEB2"
+			rewards: [
+				{
+					id: "1DBE28D80D16B439"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DCF783B108621A8"
+					table_id: 1725206299581434786L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "217E0EBFAB08F622"
+					table_id: 1730037918384132629L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "186BF56CA743AFA3"
+					item: "hexerei:blood_bottle"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.hexerei.x_flacons.title}"
+			x: 3.2d
+			y: 15.013d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17916865B6A9725C"
+			optional: true
+			rewards: [
+				{
+					id: "713B2A5FE08BE7D0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3A38F0730AF60EF8"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3FCEB8802F8B12E8"
+					item: "hexerei:tallow_bottle"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 13.963d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1853B7EC0AC60B6F"
+			optional: true
+			rewards: [
+				{
+					id: "107075CFBE919957"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19D74BEC2DF6EEC7"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D80EB3A882766EB"
+					item: "hexerei:animal_fat"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 13.963d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6E24E873B59D13B1"
+			optional: true
+			rewards: [
+				{
+					id: "1DD64A04F2A5B0F1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3A8BCDB0741F0025"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10523B435519BA96"
+					item: "hexerei:wax_blend"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 13.963d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19BF639AE0FFBFBC"
+			optional: true
+			rewards: [
+				{
+					id: "17B6842F01EB2436"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7BA7A931C60738FA"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16C4CEB90C69E161"
+					item: "hexerei:waxing_kit"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 13.963d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A5C4430AC9E81B7"
+			optional: true
+			rewards: [
+				{
+					id: "1F654297A152F921"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4B2A33230C9962D7"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2D8BE161417CD0D6"
+					item: "hexerei:cloth"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 13.963d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16BCB2AFC2B2AB69"
+			optional: true
+			rewards: [
+				{
+					id: "1F71AE9FD802C9D1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C7DC68CE9424D29"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "72D5297A03D74F40"
+					item: "hexerei:infused_fabric"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 15.013d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6282919CB6885884"
+			optional: true
+			rewards: [
+				{
+					id: "1BFD261675050E59"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "147D9875EF10FCC7"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1761E535AF56EC32"
+					item: "hexerei:selenite_shard"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 15.013d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "57072960C9E37C31"
+			optional: true
+			rewards: [
+				{
+					id: "1ABC8BA98187A19D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5982F9D2F8208846"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "78BD8E60C599E7DC"
+					item: "hexerei:moon_dust"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 15.013d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D35F869CBA7B05B"
+			optional: true
+			rewards: [
+				{
+					id: "1B417A6C4DB5B9F7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7EA14C7D23E0B2DB"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "141C6F424A1EBF7D"
+					item: "hexerei:mandrake_flowers"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 15.013d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15B572A0825792B1"
+			optional: true
+			rewards: [
+				{
+					id: "74C4DCE63F0F21EE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4097A50947C42B8C"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14298BA176211F42"
+					item: "hexerei:mugwort_flowers"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 15.013d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "119F21788F5849B8"
+			optional: true
+			rewards: [
+				{
+					id: "1BAA40FF78F65577"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CF2363E8E2A2A63"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13506BC46AF9A407"
+					item: "hexerei:yellow_dock_flowers"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 16.062d
+		}
+		{
+			dependencies: [
+				"1FCE083017FFFEB2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "41CB3C95352E9B55"
+			optional: true
+			rewards: [
+				{
+					id: "15C9DFD4FC8211DE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "79123646218B051D"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4D67C272ED9418CA"
+					item: "hexerei:mindful_trance_blend"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 16.062d
 		}
 	]
 	subtitle: [

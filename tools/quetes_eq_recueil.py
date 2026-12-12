@@ -52,7 +52,7 @@ def armurerie(M):
         "Le diamant, l'acier, l'osmium : la protection de quelqu'un qui s'installe pour de bon.",
         "Diamond, steel, osmium: the protection of someone settling in for good.")
     c.grid("p2_tech", "a2t", panoplies("minecraft:diamond", "mekanismtools:bronze", "mekanismtools:osmium",
-                                       "mekanismtools:lapis_lazuli", "mekanismtools:steel", "immersiveengineering:armor_steel",
+                                       "immersiveengineering:armor_steel",
                                        "pneumaticcraft:compressed_iron", "galosphere:sterling", "alexscaves:diving"), cols=4)
     c.a("p2_mondes", "Les armures des autres mondes", "Armor from Other Worlds", "twilightforest:ironwood_chestplate", "p2_tech", 2,
         "Bois de fer, zanite, cloggrum : chaque dimension forge ses propres protections.",
@@ -122,13 +122,13 @@ def arsenal(M):
         "Bois, pierre, fer, or : la base de toute aventure.", "Wood, stone, iron, gold: the base of every adventure.")
     c.grid("p1", "o1", outils("minecraft:wooden", "minecraft:stone", "minecraft:iron", "minecraft:golden",
                               "aether:skyroot", "aether:holystone", "embers:lead", "embers:silver", "mekanismtools:bronze",
-                              "mekanismtools:lapis_lazuli", "ae2:certus_quartz", "ae2:nether_quartz", "ae2:fluix",
+                              "ae2:certus_quartz", "ae2:nether_quartz", "ae2:fluix",
                               "undergarden:cloggrum"), cols=5)
     c.sec("Palier II : les bons matériaux", "Tier II: Good Materials")
     c.butin, c.choix = "forge_2", "choix_forge_2"
     c.a("p2", "Diamant et métaux rares", "Diamond and Rare Metals", "minecraft:diamond_pickaxe", "p1", 2,
         "Les outils qui durent : on commence à creuser sérieusement.", "Tools that last: time to dig for real.")
-    c.grid("p2", "o2", outils("minecraft:diamond", "mekanismtools:osmium", "mekanismtools:steel", "twilightforest:ironwood",
+    c.grid("p2", "o2", outils("minecraft:diamond", "mekanismtools:osmium", "twilightforest:ironwood",
                               "twilightforest:steeleaf", "aether:zanite", "deep_aether:skyjade", "deep_aether:stratus",
                               "botania:manasteel", "undergarden:froststeel", "embers:dawnstone",
                               "sons_of_sins:flesh", "sons_of_sins:osseous",
@@ -540,4 +540,7 @@ def rucher(M):
     return c
 
 
-CHAPITRES = [armurerie, arsenal, herbier, potager, arboretum, rucher, poissons, table, discotheque, trophees]
+from quetes_audit import _discotheque  # noqa: E402
+from quetes_eq_complements import plus  # noqa: E402
+
+CHAPITRES = [armurerie, arsenal, herbier, potager, arboretum, rucher, poissons, table, plus(discotheque, _discotheque), trophees]

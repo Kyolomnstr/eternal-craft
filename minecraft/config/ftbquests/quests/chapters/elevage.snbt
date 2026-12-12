@@ -39,6 +39,17 @@
 			x: 12.05d
 			y: 4.3d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.elevage.sec3}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 19.6d
+			y: 4.3d
+		}
 	]
 	order_index: 3
 	quest_links: [ ]
@@ -724,6 +735,407 @@
 			title: "{eternalcraft.q.elevage.ami_animaux.title}"
 			x: 18.3d
 			y: 2.95d
+		}
+		{
+			description: [
+				"{eternalcraft.q.elevage.x_critters.f}"
+			]
+			id: "1E2EBAFCF7E5B145"
+			rewards: [
+				{
+					id: "14FA22C0B44541D5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2C6AA5B4EE41B50B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E33B15358409DF5"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "155C204ACD03E006"
+					item: "crittersandcompanions:clam"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.x_critters.title}"
+			x: 21.05d
+			y: 4.3d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15B3864753C68BF3"
+			optional: true
+			rewards: [
+				{
+					id: "15EA8414B69DBB2D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14762A0EFF4DC82C"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3EF235220501E8CC"
+					item: "crittersandcompanions:acorn"
+					type: "item"
+				}
+			]
+			x: 22.65d
+			y: 3.775d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3416699E8B42F53C"
+			optional: true
+			rewards: [
+				{
+					id: "1FF77526F8FCE834"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "77914726741B84E8"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D7F36E15A7C3CF5"
+					item: "crittersandcompanions:dragonfly_wing"
+					type: "item"
+				}
+			]
+			x: 23.7d
+			y: 3.775d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7A0030526B8D7E64"
+			optional: true
+			rewards: [
+				{
+					id: "1F04CC41A83F362D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7FF79E9D13075AB0"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12EDD75AC48BD370"
+					item: "crittersandcompanions:silk_lead"
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 3.775d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "193FE1673931CFE8"
+			optional: true
+			rewards: [
+				{
+					id: "1DA86F0188929BB0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3FFD4C6A40AFEB43"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "75B40D39C020DC04"
+					item: "crittersandcompanions:pearl_necklace_1"
+					type: "item"
+				}
+			]
+			x: 25.8d
+			y: 3.775d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18F7E6E8636EBEA2"
+			optional: true
+			rewards: [
+				{
+					id: "1B063ED1580B7C76"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1DF54B4261408A65"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5EE4F3BB6905CB00"
+					item: "crittersandcompanions:pearl_necklace_2"
+					type: "item"
+				}
+			]
+			x: 26.85d
+			y: 3.775d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F707FF88D538701"
+			optional: true
+			rewards: [
+				{
+					id: "1AEE1762D6A5A2C0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11D61181A31A268E"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "101CE05B5767D338"
+					item: "crittersandcompanions:pearl_necklace_3"
+					type: "item"
+				}
+			]
+			x: 22.65d
+			y: 4.825d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13F58FD5A76BF545"
+			optional: true
+			rewards: [
+				{
+					id: "1C5C89FDFD87BF07"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19A7BE8DDE6596F5"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19B152C5436471CE"
+					item: "crittersandcompanions:gold_dragonfly_armor"
+					type: "item"
+				}
+			]
+			x: 23.7d
+			y: 4.825d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2C966B5DCF48C436"
+			optional: true
+			rewards: [
+				{
+					id: "6D18704CE252308D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "151D1842C3FA9DB7"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1278D3DD28AE1028"
+					item: "crittersandcompanions:diamond_dragonfly_armor"
+					type: "item"
+				}
+			]
+			x: 24.75d
+			y: 4.825d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "716919B32B19B166"
+			optional: true
+			rewards: [
+				{
+					id: "18095B67F62BD8E6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3D2F4DA6AFB0A385"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "193665793B461450"
+					item: "crittersandcompanions:netherite_dragonfly_armor"
+					type: "item"
+				}
+			]
+			x: 25.8d
+			y: 4.825d
+		}
+		{
+			dependencies: [
+				"1E2EBAFCF7E5B145"
+			]
+			description: [
+				"{eternalcraft.q.elevage.x_enclos.f}"
+			]
+			id: "233C77AC2E64D94F"
+			rewards: [
+				{
+					id: "1860A7A379C3298E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1015DBCA2EAB7F44"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13428A30C219C7E5"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "3168FE7C9B3F955D"
+					item: "animal_pen:bird_catcher"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.elevage.x_enclos.title}"
+			x: 22.65d
+			y: 6.525d
+		}
+		{
+			dependencies: [
+				"233C77AC2E64D94F"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F2D69047A38D391"
+			optional: true
+			rewards: [
+				{
+					id: "3875580DB85D364A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B791999B0AD1D38"
+					table_id: 2229594852016098316L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "41F46583583E2340"
+					item: "animal_pen:water_animal_container"
+					type: "item"
+				}
+			]
+			x: 24.25d
+			y: 6.525d
 		}
 	]
 	subtitle: [

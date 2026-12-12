@@ -61,6 +61,17 @@
 			x: -1.45d
 			y: 13.012d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.airs.sec5}"
+			]
+			image: "eternalcraft:textures/quests/soleil_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 11.85d
+			y: 13.012d
+		}
 	]
 	order_index: 4
 	quest_links: [ ]
@@ -1490,6 +1501,357 @@
 			title: "{eternalcraft.q.airs.ecran_radar.title}"
 			x: 3.2d
 			y: 15.525d
+		}
+		{
+			description: [
+				"{eternalcraft.q.airs.x_aero.f}"
+			]
+			id: "1C3AFD8A50537B3C"
+			rewards: [
+				{
+					id: "2DEEA700DCEA77FD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A10BEA826B56463"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CED2A6193300410"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "153D7EDFD8B9A879"
+					item: "vs_clockwork:aeronaut_boots"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.x_aero.title}"
+			x: 13.3d
+			y: 13.012d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "61B3054DA7A1C975"
+			optional: true
+			rewards: [
+				{
+					id: "1ED845B42328EB64"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "66EE0973980EE223"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EEF840DBE1B3B2F"
+					item: "vs_clockwork:aeronaut_jumpers"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 12.487d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "35A1AF8C074245AC"
+			optional: true
+			rewards: [
+				{
+					id: "11EE9B576525EAE8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1DBDEE9FCD04125E"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C14E5F486796BD2"
+					item: "vs_clockwork:screwdriver"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 12.487d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5A6F52B9361966A1"
+			optional: true
+			rewards: [
+				{
+					id: "15EF208A5D3548FB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "57C6B3AB82307694"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1608686F276B36B5"
+					item: "vs_clockwork:wide_propeller_blade"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 12.487d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B335DD96637A569"
+			optional: true
+			rewards: [
+				{
+					id: "137AB5DDA4A6B522"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "22AEA1613CCCBA49"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A6C6027666568EB"
+					item: "vs_clockwork:extendon_hose"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 12.487d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C5F8721804839CF"
+			optional: true
+			rewards: [
+				{
+					id: "15EACB4D8B5792CC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "102CE82B3C9AFE88"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BF0899B9B7AB7DD"
+					item: "vs_clockwork:universal_shaft_item"
+					type: "item"
+				}
+			]
+			x: 14.9d
+			y: 13.537d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1ED79EC621835F08"
+			optional: true
+			rewards: [
+				{
+					id: "551066863691B3EF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13CD323C8430D4D9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "25B060B7DC015F22"
+					item: "vs_clockwork:wanderlite_cube"
+					type: "item"
+				}
+			]
+			x: 15.95d
+			y: 13.537d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C752D80D006D51F"
+			optional: true
+			rewards: [
+				{
+					id: "431EFD2BEC231147"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D0AF1B7E314B72F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "663E5805756AD2AC"
+					item: "vs_clockwork:wanderlite_matrix"
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 13.537d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C30EAD47D8A8B00"
+			optional: true
+			rewards: [
+				{
+					id: "148A1A72C69AD752"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E20346EE28EE036"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "620A4627FCE8BE18"
+					item: "vs_clockwork:wanderwand"
+					type: "item"
+				}
+			]
+			x: 18.05d
+			y: 13.537d
+		}
+		{
+			dependencies: [
+				"1C3AFD8A50537B3C"
+			]
+			description: [
+				"{eternalcraft.q.airs.x_pilote.f}"
+				""
+				"{eternalcraft.q.airs.x_pilote.i}"
+			]
+			id: "20685B18B750D9B3"
+			rewards: [
+				{
+					id: "18ECF7A569EC1AD3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "172DC94CE13EB32E"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35B6C75DA34A53EB"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "26D21ADD8BB44E9B"
+					item: "computercraft:computer_advanced"
+					type: "item"
+				}
+				{
+					id: "17A23137DB1493F3"
+					item: "computercraft:monitor_advanced"
+					type: "item"
+				}
+				{
+					id: "617A7EE7A0B05810"
+					item: "computercraft:wired_modem_full"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.airs.x_pilote.title}"
+			x: 14.9d
+			y: 15.487d
 		}
 	]
 	subtitle: [

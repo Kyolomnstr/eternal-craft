@@ -50,6 +50,28 @@
 			x: 21.2d
 			y: 2.062d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.crepuscule.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 7.838d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.crepuscule.sec5}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 8.7d
+			y: 7.838d
+		}
 	]
 	order_index: 3
 	quest_links: [ ]
@@ -267,7 +289,7 @@
 			tasks: [
 				{
 					id: "73C910E697052464"
-					item: "twilightforest:uncrafting_table"
+					item: "twilightforest:cicada_jar"
 					type: "item"
 				}
 			]
@@ -972,6 +994,1865 @@
 			title: "{eternalcraft.q.crepuscule.forteresse_finale.title}"
 			x: 29.05d
 			y: 0.0d
+		}
+		{
+			description: [
+				"{eternalcraft.q.crepuscule.x_arcs.f}"
+			]
+			id: "7ADCBB8F6EA4FC48"
+			rewards: [
+				{
+					id: "17351CF8B6DA61B7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "12B4C3769868E0E2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11F4237CBFC476B4"
+					table_id: 2282356547246292141L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DFA091EBB8E2031"
+					item: "twilightforest:triple_bow"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_arcs.title}"
+			x: 0.0d
+			y: 7.838d
+		}
+		{
+			dependencies: [
+				"7ADCBB8F6EA4FC48"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11C4CA82254A72A0"
+			optional: true
+			rewards: [
+				{
+					id: "107844AB7F81836F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6F0B746C50059289"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E462387F7214A6D"
+					item: "twilightforest:seeker_bow"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 7.838d
+		}
+		{
+			dependencies: [
+				"7ADCBB8F6EA4FC48"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "46915CAF612EF1B0"
+			optional: true
+			rewards: [
+				{
+					id: "14965AF4F4BDBC9A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1910077876D30EAB"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3AD2FCAA95039E9E"
+					item: "twilightforest:ice_bow"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 7.838d
+		}
+		{
+			dependencies: [
+				"7ADCBB8F6EA4FC48"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7E0A7A7E4481F1B4"
+			optional: true
+			rewards: [
+				{
+					id: "565147CBD63E0224"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "122BFA0CF17926EA"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "139CF8BE51BE5DA3"
+					item: "twilightforest:ender_bow"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 7.838d
+		}
+		{
+			dependencies: [
+				"7ADCBB8F6EA4FC48"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_lames.f}"
+			]
+			id: "2AC4EA348BB1D56A"
+			rewards: [
+				{
+					id: "16DDB70B0167EBFD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "17E2FE61619A7BCC"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E50823C022F5AC9"
+					table_id: 2282356547246292141L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "71BC76C3C2189B6B"
+					item: "twilightforest:fiery_sword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_lames.title}"
+			x: 1.6d
+			y: 10.062d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "66A20F12082FF140"
+			optional: true
+			rewards: [
+				{
+					id: "14FF351C9E4AB55A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7772AE6A2684DC31"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C6782A547CB24BB"
+					item: "twilightforest:fiery_pickaxe"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 9.538d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7EF39E8E8AFC5D4F"
+			optional: true
+			rewards: [
+				{
+					id: "1169F6C51040CF8C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19716679C37A5286"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4BCF7A139DFED1B0"
+					item: "twilightforest:knightmetal_sword"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 9.538d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1EBF11B019331F51"
+			optional: true
+			rewards: [
+				{
+					id: "5EC2C2E9422D5BB7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "143FC0A4B7CC0DA1"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1378363365A9EFEE"
+					item: "twilightforest:knightmetal_axe"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 9.538d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "526027FEF5688156"
+			optional: true
+			rewards: [
+				{
+					id: "7306D192F5CB7985"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "192CE2B54E5048EF"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17E82788CA335AAF"
+					item: "twilightforest:knightmetal_pickaxe"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 9.538d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4BF74AA80F5DAA84"
+			optional: true
+			rewards: [
+				{
+					id: "5DC926A9FBDD3D8B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "75165F75890C8C24"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1726E571CFFB48FA"
+					item: "twilightforest:knightmetal_shield"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 9.538d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11AF001B95A5F744"
+			optional: true
+			rewards: [
+				{
+					id: "575390FF3193CC60"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F459F04242C8DE0"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F4191878C272B76"
+					item: "twilightforest:ice_sword"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 10.588d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10DFAB966B3446FB"
+			optional: true
+			rewards: [
+				{
+					id: "1F2F620A0D514198"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15063A85CD7520BB"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "156F2311B9A21D50"
+					item: "twilightforest:glass_sword"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 10.588d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7137C69D6CADB2CD"
+			optional: true
+			rewards: [
+				{
+					id: "1FE36E4490A1E063"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B37B47B0906E3A1"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "130F52FEC222CD97"
+					item: "twilightforest:diamond_minotaur_axe"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 10.588d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "28DC09B13C317E32"
+			optional: true
+			rewards: [
+				{
+					id: "13542C349252062B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11DAE32FE5309EBA"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CD4FF2940666A93"
+					item: "twilightforest:giant_sword"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 10.588d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "151598CDC9404400"
+			optional: true
+			rewards: [
+				{
+					id: "1A23D65E8710D3FF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EF6D91034EBFD1D"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EC320E2B88E5A89"
+					item: "twilightforest:giant_pickaxe"
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 10.588d
+		}
+		{
+			dependencies: [
+				"7ADCBB8F6EA4FC48"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_sceptres.f}"
+			]
+			id: "49F46A2DE709B3F0"
+			rewards: [
+				{
+					id: "6C621E38C1BB9656"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19CC3CCE0874B5C8"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16EFADFEE4FC0569"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A5659B85DA37B33"
+					item: "twilightforest:twilight_scepter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_sceptres.title}"
+			x: 1.6d
+			y: 13.988d
+		}
+		{
+			dependencies: [
+				"49F46A2DE709B3F0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2F3A12C44BE23C6A"
+			optional: true
+			rewards: [
+				{
+					id: "19128F2FD396E354"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "161DA91FE7ABC818"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "48D6B8843328AF3A"
+					item: "twilightforest:zombie_scepter"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 13.988d
+		}
+		{
+			dependencies: [
+				"49F46A2DE709B3F0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18E80E2D28A86726"
+			optional: true
+			rewards: [
+				{
+					id: "11A38C5B0AD3D56E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F2A5C947E1F0777"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A2F52E2F7A36260"
+					item: "twilightforest:fortification_scepter"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 13.988d
+		}
+		{
+			dependencies: [
+				"2AC4EA348BB1D56A"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_fantome.f}"
+			]
+			id: "1B38BA8BAFBA252D"
+			rewards: [
+				{
+					id: "12014DC02C8F063E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1FA9C22689EB2C49"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A883597A62A31D3"
+					table_id: 2282356547246292141L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "102EF9138ACCFAA9"
+					item: "twilightforest:phantom_helmet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_fantome.title}"
+			x: 3.2d
+			y: 12.288d
+		}
+		{
+			dependencies: [
+				"1B38BA8BAFBA252D"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6106F55486DBAE6D"
+			optional: true
+			rewards: [
+				{
+					id: "1A6C5824707535CE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "73A388AF22E05763"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12DDEAC99D1393DA"
+					item: "twilightforest:phantom_chestplate"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 12.288d
+		}
+		{
+			dependencies: [
+				"1B38BA8BAFBA252D"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1C3511DB014D501F"
+			optional: true
+			rewards: [
+				{
+					id: "511A663D5053ED32"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FA23764992B4753"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C50B6419F07F945"
+					item: "twilightforest:knightmetal_ring"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 12.288d
+		}
+		{
+			dependencies: [
+				"1B38BA8BAFBA252D"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3C86407A838080AB"
+			optional: true
+			rewards: [
+				{
+					id: "1E2C2D20AA6224B3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7468EDEC399D3479"
+					table_id: 3233979279527920330L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AA12FF419176C70"
+					item: "twilightforest:armor_shard_cluster"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 12.288d
+		}
+		{
+			description: [
+				"{eternalcraft.q.crepuscule.x_charmes.f}"
+			]
+			id: "1F16C466852A1DDA"
+			rewards: [
+				{
+					id: "370F1FB0B5EDD946"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3A83726893B54CB6"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F9AAD74A067DF98"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4FD12388023D5DC1"
+					item: "twilightforest:charm_of_life_1"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_charmes.title}"
+			x: 10.15d
+			y: 7.838d
+		}
+		{
+			dependencies: [
+				"1F16C466852A1DDA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5F4AA3C56D8E6EA5"
+			optional: true
+			rewards: [
+				{
+					id: "11BDC6FEC55C15CE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "128D7829C9F8D189"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4D74089C19B59078"
+					item: "twilightforest:charm_of_life_2"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 7.312d
+		}
+		{
+			dependencies: [
+				"1F16C466852A1DDA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "10B99AFBBA08C84E"
+			optional: true
+			rewards: [
+				{
+					id: "1E54CC3899566944"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "12FE74A3EB467B8F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6D926E56352A95D2"
+					item: "twilightforest:charm_of_keeping_1"
+					type: "item"
+				}
+			]
+			x: 12.8d
+			y: 7.312d
+		}
+		{
+			dependencies: [
+				"1F16C466852A1DDA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6974C67FF2C3285B"
+			optional: true
+			rewards: [
+				{
+					id: "287A7415A5B1A14D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5EB523A708DD6673"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E885CF841B46827"
+					item: "twilightforest:charm_of_keeping_2"
+					type: "item"
+				}
+			]
+			x: 13.85d
+			y: 7.312d
+		}
+		{
+			dependencies: [
+				"1F16C466852A1DDA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16B9FD0FEF1C6351"
+			optional: true
+			rewards: [
+				{
+					id: "5D17D61F1D2F1D8D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6881775185678C89"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4E8F23A79FE4E984"
+					item: "twilightforest:charm_of_keeping_3"
+					type: "item"
+				}
+			]
+			x: 11.75d
+			y: 8.363d
+		}
+		{
+			dependencies: [
+				"1F16C466852A1DDA"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_outils.f}"
+			]
+			id: "396FBD4E871418F1"
+			rewards: [
+				{
+					id: "19716D7AB5ACC12D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "185D1E589C75E8BF"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15FB7E29AC5843DC"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "648ED0508267E119"
+					item: "twilightforest:peacock_feather_fan"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_outils.title}"
+			x: 11.75d
+			y: 10.588d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11EB0A3D424FE0B8"
+			optional: true
+			rewards: [
+				{
+					id: "410DC2F0A1D75264"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3DE359BFEF6241DF"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "620ACB2CC0FE9B98"
+					item: "twilightforest:crumble_horn"
+					type: "item"
+				}
+			]
+			x: 13.35d
+			y: 10.062d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "103BAD0B0B4718E9"
+			optional: true
+			rewards: [
+				{
+					id: "136FAB14B66DCB32"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15D3DC4F15160CB6"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1FF6A7072926707F"
+					item: "twilightforest:ore_magnet"
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 10.062d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17359244D04C6242"
+			optional: true
+			rewards: [
+				{
+					id: "1369A4D57820BF11"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B81785CFF14E4E2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17EACF11A247AF7D"
+					item: "twilightforest:moonworm_queen"
+					type: "item"
+				}
+			]
+			x: 15.45d
+			y: 10.062d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11386D164A263339"
+			optional: true
+			rewards: [
+				{
+					id: "198F799875B537CE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2BEF3A30CBB71C1A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AAA43EE24E2A6C9"
+					item: "twilightforest:lamp_of_cinders"
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 10.062d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5A2771FCA5A3B015"
+			optional: true
+			rewards: [
+				{
+					id: "1466BAC39538DC56"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D07A3419B0CCC77"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D77441952FB8893"
+					item: "twilightforest:transformation_powder"
+					type: "item"
+				}
+			]
+			x: 17.55d
+			y: 10.062d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7EC0C3608255ECBD"
+			optional: true
+			rewards: [
+				{
+					id: "17898144F6E50B3E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "12B4133808A4DAE7"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "21774A96ECE2B425"
+					item: "twilightforest:magic_beans"
+					type: "item"
+				}
+			]
+			x: 13.35d
+			y: 11.113d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "552E0940B22E0B62"
+			optional: true
+			rewards: [
+				{
+					id: "2EC102BE5E45C5FA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FCE9FDDBED209A1"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15AD7EAD3D30C1B7"
+					item: "twilightforest:moon_dial"
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 11.113d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6A47CD520B24BB41"
+			optional: true
+			rewards: [
+				{
+					id: "5C87BBFC4F364226"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3F0BC96379D6925D"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1588920212DF1DEE"
+					item: "twilightforest:tower_key"
+					type: "item"
+				}
+			]
+			x: 15.45d
+			y: 11.113d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DB11A5C747CDEA5"
+			optional: true
+			rewards: [
+				{
+					id: "3E1B8D7CE86053FC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13E4D14760667843"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "114C7806178DF1A0"
+					item: "twilightforest:borer_essence"
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 11.113d
+		}
+		{
+			dependencies: [
+				"396FBD4E871418F1"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_cartes.f}"
+			]
+			id: "58C66D51BE5AC21B"
+			rewards: [
+				{
+					id: "6FA2D8421D93A22E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "10393A490C5406B4"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1BE88BC031E12D23"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "1310CE8DCD4D5544"
+					item: "twilightforest:maze_map_focus"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_cartes.title}"
+			x: 13.35d
+			y: 12.812d
+		}
+		{
+			dependencies: [
+				"58C66D51BE5AC21B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "148FE69FDC631A08"
+			optional: true
+			rewards: [
+				{
+					id: "1BE4C28D29B3A55D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17955FCEA78C624F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1251FE4017326DC2"
+					item: "twilightforest:maze_map"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 12.812d
+		}
+		{
+			dependencies: [
+				"58C66D51BE5AC21B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "5CF76F244D523482"
+			optional: true
+			rewards: [
+				{
+					id: "1F3A90E0AAE65D1B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15471E34CF8E45AE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EAD90588DC92B03"
+					item: "twilightforest:ore_map"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 12.812d
+		}
+		{
+			dependencies: [
+				"58C66D51BE5AC21B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "159E7DD7CFF8B42E"
+			optional: true
+			rewards: [
+				{
+					id: "11AF1548EAD3AA39"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "40B7635443692E70"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "71603D95E891CAD0"
+					item: "twilightforest:magic_map_focus"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 12.812d
+		}
+		{
+			dependencies: [
+				"58C66D51BE5AC21B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "106FB6C2D5031FE0"
+			optional: true
+			rewards: [
+				{
+					id: "67B052724B4BDB0F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "50C25DFA32665FE3"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1157CF584504FDFC"
+					item: "twilightforest:raven_feather"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 12.812d
+		}
+		{
+			dependencies: [
+				"1F16C466852A1DDA"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_gibier.f}"
+			]
+			id: "11CF4D629A412A32"
+			rewards: [
+				{
+					id: "6A18AF7A038868B3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3D793A6493472C85"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E3153102BF7D089"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "17E269C9E4C34AB6"
+					item: "twilightforest:cooked_venison"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_gibier.title}"
+			x: 11.75d
+			y: 14.512d
+		}
+		{
+			dependencies: [
+				"11CF4D629A412A32"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "110C8E6F6725DDE8"
+			optional: true
+			rewards: [
+				{
+					id: "11D2C0F96B6D30AC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F0B50C18F6B0AB0"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6D509A54AEFD1CED"
+					item: "twilightforest:meef_stroganoff"
+					type: "item"
+				}
+			]
+			x: 13.35d
+			y: 14.512d
+		}
+		{
+			dependencies: [
+				"11CF4D629A412A32"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FD3143651094159"
+			optional: true
+			rewards: [
+				{
+					id: "127DDDA27BCB09C8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FABBE10379DAA4C"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "39006D675793511D"
+					item: "twilightforest:maze_wafer"
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 14.512d
+		}
+		{
+			dependencies: [
+				"11CF4D629A412A32"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19AF0012760C0F2A"
+			optional: true
+			rewards: [
+				{
+					id: "78BE4936E60771A1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A0A281AAD3018DC"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "64B7016F08A40794"
+					item: "twilightforest:hydra_chop"
+					type: "item"
+				}
+			]
+			x: 15.45d
+			y: 14.512d
+		}
+		{
+			dependencies: [
+				"11CF4D629A412A32"
+			]
+			description: [
+				"{eternalcraft.q.crepuscule.x_etendards.f}"
+			]
+			id: "7AECE5D4EC0D4563"
+			rewards: [
+				{
+					id: "13028F37361A2BCF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "723E6B003713DADE"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "143C5E1AF6B2B68C"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3C91EBDE957AA073"
+					item: "twilightforest:naga_banner_pattern"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.crepuscule.x_etendards.title}"
+			x: 13.35d
+			y: 16.738d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "191E3728B15838D8"
+			optional: true
+			rewards: [
+				{
+					id: "5CAC2461EE51BE85"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F07C710D86551D9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B9BA494DB4346F5"
+					item: "twilightforest:lich_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 16.212d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14B629232EE4A3D4"
+			optional: true
+			rewards: [
+				{
+					id: "10C6A9BC5FE7B847"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "112932283E68FA24"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BEE1EB937C8812A"
+					item: "twilightforest:minoshroom_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 16.212d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6F256F3969FF302F"
+			optional: true
+			rewards: [
+				{
+					id: "63289CCA1E4C4B3C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1500E767B399D898"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17516ACCCE90CD20"
+					item: "twilightforest:hydra_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 16.212d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2A4A5F454A3383BD"
+			optional: true
+			rewards: [
+				{
+					id: "665676C8CB886A2C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "151BC46EA07E5CE0"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5CCE6FA21362883E"
+					item: "twilightforest:knight_phantom_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 16.212d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2DA2D4C03826F38E"
+			optional: true
+			rewards: [
+				{
+					id: "2E9920041C950924"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "75A774809E6CFD20"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E8B79AF9F8B7F88"
+					item: "twilightforest:ur_ghast_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 14.95d
+			y: 17.263d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14F232BEF3064949"
+			optional: true
+			rewards: [
+				{
+					id: "2CA64EB2082DB077"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "52B6D909B78CBD0C"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2D1FBD1047455009"
+					item: "twilightforest:alpha_yeti_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 17.263d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6E8AAE68936D32CC"
+			optional: true
+			rewards: [
+				{
+					id: "7FD6C95683F3D173"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4DD8AE9EA4852231"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "532E6D681CFE68C0"
+					item: "twilightforest:snow_queen_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 17.05d
+			y: 17.263d
+		}
+		{
+			dependencies: [
+				"7AECE5D4EC0D4563"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "186AA24E34FDD6AC"
+			optional: true
+			rewards: [
+				{
+					id: "43EA83C3F3E8A831"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CE3C100F0ACF83A"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A6A4574785485BA"
+					item: "twilightforest:quest_ram_banner_pattern"
+					type: "item"
+				}
+			]
+			x: 18.1d
+			y: 17.263d
 		}
 	]
 	subtitle: [

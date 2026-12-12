@@ -50,6 +50,17 @@
 			x: 21.2d
 			y: 2.731d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.colonies.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 11.175d
+		}
 	]
 	order_index: 4
 	quest_links: [ ]
@@ -1148,6 +1159,574 @@
 			title: "{eternalcraft.q.colonies.ville.title}"
 			x: 25.85d
 			y: 2.056d
+		}
+		{
+			description: [
+				"{eternalcraft.q.colonies.x_raids.f}"
+			]
+			id: "1E32332164CCE6B3"
+			rewards: [
+				{
+					id: "1A1CACFE824D1B42"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5383C47CC2E0C0FB"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CCFA683E4A8AFFD"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4DFFCFACCEEE7D5E"
+					item: "minecolonies:chiefsword"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.x_raids.title}"
+			x: 0.0d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19A592094FF4F1C3"
+			optional: true
+			rewards: [
+				{
+					id: "72A9A44C52AD2552"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18AE0F8FA2108CB0"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18DDA1344800F878"
+					item: "minecolonies:iron_scimitar"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "113A3CD54AFE3AC0"
+			optional: true
+			rewards: [
+				{
+					id: "1E67AD0476D01D81"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4BFEFAEFFFA0F8A2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C2A98C802ECEC3E"
+					item: "minecolonies:pharaoscepter"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "46C37EB036081A17"
+			optional: true
+			rewards: [
+				{
+					id: "2369F6EC584D15B8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "535A2E7981AA4922"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A68C422AF74481F"
+					item: "minecolonies:spear"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "137642A007323FE9"
+			optional: true
+			rewards: [
+				{
+					id: "19F2396048817319"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BAE1A67777CEE2F"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F371F956DFC6890"
+					item: "minecolonies:firearrow"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 10.125d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A6EB1C19985BC63"
+			optional: true
+			rewards: [
+				{
+					id: "131B81556D430AEB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18C386EA37EEDFC2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A20055CEC18F266"
+					item: "minecolonies:pirate_hat"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FAF1C1618258B46"
+			optional: true
+			rewards: [
+				{
+					id: "78EF6477995FC780"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2CB0978A9767CFF2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ED0C4013391E5D5"
+					item: "minecolonies:pirate_top"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "32E1A55682671B45"
+			optional: true
+			rewards: [
+				{
+					id: "71ECF7B99A6B08BA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "154C41F1F988D539"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BA059045D976EBB"
+					item: "minecolonies:pirate_boots"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D63828602AD8A12"
+			optional: true
+			rewards: [
+				{
+					id: "13AC4F0C1406C91C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "166DF1F412A3D2E4"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19E498248883B29A"
+					item: "minecolonies:pirate_cap"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 11.175d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "154F482359FC677A"
+			optional: true
+			rewards: [
+				{
+					id: "173F1E7130DF1876"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2A10418BC25154ED"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1EFCDE1A53C1B056"
+					item: "minecolonies:pirate_chest"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 12.225d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "126DC9480076B9CE"
+			optional: true
+			rewards: [
+				{
+					id: "46E7D683A76A1E17"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1973410AA17AAD34"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7FA98D3F1E99B076"
+					item: "minecolonies:pirate_legs"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 12.225d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "376DDA8EDB69B73F"
+			optional: true
+			rewards: [
+				{
+					id: "7E42D96B47370572"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13D6F634A5E0911A"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "61F3CB46D038DC70"
+					item: "minecolonies:pirate_shoes"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 12.225d
+		}
+		{
+			dependencies: [
+				"1E32332164CCE6B3"
+			]
+			description: [
+				"{eternalcraft.q.colonies.x_gestion.f}"
+			]
+			id: "2B6894DC078F90D2"
+			rewards: [
+				{
+					id: "15FDFB53BA064BF8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "123CE6059A2FE334"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45985CE4D4086038"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "4D10936DEB9B505F"
+					item: "minecolonies:questlog"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.colonies.x_gestion.title}"
+			x: 1.6d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"2B6894DC078F90D2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "136BE9095E8ACFA3"
+			optional: true
+			rewards: [
+				{
+					id: "179E871569E9A463"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D4F14A07835BE9F"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16461880E784C4ED"
+					item: "minecolonies:colonymap"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"2B6894DC078F90D2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1653F40749CF363D"
+			optional: true
+			rewards: [
+				{
+					id: "1F951172187E7A1E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BD6B0314ADCB1B9"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5C7DF2DA989052E7"
+					item: "minecolonies:resourcescroll"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"2B6894DC078F90D2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "55B33E7E9C2AE8C2"
+			optional: true
+			rewards: [
+				{
+					id: "106A5CF6B7242DDA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1113BA03037E8055"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5E9CAAF5C7554B52"
+					item: "minecolonies:banner_rally_guards"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 13.925d
+		}
+		{
+			dependencies: [
+				"2B6894DC078F90D2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7D257A41859A7B7F"
+			optional: true
+			rewards: [
+				{
+					id: "2236CB3BBBBD757A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17FA6B91C5429E6B"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "174A5D1908AA3991"
+					item: "minecolonies:build_goggles"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 13.925d
 		}
 	]
 	subtitle: [

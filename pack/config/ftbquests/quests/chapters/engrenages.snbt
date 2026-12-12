@@ -50,6 +50,17 @@
 			x: 21.2d
 			y: 4.05d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.engrenages.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 12.4d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -1344,6 +1355,1607 @@
 			title: "{eternalcraft.q.engrenages.mecanisme.title}"
 			x: 25.85d
 			y: 3.125d
+		}
+		{
+			description: [
+				"{eternalcraft.q.engrenages.x_pieces.f}"
+			]
+			id: "350516D3F4BCAFC1"
+			rewards: [
+				{
+					id: "15724DA88B0E6632"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13632D5B08262AC2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5318F522E4C204B7"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "1CC3198EA0535D0B"
+					item: "create:propeller"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.x_pieces.title}"
+			x: 0.0d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "477E4055FC02ACBD"
+			optional: true
+			rewards: [
+				{
+					id: "1357696C1609F269"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13A8767C4EDFD690"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15D79382513CE5B2"
+					item: "create:whisk"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2DEF88503230700E"
+			optional: true
+			rewards: [
+				{
+					id: "15A02903214D4C1A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "167C17E3CFFACE58"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "752069940574A2C2"
+					item: "create:brass_hand"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12FEBD5B26157844"
+			optional: true
+			rewards: [
+				{
+					id: "74B4BBD7BE93D183"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1034CBDDD43066C8"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "61BD45E258E8911C"
+					item: "create:rose_quartz"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F36F435FD95E72A"
+			optional: true
+			rewards: [
+				{
+					id: "2CC76303CEA9ED4B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F21EC6F7441B69D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "55D1CF906205ACEF"
+					item: "create:sturdy_sheet"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F298D8677283543"
+			optional: true
+			rewards: [
+				{
+					id: "17C7735CDC83D273"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "78B5BCE12A01B9A6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5A99CD36A435050A"
+					item: "create:brass_sheet"
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6907B9162154EFF7"
+			optional: true
+			rewards: [
+				{
+					id: "7BC10D06D52A625C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "10624F10164CC01B"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5E8A95F7198C5980"
+					item: "create:golden_sheet"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17F7BE12FE86FB81"
+			optional: true
+			rewards: [
+				{
+					id: "1E211D5352E31022"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "61199414943C2BF5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DEE933728550AA8"
+					item: "create:powdered_obsidian"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "38146367E36AB939"
+			optional: true
+			rewards: [
+				{
+					id: "46E909EA64B80F57"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7764EE5037B632D1"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1E11E167CB2ADC4D"
+					item: "create:sand_paper"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1FE038EDCF7EA109"
+			optional: true
+			rewards: [
+				{
+					id: "120B8D2F4D269F7D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EBE31C09D8DCC8C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1CEAF79F758A91E4"
+					item: "create:red_sand_paper"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3A56E11BF191C327"
+			optional: true
+			rewards: [
+				{
+					id: "18BB834C71DBF098"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "774EBB00A988ACD2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11189F2AA7A043B5"
+					item: "create:transmitter"
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 12.4d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "121527031C9AFB7C"
+			optional: true
+			rewards: [
+				{
+					id: "668772B5FBA59FAD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19F9873F564B1CA3"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10BC2C506E3732C0"
+					item: "create:crafter_slot_cover"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "79447E3FAE2559C5"
+			optional: true
+			rewards: [
+				{
+					id: "53D4E2DB7A84B52D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6CD7FA99E22F2579"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3D5F8130C5CD98E7"
+					item: "create:minecart_coupling"
+					type: "item"
+				}
+			]
+			x: 2.65d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17A92B8A6A28C3D2"
+			optional: true
+			rewards: [
+				{
+					id: "3B096E3A92880E36"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15B0AA965B990529"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D56D30687B61CC8"
+					item: "create:package_filter"
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "15EDAEFDB609A98A"
+			optional: true
+			rewards: [
+				{
+					id: "17F3D05D0ED19BF3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EA65A94A0E98B69"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11ADBE29E6B754E4"
+					item: "create:tree_fertilizer"
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: 13.45d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.x_outils.f}"
+			]
+			id: "3D5083493B2DD4A0"
+			rewards: [
+				{
+					id: "1143C34C40FC374D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "150F147BE3FF956F"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E898B0CA805C768"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "57AEEA0482FD7715"
+					item: "create:linked_controller"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.x_outils.title}"
+			x: 1.6d
+			y: 15.675d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D1DE177FC614A63"
+			optional: true
+			rewards: [
+				{
+					id: "1AE15B49EB847C02"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "67406C02D7DB3548"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1386C50BE1635C0D"
+					item: "create:crafting_blueprint"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 15.15d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A4B1C56F49E37E9"
+			optional: true
+			rewards: [
+				{
+					id: "2B95B7233C925A82"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3539CCB443D153C5"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18B35B51A9C49BFB"
+					item: "create:empty_schematic"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 15.15d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1EA4E86F7A991296"
+			optional: true
+			rewards: [
+				{
+					id: "11C20A45F20E6227"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "516BC5F96AADCAEF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "39F07553732E3936"
+					item: "create:cardboard"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 15.15d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B0650143C7251AF"
+			optional: true
+			rewards: [
+				{
+					id: "1197D17CDC2E6B23"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BC24E9C880782E9"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5B20B95ED9C5EAE5"
+					item: "create:cardboard_sword"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 15.15d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "69447D57C04E90F6"
+			optional: true
+			rewards: [
+				{
+					id: "4DDA01CB7C078B94"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "16A36A261BBF6C4A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A652EDFBCDC8803"
+					item: "create:netherite_diving_helmet"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1BF3C78B2A4BC532"
+			optional: true
+			rewards: [
+				{
+					id: "15F8516DC309EED7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18F5DFEB8638B69D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17F13990943BFE0C"
+					item: "create:netherite_diving_boots"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1818B8C8B0058D2A"
+			optional: true
+			rewards: [
+				{
+					id: "57DC126B91F51A12"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D8E459703706563"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18984ECFDCDF7E72"
+					item: "create:copper_diving_boots"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"350516D3F4BCAFC1"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.x_gouter.f}"
+			]
+			id: "703AA87A516317A2"
+			rewards: [
+				{
+					id: "1807A4283C04B6EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "730730F5BA59A86A"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AC6A43E51DFFCAC"
+					table_id: 2027003500287643250L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "113410D9EF41F3AC"
+					item: "create:builders_tea"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.x_gouter.title}"
+			x: 1.6d
+			y: 21.7d
+		}
+		{
+			dependencies: [
+				"703AA87A516317A2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CF3A5FF79869053"
+			optional: true
+			rewards: [
+				{
+					id: "11C2088584C3CE87"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1205F8092E6AB47A"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4D87DDF8BF3D5AA2"
+					item: "create:bar_of_chocolate"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 21.7d
+		}
+		{
+			dependencies: [
+				"703AA87A516317A2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14C504DF808C9E03"
+			optional: true
+			rewards: [
+				{
+					id: "1CEDBE0E5AEC42AE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BCA57E75B5C3599"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1ED1DE78956E203C"
+					item: "create:sweet_roll"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 21.7d
+		}
+		{
+			dependencies: [
+				"703AA87A516317A2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17F0DDD4124B9B42"
+			optional: true
+			rewards: [
+				{
+					id: "194AE5EF71F535ED"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1F98B35421B9E84D"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13F1891835067028"
+					item: "create:chocolate_glazed_berries"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 21.7d
+		}
+		{
+			dependencies: [
+				"703AA87A516317A2"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "108DF322B91D5820"
+			optional: true
+			rewards: [
+				{
+					id: "362CE4186AB6DB55"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14E52855666DB11A"
+					table_id: 1905331410261077795L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "57EEC298D79E9E70"
+					item: "create:honeyed_apple"
+					type: "item"
+				}
+			]
+			x: 6.35d
+			y: 21.7d
+		}
+		{
+			dependencies: [
+				"3D5083493B2DD4A0"
+			]
+			description: [
+				"{eternalcraft.q.engrenages.x_addition.f}"
+			]
+			id: "43957C473E9894C6"
+			rewards: [
+				{
+					id: "3329D082353334C7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2FCA6E908A833497"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34F9A5C447955D08"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "13C1645054D187F2"
+					item: "createaddition:capacitor"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.engrenages.x_addition.title}"
+			x: 3.2d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17E6156241E5E46F"
+			optional: true
+			rewards: [
+				{
+					id: "1DB9A6349448805F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1CCEB8F54BAD5780"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "10E173F0B96CFC4A"
+					item: "createaddition:copper_wire"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CC071EAD9FCA0ED"
+			optional: true
+			rewards: [
+				{
+					id: "11D0A8E8DDA1561A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18AD2F92554D6463"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3EE5D515B10E2591"
+					item: "createaddition:iron_wire"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6A5EC3202CFE65AC"
+			optional: true
+			rewards: [
+				{
+					id: "531DB314F24ADACA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1135FDA7B907FE40"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1954BE308B3211D9"
+					item: "createaddition:gold_wire"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "72C77164A9ACA43D"
+			optional: true
+			rewards: [
+				{
+					id: "4EBBCAF408F4F1CC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "754A0A7E83B4D00F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1938FB1AE212A8F2"
+					item: "createaddition:electrum_wire"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "197D4ADB64082D04"
+			optional: true
+			rewards: [
+				{
+					id: "1F71BBB2A866D1A8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "162FC1A34D24D5CF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "397F38DAB3A56B4A"
+					item: "createaddition:spool"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3DE415282E996690"
+			optional: true
+			rewards: [
+				{
+					id: "2EEA7DD9739A8EB8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "70C8F504DA273212"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "17CAF868C431FFA3"
+					item: "createaddition:gold_spool"
+					type: "item"
+				}
+			]
+			x: 10.05d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "6240D40B957F3C07"
+			optional: true
+			rewards: [
+				{
+					id: "584D1726CEE00CA6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "27A1A759867BA556"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "12256FD3C4B983D7"
+					item: "createaddition:electrum_spool"
+					type: "item"
+				}
+			]
+			x: 11.1d
+			y: 17.9d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4086621FCDCBBF52"
+			optional: true
+			rewards: [
+				{
+					id: "403323EDC3D13179"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "658F260D0C7687B7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "52E9141A912B47F3"
+					item: "createaddition:festive_spool"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16AE8FD6BB1F985E"
+			optional: true
+			rewards: [
+				{
+					id: "1DEC0C0B3492F5D0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "140A45962D9E5443"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13ECF69A88A54933"
+					item: "createaddition:electrum_ingot"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "11B8AE1E992D0CD0"
+			optional: true
+			rewards: [
+				{
+					id: "120E9F264B715D14"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4175BEA23D545373"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C29F3DDDD66C8BE"
+					item: "createaddition:electrum_sheet"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "628C936E884F2315"
+			optional: true
+			rewards: [
+				{
+					id: "5429C8D0FA8C4261"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14268B0B80BCFA5F"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1A8C43A3A9048E09"
+					item: "createaddition:electrum_rod"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E57F66A15920495"
+			optional: true
+			rewards: [
+				{
+					id: "1B3FDF825BE9853C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "105E4851BD032C7C"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B56C19839F2EA2B"
+					item: "createaddition:electrum_amulet"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12F64DC8D3577F9C"
+			optional: true
+			rewards: [
+				{
+					id: "1BE37349B683EDF4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4E6D6755F77C9F47"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1667C06B2C313BEB"
+					item: "createaddition:copper_rod"
+					type: "item"
+				}
+			]
+			x: 10.05d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "124E9C96842F48B4"
+			optional: true
+			rewards: [
+				{
+					id: "1BB0E11582FE6217"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1403208FF8F11FB0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C85CE50A503C8FC"
+					item: "createaddition:iron_rod"
+					type: "item"
+				}
+			]
+			x: 11.1d
+			y: 18.95d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17F4065FF539C6FA"
+			optional: true
+			rewards: [
+				{
+					id: "1A42D54B756BC00E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BBC39E239814102"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "61D2DC15159A5A18"
+					item: "createaddition:gold_rod"
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "17D7805389D41BB2"
+			optional: true
+			rewards: [
+				{
+					id: "3B252314EEBAD84B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "63E21E2A3DAE0406"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1AD168AC02289371"
+					item: "createaddition:brass_rod"
+					type: "item"
+				}
+			]
+			x: 5.85d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "215F0E792A2887E2"
+			optional: true
+			rewards: [
+				{
+					id: "126F9116A5DD6E36"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15C76A76F63C28F7"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5AE60DBE394EB9E2"
+					item: "createaddition:diamond_grit_sandpaper"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "536A754F940D0860"
+			optional: true
+			rewards: [
+				{
+					id: "13B6740FE9654374"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "76F821E5EFB91764"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5236EB417372D7E9"
+					item: "createaddition:biomass"
+					type: "item"
+				}
+			]
+			x: 7.95d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"43957C473E9894C6"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "349381302A4666BD"
+			optional: true
+			rewards: [
+				{
+					id: "7ACD1A2E95A3CFE5"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15600CB84F98B605"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "154AEE4A951CB984"
+					item: "createaddition:biomass_pellet"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 20.0d
 		}
 	]
 	subtitle: [

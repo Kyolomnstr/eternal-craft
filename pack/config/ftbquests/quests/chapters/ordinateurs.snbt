@@ -72,6 +72,17 @@
 			x: 23.5d
 			y: 2.725d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.ordinateurs.sec6}"
+			]
+			image: "eternalcraft:textures/quests/soleil_7.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 8.25d
+		}
 	]
 	order_index: 3
 	quest_links: [ ]
@@ -1079,6 +1090,211 @@
 			title: "{eternalcraft.q.ordinateurs.noyau_end.title}"
 			x: 26.55d
 			y: 3.65d
+		}
+		{
+			description: [
+				"{eternalcraft.q.ordinateurs.x_archives.f}"
+			]
+			id: "1AAAC4BDBD078A18"
+			rewards: [
+				{
+					id: "1EFC18D0FE3C745D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "16495F8B09DDA219"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "577DB2177D8E8A78"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "32EABD0D364C1599"
+					item: "computercraft:printed_pages"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.x_archives.title}"
+			x: 0.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1AAAC4BDBD078A18"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B052BF63CFF4706"
+			optional: true
+			rewards: [
+				{
+					id: "24EBEE72BA4A93C4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1BECB21C4BD6D590"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "190F4B3B31535983"
+					item: "computercraft:printed_book"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1AAAC4BDBD078A18"
+			]
+			description: [
+				"{eternalcraft.q.ordinateurs.x_coeurs.f}"
+			]
+			id: "19488CB305397136"
+			rewards: [
+				{
+					id: "1A08892C0B9717B6"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1056081E9955F831"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10AE42691735648A"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "108E7466E560FACF"
+					item: "advancedperipherals:computer_tool"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.ordinateurs.x_coeurs.title}"
+			x: 1.6d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"19488CB305397136"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "63D5A0613C1C4CE1"
+			optional: true
+			rewards: [
+				{
+					id: "7F5FB14499F6E8B3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "394CEC320AB6873E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1BEF44A43E251543"
+					item: "advancedperipherals:overpowered_weak_automata_core"
+					type: "item"
+				}
+			]
+			x: 3.2d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"19488CB305397136"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19B6D6E194987A4F"
+			optional: true
+			rewards: [
+				{
+					id: "62649FCFBD7064DA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1AC8CC9AE0001440"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "13FF7B47A6D418FA"
+					item: "advancedperipherals:overpowered_end_automata_core"
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 9.95d
+		}
+		{
+			dependencies: [
+				"19488CB305397136"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1831BF50377C83E1"
+			optional: true
+			rewards: [
+				{
+					id: "602150C2F9729714"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "13CD5F6D997FB1CB"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16E5438C2F3346DC"
+					item: "advancedperipherals:overpowered_husbandry_automata_core"
+					type: "item"
+				}
+			]
+			x: 5.3d
+			y: 9.95d
 		}
 	]
 	subtitle: [

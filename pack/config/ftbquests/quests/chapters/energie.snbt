@@ -50,6 +50,17 @@
 			x: -1.45d
 			y: 13.5d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.energie.sec4}"
+			]
+			image: "eternalcraft:textures/quests/soleil_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 7.7d
+			y: 13.5d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -1302,6 +1313,1048 @@
 			title: "{eternalcraft.q.energie.reseau_flux.title}"
 			x: 6.4d
 			y: 12.7d
+		}
+		{
+			description: [
+				"{eternalcraft.q.energie.x_batteries.f}"
+			]
+			id: "1B69D2E61BEC8154"
+			rewards: [
+				{
+					id: "3B656C38B72B55E7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1DB83C8267AE94F2"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58B609903046971D"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "785FB6ADFF2C0F16"
+					item: "powah:battery_starter"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.x_batteries.title}"
+			x: 9.15d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4BAED61CAE0C0F99"
+			optional: true
+			rewards: [
+				{
+					id: "7E171820DDD1051B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19D710D4E3F55571"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "23E703F85E937040"
+					item: "powah:battery_basic"
+					type: "item"
+				}
+			]
+			x: 10.75d
+			y: 12.975d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7277E165E25F90BB"
+			optional: true
+			rewards: [
+				{
+					id: "187041151FB2C1AC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11BEBE6040D2ACD4"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2734C08010946736"
+					item: "powah:battery_hardened"
+					type: "item"
+				}
+			]
+			x: 11.8d
+			y: 12.975d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A17A5BE5468B838"
+			optional: true
+			rewards: [
+				{
+					id: "14EC7BD157DA90CB"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "165D462FB9989625"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1517A63FA61896ED"
+					item: "powah:battery_blazing"
+					type: "item"
+				}
+			]
+			x: 12.85d
+			y: 12.975d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "246B82ED887B6412"
+			optional: true
+			rewards: [
+				{
+					id: "19F9D7239807DD6E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1284F4ADBC445FA0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "120E6BD3DAD08D70"
+					item: "powah:battery_niotic"
+					type: "item"
+				}
+			]
+			x: 13.9d
+			y: 12.975d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2D175E1A2620C81C"
+			optional: true
+			rewards: [
+				{
+					id: "43D8ABD7318D0D5D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "607395515E8B9B71"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14A36A92D70BE0CD"
+					item: "powah:battery_spirited"
+					type: "item"
+				}
+			]
+			x: 10.75d
+			y: 14.025d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "187B6CE3AD1363E5"
+			optional: true
+			rewards: [
+				{
+					id: "1C9DF35D056D1AD4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "189DC492742A09DC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11342289A8973F71"
+					item: "powah:battery_nitro"
+					type: "item"
+				}
+			]
+			x: 11.8d
+			y: 14.025d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			description: [
+				"{eternalcraft.q.energie.x_condensateurs.f}"
+			]
+			id: "151CF6BB49F67BCA"
+			rewards: [
+				{
+					id: "14E48D9E54DEB74D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "11A3E3F3148C44D9"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11914484F5272C2F"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "10F53C1DA7D561C0"
+					item: "powah:capacitor_basic_tiny"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.x_condensateurs.title}"
+			x: 10.75d
+			y: 16.775d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1DF414F8A243F8ED"
+			optional: true
+			rewards: [
+				{
+					id: "1659E392F2FCB182"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1D406F34477CE209"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6CADBC0F40F6435A"
+					item: "powah:capacitor_basic"
+					type: "item"
+				}
+			]
+			x: 12.35d
+			y: 15.725d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "73490807BDF0B270"
+			optional: true
+			rewards: [
+				{
+					id: "54A470B199D462CD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4B33DB953D9F1AFF"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "218BCD3C356E5EB1"
+					item: "powah:capacitor_basic_large"
+					type: "item"
+				}
+			]
+			x: 13.4d
+			y: 15.725d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1285F4DD7125A960"
+			optional: true
+			rewards: [
+				{
+					id: "1BCE6B72ADD5BB5A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "146CEE97EB0726B6"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "7C1EBE4C30031790"
+					item: "powah:capacitor_hardened"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 15.725d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "335D7940A13159EB"
+			optional: true
+			rewards: [
+				{
+					id: "11DDD7E484307DCC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15FB5BA36C539687"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "16C90AD772E7924A"
+					item: "powah:capacitor_blazing"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 15.725d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "7A72FBBF3DB33BEA"
+			optional: true
+			rewards: [
+				{
+					id: "7176EA38086D4503"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "56A2FB9B9FE249B0"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1994C00C35ED319A"
+					item: "powah:capacitor_niotic"
+					type: "item"
+				}
+			]
+			x: 16.55d
+			y: 15.725d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "161BD7D02CC086EC"
+			optional: true
+			rewards: [
+				{
+					id: "4BA24ABA060125CD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3D1B159CA753CC1D"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3CE2DA41F021CEED"
+					item: "powah:capacitor_spirited"
+					type: "item"
+				}
+			]
+			x: 12.35d
+			y: 16.775d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D2DEF1242EAE564"
+			optional: true
+			rewards: [
+				{
+					id: "73E502A9B2EC4D7D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3516ACE2FE1046F2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "4356F6B9D81AAAE7"
+					item: "powah:capacitor_nitro"
+					type: "item"
+				}
+			]
+			x: 13.4d
+			y: 16.775d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "62D724955D56A605"
+			optional: true
+			rewards: [
+				{
+					id: "1230AEA35415C95B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A6B02BDBAD18F49"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "44721A092ADF6EE8"
+					item: "powah:dielectric_rod"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 16.775d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "53BA99ECC66A0A03"
+			optional: true
+			rewards: [
+				{
+					id: "2F5CE1D9ADA8F8D2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4B3ACE5350B85F34"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DA1CD1D391AC22B"
+					item: "powah:dielectric_casing"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 16.775d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F97218D7B5FACCF"
+			optional: true
+			rewards: [
+				{
+					id: "142145C957A742A4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "5CA0C948917E8778"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F512202B49C4CAC"
+					item: "powah:photoelectric_pane"
+					type: "item"
+				}
+			]
+			x: 16.55d
+			y: 16.775d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AD51DC796320D35"
+			optional: true
+			rewards: [
+				{
+					id: "5761990153DB0A28"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1021E43748A66065"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "105E7A8B83AFF4E5"
+					item: "powah:thermoelectric_plate"
+					type: "item"
+				}
+			]
+			x: 12.35d
+			y: 17.825d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			description: [
+				"{eternalcraft.q.energie.x_perles.f}"
+			]
+			id: "1A8BCB6114E4822B"
+			rewards: [
+				{
+					id: "62FC35D771E5464E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "119047DA853B6434"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1810622A336885F9"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			tasks: [
+				{
+					id: "18105551759865F5"
+					item: "powah:wrench"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.x_perles.title}"
+			x: 10.75d
+			y: 22.275d
+		}
+		{
+			dependencies: [
+				"1A8BCB6114E4822B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "193DE9427B1956EE"
+			optional: true
+			rewards: [
+				{
+					id: "1F7D05157FE07620"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1383B6904B8E2993"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "41C143753B369D5D"
+					item: "powah:aerial_pearl"
+					type: "item"
+				}
+			]
+			x: 12.35d
+			y: 22.275d
+		}
+		{
+			dependencies: [
+				"1A8BCB6114E4822B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1CC51CF30FE22176"
+			optional: true
+			rewards: [
+				{
+					id: "6F48E174402F5BB7"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "10D27ED2AD055A73"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "3A56E646F8D0C336"
+					item: "powah:blank_card"
+					type: "item"
+				}
+			]
+			x: 13.4d
+			y: 22.275d
+		}
+		{
+			dependencies: [
+				"1A8BCB6114E4822B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1D3F3CB2B3EA33D3"
+			optional: true
+			rewards: [
+				{
+					id: "19D824C20ABB8675"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11F4E484D517ABCC"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D537645F7D013C5"
+					item: "powah:binding_card"
+					type: "item"
+				}
+			]
+			x: 14.45d
+			y: 22.275d
+		}
+		{
+			dependencies: [
+				"1A8BCB6114E4822B"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "171159F40B86A457"
+			optional: true
+			rewards: [
+				{
+					id: "196D5F89826A3EFA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15214E8F4BEA8BFD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1221FC5ED6C730DF"
+					item: "powah:charged_snowball"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 22.275d
+		}
+		{
+			dependencies: [
+				"151CF6BB49F67BCA"
+			]
+			description: [
+				"{eternalcraft.q.energie.x_bigreactors.f}"
+			]
+			id: "1DFFDC51FCD17406"
+			rewards: [
+				{
+					id: "179BE1E6014CE85E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2A2304591C7A723C"
+					table_id: 2015607439924234350L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AD55ECD3A44C576"
+					table_id: 1472178909972197074L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1079ECE6BF0FE0F2"
+					item: "bigreactors:magentite_ingot"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.x_bigreactors.title}"
+			x: 12.35d
+			y: 20.05d
+		}
+		{
+			dependencies: [
+				"1DFFDC51FCD17406"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4C664E8F7C046324"
+			optional: true
+			rewards: [
+				{
+					id: "149D7FDB235E9934"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FEC8EBD75FF4BB7"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1955AA03F0DCE3F0"
+					item: "bigreactors:ridiculite_ingot"
+					type: "item"
+				}
+			]
+			x: 13.95d
+			y: 19.525d
+		}
+		{
+			dependencies: [
+				"1DFFDC51FCD17406"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "12F1BC94775836B4"
+			optional: true
+			rewards: [
+				{
+					id: "1187DB0F396EAEED"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6441BCB08113CA87"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2E6F663FB9899873"
+					item: "bigreactors:inanite_ingot"
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 19.525d
+		}
+		{
+			dependencies: [
+				"1DFFDC51FCD17406"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "183D0E5C78EA643E"
+			optional: true
+			rewards: [
+				{
+					id: "1090A0CE5C1385AF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "17F6A8ECD975D4EF"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B80E1D7C5E566A2"
+					item: "bigreactors:insanite_ingot"
+					type: "item"
+				}
+			]
+			x: 16.05d
+			y: 19.525d
+		}
+		{
+			dependencies: [
+				"1DFFDC51FCD17406"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1A569DDD9CE3B325"
+			optional: true
+			rewards: [
+				{
+					id: "2E504ADCDC5B6AED"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "185D144DE186EE4E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5D4E92338FDEDBC8"
+					item: "bigreactors:anglesite_crystal"
+					type: "item"
+				}
+			]
+			x: 17.1d
+			y: 19.525d
+		}
+		{
+			dependencies: [
+				"1DFFDC51FCD17406"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "59A41D13020AA36B"
+			optional: true
+			rewards: [
+				{
+					id: "14E62A7BACEA8398"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1C35D7EA27DA2B7C"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F64702429A3DA6E"
+					item: "bigreactors:benitoite_crystal"
+					type: "item"
+				}
+			]
+			x: 13.95d
+			y: 20.575d
+		}
+		{
+			dependencies: [
+				"1DFFDC51FCD17406"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4A315A194C27DFB1"
+			optional: true
+			rewards: [
+				{
+					id: "14FE1C1C03845073"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "121325D229877A7E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "188C8683C52FEDA1"
+					item: "bigreactors:energycore"
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 20.575d
 		}
 	]
 	subtitle: [

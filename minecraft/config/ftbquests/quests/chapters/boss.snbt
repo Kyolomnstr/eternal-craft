@@ -50,6 +50,72 @@
 			x: 19.6d
 			y: 1.05d
 		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.boss.sec4}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 27.15d
+			y: 1.05d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.boss.sec5}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_6.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.45d
+			y: 29.805d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.boss.sec6}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_7.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 1.3d
+			y: 29.805d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.boss.sec7}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_8.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 4.05d
+			y: 29.805d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.boss.sec8}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_9.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 6.8d
+			y: 29.805d
+		}
+		{
+			height: 1.1d
+			hover: [
+				"{eternalcraft.ch.boss.sec9}"
+			]
+			image: "eternalcraft:textures/quests/equinoxe_10.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 9.55d
+			y: 29.805d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -1121,6 +1187,2195 @@
 			title: "{eternalcraft.q.boss.legende.title}"
 			x: 25.85d
 			y: 2.1d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_gob.f}"
+				""
+				"{eternalcraft.q.boss.t_gob.i}"
+			]
+			id: "1F82C7D541C55B0E"
+			optional: true
+			rewards: [
+				{
+					id: "16CAB58D93924C71"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "123D959502FBCB74"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "191A2DDBFC8BA574"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:gob"
+					icon: "terramity:gobs_claymore"
+					id: "1206AB1BC3FEED46"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_gob.title}"
+			x: 28.6d
+			y: 1.05d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_super.f}"
+				""
+				"{eternalcraft.q.boss.t_super.i}"
+			]
+			id: "1A13F121CB236D7B"
+			optional: true
+			rewards: [
+				{
+					id: "1B38F450DD84D0FC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C2783B4D9B87258"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "111F7EF809B7E8A8"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:super_sniffer"
+					icon: "terramity:super_sniffers_pelt"
+					id: "16D5CC98BD0F4A09"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_super.title}"
+			x: 28.6d
+			y: 3.355d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_gardien.f}"
+				""
+				"{eternalcraft.q.boss.t_gardien.i}"
+			]
+			id: "19DE190CF795FAF5"
+			optional: true
+			rewards: [
+				{
+					id: "641B57EB42DCDB32"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3C96C428706DB9E2"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DD3E4511B308C26"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:trial_guardian"
+					icon: "terramity:perish_staff"
+					id: "47FBE383FE19CD24"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_gardien.title}"
+			x: 28.6d
+			y: 5.66d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_merlin.f}"
+				""
+				"{eternalcraft.q.boss.t_merlin.i}"
+			]
+			id: "1F4D798E7F5F83A8"
+			optional: true
+			rewards: [
+				{
+					id: "18BA9A7AD48111C2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C44EF485A4491CA"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12ABD44F0CBE3D9E"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:enchanter_merlin"
+					icon: "terramity:occult_fabric"
+					id: "17EB56606FCC374C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_merlin.title}"
+			x: 28.6d
+			y: 7.965d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_circe.f}"
+				""
+				"{eternalcraft.q.boss.t_circe.i}"
+			]
+			id: "6BF2EA0AC89D8525"
+			optional: true
+			rewards: [
+				{
+					id: "132748BB916172FA"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "575DD2797CD41582"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "139477D5266D4A6D"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:sorceress_circe"
+					icon: "terramity:conjuror_helmet"
+					id: "1D619FF6D4E9F43B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_circe.title}"
+			x: 28.6d
+			y: 10.27d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_gundalf.f}"
+				""
+				"{eternalcraft.q.boss.t_gundalf.i}"
+			]
+			id: "23D83615B5418AAA"
+			optional: true
+			rewards: [
+				{
+					id: "1D52B8A3D93BC2DD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3746BA2A0A84AD8F"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C18EA6CE4AAD7E1"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:gundalf"
+					icon: "terramity:gundalfs_hat_helmet"
+					id: "17518888E228CCCE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_gundalf.title}"
+			x: 28.6d
+			y: 12.575d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_virtue.f}"
+				""
+				"{eternalcraft.q.boss.t_virtue.i}"
+			]
+			id: "1050A496560F50E4"
+			optional: true
+			rewards: [
+				{
+					id: "1D96CF1D9286E9B1"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "28FB082F8C869AB7"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46A3FF0FFFF098E2"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "terramity:virtue"
+					icon: "terramity:archangel_halo"
+					id: "2A4AA7D846114689"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_virtue.title}"
+			x: 28.6d
+			y: 14.88d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_ultra.f}"
+				""
+				"{eternalcraft.q.boss.t_ultra.i}"
+			]
+			id: "14DE3E851D4C0E5A"
+			optional: true
+			rewards: [
+				{
+					id: "1C0B041A7998B5AB"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1F68472C8A21491F"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55F96A1A81909F9C"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "terramity:ultra_sniffer"
+					icon: "terramity:ultra_sniffers_pelt"
+					id: "1C0A71536197D784"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_ultra.title}"
+			x: 28.6d
+			y: 17.435d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_gatmancer.f}"
+				""
+				"{eternalcraft.q.boss.t_gatmancer.i}"
+			]
+			id: "3ECBF7CB092D3A4D"
+			optional: true
+			rewards: [
+				{
+					id: "4B3DB070AE9610FF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6CA20BB10C6B0427"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:gatmancer"
+					icon: "terramity:requiem"
+					id: "371D71B289812F3D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_gatmancer.title}"
+			x: 28.6d
+			y: 19.865d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_colosses.f}"
+			]
+			id: "3844BF9C0E8E95B0"
+			optional: true
+			rewards: [
+				{
+					id: "14A7C14274B50A94"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6344F8153DF48790"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:duskrok"
+					icon: "terramity:duskrok_greatsword"
+					id: "4672CF44FB35FD85"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_colosses.title}"
+			x: 28.6d
+			y: 21.92d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_hellrok.f}"
+			]
+			id: "1C34486B988AEA01"
+			optional: true
+			rewards: [
+				{
+					id: "646E24E541347CE6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5F493BAB1101C574"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:hellrok"
+					icon: "terramity:hellrok_gigaton_hammer"
+					id: "49535223DBC914FB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_hellrok.title}"
+			x: 28.6d
+			y: 23.975d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.t_uvogre.f}"
+			]
+			id: "1236ABA4ECF6FD8E"
+			optional: true
+			rewards: [
+				{
+					id: "6B5A74E732DA3FC4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1013ED894F14ADC4"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "terramity:uvogre"
+					icon: "terramity:accursed_soul"
+					id: "169A855983132F33"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.t_uvogre.title}"
+			x: 28.6d
+			y: 26.03d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.gaia.f}"
+				""
+				"{eternalcraft.q.boss.gaia.i}"
+			]
+			id: "50CD95C7A6382AC8"
+			optional: true
+			rewards: [
+				{
+					id: "1964FEFA5064E083"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "321878BC239F01B4"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4AF22D615430486C"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "botania:doppleganger"
+					icon: "botania:life_essence"
+					id: "6323A5BD07E6CE3A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.gaia.title}"
+			x: 0.0d
+			y: 29.805d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.chimere.f}"
+				""
+				"{eternalcraft.q.boss.chimere.i}"
+			]
+			id: "5A81AF60FEF6EE1D"
+			optional: true
+			rewards: [
+				{
+					id: "7C6971ABA91A9ADD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "27D480CEC67AED53"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14F8EACEF7CF05D2"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "ars_nouveau:wilden_boss"
+					icon: "ars_nouveau:wilden_tribute"
+					id: "18F0B93BD25CCC90"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.chimere.title}"
+			x: 0.0d
+			y: 32.11d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.prestidigitateur.f}"
+				""
+				"{eternalcraft.q.boss.prestidigitateur.i}"
+			]
+			id: "1348F14463EA2162"
+			optional: true
+			rewards: [
+				{
+					id: "44ED1A8195B84586"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "416F3E633192B8A7"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "conjurer_illager:conjurer"
+					icon: "conjurer_illager:conjurer_hat"
+					id: "1E1D907D2F0661AD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.prestidigitateur.title}"
+			x: 0.0d
+			y: 34.29d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_lit.f}"
+			]
+			id: "14F083A964BDEDF4"
+			optional: true
+			rewards: [
+				{
+					id: "21DA75204B0A4F62"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "75A7B4672FDFBED2"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:walking_bed"
+					icon: "sons_of_sins:puppet_of_strife"
+					id: "1735A351EC0BD69B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_lit.title}"
+			x: 2.75d
+			y: 29.805d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_wistiver.f}"
+			]
+			id: "1768870D86EED549"
+			optional: true
+			rewards: [
+				{
+					id: "159E51932896CCBD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3332F7E3D88A49CE"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:wistiver"
+					icon: "sons_of_sins:wistivers_jaws"
+					id: "18C1FC3A71692F1C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_wistiver.title}"
+			x: 2.75d
+			y: 31.86d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_boucher.f}"
+			]
+			id: "199C3560ED21BF03"
+			optional: true
+			rewards: [
+				{
+					id: "3A2B0CB485D3812C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2D551345697E865E"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:butcher"
+					icon: "sons_of_sins:butcher_cleaver"
+					id: "15A1583F8FEBFA56"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_boucher.title}"
+			x: 2.75d
+			y: 33.915d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_kelvin.f}"
+			]
+			id: "3CAB82AF6BEE60C5"
+			optional: true
+			rewards: [
+				{
+					id: "21D535E581069BFD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1B4F8B7C61D097CA"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:kelvin"
+					icon: "sons_of_sins:ether_engine"
+					id: "5CC8C41F77A70853"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_kelvin.title}"
+			x: 2.75d
+			y: 35.97d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_blud.f}"
+			]
+			id: "586D1921961F46FE"
+			optional: true
+			rewards: [
+				{
+					id: "1FA9B0D6789F0CB0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1AE209028C1F4C48"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:blud"
+					icon: "sons_of_sins:touch_of_greed"
+					id: "1CFC22E1364BA9A3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_blud.title}"
+			x: 2.75d
+			y: 38.025d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_curse.f}"
+			]
+			id: "1D830BEF3CC9A25E"
+			optional: true
+			rewards: [
+				{
+					id: "74CE3D0E5888EDF6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "105A5969CF61635C"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:curse"
+					icon: "sons_of_sins:cursed_head"
+					id: "3D2D07672060E689"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_curse.title}"
+			x: 2.75d
+			y: 40.08d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.s_prowler.f}"
+			]
+			id: "1F1A5AD70ECC13EB"
+			optional: true
+			rewards: [
+				{
+					id: "1CD3EC1643DB587E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E7EC93175BA31E0"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "sons_of_sins:prowler"
+					icon: "sons_of_sins:hand_of_riot"
+					id: "1B5FB683794C9FF9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.s_prowler.title}"
+			x: 2.75d
+			y: 42.135d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.luxtru.f}"
+				""
+				"{eternalcraft.q.boss.luxtru.i}"
+			]
+			id: "43D26EFF4315E79B"
+			optional: true
+			rewards: [
+				{
+					id: "16ED3F762C714176"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1B793ECE237F5B6E"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "151073F612C2D9F5"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "alexscaves:luxtructosaurus"
+					icon: "alexscaves:extinction_spear"
+					id: "1E44051EB86A5206"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.luxtru.title}"
+			x: 5.5d
+			y: 29.805d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.atlatitan.f}"
+			]
+			id: "1F8A048F833B8543"
+			optional: true
+			rewards: [
+				{
+					id: "134F1A3EEB0CA143"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E85FE59F432F959"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "alexscaves:atlatitan"
+					icon: "alexscaves:heavy_bone"
+					id: "1905FAB9502A1541"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.atlatitan.title}"
+			x: 5.5d
+			y: 32.235d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.forsaken.f}"
+			]
+			id: "119E10A1241EE9AF"
+			optional: true
+			rewards: [
+				{
+					id: "11EA77531A6555E2"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C65CC6AF1B537BA"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16906EE17A8CC7FF"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexscaves:forsaken"
+					icon: "alexscaves:pure_darkness"
+					id: "1AB5AE13B31945BD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.forsaken.title}"
+			x: 5.5d
+			y: 34.415d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.gum_worm.f}"
+				""
+				"{eternalcraft.q.boss.gum_worm.i}"
+			]
+			id: "16D1D4F9B715C230"
+			optional: true
+			rewards: [
+				{
+					id: "4B1A3319A43F0DC6"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4BBB2E2B4CE20D1D"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "alexscaves:gum_worm"
+					icon: "alexscaves:sweet_tooth"
+					id: "13DD586C70A22C2B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.gum_worm.title}"
+			x: 5.5d
+			y: 36.595d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.magnetron.f}"
+			]
+			id: "5D11C40642849DB9"
+			optional: true
+			rewards: [
+				{
+					id: "1D5A3CBC640C2CDF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6249C7BF1FE02384"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "alexscaves:magnetron"
+					icon: "alexscaves:telecore"
+					id: "616FD0C0C44DD2BD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.magnetron.title}"
+			x: 5.5d
+			y: 38.65d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.berserker.f}"
+			]
+			id: "19270BA1430A7BCE"
+			optional: true
+			rewards: [
+				{
+					id: "11B8058E26D19B0F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "421AD05A791B08C6"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "galosphere:berserker"
+					icon: "galosphere:saltbound_tablet"
+					id: "21FD80FBDBA13F18"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.berserker.title}"
+			x: 5.5d
+			y: 40.705d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.oeil_tempete.f}"
+				""
+				"{eternalcraft.q.boss.oeil_tempete.i}"
+			]
+			id: "13B1C90E41B63E9B"
+			optional: true
+			rewards: [
+				{
+					id: "1674EF6974A2CEE3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "69FD5035B1681C56"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "186152F311476EAE"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "13CC414929481F45"
+					item: "deep_aether:brass_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.boss.oeil_tempete.title}"
+			x: 8.25d
+			y: 29.805d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.ver_vide.f}"
+				""
+				"{eternalcraft.q.boss.ver_vide.i}"
+			]
+			id: "126F1CEEBBDE466B"
+			optional: true
+			rewards: [
+				{
+					id: "70D46E9DC429C273"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "6BB8364BEA0DD92F"
+					table_id: 1604414693481900035L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "182F302431C6DE20"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "alexsmobs:void_worm"
+					icon: "alexsmobs:void_worm_eye"
+					id: "6E906B56039F5B25"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.ver_vide.title}"
+			x: 8.25d
+			y: 32.36d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.mosco.f}"
+			]
+			id: "31B722A77CF53767"
+			optional: true
+			rewards: [
+				{
+					id: "7F3231EBCF257E96"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "124AAAE3652D39B1"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "539E0FAB176380B1"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "alexsmobs:warped_mosco"
+					icon: "alexsmobs:hemolymph_sac"
+					id: "5C1E5AC6C025E74F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.mosco.title}"
+			x: 8.25d
+			y: 34.915d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.eetle.f}"
+				""
+				"{eternalcraft.q.boss.eetle.i}"
+			]
+			id: "4A39BC4E239382B6"
+			optional: true
+			rewards: [
+				{
+					id: "168D89E1CD9C64A7"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "27E705B2EA0A210C"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C877D5E24175081"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "endergetic:brood_eetle"
+					icon: "endergetic:eetle_egg"
+					id: "19A39CA6C30AF0FC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.eetle.title}"
+			x: 8.25d
+			y: 37.22d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.thrasher.f}"
+			]
+			id: "1417D871C8B936D1"
+			optional: true
+			rewards: [
+				{
+					id: "12859A12D65DAE83"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "18589AA8B2A58F05"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "upgrade_aquatic:great_thrasher"
+					icon: "upgrade_aquatic:thrasher_tooth"
+					id: "1AD7273B02F4DA0C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.thrasher.title}"
+			x: 8.25d
+			y: 39.4d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.murene.f}"
+			]
+			id: "1FDAFE0AB4B06ACA"
+			optional: true
+			rewards: [
+				{
+					id: "3BEF81F3A70A9B19"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "14F80069EA8371F1"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "aquamirae:eel"
+					icon: "aquamirae:fin"
+					id: "17139AE4CBD4BCDF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{eternalcraft.q.boss.murene.title}"
+			x: 8.25d
+			y: 41.455d
+		}
+		{
+			description: [
+				"{eternalcraft.q.boss.tr_terramity.f}"
+			]
+			id: "1E193EC5D954D572"
+			rewards: [
+				{
+					id: "3534AD985AB5E607"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1CD7EE4D8AEC4ED7"
+					table_id: 5990497685062925435L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1425197808E048C6"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6D793E3B7C73A8C4"
+					item: "terramity:giant_sniffers_hoof"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.boss.tr_terramity.title}"
+			x: 11.0d
+			y: 29.805d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "118036850810B8FF"
+			optional: true
+			rewards: [
+				{
+					id: "1B4A3E8F8A27EBC4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1DF0D26B4B37B3D5"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "5CB8521DE1C318DA"
+					item: "terramity:gobs_gilded_hat_helmet"
+					type: "item"
+				}
+			]
+			x: 12.6d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1F6B735B7030DF17"
+			optional: true
+			rewards: [
+				{
+					id: "3ADBFE6D3957997B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "11EA3210C0A8B080"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1626F0508E0E72C4"
+					item: "terramity:guardian_grimoire"
+					type: "item"
+				}
+			]
+			x: 13.65d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2CFECFAC4E78B083"
+			optional: true
+			rewards: [
+				{
+					id: "1C8C8AC9748E1153"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1B4446310E9DDCD4"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "18680B555312F4D1"
+					item: "terramity:guardians_hand"
+					type: "item"
+				}
+			]
+			x: 14.7d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E266480518182A8"
+			optional: true
+			rewards: [
+				{
+					id: "16270E2546C1F090"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A0FFDB73F72D5D2"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1C97ED42BF9A1077"
+					item: "terramity:energized_core"
+					type: "item"
+				}
+			]
+			x: 15.75d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "67564588C59F9680"
+			optional: true
+			rewards: [
+				{
+					id: "10D951BC580B25D3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1EFE8F0601044A5D"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "63AD16B6E8B1DF9A"
+					item: "terramity:spiteful_soul"
+					type: "item"
+				}
+			]
+			x: 16.8d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "137CFC5E49A25D8F"
+			optional: true
+			rewards: [
+				{
+					id: "106353A932207FCF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "7CBEC03F61BA2B39"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1DB488AA34C9A6B5"
+					item: "terramity:lost_soul"
+					type: "item"
+				}
+			]
+			x: 17.85d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19C089985CD6BCEC"
+			optional: true
+			rewards: [
+				{
+					id: "177B59CAE246BB1F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "16E35799BE61572B"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "79EB74ABEB8B27A4"
+					item: "terramity:fortunes_favor"
+					type: "item"
+				}
+			]
+			x: 18.9d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4E07B6F986332F14"
+			optional: true
+			rewards: [
+				{
+					id: "1D666F8A8D67B0DC"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15E353739219D97A"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1410C9E19F95486E"
+					item: "terramity:malediction_bracelets"
+					type: "item"
+				}
+			]
+			x: 19.95d
+			y: 29.28d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "14474E6503A70F7D"
+			optional: true
+			rewards: [
+				{
+					id: "5496CE6C2C15D1FD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "12DFCF8F07F7B3B4"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "77B1D09E9DDFF2C4"
+					item: "terramity:swag_glasses"
+					type: "item"
+				}
+			]
+			x: 12.6d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1E334C97550DADF6"
+			optional: true
+			rewards: [
+				{
+					id: "1D88D6684DB8C919"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "25061D2CCB177996"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "137308EE4029D95B"
+					item: "terramity:gold_medal"
+					type: "item"
+				}
+			]
+			x: 13.65d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "34270E51F2C13AB4"
+			optional: true
+			rewards: [
+				{
+					id: "27BBD5765DA23457"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6F0B29B6C29B3D96"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B79ED53291BE735"
+					item: "terramity:ultra_sniffer_fur"
+					type: "item"
+				}
+			]
+			x: 14.7d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "159E373E0F02C842"
+			optional: true
+			rewards: [
+				{
+					id: "514A96CCBB2DB834"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1FBE853A1A9A7874"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "6F2C51E5175273DC"
+					item: "terramity:dragon_band"
+					type: "item"
+				}
+			]
+			x: 15.75d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "16D4323369A54841"
+			optional: true
+			rewards: [
+				{
+					id: "4537C7462FAAA0CA"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "19DF424D60455BBC"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "14EA1E6CB7A220A5"
+					item: "terramity:archangel_halo"
+					type: "item"
+				}
+			]
+			x: 16.8d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "193EFFFEEACBFA2C"
+			optional: true
+			rewards: [
+				{
+					id: "158C7416CE68DF64"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "6165E863F6E64333"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "11A059AAF7886C32"
+					item: "terramity:angel_feather"
+					type: "item"
+				}
+			]
+			x: 17.85d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "172C83CC9F6B8F77"
+			optional: true
+			rewards: [
+				{
+					id: "1B835AC5893D7F08"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "147B34B184A8F3FA"
+					table_id: 1732976642887266636L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "19B9513B220EAEA0"
+					item: "terramity:hellrok_gauntlet"
+					type: "item"
+				}
+			]
+			x: 18.9d
+			y: 30.33d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			description: [
+				"{eternalcraft.q.boss.tr_mowzie.f}"
+			]
+			id: "14781FB7AE5E4115"
+			rewards: [
+				{
+					id: "38E88B0A9AB9DF13"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3BB9C49959A2943D"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E9E6F328F8AEC7C"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2244AB7C6735AB81"
+					item: "mowziesmobs:wrought_helmet"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.boss.tr_mowzie.title}"
+			x: 12.6d
+			y: 32.03d
+		}
+		{
+			dependencies: [
+				"14781FB7AE5E4115"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "3FFBC8136DD88A8B"
+			optional: true
+			rewards: [
+				{
+					id: "16EB883BCAF25563"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1A195044E449DA36"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "121EE43A8DE844DA"
+					item: "mowziesmobs:sculptor_staff"
+					type: "item"
+				}
+			]
+			x: 14.2d
+			y: 32.03d
+		}
+		{
+			dependencies: [
+				"14781FB7AE5E4115"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "2C75165274C36A5A"
+			optional: true
+			rewards: [
+				{
+					id: "121BDE94E5B68EC4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "1E293D15EA231653"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "47AFD52806563ABF"
+					item: "mowziesmobs:geomancer_beads"
+					type: "item"
+				}
+			]
+			x: 15.25d
+			y: 32.03d
+		}
+		{
+			dependencies: [
+				"14781FB7AE5E4115"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1AFBBD3FD8E9BE79"
+			optional: true
+			rewards: [
+				{
+					id: "1AD08EC6DE9C09D6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "18050E3BB0137408"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F5CBBFD3B01B100"
+					item: "mowziesmobs:geomancer_robe"
+					type: "item"
+				}
+			]
+			x: 16.3d
+			y: 32.03d
+		}
+		{
+			dependencies: [
+				"14781FB7AE5E4115"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "13713FEC92994EE7"
+			optional: true
+			rewards: [
+				{
+					id: "11D4B8238F6D6D57"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "15F7551B70E5AE75"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1B160F916F14858C"
+					item: "mowziesmobs:geomancer_belt"
+					type: "item"
+				}
+			]
+			x: 17.35d
+			y: 32.03d
+		}
+		{
+			dependencies: [
+				"14781FB7AE5E4115"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B943A3A21DF91F3"
+			optional: true
+			rewards: [
+				{
+					id: "126EFF9A4789CD5E"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "3728501203324225"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "15DA1631074AA90C"
+					item: "mowziesmobs:geomancer_sandals"
+					type: "item"
+				}
+			]
+			x: 18.4d
+			y: 32.03d
+		}
+		{
+			dependencies: [
+				"1E193EC5D954D572"
+			]
+			description: [
+				"{eternalcraft.q.boss.tr_cavernes.f}"
+			]
+			id: "4C530B58F71631DE"
+			rewards: [
+				{
+					id: "1E2D5FD9AF57A3BF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "226468C9342C1C06"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1768847300BAE633"
+					table_id: 1294744185253317399L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "19C300F9EEDEDF84"
+					item: "alexscaves:tectonic_shard"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.boss.tr_cavernes.title}"
+			x: 12.6d
+			y: 33.73d
+		}
+		{
+			dependencies: [
+				"4C530B58F71631DE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "18A2D7F82F379A1A"
+			optional: true
+			rewards: [
+				{
+					id: "7D4716340A1F1AD9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "14337B26EFCCEA68"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "149953436472BB90"
+					item: "alexscaves:telecore"
+					type: "item"
+				}
+			]
+			x: 14.2d
+			y: 33.73d
+		}
+		{
+			dependencies: [
+				"4C530B58F71631DE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "1B6CF1695D002B30"
+			optional: true
+			rewards: [
+				{
+					id: "183AFFAC30CDAD4A"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "61B6D8188969FD99"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "69B8C3F77D7659BB"
+					item: "alexscaves:sweet_tooth"
+					type: "item"
+				}
+			]
+			x: 15.25d
+			y: 33.73d
+		}
+		{
+			dependencies: [
+				"4C530B58F71631DE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "193702B1B928B208"
+			optional: true
+			rewards: [
+				{
+					id: "4A4BB77BB25F9A95"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2A537EC54B1B15B8"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1D6CEE4E8F32D671"
+					item: "alexscaves:heavyweight"
+					type: "item"
+				}
+			]
+			x: 16.3d
+			y: 33.73d
+		}
+		{
+			dependencies: [
+				"4C530B58F71631DE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "4B03A1F210CF4FF4"
+			optional: true
+			rewards: [
+				{
+					id: "14E1354E2A30E76F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4FB189C7D9E48A3B"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "1F2860C9A27442F3"
+					item: "alexscaves:fissile_core"
+					type: "item"
+				}
+			]
+			x: 17.35d
+			y: 33.73d
+		}
+		{
+			dependencies: [
+				"4C530B58F71631DE"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			id: "19A57230A2779653"
+			optional: true
+			rewards: [
+				{
+					id: "1D4BE523AE438847"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "65F3247BB942B0C9"
+					table_id: 1457966508248822882L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			tasks: [
+				{
+					id: "2C9424C8505F15E6"
+					item: "alexscaves:immortal_embryo"
+					type: "item"
+				}
+			]
+			x: 18.4d
+			y: 33.73d
 		}
 	]
 	subtitle: [

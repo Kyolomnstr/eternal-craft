@@ -41,7 +41,7 @@ def biomes(M):
     c.a("passion", "Fruits de la passion et oranges", "Passion Fruit and Oranges", ["atmospheric:passion_fruit", "atmospheric:blood_orange"], "desert", 1,
         "Les fruits de la forêt tropicale.", "Rainforest fruits.", opt=True)
     c.sec("Sous la surface", "Below the Surface")
-    c.a("argent", "L'argent", "Silver", ("galosphere:raw_silver", 8), (), 1,
+    c.a("argent", "L'argent", "Silver", ("immersiveengineering:raw_silver", 8), (), 1,
         "Galosphere : de nouvelles grottes de cristal, et un métal brillant.", "Galosphere: new crystal caves, and a shiny metal.")
     c.a("allurite", "Allurite et lumière", "Allurite and Lumiere", [("galosphere:allurite_shard", 4), ("galosphere:lumiere_shard", 4)], "argent", 1,
         "Deux cristaux, un rose et un doré, dans des grottes qui brillent.", "Two crystals, one pink and one golden, in glowing caves.")

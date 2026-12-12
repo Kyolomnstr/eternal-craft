@@ -358,7 +358,7 @@ def etoiles(M):
         "Les machines d'Ad Astra ont besoin d'énergie. On commence simple.", "Ad Astra machines need power. We start simple.")
     c.a("compresseur", "Le compresseur", "The Compressor", "ad_astra:compressor", "acier", 1,
         "Il fabrique les plaques des fusées.", "It makes the rocket plates.")
-    c.a("plaques", "Plaques et tiges d'acier", "Steel Plates and Rods", [("ad_astra:steel_plate", 8), ("ad_astra:steel_rod", 4)], "compresseur", 1,
+    c.a("plaques", "Plaques et tiges d'acier", "Steel Plates and Rods", [("immersiveengineering:plate_steel", 8), ("ad_astra:steel_rod", 4)], "compresseur", 1,
         "Le squelette d'une fusée.", "The skeleton of a rocket.")
     c.a("etabli", "L'établi de la NASA", "The NASA Workbench", "ad_astra:nasa_workbench", "compresseur", 2,
         "Toutes les fusées naissent ici.", "Every rocket is born here.")

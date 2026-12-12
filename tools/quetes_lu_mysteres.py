@@ -61,25 +61,25 @@ def terramity(M):
     c.a("fees", "La poussière de fée", "Fairy Dust", ("terramity:fairy_dust", 4), (), 1,
         "Les fées volent la nuit, loin des lumières. Leur poussière est magique.|Elles aussi fuient la Mega Torch.",
         "Fairies fly at night, far from the lights. Their dust is magical.|They too avoid the Mega Torch.")
-    c.a("roi_gnome", "Le roi des gnomes", "The Gnome King", M.kill("terramity:royal_gnome", 1, "terramity:belt_of_the_gnome_king"), "gnome", 2,
-        "Le plus riche et le plus rusé des gnomes. Sa ceinture vaut une fortune.",
-        "The richest and cleverest of gnomes. His belt is worth a fortune.")
+    c.a("roi_gnome", "La garde royale", "The Royal Guard", M.kill("terramity:royal_gnome", 1, "terramity:blue_gnome_hat_helmet"), "gnome", 2,
+        "Les gnomes royaux ne quittent jamais leur roi.|On les croise quand Gob se bat : il les appelle à l'aide.",
+        "Royal gnomes never leave their king.|You meet them when Gob fights: he calls them for help.")
     c.a("statue", "La statue de gnome dorée", "The Golden Gnome Statue", "terramity:golden_gnome_statue", "roi_gnome", 1,
-        "Un trophée qui fait sourire tes amis.", "A trophy that makes your friends smile.", opt=True)
+        "Elle dort au milieu de la Cour des gnomes, dans les forêts sombres et les marais.|C'est elle qui réveille Gob : clic droit avec un chapeau de gnome rouge.", "It sleeps in the middle of the Court of Gnomes, in dark forests and swamps.|It is what awakens Gob: right-click it with a red gnome hat.", opt=True)
     c.a("super_renifleur", "Le super renifleur", "The Super Sniffer", M.kill("terramity:super_sniffer", 1, "terramity:super_sniffers_pelt"), "fees", 2,
-        "Un renifleur géant et furieux. Sa fourrure est un trésor.", "A giant, furious sniffer. Its pelt is a treasure.", opt=True)
-    c.a("gob", "Gob", "Gob", M.kill("terramity:gob", 1, "terramity:gobs_claymore"), "roi_gnome", 2,
-        "Un gobelin colossal, armé d'une épée à sa taille.", "A colossal goblin, armed with a sword to match.", opt=True)
-    c.a("gundalf", "Gundalf", "Gundalf", M.kill("terramity:gundalf", 1, "terramity:gundalfs_hat_helmet"), "roi_gnome", 2,
-        "Un sorcier qui préfère les armes à feu aux baguettes.", "A wizard who prefers firearms to wands.", opt=True)
+        "Un renifleur géant et furieux. Sa fourrure est un trésor.|Pour l'invoquer, fais tomber la foudre juste à côté d'un renifleur.", "A giant, furious sniffer. Its pelt is a treasure.|To summon it, strike lightning right next to a sniffer.", opt=True)
+    c.a("gob", "Gob", "Gob", M.kill("terramity:gob", 1, "terramity:gobs_claymore"), "gnome", 2,
+        "Le roi des gnomes, et le premier grand boss de Terramity.|Clic droit sur la statue dorée de la Cour des gnomes avec un chapeau de gnome rouge.", "The King of Gnomes, and Terramity's first great boss.|Right-click the golden statue in the Court of Gnomes with a red gnome hat.", opt=True)
+    c.a("gundalf", "Gundalf", "Gundalf", M.kill("terramity:gundalf", 1, "terramity:gundalfs_hat_helmet"), "gob", 3,
+        "Un sorcier qui préfère les armes à feu aux baguettes.|Il arrive pendant le combat contre Merlin et Circé, dans une Cathédrale chthonienne, sur le toit du Nether.", "A wizard who prefers firearms to wands.|He arrives during the fight against Merlin and Circe, in a Chthonic Cathedral on the Nether roof.", opt=True)
     c.a("duskrok", "Duskrok", "Duskrok", M.kill("terramity:duskrok", 1, "terramity:duskrok_greatsword"), "onyx", 3,
         "Un géant de pierre du crépuscule. Il ne se bat pas, il écrase.", "A dusk stone giant. It doesn't fight, it crushes.")
     c.a("hellrok", "Hellrok", "Hellrok", M.kill("terramity:hellrok", 1, "terramity:hellrok_gigaton_hammer"), "duskrok", 3,
         "Le frère infernal de Duskrok, né dans le Nether.", "Duskrok's infernal brother, born in the Nether.")
     c.a("ultra_renifleur", "L'ultra renifleur", "The Ultra Sniffer", M.kill("terramity:ultra_sniffer", 1, "terramity:ultra_sniffers_pelt"), "super_renifleur", 3,
-        "Si le super renifleur t'a fait peur, celui-ci va te faire rire... jaune.", "If the super sniffer scared you, this one will make you laugh... nervously.", opt=True)
-    c.a("gardien", "Le gardien des épreuves", "The Trial Guardian", M.kill("terramity:trial_guardian"), "hellrok", 3,
-        "Le dernier obstacle avant les métaux légendaires.", "The last obstacle before the legendary metals.", opt=True)
+        "Si le super renifleur t'a fait peur, celui-ci va te faire rire... jaune.|Refais tomber la foudre sur le super renifleur en phase 2, quand il a moins de 10 % de sa vie.", "If the super sniffer scared you, this one will make you laugh... nervously.|Strike the super sniffer with lightning again in phase 2, below 10% health.", opt=True)
+    c.a("gardien", "Le gardien des épreuves", "The Trial Guardian", M.kill("terramity:trial_guardian"), "gob", 3,
+        "Le dernier obstacle avant les métaux légendaires.|Dans une Flèche des épreuves, en plein océan : insère une clé de la flèche dans la serrure.", "The last obstacle before the legendary metals.|In a Trial Spire, out in the ocean: put a spire key in the lock.", opt=True)
     c.sec("Les métaux légendaires", "Legendary Metals")
     c.a("cosmilite", "La cosmilite", "Cosmilite", ("terramity:cosmilite_ingot", 4), "onyx", 2,
         "Un métal tombé du ciel, qui scintille comme les étoiles.", "A metal fallen from the sky, twinkling like the stars.")

@@ -136,9 +136,9 @@ def crepuscule(M):
         "Enchantés dès leur fabrication.", "Enchanted as soon as they're made.")
     c.a("baies_torche", "Les baies-torches", "Torchberries", ("twilightforest:torchberries", 8), (), 1,
         "Des baies lumineuses qui pendent du plafond des grottes.", "Glowing berries hanging from cave ceilings.")
-    c.a("table_desassemblage", "La table de désassemblage", "The Uncrafting Table", "twilightforest:uncrafting_table", "carte_magique", 2,
-        "Elle défait les objets en leurs ingrédients. Et un objet enchanté peut y perdre ses enchantements... ou les garder.",
-        "It takes items apart into their ingredients. An enchanted item may lose its enchantments there... or keep them.")
+    c.a("table_desassemblage", "Le bocal à cigale", "The Cicada Jar", "twilightforest:cicada_jar", "carte_magique", 2,
+        "Une cigale en bocal. Elle chante. Elle chante encore. Elle ne s'arrête jamais.",
+        "A cicada in a jar. It sings. It keeps singing. It never stops.")
     c.sec("La Naga et la Liche", "The Naga and the Lich")
     c.a("ecaille", "Les écailles de Naga", "Naga Scales", ("twilightforest:naga_scale", 6), "carte_magique", 2,
         "La Naga garde la cour au centre de la forêt. Ses écailles font une armure solide.",
