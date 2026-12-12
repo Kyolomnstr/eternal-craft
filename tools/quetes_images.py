@@ -214,8 +214,8 @@ def _silhouette(genre, w, h, y, r, dr, coul):
             for q in (0, math.pi / 3):
                 dr.polygon([(x + s * 0.8 * math.cos(a0 + q + k * 2 * math.pi / 3), yy + s * 0.8 * math.sin(a0 + q + k * 2 * math.pi / 3)) for k in range(3)], outline=coul, width=e)
     elif genre == "planetes":
-        for _ in range(3):
-            x, yy, s = r.uniform(0, w), r.uniform(0.1, 0.5) * h, r.uniform(6, 17) * u
+        for k in (0.24, 0.5, 0.77):  # entre le soleil et la lune
+            x, yy, s = (k + r.uniform(-0.03, 0.03)) * w, r.uniform(0.15, 0.35) * h, r.uniform(6, 14) * u
             dr.ellipse((x - s, yy - s, x + s, yy + s), fill=coul)
             dr.ellipse((x - s * 1.7, yy - s * 0.35, x + s * 1.7, yy + s * 0.35), outline=coul, width=max(1, int(0.9 * u)))
 
@@ -294,7 +294,8 @@ class Images:
             im.save(self.dest / "chapitres" / f"{nom}.png", optimize=True)
 
     def pose(self, c, nom, x, y, w, h, ordre, tourne=0.0, survol=None, image=None):
-        d = {"x": round(x, 3), "y": round(y, 3), "width": round(w, 3), "height": round(h, 3), "rotation": tourne,
+        # dans FTB Quests, une case mesure 1,75 x zoom, mais une image de largeur 1 seulement 1,5 x zoom
+        d = {"x": round(x, 3), "y": round(y, 3), "width": round(w * 7 / 6, 3), "height": round(h * 7 / 6, 3), "rotation": tourne,
              "image": image or f"{self.M.NS}:textures/quests/chapitres/{nom}.png", "order": ordre}
         if survol:
             d["hover"] = [survol]
@@ -366,7 +367,7 @@ class Images:
                 dr.polygon([(32, 10), (54, 32), (32, 54), (10, 32)], fill=k + (255,))
                 dr.polygon([(32, 20), (44, 32), (32, 44), (20, 32)], fill=C.LISERE + (255,))
                 self.ecrire(f"cadre_{v}_coin_{nom}", coin)
-        e = 0.22
+        e = 0.3
         self.pose(c, f"cadre_{v}_fond", x + w / 2, y + h / 2, w, h, 0)
         for yy in (y, y + h):
             self.pose(c, f"cadre_{v}_bord", x + w / 2, yy, w, e, 1)

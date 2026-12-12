@@ -354,11 +354,6 @@ def mise_en_page(M, c, images):
     for l in c.grids.values():
         for i in l:
             par_id[i]["hide_until_deps_complete"] = True  # apparait quand sa quete centrale est faite
-    if not c.free and not c.manual:
-        utiles = {d for q in c.quests if not q.get("optional") for d in q.get("dependencies", [])}
-        for q in c.quests:  # une quete facultative n'apparait qu'une fois a portee
-            if q.get("optional") and q.get("dependencies") and q["id"] not in utiles:
-                q["hide_until_deps_complete"] = True
     blocs = []
     for s, nom in enumerate(c.sections):
         r = section(M, c, s, par_id, grille)
@@ -369,6 +364,11 @@ def mise_en_page(M, c, images):
             plaque = images.plaque(c, s) if nom else None
             larg = max(d - g, plaque[1] if plaque else 0) + 2.0
             blocs.append([s, pos, ligne, (g, d, h, b), larg, b - h + (3.3 if plaque else 1.8), plaque])
+    if not c.free and not c.manual:
+        visibles = {d for q in c.quests if not q.get("optional") for d in q.get("dependencies", [])} | {i for b in blocs for i in b[2]}
+        for q in c.quests:  # une quete facultative hors de la ligne principale n'apparait qu'une fois a portee
+            if q.get("optional") and q.get("dependencies") and q["id"] not in visibles:
+                q["hide_until_deps_complete"] = True
     rangees = rangs(blocs)
     largeur = max(16.0, max(sum(b[4] + 1.2 for b in r) - 1.2 for r in rangees))
     y = 0.0
