@@ -1,5 +1,24 @@
 # Changelog Eternal Craft
 
+## 0.9.1 (2026-12-12)
+
+### Corrections
+
+- **Vaisseaux Valkyrien Skies** : les lits, les écrans d'ordinateur, les portes coulissantes de Create et les autres
+  blocs animés posés sur un vaisseau ne sont plus invisibles. Embeddium Extras les croyait à des millions de blocs et
+  ne les dessinait pas : son masquage selon la distance est désactivé, pour les blocs comme pour les créatures.
+- Le plein écran passe en mode « sans bordure » par défaut (réglable dans les options graphiques).
+
+### English
+
+- **Valkyrien Skies ships**: beds, computer screens, Create sliding doors and other animated blocks on a ship are no
+  longer invisible. Embeddium Extras' distance culling, which hid them, is now off for blocks and entities.
+- Fullscreen now defaults to borderless mode (can be changed in the video settings).
+
+Aucun changement de mods.
+
+374 mods actifs.
+
 ## 0.9.0 (2026-12-11)
 
 ### Un vrai grand bestiaire
