@@ -7,59 +7,580 @@
 	id: "60F966B747FB135A"
 	images: [
 		{
-			height: 1.1d
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.031d
+			x: -11.59d
+			y: 5.588d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.031d
+			x: -11.59d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.031d
+			x: -11.59d
+			y: 11.175d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.105d
+			y: 5.588d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.105d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.105d
+			y: 11.175d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -6.074d
+			y: 5.588d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.074d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.074d
+			y: 11.175d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.usines.sec0}"
 			]
-			image: "eternalcraft:textures/quests/soleil_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_usines_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 3.625d
+			width: 9.031d
+			x: -12.04d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1d
+			x: -11.59d
+			y: 6.387d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.729d
+			x: -0.509d
+			y: 5.588d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.729d
+			x: -0.509d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.729d
+			x: -0.509d
+			y: 11.175d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -4.874d
+			y: 5.588d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.874d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.874d
+			y: 11.175d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 3.855d
+			y: 5.588d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 3.855d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 3.855d
+			y: 11.175d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.usines.sec1}"
 			]
-			image: "eternalcraft:textures/quests/soleil_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_usines_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 4.5d
-			y: 3.625d
+			width: 6.729d
+			x: -0.959d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.425d
+			x: -0.546d
+			y: 6.625d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.474d
+			y: 5.588d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.05d
+			x: 11.08d
+			y: 5.588d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.05d
+			x: 11.08d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.05d
+			x: 11.08d
+			y: 11.175d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 5.055d
+			y: 5.588d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.055d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.055d
+			y: 11.175d
+		}
+		{
+			height: 11.175d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.105d
+			y: 5.588d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.105d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.105d
+			y: 11.175d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.usines.sec2}"
 			]
-			image: "eternalcraft:textures/quests/soleil_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_usines_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 10.45d
-			y: 3.625d
+			width: 5.95d
+			x: 8.58d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.7d
+			x: 11.08d
+			y: 6.387d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.455d
+			y: 5.588d
+		}
+		{
+			height: 10.787d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.214d
+			x: -8.498d
+			y: 17.969d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.214d
+			x: -8.498d
+			y: 12.575d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.214d
+			x: -8.498d
+			y: 23.363d
+		}
+		{
+			height: 10.787d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.105d
+			y: 17.969d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.105d
+			y: 12.575d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.105d
+			y: 23.363d
+		}
+		{
+			height: 10.787d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.109d
+			y: 17.969d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.109d
+			y: 12.575d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.109d
+			y: 23.363d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.usines.sec3}"
 			]
-			image: "eternalcraft:textures/quests/soleil_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_usines_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 19.6d
-			y: 3.625d
+			width: 5.879d
+			x: -13.616d
+			y: 13.775d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.475d
+			x: -8.46d
+			y: 17.994d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 11.875d
+		}
+		{
+			height: 10.787d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.796d
+			x: 9.207d
+			y: 17.969d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.796d
+			x: 9.207d
+			y: 12.575d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.796d
+			x: 9.207d
+			y: 23.363d
+		}
+		{
+			height: 10.787d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.309d
+			y: 17.969d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.309d
+			y: 12.575d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.309d
+			y: 23.363d
+		}
+		{
+			height: 10.787d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.105d
+			y: 17.969d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.105d
+			y: 12.575d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.105d
+			y: 23.363d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.usines.sec4}"
 			]
-			image: "eternalcraft:textures/quests/soleil_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_usines_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 14.188d
+			width: 8.482d
+			x: 6.1d
+			y: 13.775d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.875d
+			x: 9.095d
+			y: 17.325d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.709d
+			y: 17.969d
+		}
+		{
+			height: 37.139d
+			image: "eternalcraft:textures/quests/chapitres/decor_engrenages.png"
+			order: -5
+			rotation: 0.0d
+			width: 41.563d
+			x: 0.0d
+			y: 8.181d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_engrenages.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 3.128d
+			hover: [
+				"{eternalcraft.ch.usines.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_usines.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 1
@@ -67,9 +588,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_engrenages.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.usines.bruleur.f}"
 				""
 				"{eternalcraft.q.usines.bruleur.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.remplisseur.title}"
 			]
 			id: "1B923F8706CD01DB"
 			rewards: [
@@ -79,11 +604,18 @@
 					xp: 25
 				}
 				{
-					id: "192725D27C91359D"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "1D5F146B0C3323BE"
+					item: "create:copper_casing"
+					type: "item"
+				}
+				{
+					id: "30774D8363ADF857"
+					item: "minecraft:dried_kelp"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "15D1D213A5FBBA2E"
@@ -92,8 +624,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.bruleur.title}"
-			x: 0.0d
-			y: 3.625d
+			x: -12.64d
+			y: 6.387d
 		}
 		{
 			dependencies: [
@@ -123,8 +655,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.gateau.title}"
-			x: 1.6d
-			y: 1.475d
+			x: -12.64d
+			y: 4.587d
 		}
 		{
 			dependencies: [
@@ -132,6 +664,12 @@
 			]
 			description: [
 				"{eternalcraft.q.usines.remplisseur.f}"
+				""
+				"&6{block.create.spout} :&r 1 × {block.create.copper_casing}, 1 × {item.minecraft.dried_kelp}"
+				""
+				"&6{block.create.item_drain} :&r 1 × {block.minecraft.iron_bars}, 1 × {block.create.copper_casing}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.deployeur.title}"
 			]
 			id: "49EC5847C1B5D719"
 			rewards: [
@@ -141,11 +679,18 @@
 					xp: 25
 				}
 				{
-					id: "599CFEF1447FBCDD"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "1962C158C07F01DF"
+					item: "create:electron_tube"
+					type: "item"
+				}
+				{
+					id: "15021D227624C0AC"
+					item: "create:andesite_casing"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "25EE5C0BB92A9140"
@@ -159,8 +704,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.remplisseur.title}"
-			x: 1.6d
-			y: 2.825d
+			x: -10.54d
+			y: 6.387d
 		}
 		{
 			dependencies: [
@@ -193,8 +738,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.broyeur.title}"
-			x: 1.6d
-			y: 4.3d
+			x: -11.14d
+			y: 4.587d
 		}
 		{
 			dependencies: [
@@ -234,8 +779,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.vapeur.title}"
-			x: 1.6d
-			y: 5.775d
+			x: -12.64d
+			y: 8.188d
 		}
 		{
 			dependencies: [
@@ -244,6 +789,7 @@
 			description: [
 				"{eternalcraft.q.usines.sifflet.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1F80E00CC0E54048"
 			optional: true
 			rewards: [
@@ -267,12 +813,18 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.sifflet.title}"
-			x: 3.2d
-			y: 5.775d
+			x: -11.09d
+			y: 8.188d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_engrenages.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.usines.deployeur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.create.electron_tube}, 1 × {block.create.andesite_casing}, 1 × {item.create.brass_hand}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.assembleur.title}"
 			]
 			id: "7662B41594B4A1A8"
 			rewards: [
@@ -282,11 +834,18 @@
 					xp: 25
 				}
 				{
-					id: "1B551D8B6D0D3F9A"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "1CE7BD441DC0A81E"
+					item: "create:electron_tube"
+					type: "item"
+				}
+				{
+					id: "16F5CA39489CD9C3"
+					item: "create:brass_casing"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "3FB1256F6E8FB676"
@@ -295,8 +854,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.deployeur.title}"
-			x: 5.95d
-			y: 3.625d
+			x: -2.759d
+			y: 6.625d
 		}
 		{
 			dependencies: [
@@ -328,15 +887,21 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.bras.title}"
-			x: 7.55d
-			y: 0.0d
+			x: -2.759d
+			y: 4.825d
 		}
 		{
 			dependencies: [
 				"7662B41594B4A1A8"
 			]
 			description: [
+				"{image:item:create:mechanical_crafter width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.usines.assembleur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.create.electron_tube}, 1 × {block.create.brass_casing}, 1 × {block.minecraft.crafting_table}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.canon.title}"
 			]
 			id: "1613CCF4FDD07B75"
 			rewards: [
@@ -350,9 +915,21 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					count: 4
+					id: "1CB076E2F02285B9"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1D0DC89E7CCCF760"
+					item: "create:iron_sheet"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 9L
@@ -362,8 +939,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.assembleur.title}"
-			x: 7.55d
-			y: 1.6d
+			x: -0.584d
+			y: 6.625d
 		}
 		{
 			dependencies: [
@@ -395,8 +972,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.sequence.title}"
-			x: 7.55d
-			y: 3.075d
+			x: -1.259d
+			y: 4.825d
 		}
 		{
 			dependencies: [
@@ -426,8 +1003,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.ejecteur.title}"
-			x: 7.55d
-			y: 4.425d
+			x: -2.759d
+			y: 9.825d
 		}
 		{
 			dependencies: [
@@ -457,8 +1034,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.trancheur.title}"
-			x: 7.55d
-			y: 5.775d
+			x: -2.759d
+			y: 8.425d
 		}
 		{
 			dependencies: [
@@ -467,6 +1044,7 @@
 			description: [
 				"{eternalcraft.q.usines.arroseur.f}"
 			]
+			hide_until_deps_complete: true
 			id: "181FF2AF1A04657C"
 			optional: true
 			rewards: [
@@ -490,8 +1068,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.arroseur.title}"
-			x: 9.15d
-			y: 5.775d
+			x: -1.209d
+			y: 8.425d
 		}
 		{
 			dependencies: [
@@ -525,8 +1103,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.enchantement.title}"
-			x: 7.55d
-			y: 7.25d
+			x: -2.759d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -534,7 +1112,12 @@
 			]
 			description: [
 				"{eternalcraft.q.usines.canon.f}"
+				""
+				"&6{block.createbigcannons.cannon_mount} :&r 4 × {block.create.shaft}, 2 × {item.create.iron_sheet} {eternalcraft.txt.c087201dda}, 2 × {item.minecraft.gunpowder}, 1 × {block.create.andesite_casing}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.entonnoir_laiton.title}"
 			]
+			hide_until_deps_complete: true
 			id: "1094F266AD66A6E1"
 			optional: true
 			rewards: [
@@ -548,9 +1131,19 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					id: "159EE2973D7AC53F"
+					item: "create:electron_tube"
+					type: "item"
+				}
+				{
+					id: "11EA9721A076AF84"
+					item: "create:brass_ingot"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "460DCD5AEDE2319C"
@@ -564,17 +1157,25 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.canon.title}"
-			x: 9.15d
-			y: 1.6d
+			x: 1.666d
+			y: 6.625d
 		}
 		{
 			dependencies: [
 				"58BAF184302D0ED1"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_engrenages.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.usines.entonnoir_laiton.f}"
 				""
 				"{eternalcraft.q.usines.entonnoir_laiton.i}"
+				""
+				"&6{block.create.brass_funnel} :&r 1 × {item.create.electron_tube}, 1 × {item.create.brass_ingot}, 1 × {item.minecraft.dried_kelp}"
+				""
+				"&6{block.create.brass_tunnel} :&r 2 × {item.create.brass_ingot}, 2 × {item.minecraft.dried_kelp}, 1 × {item.create.electron_tube}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.coffre_fort.title}"
 			]
 			hide_dependency_lines: true
 			id: "4C0CB5D139C668A9"
@@ -585,11 +1186,19 @@
 					xp: 25
 				}
 				{
-					id: "16471F77A6891D7A"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 2
+					id: "1166DF19AC8B0D42"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+				{
+					id: "18837AA6CE48DEC8"
+					item: "minecraft:barrel"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 2L
@@ -605,8 +1214,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.entonnoir_laiton.title}"
-			x: 11.9d
-			y: 3.625d
+			x: 6.73d
+			y: 6.387d
 		}
 		{
 			dependencies: [
@@ -641,8 +1250,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.filtres.title}"
-			x: 13.5d
-			y: 1.262d
+			x: 6.73d
+			y: 4.587d
 		}
 		{
 			dependencies: [
@@ -678,8 +1287,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.goulotte.title}"
-			x: 13.5d
-			y: 2.612d
+			x: 8.23d
+			y: 4.587d
 		}
 		{
 			dependencies: [
@@ -710,8 +1319,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.lien.title}"
-			x: 13.5d
-			y: 3.962d
+			x: 6.73d
+			y: 8.188d
 		}
 		{
 			dependencies: [
@@ -747,15 +1356,21 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.affichage.title}"
-			x: 15.1d
-			y: 3.962d
+			x: 8.28d
+			y: 8.188d
 		}
 		{
 			dependencies: [
 				"4C0CB5D139C668A9"
 			]
 			description: [
+				"{image:item:create:item_vault width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.usines.coffre_fort.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.create.iron_sheet} {eternalcraft.txt.c087201dda}, 1 × {block.minecraft.barrel}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.colis.title}"
 			]
 			id: "1D3DFEF5D7FF6DFD"
 			rewards: [
@@ -765,11 +1380,20 @@
 					xp: 25
 				}
 				{
-					id: "13AF9E1D45DFD1A0"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "507125D0FB0250A8"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "19D01FAF334AE06C"
+					item: "minecraft:redstone"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -779,8 +1403,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.coffre_fort.title}"
-			x: 13.5d
-			y: 5.988d
+			x: 8.83d
+			y: 6.387d
 		}
 		{
 			dependencies: [
@@ -790,6 +1414,12 @@
 				"{eternalcraft.q.usines.colis.f}"
 				""
 				"{eternalcraft.q.usines.colis.i}"
+				""
+				"&6{block.create.packager} :&r 4 × {item.minecraft.iron_ingot}, 2 × {item.minecraft.redstone}, 1 × {block.create.cardboard_block}"
+				""
+				"&6{block.create.package_frogport} :&r 1 × {item.minecraft.slime_ball} {eternalcraft.txt.c087201dda}, 1 × {block.create.item_vault}, 1 × {item.create.andesite_alloy}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.stock.title}"
 			]
 			id: "10B11FBB0D75D22B"
 			rewards: [
@@ -803,9 +1433,19 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					id: "33DED21296EDA5B5"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "1E2F1491E9CCA82D"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "166E26B47B4B9BE1"
@@ -819,8 +1459,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.colis.title}"
-			x: 15.1d
-			y: 5.988d
+			x: 11.005d
+			y: 6.387d
 		}
 		{
 			dependencies: [
@@ -851,8 +1491,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.convoyeur.title}"
-			x: 16.7d
-			y: 5.312d
+			x: 11.005d
+			y: 8.188d
 		}
 		{
 			dependencies: [
@@ -860,6 +1500,12 @@
 			]
 			description: [
 				"{eternalcraft.q.usines.stock.f}"
+				""
+				"&6{block.create.stock_ticker} :&r 1 × {block.minecraft.glass} {eternalcraft.txt.c087201dda}, 1 × {block.create.stock_link}, 1 × {item.minecraft.gold_ingot}"
+				""
+				"&6{block.create.stock_link} :&r 1 × {item.create.transmitter}, 1 × {block.create.item_vault}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.jauge_usine.title}"
 			]
 			id: "5F56908C359D41FE"
 			rewards: [
@@ -873,9 +1519,14 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					id: "15AA8FE83F3385E9"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1BA88990608F13D5"
@@ -889,16 +1540,23 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.stock.title}"
-			x: 16.7d
-			y: 6.662d
+			x: 13.255d
+			y: 6.387d
 		}
 		{
 			dependencies: [
 				"5F56908C359D41FE"
 			]
 			description: [
+				"{image:item:create:factory_gauge width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.usines.jauge_usine.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {block.create.stock_link}, 1 × {item.create.precision_mechanism}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.moteur.title}"
 			]
+			hide_until_deps_complete: true
 			id: "1016763A4DD76A0C"
 			optional: true
 			rewards: [
@@ -908,12 +1566,20 @@
 					xp: 25
 				}
 				{
-					id: "53582472F4DCECBF"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 6
+					id: "24298892C6D2B6D4"
+					item: "create:brass_sheet"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3ECB2F4B2A61B552"
+					item: "createaddition:copper_spool"
+					type: "item"
 				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 2L
@@ -923,15 +1589,23 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.jauge_usine.title}"
-			x: 18.3d
-			y: 6.662d
+			x: 15.43d
+			y: 6.387d
 		}
 		{
 			dependencies: [
 				"58BAF184302D0ED1"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_engrenages.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.usines.moteur.f}"
+				""
+				"&6{block.createaddition.electric_motor} :&r 6 × {item.create.brass_sheet}, 3 × {item.createaddition.copper_spool}, 1 × {item.create.andesite_alloy}, 1 × {item.createaddition.iron_rod}, 1 × {item.createaddition.capacitor} {eternalcraft.txt.d9f20d1ff7} {block.create.mechanical_crafter})&r"
+				""
+				"&6{block.createaddition.alternator} :&r 6 × {item.create.iron_sheet} {eternalcraft.txt.c087201dda}, 3 × {item.createaddition.copper_spool}, 1 × {item.create.andesite_alloy}, 1 × {item.createaddition.iron_rod}, 1 × {item.createaddition.capacitor} {eternalcraft.txt.d9f20d1ff7} {block.create.mechanical_crafter})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.laminoir.title}"
 			]
 			hide_dependency_lines: true
 			id: "179568E2FF6D1007"
@@ -946,9 +1620,21 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					count: 4
+					id: "1C0B80521B832307"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4B5FB8E22BB86D66"
+					item: "create:iron_sheet"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "3345AB9D13ED1BAB"
@@ -962,15 +1648,21 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.moteur.title}"
-			x: 21.05d
-			y: 3.625d
+			x: -12.698d
+			y: 17.994d
 		}
 		{
 			dependencies: [
 				"179568E2FF6D1007"
 			]
 			description: [
+				"{image:item:createaddition:rolling_mill width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.usines.laminoir.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.create.andesite_alloy}, 2 × {item.create.iron_sheet} {eternalcraft.txt.c087201dda}, 2 × {block.create.shaft}, 1 × {block.create.andesite_casing}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.fils.title}"
 			]
 			id: "6DDD0CA7FB98AE59"
 			rewards: [
@@ -980,11 +1672,19 @@
 					xp: 25
 				}
 				{
-					id: "14B201B10C00DCD6"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "17300690A8B77CAA"
+					item: "createaddition:copper_wire"
+					type: "item"
+				}
+				{
+					id: "35AF8D63E2AD87E3"
+					item: "createaddition:spool"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "18816E26377DFCCC"
@@ -993,8 +1693,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.laminoir.title}"
-			x: 22.65d
-			y: 2.95d
+			x: -10.523d
+			y: 17.994d
 		}
 		{
 			dependencies: [
@@ -1002,6 +1702,12 @@
 			]
 			description: [
 				"{eternalcraft.q.usines.fils.f}"
+				""
+				"&6{item.createaddition.copper_spool} :&r 4 × {item.createaddition.copper_wire}, 1 × {item.createaddition.spool}"
+				""
+				"&6{block.createaddition.connector} :&r 1 × {item.createaddition.copper_rod}, 1 × {item.create.andesite_alloy}, 1 × {item.minecraft.slime_ball} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.accumulateur.title}"
 			]
 			id: "157FF085E895B23E"
 			rewards: [
@@ -1011,11 +1717,19 @@
 					xp: 25
 				}
 				{
-					id: "5114ACF0B37EA098"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 2
+					id: "19B7E28E79DFB0CF"
+					item: "createaddition:capacitor"
+					type: "item"
+				}
+				{
+					id: "52D8DD25A6270FE5"
+					item: "createaddition:copper_rod"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "52A06934FF909461"
@@ -1030,15 +1744,21 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.fils.title}"
-			x: 24.25d
-			y: 2.95d
+			x: -8.423d
+			y: 17.994d
 		}
 		{
 			dependencies: [
 				"157FF085E895B23E"
 			]
 			description: [
+				"{image:item:createaddition:modular_accumulator width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.usines.accumulateur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.createaddition.capacitor}, 1 × {item.createaddition.copper_rod}, 1 × {block.create.brass_casing}, 1 × {item.createaddition.electrum_wire}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.tesla.title}"
 			]
 			id: "12A5A8CD838D6F24"
 			rewards: [
@@ -1048,11 +1768,20 @@
 					xp: 25
 				}
 				{
-					id: "133E6DD663732399"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 3
+					id: "5A7997947E5863AD"
+					item: "createaddition:copper_spool"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6005F4F1D1BBA60A"
+					item: "createaddition:capacitor"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "15F6C52B2CB309FF"
@@ -1061,15 +1790,21 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.accumulateur.title}"
-			x: 25.85d
-			y: 2.95d
+			x: -6.323d
+			y: 17.994d
 		}
 		{
 			dependencies: [
 				"12A5A8CD838D6F24"
 			]
 			description: [
+				"{image:item:createaddition:tesla_coil width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.usines.tesla.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.createaddition.copper_spool}, 2 × {item.createaddition.capacitor}, 2 × {item.create.brass_sheet}, 1 × {item.create.andesite_alloy}, 1 × {block.create.brass_casing}, 1 × {item.create.electron_tube} {eternalcraft.txt.d9f20d1ff7} {block.create.mechanical_crafter})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.schema.title}"
 			]
 			id: "597CEC8BEA67FDB3"
 			rewards: [
@@ -1079,11 +1814,18 @@
 					xp: 25
 				}
 				{
-					id: "1EA091B5DF8B8CCE"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "19390910D10B8564"
+					item: "create:empty_schematic"
+					type: "item"
+				}
+				{
+					id: "1E51AC32A8C2EF0D"
+					item: "minecraft:feather"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "13A9FCD8193D3881"
@@ -1092,8 +1834,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.tesla.title}"
-			x: 27.45d
-			y: 2.95d
+			x: -4.223d
+			y: 17.994d
 		}
 		{
 			dependencies: [
@@ -1102,6 +1844,7 @@
 			description: [
 				"{eternalcraft.q.usines.bioethanol.f}"
 			]
+			hide_until_deps_complete: true
 			id: "2E23696CE2EE3C9E"
 			optional: true
 			rewards: [
@@ -1125,15 +1868,21 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.bioethanol.title}"
-			x: 22.65d
-			y: 4.3d
+			x: -12.698d
+			y: 19.794d
 		}
 		{
 			dependencies: [
 				"58BAF184302D0ED1"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_engrenages.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.usines.schema.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.create.empty_schematic}, 1 × {item.minecraft.feather}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.usine.title}"
 			]
 			hide_dependency_lines: true
 			id: "4BF3BBC8B8F6651D"
@@ -1149,6 +1898,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "5948240750FACD02"
@@ -1157,8 +1908,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.schema.title}"
-			x: 0.0d
-			y: 14.188d
+			x: 6.657d
+			y: 17.325d
 		}
 		{
 			dependencies: [
@@ -1195,8 +1946,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.schematicannon.title}"
-			x: 1.6d
-			y: 10.5d
+			x: 6.657d
+			y: 19.125d
 		}
 		{
 			dependencies: [
@@ -1233,8 +1984,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.scaphandre.title}"
-			x: 1.6d
-			y: 13.387d
+			x: 6.657d
+			y: 20.525d
 		}
 		{
 			dependencies: [
@@ -1264,8 +2015,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.grappin.title}"
-			x: 3.2d
-			y: 11.975d
+			x: 8.207d
+			y: 19.163d
 		}
 		{
 			dependencies: [
@@ -1274,6 +2025,7 @@
 			description: [
 				"{eternalcraft.q.usines.patates.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1817BE9631298002"
 			optional: true
 			rewards: [
@@ -1297,8 +2049,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.patates.title}"
-			x: 3.2d
-			y: 13.325d
+			x: 8.207d
+			y: 20.462d
 		}
 		{
 			dependencies: [
@@ -1307,6 +2059,7 @@
 			description: [
 				"{eternalcraft.q.usines.symetrie.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1BE12DE1EAB71FDB"
 			optional: true
 			rewards: [
@@ -1330,8 +2083,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.symetrie.title}"
-			x: 1.6d
-			y: 16.275d
+			x: 6.657d
+			y: 15.525d
 		}
 		{
 			dependencies: [
@@ -1363,8 +2116,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.dos_netherite.title}"
-			x: 3.2d
-			y: 14.8d
+			x: 8.207d
+			y: 21.887d
 		}
 		{
 			dependencies: [
@@ -1375,6 +2128,8 @@
 			]
 			description: [
 				"{eternalcraft.q.usines.usine.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.usines.radiance.title}"
 			]
 			hide_dependency_lines: true
 			id: "1C1F7D7C8310DFB9"
@@ -1397,7 +2152,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1F8A6367F0FA5046"
@@ -1406,8 +2161,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.usine.title}"
-			x: 1.6d
-			y: 17.875d
+			x: 8.982d
+			y: 17.325d
 		}
 		{
 			dependencies: [
@@ -1438,7 +2193,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "148FC4257CAFF1DF"
@@ -1452,8 +2207,8 @@
 				}
 			]
 			title: "{eternalcraft.q.usines.radiance.title}"
-			x: 3.2d
-			y: 17.875d
+			x: 11.532d
+			y: 17.325d
 		}
 	]
 	subtitle: [

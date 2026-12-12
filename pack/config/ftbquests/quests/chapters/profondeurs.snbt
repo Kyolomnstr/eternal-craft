@@ -7,59 +7,580 @@
 	id: "2D2E89F4CE156DC1"
 	images: [
 		{
-			height: 1.1d
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.589d
+			x: -12.65d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.589d
+			x: -12.65d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.589d
+			x: -12.65d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.944d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.944d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.944d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -7.356d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.356d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.356d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.profondeurs.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_profondeurs_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 3.625d
+			width: 8.589d
+			x: -13.1d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.2d
+			x: -12.65d
+			y: 4.75d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.05d
+			x: -0.131d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.05d
+			x: -0.131d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.05d
+			x: -0.131d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -6.156d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.156d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.156d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 5.894d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.894d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.894d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.profondeurs.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_profondeurs_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 4.5d
-			y: 3.625d
+			width: 6.694d
+			x: -2.259d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.55d
+			x: -0.131d
+			y: 3.85d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.756d
+			y: 3.95d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.85d
+			x: 12.519d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.85d
+			x: 12.519d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.85d
+			x: 12.519d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 7.094d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.094d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.094d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.944d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.944d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.944d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.profondeurs.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_profondeurs_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 13.65d
-			y: 3.625d
+			width: 6.021d
+			x: 10.655d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 7.2d
+			x: 12.444d
+			y: 4.75d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.494d
+			y: 3.95d
+		}
+		{
+			height: 8.075d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.982d
+			x: -8.953d
+			y: 13.337d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.982d
+			x: -8.953d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.982d
+			x: -8.953d
+			y: 17.375d
+		}
+		{
+			height: 8.075d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.944d
+			y: 13.337d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.944d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.944d
+			y: 17.375d
+		}
+		{
+			height: 8.075d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.037d
+			y: 13.337d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.037d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.037d
+			y: 17.375d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.profondeurs.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_profondeurs_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 21.2d
-			y: 3.625d
+			width: 10.324d
+			x: -12.232d
+			y: 10.5d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.275d
+			x: -8.991d
+			y: 14.2d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 8.6d
+		}
+		{
+			height: 8.075d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 16.707d
+			x: 9.591d
+			y: 13.337d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.707d
+			x: 9.591d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.707d
+			x: 9.591d
+			y: 17.375d
+		}
+		{
+			height: 8.075d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.237d
+			y: 13.337d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.237d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.237d
+			y: 17.375d
+		}
+		{
+			height: 8.075d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.944d
+			y: 13.337d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.944d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.944d
+			y: 17.375d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.profondeurs.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_profondeurs_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 9.55d
+			width: 9.049d
+			x: 6.312d
+			y: 10.5d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.4d
+			x: 8.776d
+			y: 14.1d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.637d
+			y: 13.337d
+		}
+		{
+			height: 30.553d
+			image: "eternalcraft:textures/quests/chapitres/decor_sculk.png"
+			order: -5
+			rotation: 0.0d
+			width: 43.342d
+			x: 0.0d
+			y: 5.188d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_sculk.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.978d
+			hover: [
+				"{eternalcraft.ch.profondeurs.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_profondeurs.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 8
@@ -67,9 +588,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_sculk.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.sculk.f}"
 				""
 				"{eternalcraft.q.profondeurs.sculk.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.eclat_echo.title}"
 			]
 			id: "107D2C54BA0E326A"
 			rewards: [
@@ -84,6 +609,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -93,15 +620,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.sculk.title}"
-			x: 0.0d
-			y: 3.625d
+			x: -14.75d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"107D2C54BA0E326A"
 			]
 			description: [
+				"{image:item:minecraft:echo_shard width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.eclat_echo.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.boussole_retour.title}"
 			]
 			id: "2CC8B023C955E8B6"
 			rewards: [
@@ -111,11 +642,13 @@
 					xp: 25
 				}
 				{
-					id: "18432B44F1244A05"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "1F93A3307D23333A"
+					item: "minecraft:compass"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -125,15 +658,21 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.eclat_echo.title}"
-			x: 1.6d
-			y: 2.275d
+			x: -12.65d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"2CC8B023C955E8B6"
 			]
 			description: [
+				"{image:item:minecraft:recovery_compass width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.boussole_retour.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.echo_shard}, 1 × {item.minecraft.compass}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.coeur.title}"
 			]
 			id: "531D36D253F510A7"
 			rewards: [
@@ -148,6 +687,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "155AA574603300AB"
@@ -156,8 +697,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.boussole_retour.title}"
-			x: 3.2d
-			y: 2.275d
+			x: -10.55d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -187,8 +728,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.vase.title}"
-			x: 1.6d
-			y: 3.625d
+			x: -14.75d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -218,8 +759,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.os_sculk.title}"
-			x: 1.6d
-			y: 4.975d
+			x: -14.75d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -228,6 +769,7 @@
 			description: [
 				"{eternalcraft.q.profondeurs.transmetteur.f}"
 			]
+			hide_until_deps_complete: true
 			id: "12A599D115A4D162"
 			optional: true
 			rewards: [
@@ -251,15 +793,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.transmetteur.title}"
-			x: 3.2d
-			y: 4.975d
+			x: -13.2d
+			y: 6.55d
 		}
 		{
 			dependencies: [
 				"2CC8B023C955E8B6"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_sculk.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.coeur.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.ardoise.title}"
 			]
 			hide_dependency_lines: true
 			id: "1CC1191616B3884E"
@@ -274,9 +820,14 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "11D11A808607873B"
+					item: "deeperdarker:cobbled_gloomslate"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "4B57ADA4EAB02AF0"
@@ -285,15 +836,21 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.coeur.title}"
-			x: 5.95d
-			y: 3.625d
+			x: -4.406d
+			y: 3.85d
 		}
 		{
 			dependencies: [
 				"1CC1191616B3884E"
 			]
 			description: [
+				"{image:item:deeperdarker:gloomslate width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.ardoise.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {block.deeperdarker.cobbled_gloomslate} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.resonarium.title}"
 			]
 			id: "36FCB3F640415AE3"
 			rewards: [
@@ -308,6 +865,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -317,15 +876,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ardoise.title}"
-			x: 7.55d
-			y: 3.625d
+			x: -2.231d
+			y: 3.85d
 		}
 		{
 			dependencies: [
 				"36FCB3F640415AE3"
 			]
 			description: [
+				"{image:item:deeperdarker:resonarium width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.resonarium.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.plaque.title}"
 			]
 			id: "1E36AD9BC93DC338"
 			rewards: [
@@ -335,11 +898,14 @@
 					xp: 25
 				}
 				{
-					id: "77CAAA1DB2C11AA3"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "10EDD69AFB5719A9"
+					item: "minecraft:scute"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -349,15 +915,21 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.resonarium.title}"
-			x: 9.15d
-			y: 2.763d
+			x: -0.131d
+			y: 3.85d
 		}
 		{
 			dependencies: [
 				"1E36AD9BC93DC338"
 			]
 			description: [
+				"{image:item:deeperdarker:resonarium_plate width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.plaque.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.deeperdarker.resonarium}, 4 × {item.minecraft.scute}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.baton.title}"
 			]
 			id: "5E3D892CDFD00062"
 			rewards: [
@@ -367,11 +939,20 @@
 					xp: 25
 				}
 				{
-					id: "2F10748F9BB66D9E"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "13A4DCDBF2E530EB"
+					item: "deeperdarker:soul_crystal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "199E5A37F528891B"
+					item: "deeperdarker:sculk_bone"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "5532D0C1EFC0F7C5"
@@ -380,15 +961,21 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.plaque.title}"
-			x: 10.75d
-			y: 2.763d
+			x: 1.969d
+			y: 3.85d
 		}
 		{
 			dependencies: [
 				"5E3D892CDFD00062"
 			]
 			description: [
+				"{image:item:deeperdarker:sonorous_staff width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.baton.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.deeperdarker.soul_crystal}, 2 × {item.deeperdarker.sculk_bone}, 1 × {item.deeperdarker.heart_of_the_deep}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.gabarit.title}"
 			]
 			id: "1431B18D1DD8A7BB"
 			rewards: [
@@ -404,7 +991,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "18BC8528016A54DC"
@@ -413,8 +1000,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.baton.title}"
-			x: 12.35d
-			y: 2.763d
+			x: 4.144d
+			y: 3.85d
 		}
 		{
 			dependencies: [
@@ -444,8 +1031,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ame.title}"
-			x: 9.15d
-			y: 4.487d
+			x: -2.231d
+			y: 5.65d
 		}
 		{
 			dependencies: [
@@ -483,15 +1070,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.elytres.title}"
-			x: 10.75d
-			y: 4.487d
+			x: -0.631d
+			y: 5.65d
 		}
 		{
 			dependencies: [
 				"1CC1191616B3884E"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_sculk.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.gabarit.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.carapace.title}"
 			]
 			hide_dependency_lines: true
 			id: "13678B0A4F60E2C6"
@@ -508,7 +1099,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1F24BBB862EBB8EB"
@@ -517,15 +1108,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.gabarit.title}"
-			x: 15.1d
-			y: 3.625d
+			x: 8.844d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"13678B0A4F60E2C6"
 			]
 			description: [
+				"{image:item:deeperdarker:warden_carapace width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.carapace.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.armure_warden.title}"
 			]
 			id: "6FCDBFA43C8963FA"
 			rewards: [
@@ -541,7 +1136,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "11E299375619E33E"
@@ -550,8 +1145,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.carapace.title}"
-			x: 16.7d
-			y: 3.625d
+			x: 11.094d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -559,6 +1154,8 @@
 			]
 			description: [
 				"{eternalcraft.q.profondeurs.armure_warden.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.maitre_silence.title}"
 			]
 			id: "1BEA43563E19C5D1"
 			rewards: [
@@ -580,7 +1177,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "2A19981D8715F0DF"
@@ -594,8 +1191,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.armure_warden.title}"
-			x: 18.3d
-			y: 3.625d
+			x: 13.494d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -605,6 +1202,8 @@
 			]
 			description: [
 				"{eternalcraft.q.profondeurs.maitre_silence.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.bois_echo.title}"
 			]
 			hide_dependency_lines: true
 			id: "37A0190C4A51144A"
@@ -627,7 +1226,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "7759A1BA255C22DF"
@@ -636,15 +1235,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.maitre_silence.title}"
-			x: 19.9d
-			y: 3.625d
+			x: 16.044d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"36FCB3F640415AE3"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_sculk.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.bois_echo.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.floraison.title}"
 			]
 			hide_dependency_lines: true
 			id: "76D5F4F53783FBB2"
@@ -660,6 +1263,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -674,8 +1279,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.bois_echo.title}"
-			x: 22.65d
-			y: 3.625d
+			x: -11.128d
+			y: 14.2d
 		}
 		{
 			dependencies: [
@@ -683,6 +1288,8 @@
 			]
 			description: [
 				"{eternalcraft.q.profondeurs.floraison.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.ambre.title}"
 			]
 			id: "7798ED0702377657"
 			rewards: [
@@ -697,6 +1304,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "32B6D6C676F1582C"
@@ -715,8 +1324,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.floraison.title}"
-			x: 24.25d
-			y: 1.475d
+			x: -9.028d
+			y: 14.2d
 		}
 		{
 			dependencies: [
@@ -747,15 +1356,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.baies_floraison.title}"
-			x: 25.85d
-			y: 0.0d
+			x: -9.028d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"7798ED0702377657"
 			]
 			description: [
+				"{image:item:deeperdarker:crystallized_amber width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.ambre.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.minerais.title}"
 			]
 			id: "783C80619E689E4A"
 			rewards: [
@@ -771,7 +1384,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "6103607D3F937B0F"
@@ -780,8 +1393,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ambre.title}"
-			x: 25.85d
-			y: 1.475d
+			x: -6.853d
+			y: 14.2d
 		}
 		{
 			dependencies: [
@@ -790,6 +1403,7 @@
 			description: [
 				"{eternalcraft.q.profondeurs.gelee_glace.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1E6F116DAC5C235D"
 			optional: true
 			rewards: [
@@ -813,8 +1427,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.gelee_glace.title}"
-			x: 25.85d
-			y: 2.95d
+			x: -9.028d
+			y: 12.4d
 		}
 		{
 			dependencies: [
@@ -845,8 +1459,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.crasse.title}"
-			x: 24.25d
-			y: 4.3d
+			x: -11.128d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -880,15 +1494,19 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.eclat_renforce.title}"
-			x: 24.25d
-			y: 5.775d
+			x: -11.128d
+			y: 12.4d
 		}
 		{
 			dependencies: [
 				"36FCB3F640415AE3"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_sculk.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.minerais.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.profondeurs.outils_warden.title}"
 			]
 			hide_dependency_lines: true
 			id: "1AB5F535D1011D76"
@@ -911,7 +1529,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "19F02E47A6E8E00A"
@@ -920,536 +1538,159 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.minerais.title}"
-			x: 0.0d
-			y: 9.55d
+			x: 7.576d
+			y: 14.1d
 		}
 		{
 			dependencies: [
 				"1AB5F535D1011D76"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "275939B3B273C984"
 			optional: true
 			rewards: [
 				{
 					id: "62363F803F53F437"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "19CF3CD4B9CFB70E"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "22B4D3EFC57616FA"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1B4FB5EA497EC959"
 					item: "deeperdarker:sculk_stone_coal_ore"
 					type: "item"
 				}
-			]
-			x: 1.6d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FDE0A3D30540D14"
-			optional: true
-			rewards: [
-				{
-					id: "28FDA79E26572E99"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7A66BD8F32F46F59"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1B83481B4F4544CA"
 					item: "deeperdarker:sculk_stone_copper_ore"
 					type: "item"
 				}
-			]
-			x: 2.65d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11431AAB550D6330"
-			optional: true
-			rewards: [
-				{
-					id: "1FBB5A1F8FA3586C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "148BC8C52C0D8A96"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "12BA3C0E2B33C225"
 					item: "deeperdarker:sculk_stone_iron_ore"
 					type: "item"
 				}
-			]
-			x: 3.7d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5402E70AF443D021"
-			optional: true
-			rewards: [
-				{
-					id: "6C61EC3D08EECBD2"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E4462DCFAD595AC"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "170165811C947D16"
 					item: "deeperdarker:sculk_stone_gold_ore"
 					type: "item"
 				}
-			]
-			x: 4.75d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14319205E1595BED"
-			optional: true
-			rewards: [
-				{
-					id: "1DD0B53D9505BF94"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "62C4072E8D0712E6"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "17A6D16A8A26887E"
 					item: "deeperdarker:sculk_stone_redstone_ore"
 					type: "item"
 				}
-			]
-			x: 5.8d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A7F9786BAEE1E2A"
-			optional: true
-			rewards: [
-				{
-					id: "58BB7ADF0BF61FDC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1619ABB9EEF1578D"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "19676B96B0BE3322"
 					item: "deeperdarker:sculk_stone_lapis_ore"
 					type: "item"
 				}
-			]
-			x: 6.85d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "72939992C57CB070"
-			optional: true
-			rewards: [
-				{
-					id: "30ADC041F54790DB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "599EA92C16FA510A"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A1AB9FFC4E9FF65"
 					item: "deeperdarker:sculk_stone_emerald_ore"
 					type: "item"
 				}
-			]
-			x: 7.9d
-			y: 9.025d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6D09923642AA43BE"
-			optional: true
-			rewards: [
-				{
-					id: "5813AB312555E032"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "686136AAC65F3522"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "36926E4292F6F912"
 					item: "deeperdarker:sculk_stone_diamond_ore"
 					type: "item"
 				}
 			]
-			x: 8.95d
-			y: 9.025d
+			title: "{eternalcraft.q.profondeurs.collection.275939B3B273C984}"
+			x: 7.576d
+			y: 12.3d
 		}
 		{
 			dependencies: [
 				"1AB5F535D1011D76"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1A4645699BF101E5"
 			optional: true
 			rewards: [
 				{
 					id: "1E4585B8D7085085"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "1AAA2A4EE2C44BBE"
 					table_id: 6459308281414717732L
 					type: "random"
 				}
+				{
+					id: "1BFDF36B6AD60DA8"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1369A8A504DF4B7E"
 					item: "deeperdarker:gloomslate_coal_ore"
 					type: "item"
 				}
-			]
-			x: 1.6d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19AF7CACF987299F"
-			optional: true
-			rewards: [
-				{
-					id: "1E5782C03B24179E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C316E7AC56CEFC8"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1396984D92A66210"
 					item: "deeperdarker:gloomslate_copper_ore"
 					type: "item"
 				}
-			]
-			x: 2.65d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7F05BFC8DFBDA049"
-			optional: true
-			rewards: [
-				{
-					id: "1B34C58FECFE6AAA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A10B2D9104D1D7B"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7A94CE3F327E94F3"
 					item: "deeperdarker:gloomslate_iron_ore"
 					type: "item"
 				}
-			]
-			x: 3.7d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3E6EA87F9ED2E937"
-			optional: true
-			rewards: [
-				{
-					id: "1E59599F9FCD4F50"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "55F60E1FCBEF7BEC"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5993A7E4FF11B266"
 					item: "deeperdarker:gloomslate_gold_ore"
 					type: "item"
 				}
-			]
-			x: 4.75d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1574AA858FF67172"
-			optional: true
-			rewards: [
-				{
-					id: "1E575796D579BB94"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "109F75197D868830"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "146889D5D6F1491E"
 					item: "deeperdarker:gloomslate_redstone_ore"
 					type: "item"
 				}
-			]
-			x: 5.8d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19EFA3D88B46F4FA"
-			optional: true
-			rewards: [
-				{
-					id: "19734FEC099B8E5A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "754F13BCC267CBBA"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4E573D3E8A9EA6F4"
 					item: "deeperdarker:gloomslate_lapis_ore"
 					type: "item"
 				}
-			]
-			x: 6.85d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D7669FA4347B6D0"
-			optional: true
-			rewards: [
-				{
-					id: "1FCA0C82EF710801"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E5903583517EB4"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A617BC50B3433C3"
 					item: "deeperdarker:gloomslate_emerald_ore"
 					type: "item"
 				}
 			]
-			x: 7.9d
-			y: 10.075d
-		}
-		{
-			dependencies: [
-				"1AB5F535D1011D76"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "61766923DCB50874"
-			optional: true
-			rewards: [
-				{
-					id: "13043348271B4F0E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C1A3D52501C3673"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16089DB9F56FE993"
-					item: "deeperdarker:gloomslate_diamond_ore"
-					type: "item"
-				}
-			]
-			x: 8.95d
-			y: 10.075d
+			title: "{eternalcraft.q.profondeurs.collection.1A4645699BF101E5}"
+			x: 8.856d
+			y: 12.3d
 		}
 		{
 			dependencies: [
@@ -1489,8 +1730,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.outils_resonarium.title}"
-			x: 1.6d
-			y: 11.775d
+			x: 7.576d
+			y: 15.9d
 		}
 		{
 			dependencies: [
@@ -1499,6 +1740,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B13DEC51EA673F8"
 			optional: true
 			rewards: [
@@ -1522,8 +1764,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 11.775d
+			x: 9.026d
+			y: 15.9d
 		}
 		{
 			dependencies: [
@@ -1532,6 +1774,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "104F0231B29A40D0"
 			optional: true
 			rewards: [
@@ -1586,8 +1829,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.resonarium.outils}"
-			x: 4.25d
-			y: 11.775d
+			x: 10.206d
+			y: 15.9d
 		}
 		{
 			dependencies: [
@@ -1596,6 +1839,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "22F3A3EC34B55D1B"
 			optional: true
 			rewards: [
@@ -1650,8 +1894,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.resonarium.armure}"
-			x: 5.3d
-			y: 11.775d
+			x: 11.386d
+			y: 15.9d
 		}
 		{
 			dependencies: [
@@ -1659,6 +1903,8 @@
 				"13678B0A4F60E2C6"
 			]
 			description: [
+				"{image:item:deeperdarker:warden_sword width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.profondeurs.outils_warden.f}"
 			]
 			hide_dependency_lines: true
@@ -1682,7 +1928,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "17E627340DF4F1B5"
@@ -1691,8 +1937,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.outils_warden.title}"
-			x: 1.6d
-			y: 13.475d
+			x: 9.976d
+			y: 14.1d
 		}
 		{
 			dependencies: [
@@ -1701,39 +1947,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
-			id: "1B8DE17B5574453A"
-			optional: true
-			rewards: [
-				{
-					id: "1465B577126CD399"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C34526C9A9A6243"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1367EC4AAC2A7D5A"
-					item: "deeperdarker:warden_sword"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 13.475d
-		}
-		{
-			dependencies: [
-				"3AF625EC253604DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1391EC9069040031"
 			optional: true
 			rewards: [
@@ -1788,8 +2002,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.warden.outils}"
-			x: 4.25d
-			y: 13.475d
+			x: 10.676d
+			y: 12.3d
 		}
 		{
 			dependencies: [
@@ -1798,6 +2012,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2D24724EB0F25580"
 			optional: true
 			rewards: [
@@ -1842,8 +2057,8 @@
 				}
 			]
 			title: "{eternalcraft.q.profondeurs.ensemble.deeperdarker.warden_helmet.special}"
-			x: 5.3d
-			y: 13.475d
+			x: 11.856d
+			y: 12.3d
 		}
 	]
 	subtitle: [

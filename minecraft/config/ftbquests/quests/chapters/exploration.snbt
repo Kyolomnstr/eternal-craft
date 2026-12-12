@@ -7,37 +7,358 @@
 	id: "1F3312C40747F84E"
 	images: [
 		{
-			height: 1.1d
+			height: 8.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.819d
+			x: -5.5d
+			y: 4.012d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.819d
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.819d
+			x: -5.5d
+			y: 8.025d
+		}
+		{
+			height: 8.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -10.909d
+			y: 4.012d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -10.909d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -10.909d
+			y: 8.025d
+		}
+		{
+			height: 8.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.091d
+			y: 4.012d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.091d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.091d
+			y: 8.025d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.exploration.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_exploration_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 2.725d
+			width: 8.819d
+			x: -5.95d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.2d
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			height: 8.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.8d
+			x: 6.009d
+			y: 4.012d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 9.8d
+			x: 6.009d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 9.8d
+			x: 6.009d
+			y: 8.025d
+		}
+		{
+			height: 8.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.109d
+			y: 4.012d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.109d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.109d
+			y: 8.025d
+		}
+		{
+			height: 8.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 10.909d
+			y: 4.012d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 10.909d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 10.909d
+			y: 8.025d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.exploration.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_exploration_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 4.5d
-			y: 2.725d
+			width: 7.349d
+			x: 5.334d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.375d
+			x: 5.972d
+			y: 4.875d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.509d
+			y: 4.012d
+		}
+		{
+			height: 9.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 21.819d
+			x: 0.0d
+			y: 14.375d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 21.819d
+			x: 0.0d
+			y: 9.425d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 21.819d
+			x: 0.0d
+			y: 19.325d
+		}
+		{
+			height: 9.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -10.909d
+			y: 14.375d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -10.909d
+			y: 9.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -10.909d
+			y: 19.325d
+		}
+		{
+			height: 9.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 10.909d
+			y: 14.375d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 10.909d
+			y: 9.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 10.909d
+			y: 19.325d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.exploration.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_exploration_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 12.05d
-			y: 2.725d
+			width: 8.996d
+			x: -5.861d
+			y: 10.625d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 7.2d
+			x: -0.075d
+			y: 14.3d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 8.725d
+		}
+		{
+			height: 31.378d
+			image: "eternalcraft:textures/quests/chapitres/decor_aventure.png"
+			order: -5
+			rotation: 0.0d
+			width: 28.428d
+			x: 0.0d
+			y: 6.763d
+		}
+		{
+			height: 3.6d
+			image: "eternalcraft:textures/quests/chapitres/banniere_aventure.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.0d
+			x: 0.0d
+			y: -3.1d
+		}
+		{
+			height: 2.267d
+			hover: [
+				"{eternalcraft.ch.exploration.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_exploration.png"
+			order: 2
+			rotation: 0.0d
+			width: 11.88d
+			x: 0.0d
+			y: -3.1d
 		}
 	]
 	order_index: 0
@@ -45,7 +366,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_aventure.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.exploration.boussole.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.minecraft.azalea} {eternalcraft.txt.c087201dda}, 4 × {block.minecraft.oak_log} {eternalcraft.txt.c087201dda}, 1 × {item.minecraft.compass}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.carte_vide.title}"
 			]
 			id: "1700E30DDFC8EBBF"
 			rewards: [
@@ -55,11 +382,19 @@
 					xp: 25
 				}
 				{
-					id: "150D5FB706C0AA69"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 8
+					id: "74F20C233D1C34B8"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "196C219F4CD30CB9"
+					item: "minecraft:compass"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "65DBE8F9E265C229"
@@ -68,15 +403,21 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.boussole.title}"
-			x: 0.0d
-			y: 2.725d
+			x: -7.6d
+			y: 4.0d
 		}
 		{
 			dependencies: [
 				"1700E30DDFC8EBBF"
 			]
 			description: [
+				"{image:item:minecraft:map width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.exploration.carte_vide.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.paper}, 1 × {item.minecraft.compass}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.longue_vue.title}"
 			]
 			id: "655747446B2C87C0"
 			rewards: [
@@ -86,11 +427,19 @@
 					xp: 25
 				}
 				{
-					id: "1F506F7132338D9A"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "141517EB794A163B"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "12AAC195932FF98E"
+					item: "minecraft:amethyst_shard"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1B49D42F7C7754F6"
@@ -99,15 +448,21 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.carte_vide.title}"
-			x: 1.6d
-			y: 2.05d
+			x: -5.5d
+			y: 4.0d
 		}
 		{
 			dependencies: [
 				"655747446B2C87C0"
 			]
 			description: [
+				"{image:item:minecraft:spyglass width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.exploration.longue_vue.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.copper_ingot}, 1 × {item.minecraft.amethyst_shard}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.butin.title}"
 			]
 			id: "16CFFAA8C0CD93A7"
 			rewards: [
@@ -117,11 +472,14 @@
 					xp: 25
 				}
 				{
-					id: "1B54201909C4B51C"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 8
+					id: "1BAE2715AB9D56E8"
+					item: "minecraft:oak_log"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "100815737EA5AE99"
@@ -130,8 +488,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.longue_vue.title}"
-			x: 3.2d
-			y: 2.05d
+			x: -3.4d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -170,15 +528,21 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.grottes.title}"
-			x: 1.6d
-			y: 3.4d
+			x: -7.6d
+			y: 5.8d
 		}
 		{
 			dependencies: [
 				"655747446B2C87C0"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_aventure.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.exploration.butin.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {block.minecraft.oak_log} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.donjon.title}"
 			]
 			hide_dependency_lines: true
 			id: "10F6BB04284A57F7"
@@ -194,6 +558,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "7DAF801342E5DA6F"
@@ -202,8 +568,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.butin.title}"
-			x: 5.95d
-			y: 2.725d
+			x: 2.784d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -211,6 +577,8 @@
 			]
 			description: [
 				"{eternalcraft.q.exploration.donjon.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.temple.title}"
 			]
 			id: "6EC83DBB9FDA0146"
 			rewards: [
@@ -225,6 +593,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "73F61D58617A80EB"
@@ -233,8 +603,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.donjon.title}"
-			x: 7.55d
-			y: 1.588d
+			x: 4.884d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -242,6 +612,8 @@
 			]
 			description: [
 				"{eternalcraft.q.exploration.temple.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.artefact.title}"
 			]
 			id: "4AA0FE5F7A0691D9"
 			rewards: [
@@ -256,6 +628,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1C1DC882AD165DB1"
@@ -264,8 +638,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.temple.title}"
-			x: 9.15d
-			y: 0.788d
+			x: 6.984d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -297,8 +671,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.forteresse.title}"
-			x: 9.15d
-			y: 2.388d
+			x: 4.884d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -328,8 +702,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.valhelsia.title}"
-			x: 7.55d
-			y: 3.863d
+			x: 2.784d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -359,8 +733,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.gobelin.title}"
-			x: 9.15d
-			y: 3.863d
+			x: 4.334d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -368,6 +742,8 @@
 			]
 			description: [
 				"{eternalcraft.q.exploration.artefact.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.nether.title}"
 			]
 			id: "3013520FDB51E12D"
 			rewards: [
@@ -383,7 +759,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					icon: "artifacts:lucky_scarf"
@@ -400,17 +776,21 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.artefact.title}"
-			x: 10.75d
-			y: 0.788d
+			x: 9.159d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"1700E30DDFC8EBBF"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_aventure.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.exploration.nether.f}"
 				""
 				"{eternalcraft.q.exploration.nether.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.crepuscule.title}"
 			]
 			hide_dependency_lines: true
 			id: "16967742DC694373"
@@ -427,7 +807,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					dimension: "minecraft:the_nether"
@@ -437,8 +817,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.nether.title}"
-			x: 13.5d
-			y: 2.725d
+			x: -3.675d
+			y: 14.3d
 		}
 		{
 			dependencies: [
@@ -449,6 +829,8 @@
 				"{eternalcraft.q.exploration.crepuscule.f}"
 				""
 				"{eternalcraft.q.exploration.crepuscule.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.voyageur.title}"
 			]
 			hide_dependency_lines: true
 			id: "56EBF1146F8B7713"
@@ -465,7 +847,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					dimension: "twilightforest:twilight_forest"
@@ -475,8 +857,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.crepuscule.title}"
-			x: 15.1d
-			y: 4.15d
+			x: -1.425d
+			y: 14.3d
 		}
 		{
 			dependencies: [
@@ -513,8 +895,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.aether.title}"
-			x: 15.1d
-			y: 0.0d
+			x: -3.675d
+			y: 16.1d
 		}
 		{
 			dependencies: [
@@ -551,8 +933,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.undergarden.title}"
-			x: 16.46d
-			y: 0.0d
+			x: -3.675d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -587,8 +969,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.ruche.title}"
-			x: 15.1d
-			y: 1.3d
+			x: -2.175d
+			y: 16.1d
 		}
 		{
 			dependencies: [
@@ -621,8 +1003,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.otherside.title}"
-			x: 16.46d
-			y: 1.3d
+			x: -2.175d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -655,8 +1037,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.end.title}"
-			x: 15.1d
-			y: 2.6d
+			x: -3.675d
+			y: 17.85d
 		}
 		{
 			dependencies: [
@@ -668,6 +1050,8 @@
 			]
 			description: [
 				"{eternalcraft.q.exploration.voyageur.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.exploration.orbite.title}"
 			]
 			id: "1146F4EDBBE9763A"
 			rewards: [
@@ -689,7 +1073,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "326719F0B5DCB6AC"
@@ -698,8 +1082,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.voyageur.title}"
-			x: 16.7d
-			y: 4.15d
+			x: 0.975d
+			y: 14.3d
 		}
 		{
 			dependencies: [
@@ -708,6 +1092,7 @@
 			description: [
 				"{eternalcraft.q.exploration.orbite.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1CBADFC4EA306317"
 			optional: true
 			rewards: [
@@ -729,7 +1114,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					dimension: "ad_astra:moon"
@@ -739,8 +1124,8 @@
 				}
 			]
 			title: "{eternalcraft.q.exploration.orbite.title}"
-			x: 18.3d
-			y: 4.15d
+			x: 3.525d
+			y: 14.3d
 		}
 	]
 	subtitle: [

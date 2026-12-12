@@ -7,59 +7,580 @@
 	id: "1860097AFD5265F4"
 	images: [
 		{
-			height: 1.1d
+			height: 9.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 16.356d
+			x: -9.185d
+			y: 4.512d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.356d
+			x: -9.185d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.356d
+			x: -9.185d
+			y: 9.025d
+		}
+		{
+			height: 9.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.364d
+			y: 4.512d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.364d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.364d
+			y: 9.025d
+		}
+		{
+			height: 9.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -1.007d
+			y: 4.512d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.007d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.007d
+			y: 9.025d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_ferme_cuisine_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 4.237d
+			width: 8.305d
+			x: -12.661d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.525d
+			x: -9.297d
+			y: 4.875d
+		}
+		{
+			height: 9.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.171d
+			x: 8.778d
+			y: 4.512d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.171d
+			x: 8.778d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.171d
+			x: 8.778d
+			y: 9.025d
+		}
+		{
+			height: 9.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.193d
+			y: 4.512d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.193d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.193d
+			y: 9.025d
+		}
+		{
+			height: 9.025d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.364d
+			y: 4.512d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.364d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.364d
+			y: 9.025d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_ferme_cuisine_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 4.237d
+			width: 9.12d
+			x: 5.303d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1d
+			x: 8.778d
+			y: 5.312d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.407d
+			y: 4.512d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.403d
+			x: -11.662d
+			y: 15.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.403d
+			x: -11.662d
+			y: 10.425d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.403d
+			x: -11.662d
+			y: 21.475d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.364d
+			y: 15.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.364d
+			y: 10.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.364d
+			y: 21.475d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -5.96d
+			y: 15.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.96d
+			y: 10.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.96d
+			y: 21.475d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_ferme_cuisine_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 10.45d
-			y: 4.237d
+			width: 9.403d
+			x: -12.112d
+			y: 11.625d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.375d
+			x: -11.7d
+			y: 16.575d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 9.725d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.6d
+			x: -0.46d
+			y: 15.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.6d
+			x: -0.46d
+			y: 10.425d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.6d
+			x: -0.46d
+			y: 21.475d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -4.76d
+			y: 15.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.76d
+			y: 10.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.76d
+			y: 21.475d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 3.84d
+			y: 15.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 3.84d
+			y: 10.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 3.84d
+			y: 21.475d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_ferme_cuisine_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 18.0d
-			y: 4.237d
+			width: 5.401d
+			x: -1.51d
+			y: 11.625d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.725d
+			x: -0.723d
+			y: 16.75d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.36d
+			y: 15.95d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.324d
+			x: 11.202d
+			y: 15.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.324d
+			x: 11.202d
+			y: 10.425d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.324d
+			x: 11.202d
+			y: 21.475d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 5.04d
+			y: 15.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.04d
+			y: 10.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.04d
+			y: 21.475d
+		}
+		{
+			height: 11.05d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.364d
+			y: 15.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.364d
+			y: 10.425d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.364d
+			y: 21.475d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.ferme_cuisine.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_ferme_cuisine_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 23.95d
-			y: 4.237d
+			width: 10.324d
+			x: 10.752d
+			y: 11.625d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.2d
+			x: 11.202d
+			y: 16.75d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.44d
+			y: 15.95d
+		}
+		{
+			height: 35.062d
+			image: "eternalcraft:textures/quests/chapitres/decor_champs.png"
+			order: -5
+			rotation: 0.0d
+			width: 42.111d
+			x: 0.0d
+			y: 7.238d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_champs.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.768d
+			hover: [
+				"{eternalcraft.ch.ferme_cuisine.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_ferme_cuisine.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 0
@@ -67,9 +588,15 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_champs.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.couteau.f}"
 				""
 				"{eternalcraft.q.ferme_cuisine.couteau.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.minecraft.flint}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.marmite.title}"
 			]
 			id: "1ABD0C45C0320A65"
 			rewards: [
@@ -79,11 +606,20 @@
 					xp: 25
 				}
 				{
-					id: "122FF10710C28231"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 5
+					id: "1B23CB8AFE358272"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4C73DC7A6E1A864D"
+					item: "minecraft:brick"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1BDE21F2CB539D7F"
@@ -92,8 +628,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.couteau.title}"
-			x: 0.0d
-			y: 4.237d
+			x: -12.56d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -142,8 +678,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.potager.title}"
-			x: 1.6d
-			y: 1.35d
+			x: -12.56d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -173,17 +709,23 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.planche.title}"
-			x: 1.6d
-			y: 3.5d
+			x: -12.56d
+			y: 7.025d
 		}
 		{
 			dependencies: [
 				"1ABD0C45C0320A65"
 			]
 			description: [
+				"{image:item:farmersdelight:cooking_pot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.marmite.f}"
 				""
 				"{eternalcraft.q.ferme_cuisine.marmite.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 5 × {item.minecraft.iron_ingot}, 2 × {item.minecraft.brick}, 1 × {item.minecraft.wooden_shovel}, 1 × {item.minecraft.water_bucket}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.poele.title}"
 			]
 			id: "1A5FF9CF687A6104"
 			rewards: [
@@ -193,11 +735,19 @@
 					xp: 25
 				}
 				{
-					id: "1C82594ED0B655FF"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "1AA0E1EFBB70D432"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "1975E84EC374497F"
+					item: "minecraft:brick"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "17F7607AC86CCA03"
@@ -206,8 +756,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.marmite.title}"
-			x: 1.6d
-			y: 7.125d
+			x: -10.46d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -215,6 +765,12 @@
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.poele.f}"
+				""
+				"&6{block.farmersdelight.skillet} :&r 4 × {item.minecraft.iron_ingot}, 1 × {item.minecraft.brick}"
+				""
+				"&6{block.farmersdelight.stove} :&r 4 × {block.minecraft.bricks}, 3 × {item.minecraft.iron_ingot}, 1 × {block.minecraft.campfire}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.festin.title}"
 			]
 			id: "14FE23BCF5789E1E"
 			rewards: [
@@ -224,11 +780,20 @@
 					xp: 25
 				}
 				{
-					id: "1D03227BF6543F23"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "76880DCA151C3B11"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2D53C3F91DA710FD"
+					item: "minecraft:baked_potato"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1C5EE57268F389BD"
@@ -242,8 +807,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.poele.title}"
-			x: 3.2d
-			y: 5.525d
+			x: -8.36d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -281,8 +846,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.compost.title}"
-			x: 3.2d
-			y: 1.35d
+			x: -11.01d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -313,8 +878,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.ragout.title}"
-			x: 3.2d
-			y: 7.125d
+			x: -9.76d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -344,8 +909,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.tarte.title}"
-			x: 3.2d
-			y: 2.825d
+			x: -11.01d
+			y: 6.375d
 		}
 		{
 			dependencies: [
@@ -375,8 +940,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.sandwich.title}"
-			x: 3.2d
-			y: 4.175d
+			x: -11.01d
+			y: 7.675d
 		}
 		{
 			dependencies: [
@@ -385,6 +950,7 @@
 			description: [
 				"{eternalcraft.q.ferme_cuisine.canard_chien.f}"
 			]
+			hide_until_deps_complete: true
 			id: "307F9BB6D99174A7"
 			optional: true
 			rewards: [
@@ -408,8 +974,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.canard_chien.title}"
-			x: 3.2d
-			y: 8.725d
+			x: -9.41d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -420,6 +986,10 @@
 				"{eternalcraft.q.ferme_cuisine.festin.f}"
 				""
 				"{eternalcraft.q.ferme_cuisine.festin.i}"
+				""
+				"&6{block.farmersdelight.shepherds_pie_block} :&r 3 × {item.minecraft.cooked_mutton} {eternalcraft.txt.c087201dda}, 2 × {item.minecraft.baked_potato}, 2 × {item.farmersdelight.onion}, 1 × {item.minecraft.milk_bucket} {eternalcraft.txt.c087201dda}, 1 × {item.minecraft.bowl}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.nether_delight.title}"
 			]
 			id: "10086CC3C437FDB1"
 			rewards: [
@@ -439,9 +1009,21 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					count: 4
+					id: "1564ADD41E92FCA7"
+					item: "minecraft:polished_blackstone_bricks"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3496A5732941A25C"
+					item: "minecraft:nether_brick"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "121704C37E0D7243"
@@ -460,15 +1042,21 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.festin.title}"
-			x: 4.8d
-			y: 7.125d
+			x: -6.035d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"1A5FF9CF687A6104"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_champs.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.nether_delight.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.minecraft.polished_blackstone_bricks}, 3 × {item.minecraft.nether_brick}, 1 × {block.minecraft.campfire}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.napolitain.title}"
 			]
 			hide_dependency_lines: true
 			id: "1EDC9A07D91B5789"
@@ -479,11 +1067,18 @@
 					xp: 25
 				}
 				{
-					id: "37675004A29C3829"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "1EE3A6736D876629"
+					item: "neapolitan:vanilla_ice_cream"
+					type: "item"
+				}
+				{
+					id: "1A850FAD37114BE9"
+					item: "neapolitan:chocolate_bar"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "417EC8B5E691DEA7"
@@ -492,8 +1087,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.nether_delight.title}"
-			x: 7.55d
-			y: 4.237d
+			x: 7.728d
+			y: 5.312d
 		}
 		{
 			dependencies: [
@@ -504,6 +1099,7 @@
 				"{eternalcraft.q.ferme_cuisine.ocean_delight.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "1C994033A7BFAA31"
 			optional: true
 			rewards: [
@@ -527,8 +1123,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.ocean_delight.title}"
-			x: 9.15d
-			y: 2.212d
+			x: 7.728d
+			y: 7.112d
 		}
 		{
 			dependencies: [
@@ -539,6 +1135,7 @@
 				"{eternalcraft.q.ferme_cuisine.crepuscule_delight.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "2F4352D7DD24FA85"
 			optional: true
 			rewards: [
@@ -562,8 +1159,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.crepuscule_delight.title}"
-			x: 9.15d
-			y: 3.562d
+			x: 7.728d
+			y: 3.512d
 		}
 		{
 			dependencies: [
@@ -571,7 +1168,13 @@
 				"1798E717B83DD2A9"
 			]
 			description: [
+				"{image:item:neapolitan:neapolitan_ice_cream width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.napolitain.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.neapolitan.vanilla_ice_cream}, 1 × {item.neapolitan.chocolate_bar}, 1 × {item.neapolitan.strawberries}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.vigne.title}"
 			]
 			hide_dependency_lines: true
 			id: "73D0781CE244A9D3"
@@ -587,6 +1190,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "48317FAD8269E596"
@@ -595,8 +1200,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.napolitain.title}"
-			x: 9.15d
-			y: 4.912d
+			x: 9.828d
+			y: 5.312d
 		}
 		{
 			dependencies: [
@@ -629,15 +1234,19 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.baies.title}"
-			x: 9.15d
-			y: 6.263d
+			x: 9.228d
+			y: 7.112d
 		}
 		{
 			dependencies: [
 				"1798E717B83DD2A9"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_champs.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.vigne.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.pressoir.title}"
 			]
 			hide_dependency_lines: true
 			id: "1DAF50E4E08B8CCF"
@@ -648,11 +1257,19 @@
 					xp: 25
 				}
 				{
-					id: "11A6B74F695D3DCF"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "17B2EABB2E9DC9C4"
+					item: "minecraft:stick"
+					type: "item"
+				}
+				{
+					id: "1F070C66C7535E5A"
+					item: "minecraft:iron_trapdoor"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -668,15 +1285,21 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.vigne.title}"
-			x: 11.9d
-			y: 4.237d
+			x: -14.887d
+			y: 16.575d
 		}
 		{
 			dependencies: [
 				"1DAF50E4E08B8CCF"
 			]
 			description: [
+				"{image:item:vinery:apple_press width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.pressoir.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.stick}, 1 × {block.minecraft.iron_trapdoor}, 1 × {block.minecraft.barrel}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.tonneau.title}"
 			]
 			id: "1044F00F5B66E54E"
 			rewards: [
@@ -686,11 +1309,19 @@
 					xp: 25
 				}
 				{
-					id: "17C6913C756B7D14"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "6797315F5310DAD5"
+					item: "minecraft:stick"
+					type: "item"
+				}
+				{
+					id: "18632DB7C97C468D"
+					item: "minecraft:barrel"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1FFE80CC40006502"
@@ -699,15 +1330,21 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.pressoir.title}"
-			x: 13.5d
-			y: 0.0d
+			x: -12.787d
+			y: 16.575d
 		}
 		{
 			dependencies: [
 				"1044F00F5B66E54E"
 			]
 			description: [
+				"{image:item:vinery:fermentation_barrel width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.tonneau.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.stick}, 1 × {block.minecraft.barrel}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.vin.title}"
 			]
 			id: "11605B763A5100EF"
 			rewards: [
@@ -722,6 +1359,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1A9FBA447E0C1D86"
@@ -730,15 +1369,19 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.tonneau.title}"
-			x: 15.1d
-			y: 0.0d
+			x: -10.687d
+			y: 16.575d
 		}
 		{
 			dependencies: [
 				"11605B763A5100EF"
 			]
 			description: [
+				"{image:item:vinery:red_wine width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.vin.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.ferme.title}"
 			]
 			id: "3472B30C29CD6E5D"
 			rewards: [
@@ -754,7 +1397,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "131AD357636BED08"
@@ -763,8 +1406,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.vin.title}"
-			x: 16.7d
-			y: 0.0d
+			x: -8.512d
+			y: 16.575d
 		}
 		{
 			dependencies: [
@@ -796,8 +1439,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.boulanger.title}"
-			x: 13.5d
-			y: 2.15d
+			x: -14.887d
+			y: 18.725d
 		}
 		{
 			dependencies: [
@@ -828,8 +1471,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.baguette.title}"
-			x: 15.1d
-			y: 1.475d
+			x: -13.337d
+			y: 18.075d
 		}
 		{
 			dependencies: [
@@ -859,8 +1502,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.gateau.title}"
-			x: 15.1d
-			y: 2.825d
+			x: -13.337d
+			y: 19.375d
 		}
 		{
 			dependencies: [
@@ -893,8 +1536,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.houblon.title}"
-			x: 13.5d
-			y: 4.3d
+			x: -14.887d
+			y: 14.775d
 		}
 		{
 			dependencies: [
@@ -931,8 +1574,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.brasserie.title}"
-			x: 15.1d
-			y: 4.3d
+			x: -13.337d
+			y: 14.775d
 		}
 		{
 			dependencies: [
@@ -964,8 +1607,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.tisane.title}"
-			x: 13.5d
-			y: 5.775d
+			x: -14.887d
+			y: 13.375d
 		}
 		{
 			dependencies: [
@@ -976,6 +1619,7 @@
 				"{eternalcraft.q.ferme_cuisine.fromage.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "19BCD79E2D391C4F"
 			optional: true
 			rewards: [
@@ -999,8 +1643,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.fromage.title}"
-			x: 13.5d
-			y: 7.125d
+			x: -14.887d
+			y: 20.125d
 		}
 		{
 			dependencies: [
@@ -1011,6 +1655,7 @@
 				"{eternalcraft.q.ferme_cuisine.bougie_diner.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "4213BDB1998454E2"
 			optional: true
 			rewards: [
@@ -1034,15 +1679,21 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.bougie_diner.title}"
-			x: 13.5d
-			y: 8.475d
+			x: -12.087d
+			y: 18.375d
 		}
 		{
 			dependencies: [
 				"22D46D3809E9500A"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_champs.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.ferme.f}"
+				""
+				"&6{block.farm_and_charm.water_sprinkler} :&r 6 × {block.minecraft.oak_planks} {eternalcraft.txt.c087201dda}, 2 × {item.minecraft.iron_ingot}, 1 × {item.minecraft.water_bucket}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.mangeoire.title}"
 			]
 			hide_dependency_lines: true
 			id: "5EE8BCADFFEBC7CD"
@@ -1053,11 +1704,20 @@
 					xp: 25
 				}
 				{
-					id: "20FBC0B6E03179CA"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "6AE3B302F9120826"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "18817C5883783AE4"
+					item: "minecraft:oak_planks"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "535FD0E1464E4818"
@@ -1071,15 +1731,21 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.ferme.title}"
-			x: 19.45d
-			y: 4.237d
+			x: -3.085d
+			y: 16.75d
 		}
 		{
 			dependencies: [
 				"5EE8BCADFFEBC7CD"
 			]
 			description: [
+				"{image:item:farm_and_charm:feeding_trough width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.mangeoire.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.iron_ingot}, 3 × {block.minecraft.oak_planks} {eternalcraft.txt.c087201dda}, 2 × {block.minecraft.oak_slab} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.grand_chef.title}"
 			]
 			id: "1271CA968AC11424"
 			rewards: [
@@ -1094,6 +1760,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "6B9CD08B5367C882"
@@ -1102,8 +1770,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.mangeoire.title}"
-			x: 21.05d
-			y: 2.637d
+			x: -0.985d
+			y: 16.75d
 		}
 		{
 			dependencies: [
@@ -1133,8 +1801,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.moulin_farine.title}"
-			x: 21.05d
-			y: 4.487d
+			x: -3.085d
+			y: 18.55d
 		}
 		{
 			dependencies: [
@@ -1167,8 +1835,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.recolte_clic.title}"
-			x: 21.05d
-			y: 5.838d
+			x: -3.085d
+			y: 14.95d
 		}
 		{
 			dependencies: [
@@ -1180,6 +1848,8 @@
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.grand_chef.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.abnormals.title}"
 			]
 			hide_dependency_lines: true
 			id: "2FDE552B6AAD5D94"
@@ -1200,9 +1870,19 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					id: "795986AEC40351D5"
+					item: "farmersdelight:cooked_bacon"
+					type: "item"
+				}
+				{
+					id: "2414DFAEF2C1AE7A"
+					item: "autumnity:syrup_bottle"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "1C98B6602C4243DC"
@@ -1211,17 +1891,26 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.grand_chef.title}"
-			x: 22.65d
-			y: 2.637d
+			x: 1.64d
+			y: 16.75d
 		}
 		{
 			dependencies: [
 				"19B304A63CE2DBE6"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_champs.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.abnormals.f}"
+				""
+				"&6{item.abnormals_delight.maple_glazed_bacon} :&r 1 × {item.farmersdelight.cooked_bacon}, 1 × {item.autumnity.syrup_bottle}"
+				""
+				"&6{item.abnormals_delight.escargot} :&r 2 × {block.autumnity.snail_goo}, 1 × {item.farmersdelight.onion}, 1 × {item.minecraft.milk_bucket} {eternalcraft.txt.c087201dda} {eternalcraft.txt.d9f20d1ff7} {block.farmersdelight.cooking_pot})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.mais.title}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "159F399D64BDB0F2"
 			optional: true
 			rewards: [
@@ -1236,7 +1925,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1A29D91D3CAF7F12"
@@ -1250,8 +1940,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.abnormals.title}"
-			x: 25.4d
-			y: 4.237d
+			x: 9.102d
+			y: 16.75d
 		}
 		{
 			dependencies: [
@@ -1262,6 +1952,7 @@
 				"{eternalcraft.q.ferme_cuisine.alexs.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "18AD2CB106BAE8C9"
 			optional: true
 			rewards: [
@@ -1290,8 +1981,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.alexs.title}"
-			x: 27.0d
-			y: 2.887d
+			x: 9.102d
+			y: 18.55d
 		}
 		{
 			dependencies: [
@@ -1302,6 +1993,7 @@
 				"{eternalcraft.q.ferme_cuisine.slime.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "17A623005747D04C"
 			optional: true
 			rewards: [
@@ -1330,8 +2022,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.slime.title}"
-			x: 27.0d
-			y: 4.237d
+			x: 9.102d
+			y: 14.95d
 		}
 		{
 			dependencies: [
@@ -1340,8 +2032,13 @@
 			]
 			description: [
 				"{eternalcraft.q.ferme_cuisine.mais.f}"
+				""
+				"&6{item.hauntedharvest.popcorn} :&r 1 × {item.hauntedharvest.kernels} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.ferme_cuisine.bonbons.title}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "12C0CC2D02CF9EAA"
 			optional: true
 			rewards: [
@@ -1351,12 +2048,14 @@
 					xp: 25
 				}
 				{
-					id: "1318110BD66D7730"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 3
+					id: "1F29395421BF2913"
+					item: "minecraft:paper"
+					type: "item"
 				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -1371,16 +2070,21 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.mais.title}"
-			x: 27.0d
-			y: 5.588d
+			x: 11.202d
+			y: 16.75d
 		}
 		{
 			dependencies: [
 				"12C0CC2D02CF9EAA"
 			]
 			description: [
+				"{image:item:hauntedharvest:paper_bag width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.ferme_cuisine.bonbons.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.minecraft.paper}"
 			]
+			hide_until_deps_complete: true
 			id: "31B1091B8A7F70C3"
 			optional: true
 			rewards: [
@@ -1394,8 +2098,15 @@
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "11807669E60DA43C"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1F8877BB2D2EFE0C"
@@ -1404,8 +2115,8 @@
 				}
 			]
 			title: "{eternalcraft.q.ferme_cuisine.bonbons.title}"
-			x: 28.6d
-			y: 5.588d
+			x: 13.302d
+			y: 16.75d
 		}
 	]
 	subtitle: [

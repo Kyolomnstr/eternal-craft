@@ -40,6 +40,7 @@ def peint(voie: str, texte: str) -> str:
 
 
 USED_ITEMS: set[str] = set()
+FUSION: dict[str, str] = {}  # quete reunie dans une collection -> ID de la collection
 CONNUS: set[str] = set()  # registre des objets (ids.txt)
 ENTITIES: set[str] = set()
 DIMS: set[str] = set()
@@ -461,6 +462,7 @@ class Chapter:
         self.grid_cols: dict[str, int] = {}
         self.butin = self.choix = None  # recompenses par defaut des grilles du chapitre
         self.manual = False  # positions et images posees a la main (chapitre d'accueil)
+        self.liens: dict[str, list[dict]] = {}  # quete centrale -> liens vers des quetes d'autres chapitres
         self.free = False  # chapitre de quetes independantes (boss, bestiaire) : pas de rattachement  # quete centrale -> quetes de collection (petits carres)
 
     def sec(self, fr: str, en: str):
@@ -822,7 +824,7 @@ class Chapter:
             "id": qid("chapter", self.key),
             "images": self.images,
             "order_index": order,
-            "quest_links": [],
+            "quest_links": [q for l in self.liens.values() for q in l],
             "quests": self.quests,
             "title": self.title,
         }
@@ -964,6 +966,38 @@ def banner(dest: Path, logo: Path):
     im.save(dest / "banniere.png")
 
 
+# ------------------------------------------------------------------ refonte 0.11.0
+def refonte(chaps: list[Chapter], dest: Path):
+    """Doublons, collections, ligne principale, cadres, images, guide (voir quetes_refonte.py)."""
+    import quetes_refonte as R
+    from quetes_images import DE_CHAPITRE, Images
+
+    me = sys.modules[__name__]
+    if (dest / "chapitres").exists():
+        shutil.rmtree(dest / "chapitres")
+    images = Images(me, dest)
+    images.fleche()
+    retires, liens = R.doublons(me, chaps)
+    carres = [R.collections(me, c) for c in chaps]
+    R.separe(me, chaps, "terramity", 7, "terramity_tresors", "Les trésors de Terramity", "Treasures of Terramity",
+             "terramity:iridium", "Armes, bijoux et remèdes : tout ce que Terramity cache.",
+             "Weapons, jewellery and remedies: everything Terramity hides.")
+    liens = R.repare_liens(me, chaps)
+    rec = R.recettes()
+    aides = 0
+    for c in chaps:
+        if c.key == "accueil":
+            continue
+        if not c.manual:
+            c.attach()
+        lignes = R.mise_en_page(me, c, images)
+        aides += R.guide(me, c, lignes, rec, R.ordre(c, lignes), DE_CHAPITRE[c.key])
+    a = next(c for c in chaps if c.key == "accueil")
+    images.pose(a, "decor_equinoxe", 0.0, 1.6, 26.0, 17.0, -5)
+    print(f"refonte : {retires} doublons retires, {liens} liens, {sum(a for a, _ in carres)} carres en "
+          f"{sum(b for _, b in carres)} collections, {aides} recompenses pour la suite")
+
+
 # ------------------------------------------------------------------ sortie
 def main(argv: list[str]):
     if not argv:
@@ -987,11 +1021,9 @@ def main(argv: list[str]):
             missing += sorted(f"[dimension] {d}" for d in DIMS if d not in known_ents)
         if missing:
             raise SystemExit(f"{len(missing)} introuvables dans le pack :\n  " + "\n  ".join(missing))
+    refonte(chaps, assets / "textures" / "quests")
+    ids = {q["id"] for c in chaps for q in c.quests}
     for c in chaps:
-        if not c.manual:
-            c.attach()
-            c.layout()
-        ids = {q["id"] for q in c.quests}
         for q in c.quests:
             for dep in q.get("dependencies", []):
                 if dep not in ids:
@@ -1039,7 +1071,6 @@ def main(argv: list[str]):
     for lang, d in LANG.items():
         (assets / "lang" / f"{lang}.json").write_text(json.dumps(dict(sorted(d.items())), ensure_ascii=False, indent=1) + "\n",
                                                      encoding="utf-8", newline="\n")
-    emblems(assets / "textures" / "quests")
     banner(assets / "textures" / "quests", out.resolve().parents[2] / "config" / "fancymenu" / "assets" / "eternal_craft_logo.png")
     nq = sum(len(c.quests) for c in chaps)
     print(f"quetes : {len(chaps)} chapitres, {nq} quetes, {len(TABLES)} tables, {len(LANG['fr_fr'])} textes traduits")

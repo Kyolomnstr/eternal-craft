@@ -68,6 +68,19 @@ def accueil(M):
              "On the world map (&eM&r), right-click chunks to protect your base."),
             ("Le chat vocal marche par proximité : plus on est près, mieux on s'entend.",
              "Voice chat works by proximity: the closer you are, the better you hear each other.")])
+    c.a("lecture", "Comment lire le livre", "How to Read the Book", M.t_check("J'ai lu", "I've read it"), (), 0,
+        icon="minecraft:spyglass", lines=[
+            ("&7&oSuis la ligne lumineuse, le reste est du bonus.", "&7&oFollow the glowing line, the rest is a bonus."), "",
+            ("&6La ligne lumineuse&r : les étapes principales, de gauche à droite, cadre après cadre. Les flèches mènent au cadre suivant.",
+             "&6The glowing line&r: the main steps, left to right, frame after frame. Arrows lead to the next frame."),
+            ("&6Grand hexagone&r : une étape importante, avec une belle récompense.", "&6Large hexagon&r: an important step, with a great reward."),
+            ("&6Petit carré arrondi&r : facultatif.", "&6Small rounded square&r: optional."),
+            ("&6Losange « Collection »&r : facultatif, plusieurs objets à réunir dans l'ordre que tu veux.",
+             "&6\"Collection\" diamond&r: optional, several items to gather in any order."), "",
+            ("Certaines quêtes facultatives restent cachées tant que l'étape d'avant n'est pas faite : le livre se dévoile avec toi.",
+             "Some optional quests stay hidden until the step before them is done: the book reveals itself as you go."), "",
+            ("Les étapes principales disent quoi faire ensuite, et leur récompense aide souvent à y arriver.",
+             "Main steps tell you what to do next, and their reward often helps you get there.")])
     c.a("liens", "Mises à jour et liens", "Updates and Links", M.t_check("J'ai lu", "I've read it"), (), 0,
         icon="minecraft:writable_book", lines=[
             ("&7&oUn monde éternel évolue avec le temps.", "&7&oAn eternal world changes over time."), "",
@@ -78,7 +91,7 @@ def accueil(M):
             (f"{L}github.com/Kyolomnstr/eternal-craft", f"{L}github.com/Kyolomnstr/eternal-craft"), "",
             ("Change la langue depuis le menu principal plutôt qu'en pleine partie : le jeu recharge tout et peut manquer de mémoire.",
              "Change the language from the main menu rather than in-game: the game reloads everything and may run out of memory.")])
-    pos = {"pack": (0.0, 2.75), "voies": (-4.5, 2.75), "touches": (4.5, 2.75), "ensemble": (-2.25, 5.5), "liens": (2.25, 5.5)}
+    pos = {"pack": (0.0, 2.75), "voies": (-4.5, 2.75), "touches": (4.5, 2.75), "lecture": (0.0, 5.5), "ensemble": (-4.5, 5.5), "liens": (4.5, 5.5)}
     for q in c.quests:
         for k, (x, y) in pos.items():
             if q["id"] == M.qid("accueil", k):

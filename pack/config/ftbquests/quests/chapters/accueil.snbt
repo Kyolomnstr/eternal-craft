@@ -14,6 +14,15 @@
 			x: 0.0d
 			y: -1.5d
 		}
+		{
+			height: 17.0d
+			image: "eternalcraft:textures/quests/chapitres/decor_equinoxe.png"
+			order: -5
+			rotation: 0.0d
+			width: 26.0d
+			x: 0.0d
+			y: 1.6d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -164,7 +173,46 @@
 				}
 			]
 			title: "{eternalcraft.q.accueil.ensemble.title}"
-			x: -2.25d
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			description: [
+				"{eternalcraft.q.accueil.lecture.l0}"
+				""
+				"{eternalcraft.q.accueil.lecture.l2}"
+				"{eternalcraft.q.accueil.lecture.l3}"
+				"{eternalcraft.q.accueil.lecture.l4}"
+				"{eternalcraft.q.accueil.lecture.l5}"
+				""
+				"{eternalcraft.q.accueil.lecture.l7}"
+				""
+				"{eternalcraft.q.accueil.lecture.l9}"
+			]
+			icon: "minecraft:spyglass"
+			id: "14FC5B384D7BE3C7"
+			rewards: [
+				{
+					id: "16CDDE1649F0D594"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7F0C8047E0F162C2"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "6777A38EFEF38033"
+					title: "{eternalcraft.txt.819a552e69}"
+					type: "checkmark"
+				}
+			]
+			title: "{eternalcraft.q.accueil.lecture.title}"
+			x: 0.0d
 			y: 5.5d
 		}
 		{
@@ -200,7 +248,7 @@
 				}
 			]
 			title: "{eternalcraft.q.accueil.liens.title}"
-			x: 2.25d
+			x: 4.5d
 			y: 5.5d
 		}
 	]

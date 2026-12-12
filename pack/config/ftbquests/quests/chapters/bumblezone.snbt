@@ -7,59 +7,580 @@
 	id: "3C513C55ADCFD24E"
 	images: [
 		{
-			height: 1.1d
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.481d
+			x: -9.597d
+			y: 4.075d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.481d
+			x: -9.597d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.481d
+			x: -9.597d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.337d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.337d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.337d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.857d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.857d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.857d
+			y: 8.15d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bumblezone_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 3.138d
+			width: 11.085d
+			x: -12.245d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.3d
+			x: -9.597d
+			y: 4.875d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.994d
+			x: 9.34d
+			y: 4.075d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.994d
+			x: 9.34d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.994d
+			x: 9.34d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.343d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.343d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.343d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.337d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.337d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.337d
+			y: 8.15d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bumblezone_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 3.138d
+			width: 11.599d
+			x: 6.693d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.275d
+			x: 9.303d
+			y: 4.875d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.257d
+			y: 4.075d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.6d
+			x: -14.037d
+			y: 15.176d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.6d
+			x: -14.037d
+			y: 9.55d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.6d
+			x: -14.037d
+			y: 20.802d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.337d
+			y: 15.176d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.337d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.337d
+			y: 20.802d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -9.737d
+			y: 15.176d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -9.737d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -9.737d
+			y: 20.802d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bumblezone_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 12.05d
-			y: 3.138d
+			width: 5.135d
+			x: -15.22d
+			y: 10.75d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.95d
+			x: -14.112d
+			y: 15.976d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 8.85d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.369d
+			x: -1.853d
+			y: 15.176d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.369d
+			x: -1.853d
+			y: 9.55d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.369d
+			x: -1.853d
+			y: 20.802d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -8.537d
+			y: 15.176d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -8.537d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -8.537d
+			y: 20.802d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 4.831d
+			y: 15.176d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 4.831d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 4.831d
+			y: 20.802d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bumblezone_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 18.0d
-			y: 3.138d
+			width: 11.369d
+			x: -2.303d
+			y: 10.75d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.6d
+			x: -1.853d
+			y: 16.001d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.137d
+			y: 15.176d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.306d
+			x: 12.184d
+			y: 15.176d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.306d
+			x: 12.184d
+			y: 9.55d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.306d
+			x: 12.184d
+			y: 20.802d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.031d
+			y: 15.176d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.031d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.031d
+			y: 20.802d
+		}
+		{
+			height: 11.252d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.337d
+			y: 15.176d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.337d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.337d
+			y: 20.802d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bumblezone.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bumblezone_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 15.194d
+			width: 10.306d
+			x: 11.734d
+			y: 10.75d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.4d
+			x: 10.562d
+			y: 14.35d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.431d
+			y: 15.176d
+		}
+		{
+			height: 34.323d
+			image: "eternalcraft:textures/quests/chapitres/decor_ruche.png"
+			order: -5
+			rotation: 0.0d
+			width: 44.175d
+			x: 0.0d
+			y: 6.901d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_ruche.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.983d
+			hover: [
+				"{eternalcraft.ch.bumblezone.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_bumblezone.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 6
@@ -67,9 +588,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.miel_pur.f}"
 				""
 				"{eternalcraft.q.bumblezone.miel_pur.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.pollen.title}"
 			]
 			id: "1B1FACCD60B700B9"
 			rewards: [
@@ -84,6 +609,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -93,8 +620,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.miel_pur.title}"
-			x: 0.0d
-			y: 3.138d
+			x: -12.747d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -125,15 +652,19 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.cire.title}"
-			x: 1.6d
-			y: 1.788d
+			x: -12.747d
+			y: 6.675d
 		}
 		{
 			dependencies: [
 				"1B1FACCD60B700B9"
 			]
 			description: [
+				"{image:item:the_bumblezone:pollen_puff width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.pollen.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.pain_abeille.title}"
 			]
 			id: "70AB3FD1C381EBA5"
 			rewards: [
@@ -143,11 +674,13 @@
 					xp: 25
 				}
 				{
-					id: "15A57FBEB8739AE4"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "6769A7BDC7DB3DBA"
+					item: "minecraft:honey_bottle"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -157,15 +690,21 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.pollen.title}"
-			x: 1.6d
-			y: 3.138d
+			x: -10.647d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"70AB3FD1C381EBA5"
 			]
 			description: [
+				"{image:item:the_bumblezone:bee_bread width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.pain_abeille.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.the_bumblezone.pollen_puff}, 1 × {item.minecraft.honey_bottle}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.soupe.title}"
 			]
 			id: "1F3E26DB3153AC0A"
 			rewards: [
@@ -175,11 +714,19 @@
 					xp: 25
 				}
 				{
-					id: "26C38331A2C676F5"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "13C63DE5B17C7B1B"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+				{
+					id: "1D9E794047A97E69"
+					item: "minecraft:bowl"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1284F60B93226DEE"
@@ -188,16 +735,23 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.pain_abeille.title}"
-			x: 3.2d
-			y: 3.138d
+			x: -8.547d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"1F3E26DB3153AC0A"
 			]
 			description: [
+				"{image:item:the_bumblezone:bee_soup width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.soupe.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.honeycomb}, 1 × {item.the_bumblezone.bee_bread}, 1 × {item.minecraft.bowl}, 1 × {item.minecraft.beetroot}, 1 × {item.minecraft.potato}, 1 × {item.the_bumblezone.bee_stinger}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.dard.title}"
 			]
+			hide_until_deps_complete: true
 			id: "18947A8EE7118FA4"
 			optional: true
 			rewards: [
@@ -212,7 +766,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "19E46C847A3EB5BA"
@@ -221,8 +776,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.soupe.title}"
-			x: 4.8d
-			y: 3.138d
+			x: -6.447d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -252,15 +807,19 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.sceau.title}"
-			x: 1.6d
-			y: 4.488d
+			x: -12.747d
+			y: 3.075d
 		}
 		{
 			dependencies: [
 				"4F768FEB1EF4567F"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.dard.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.lance.title}"
 			]
 			hide_dependency_lines: true
 			id: "1C998997039487C7"
@@ -271,11 +830,14 @@
 					xp: 25
 				}
 				{
-					id: "2A94B5982E150BD2"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "1064CC4242E4D2B6"
+					item: "minecraft:stick"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -285,15 +847,21 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.dard.title}"
-			x: 7.55d
-			y: 3.138d
+			x: 7.165d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"1C998997039487C7"
 			]
 			description: [
+				"{image:item:the_bumblezone:stinger_spear width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.lance.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.stick}, 1 × {item.the_bumblezone.bee_stinger}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.canon.title}"
 			]
 			id: "59E60DB1C1CD65E4"
 			rewards: [
@@ -303,11 +871,20 @@
 					xp: 25
 				}
 				{
-					id: "1F0762199AC01416"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 5
+					id: "7AC1F6F85F464E3A"
+					item: "the_bumblezone:sugar_infused_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B46989194807DAA"
+					item: "the_bumblezone:sugar_infused_cobblestone"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "5D18918BA43A5DEA"
@@ -316,8 +893,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.lance.title}"
-			x: 9.15d
-			y: 0.0d
+			x: 9.265d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -349,8 +926,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.plastron.title}"
-			x: 9.15d
-			y: 1.6d
+			x: 7.165d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -382,8 +959,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.bottes.title}"
-			x: 9.15d
-			y: 3.2d
+			x: 7.165d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -415,15 +992,21 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.jambieres.title}"
-			x: 9.15d
-			y: 4.8d
+			x: 8.665d
+			y: 6.675d
 		}
 		{
 			dependencies: [
 				"59E60DB1C1CD65E4"
 			]
 			description: [
+				"{image:item:the_bumblezone:bee_cannon width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.canon.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 5 × {block.the_bumblezone.sugar_infused_stone}, 2 × {block.the_bumblezone.sugar_infused_cobblestone}, 1 × {item.minecraft.gunpowder}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.gelee_royale.title}"
 			]
 			id: "69CB3227597B0678"
 			rewards: [
@@ -437,9 +1020,15 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 4
+					id: "5D3F90EE53DB3E06"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "145ACF8AEA26B5CF"
@@ -448,8 +1037,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.canon.title}"
-			x: 10.75d
-			y: 0.0d
+			x: 11.44d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -481,15 +1070,21 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.boussole_miel.title}"
-			x: 9.15d
-			y: 6.275d
+			x: 8.665d
+			y: 3.075d
 		}
 		{
 			dependencies: [
 				"1F3E26DB3153AC0A"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.gelee_royale.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.glass_bottle}, 1 × {block.the_bumblezone.royal_jelly_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.essence.title}"
 			]
 			hide_dependency_lines: true
 			id: "11CEB6659152C529"
@@ -506,7 +1101,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "17BCD01FDCFDC025"
@@ -515,15 +1110,19 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.gelee_royale.title}"
-			x: 13.5d
-			y: 3.138d
+			x: -16.587d
+			y: 15.976d
 		}
 		{
 			dependencies: [
 				"11CEB6659152C529"
 			]
 			description: [
+				"{image:item:the_bumblezone:essence_of_the_bees width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.essence.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.ami_abeilles.title}"
 			]
 			id: "7C7F0F74CC631618"
 			rewards: [
@@ -545,7 +1144,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "19F25B9B8C549175"
@@ -554,8 +1153,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.essence.title}"
-			x: 15.1d
-			y: 3.138d
+			x: -14.187d
+			y: 15.976d
 		}
 		{
 			dependencies: [
@@ -566,6 +1165,8 @@
 			]
 			description: [
 				"{eternalcraft.q.bumblezone.ami_abeilles.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.casque_sans_dard.title}"
 			]
 			hide_dependency_lines: true
 			id: "57A3A30B6B31ACF0"
@@ -588,7 +1189,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "5ED74A2584A5A2D5"
@@ -597,12 +1198,16 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.ami_abeilles.title}"
-			x: 16.7d
-			y: 3.138d
+			x: -11.637d
+			y: 15.976d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.casque_sans_dard.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.bouclier_cristal.title}"
 			]
 			id: "598640F9A5A22B39"
 			rewards: [
@@ -622,9 +1227,15 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					count: 7
+					id: "104E0687F4E337AB"
+					item: "the_bumblezone:honey_crystal_shards"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "46CABC9541A30E20"
@@ -633,206 +1244,76 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.casque_sans_dard.title}"
-			x: 19.45d
-			y: 3.138d
+			x: -5.153d
+			y: 16.001d
 		}
 		{
 			dependencies: [
 				"598640F9A5A22B39"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D28978CCB92ECB5"
 			optional: true
 			rewards: [
 				{
 					id: "12F71E10BCAB665A"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "140A9DB3A37FBE33"
 					table_id: 1454536595301159173L
 					type: "random"
 				}
+				{
+					id: "7EBBBF402536BFFA"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "11869CEA70A6D65C"
 					item: "the_bumblezone:stingless_bee_helmet_2"
 					type: "item"
 				}
-			]
-			x: 21.05d
-			y: 2.613d
-		}
-		{
-			dependencies: [
-				"598640F9A5A22B39"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2C6FA66000102D42"
-			optional: true
-			rewards: [
-				{
-					id: "1282AB7E310999A1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4EC386A1B7A6052F"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E13EB07858B82AC"
 					item: "the_bumblezone:bumble_bee_chestplate_2"
 					type: "item"
 				}
-			]
-			x: 22.1d
-			y: 2.613d
-		}
-		{
-			dependencies: [
-				"598640F9A5A22B39"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "184EBFBF58D50A17"
-			optional: true
-			rewards: [
-				{
-					id: "2F563EFD9DFEDCBF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13941811993CA87C"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "46B213A2FC5A2B33"
 					item: "the_bumblezone:honey_bee_leggings_2"
 					type: "item"
 				}
-			]
-			x: 23.15d
-			y: 2.613d
-		}
-		{
-			dependencies: [
-				"598640F9A5A22B39"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EA08EBA8E268B7A"
-			optional: true
-			rewards: [
-				{
-					id: "185DC056EFB24180"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1368B464EEA26CBE"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16BF02259696403A"
 					item: "the_bumblezone:carpenter_bee_boots_2"
 					type: "item"
 				}
-			]
-			x: 21.05d
-			y: 3.663d
-		}
-		{
-			dependencies: [
-				"598640F9A5A22B39"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "196A4C85F2B180FA"
-			optional: true
-			rewards: [
-				{
-					id: "1296A2AA79C47FDB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E1E5B7A3565BFF"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "320DD0380103349E"
 					item: "the_bumblezone:bumble_bee_chestplate_trans_1"
 					type: "item"
 				}
-			]
-			x: 22.1d
-			y: 3.663d
-		}
-		{
-			dependencies: [
-				"598640F9A5A22B39"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "633CCB4ABA7E30F4"
-			optional: true
-			rewards: [
-				{
-					id: "1B4B923C276697CF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D4F20EA52488218"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "11ABC05305C08322"
 					item: "the_bumblezone:bumble_bee_chestplate_trans_2"
 					type: "item"
 				}
 			]
-			x: 23.15d
-			y: 3.663d
+			title: "{eternalcraft.q.bumblezone.collection.1D28978CCB92ECB5}"
+			x: -5.153d
+			y: 14.201d
 		}
 		{
 			dependencies: [
@@ -862,15 +1343,21 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.chapeau_fleur.title}"
-			x: 21.05d
-			y: 5.363d
+			x: -5.153d
+			y: 17.801d
 		}
 		{
 			dependencies: [
 				"598640F9A5A22B39"
 			]
 			description: [
+				"{image:item:the_bumblezone:honey_crystal_shield width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.bouclier_cristal.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 7 × {item.the_bumblezone.honey_crystal_shards}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.canon_cristal.title}"
 			]
 			id: "124D262519077905"
 			rewards: [
@@ -880,11 +1367,19 @@
 					xp: 25
 				}
 				{
-					id: "1E517CF8FFDE601A"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "1412DD98835BE54B"
+					item: "the_bumblezone:honey_crystal_shards"
+					type: "item"
+				}
+				{
+					id: "124A3C7874149C6A"
+					item: "the_bumblezone:bee_cannon"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "16B7EC680A6C0B7A"
@@ -893,15 +1388,21 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.bouclier_cristal.title}"
-			x: 21.05d
-			y: 6.838d
+			x: -2.978d
+			y: 16.001d
 		}
 		{
 			dependencies: [
 				"124D262519077905"
 			]
 			description: [
+				"{image:item:the_bumblezone:crystal_cannon width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.canon_cristal.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.the_bumblezone.honey_crystal_shards}, 1 × {item.the_bumblezone.bee_cannon}, 1 × {block.the_bumblezone.honey_crystal}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.mallette.title}"
 			]
 			id: "44FCF5E9CAC1BF0F"
 			rewards: [
@@ -917,7 +1418,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "7DA4705BCE1DD329"
@@ -926,15 +1427,19 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.canon_cristal.title}"
-			x: 22.65d
-			y: 6.838d
+			x: -0.803d
+			y: 16.001d
 		}
 		{
 			dependencies: [
 				"44FCF5E9CAC1BF0F"
 			]
 			description: [
+				"{image:item:the_bumblezone:buzzing_briefcase width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.mallette.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.fleur_cristal.title}"
 			]
 			id: "16C0419CA46939D0"
 			rewards: [
@@ -950,7 +1455,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "6896F626597572BB"
@@ -959,12 +1464,16 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.mallette.title}"
-			x: 24.25d
-			y: 6.838d
+			x: 1.447d
+			y: 16.001d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.fleur_cristal.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.bumblezone.sept_essences.title}"
 			]
 			id: "6BC0C4838F9DE3C5"
 			rewards: [
@@ -980,7 +1489,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "10834D076BAF3EEF"
@@ -989,8 +1498,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.fleur_cristal.title}"
-			x: 0.0d
-			y: 15.194d
+			x: 9.362d
+			y: 14.35d
 		}
 		{
 			dependencies: [
@@ -1020,8 +1529,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.couvain.title}"
-			x: 1.6d
-			y: 12.575d
+			x: 9.362d
+			y: 17.9d
 		}
 		{
 			dependencies: [
@@ -1051,8 +1560,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.cocon.title}"
-			x: 3.2d
-			y: 12.575d
+			x: 10.912d
+			y: 17.9d
 		}
 		{
 			dependencies: [
@@ -1061,6 +1570,7 @@
 			description: [
 				"{eternalcraft.q.bumblezone.cire_gravee.f}"
 			]
+			hide_until_deps_complete: true
 			id: "7F6F860D7492919A"
 			optional: true
 			rewards: [
@@ -1090,212 +1600,84 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.cire_gravee.title}"
-			x: 4.8d
-			y: 10.088d
+			x: 12.462d
+			y: 16.397d
 		}
 		{
 			dependencies: [
 				"7F6F860D7492919A"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "47017E892F21CED4"
 			optional: true
 			rewards: [
 				{
 					id: "117F17C29D1C45B0"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "4C484C1B5E55385B"
 					table_id: 1454536595301159173L
 					type: "random"
 				}
+				{
+					id: "14FCA6E90EBA8E65"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "4647FB6D9067E2F6"
 					item: "the_bumblezone:carvable_wax_wavy"
 					type: "item"
 				}
-			]
-			x: 6.4d
-			y: 10.088d
-		}
-		{
-			dependencies: [
-				"7F6F860D7492919A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "38CB1D3174FE99BE"
-			optional: true
-			rewards: [
-				{
-					id: "123BAE4735637C2D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10D93484BE90D18E"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "29094FFE4CA9F430"
 					item: "the_bumblezone:carvable_wax_flower"
 					type: "item"
 				}
-			]
-			x: 7.45d
-			y: 10.088d
-		}
-		{
-			dependencies: [
-				"7F6F860D7492919A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16A5207D298E3DBC"
-			optional: true
-			rewards: [
-				{
-					id: "1A9424390231088C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E30B0F8391B565D"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "192DDF6F646C7B89"
 					item: "the_bumblezone:carvable_wax_diamond"
 					type: "item"
 				}
-			]
-			x: 8.5d
-			y: 10.088d
-		}
-		{
-			dependencies: [
-				"7F6F860D7492919A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11EDF4E6EE70C8F9"
-			optional: true
-			rewards: [
-				{
-					id: "1A0C783F513E21C8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1041925FB971500D"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6986504C84995DA9"
 					item: "the_bumblezone:carvable_wax_chains"
 					type: "item"
 				}
-			]
-			x: 9.55d
-			y: 10.088d
-		}
-		{
-			dependencies: [
-				"7F6F860D7492919A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F5A9B2D8C02FE32"
-			optional: true
-			rewards: [
-				{
-					id: "136E069B965F573D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1AFC9BCA54C5017B"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "124A05916320C1A0"
 					item: "the_bumblezone:carvable_wax_music"
 					type: "item"
 				}
-			]
-			x: 10.6d
-			y: 10.088d
-		}
-		{
-			dependencies: [
-				"7F6F860D7492919A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4651BBEBD6C3C852"
-			optional: true
-			rewards: [
-				{
-					id: "17B4708370A4076D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5CB824B6828ACB52"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "12FD1B105057608D"
 					item: "the_bumblezone:carvable_wax_grate"
 					type: "item"
 				}
 			]
-			x: 11.65d
-			y: 10.088d
+			title: "{eternalcraft.q.bumblezone.collection.47017E892F21CED4}"
+			x: 13.912d
+			y: 16.397d
 		}
 		{
 			dependencies: [
 				"6BC0C4838F9DE3C5"
 			]
 			description: [
+				"{image:item:the_bumblezone:essence_life width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.bumblezone.sept_essences.f}"
 			]
 			id: "14445C51E75BD643"
@@ -1318,7 +1700,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "66107D61E2185CC1"
@@ -1327,206 +1709,71 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.sept_essences.title}"
-			x: 1.6d
-			y: 17.812d
+			x: 11.762d
+			y: 14.35d
 		}
 		{
 			dependencies: [
 				"14445C51E75BD643"
 			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1470289E4D2B0AFC"
-			optional: true
-			rewards: [
-				{
-					id: "5D75FA201A7DB255"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "141AA6D4A575D196"
-					table_id: 5990497685062925435L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18536C6F04538C1F"
-					item: "the_bumblezone:essence_life"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 17.288d
-		}
-		{
-			dependencies: [
-				"14445C51E75BD643"
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
 			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1AD25917D7128D73"
 			optional: true
 			rewards: [
 				{
 					id: "1D1811E787115302"
 					type: "xp"
-					xp: 5
+					xp: 75
 				}
 				{
 					id: "46CEBF7CD948694D"
 					table_id: 5990497685062925435L
 					type: "random"
 				}
+				{
+					id: "1DBFBC2844868461"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "196583D81E6AE750"
 					item: "the_bumblezone:essence_calming"
 					type: "item"
 				}
-			]
-			x: 4.25d
-			y: 17.288d
-		}
-		{
-			dependencies: [
-				"14445C51E75BD643"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D257CA91C7890D0"
-			optional: true
-			rewards: [
-				{
-					id: "1762E33CBF444BFC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1442340C347EDD9B"
-					table_id: 5990497685062925435L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1AE0F4067DAAD59C"
 					item: "the_bumblezone:essence_knowing"
 					type: "item"
 				}
-			]
-			x: 5.3d
-			y: 17.288d
-		}
-		{
-			dependencies: [
-				"14445C51E75BD643"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15724D70E617020D"
-			optional: true
-			rewards: [
-				{
-					id: "389388217110DAF3"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1AAC3855862474C2"
-					table_id: 5990497685062925435L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E0FA7FCD1F47401"
 					item: "the_bumblezone:essence_radiance"
 					type: "item"
 				}
-			]
-			x: 3.2d
-			y: 18.338d
-		}
-		{
-			dependencies: [
-				"14445C51E75BD643"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5A48DC5160EE181B"
-			optional: true
-			rewards: [
-				{
-					id: "1D0B735AAF570C1A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1111F4A3DD739166"
-					table_id: 5990497685062925435L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "14595AAF00615051"
 					item: "the_bumblezone:essence_raging"
 					type: "item"
 				}
-			]
-			x: 4.25d
-			y: 18.338d
-		}
-		{
-			dependencies: [
-				"14445C51E75BD643"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "777BB200BFBE9D41"
-			optional: true
-			rewards: [
-				{
-					id: "3D244C008278F3EF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7C318B429473DCE9"
-					table_id: 5990497685062925435L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "17D8243E3CE5AA44"
 					item: "the_bumblezone:essence_continuity"
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 18.338d
+			title: "{eternalcraft.q.bumblezone.collection.1AD25917D7128D73}"
+			x: 11.762d
+			y: 12.55d
 		}
 		{
 			dependencies: [
@@ -1535,6 +1782,7 @@
 			description: [
 				"{eternalcraft.q.bumblezone.disques_ruche.f}"
 			]
+			hide_until_deps_complete: true
 			id: "11ADCACADE00EEFB"
 			optional: true
 			rewards: [
@@ -1565,470 +1813,149 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.disques_ruche.title}"
-			x: 4.8d
-			y: 12.312d
+			x: 12.462d
+			y: 17.837d
 		}
 		{
 			dependencies: [
 				"11ADCACADE00EEFB"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1457696BC083E2D2"
 			optional: true
 			rewards: [
 				{
 					id: "139D1B2CCAB07E46"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "133BDFF91BA82A8F"
 					table_id: 1945682236337799821L
 					type: "random"
 				}
+				{
+					id: "768B85BBF9FCD970"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "118EAB29C71CD3A8"
 					item: "the_bumblezone:music_disc_a_last_first_last"
 					type: "item"
 				}
-			]
-			x: 6.4d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E0CED96F64489AB"
-			optional: true
-			rewards: [
-				{
-					id: "11792EE93F63AA98"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14D9AB456CC803FC"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "12ED739D4DE34615"
 					item: "the_bumblezone:music_disc_bee_laxing_with_the_hom_bees"
 					type: "item"
 				}
-			]
-			x: 7.45d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "598AB501133FFC01"
-			optional: true
-			rewards: [
-				{
-					id: "177FD31888A4645F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "122D1F27210E2DA9"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1402C3578B024077"
-					item: "the_bumblezone:music_disc_bee_ware_of_the_temple"
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "105A7DD4A43EA0AE"
-			optional: true
-			rewards: [
-				{
-					id: "107B2A1FBD337D45"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7DADA2F39BE5A823"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1D674871E8846B8A"
 					item: "the_bumblezone:music_disc_beenna_box"
 					type: "item"
 				}
-			]
-			x: 9.55d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D836B9B00D50AFA"
-			optional: true
-			rewards: [
-				{
-					id: "1619755F49284C69"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "73BEEEF762203208"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1FD06ECC120F774E"
 					item: "the_bumblezone:music_disc_drowning_in_despair"
 					type: "item"
 				}
-			]
-			x: 10.6d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "160DD1935CEB29AC"
-			optional: true
-			rewards: [
-				{
-					id: "13FAD3C0A701112F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "41126B8725AC6348"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1916E218D70934CA"
 					item: "the_bumblezone:music_disc_hive_speed_beepop"
 					type: "item"
 				}
-			]
-			x: 11.65d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3DEBA5CC59F2486F"
-			optional: true
-			rewards: [
-				{
-					id: "578B87E489C06C2D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1AD84933275F59FD"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "543B5A177805BA18"
 					item: "the_bumblezone:music_disc_honey_bee_rat_faced_boy"
 					type: "item"
 				}
-			]
-			x: 12.7d
-			y: 11.788d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "410488914A27206B"
-			optional: true
-			rewards: [
-				{
-					id: "198C4615A29644C0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1CB9DD83A9166D85"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "19DAD52BCEA87B38"
 					item: "the_bumblezone:music_disc_knowing_renren"
 					type: "item"
 				}
 			]
-			x: 6.4d
-			y: 12.838d
+			title: "{eternalcraft.q.bumblezone.collection.1457696BC083E2D2}"
+			x: 13.927d
+			y: 17.837d
 		}
 		{
 			dependencies: [
 				"11ADCACADE00EEFB"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7CEACB54FB06E702"
 			optional: true
 			rewards: [
 				{
 					id: "1A97B51ADDAC9743"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "49D60859E9928E91"
 					table_id: 1945682236337799821L
 					type: "random"
 				}
+				{
+					id: "30D4C1FC60E72DF5"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "75F90231815F747F"
 					item: "the_bumblezone:music_disc_la_bee_da_loca"
 					type: "item"
 				}
-			]
-			x: 7.45d
-			y: 12.838d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BE17D71D7E95D35"
-			optional: true
-			rewards: [
-				{
-					id: "156BFFA60BAAE1EE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1388223B8ADA75D9"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1B7BB5CD5FE1F5B5"
 					item: "the_bumblezone:music_disc_life_renren"
 					type: "item"
 				}
-			]
-			x: 8.5d
-			y: 12.838d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "58528A9949A145D2"
-			optional: true
-			rewards: [
-				{
-					id: "1AF27ED30A5876C2"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E3C2071CA692A6C"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "59FE26B388D2B159"
 					item: "the_bumblezone:music_disc_perzzona_hive"
 					type: "item"
 				}
-			]
-			x: 9.55d
-			y: 12.838d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "50DFE6C4476084E3"
-			optional: true
-			rewards: [
-				{
-					id: "15DE02B4244DF750"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7BD451DB119E929A"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7B0BE9981645122D"
 					item: "the_bumblezone:music_disc_radiance_renren"
 					type: "item"
 				}
-			]
-			x: 10.6d
-			y: 12.838d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5A6A455F0C52E281"
-			optional: true
-			rewards: [
-				{
-					id: "1B40CC5B80D37678"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6EB37C2C33C79EBE"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "13007D381BF85C15"
 					item: "the_bumblezone:music_disc_rivers_of_honey_moserao"
 					type: "item"
 				}
-			]
-			x: 11.65d
-			y: 12.838d
-		}
-		{
-			dependencies: [
-				"11ADCACADE00EEFB"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A6E2D3122B06427"
-			optional: true
-			rewards: [
-				{
-					id: "176C136B0B13A7EB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18F61594D60ECC71"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1CC7011B4AA948EB"
 					item: "the_bumblezone:music_disc_string_like_a_bee"
 					type: "item"
 				}
 			]
-			x: 12.7d
-			y: 12.838d
+			title: "{eternalcraft.q.bumblezone.collection.7CEACB54FB06E702}"
+			x: 15.207d
+			y: 17.837d
 		}
 		{
 			dependencies: [
@@ -2037,6 +1964,7 @@
 			description: [
 				"{eternalcraft.q.bumblezone.bannieres_ruche.f}"
 			]
+			hide_until_deps_complete: true
 			id: "22BA7D590022B618"
 			optional: true
 			rewards: [
@@ -2066,272 +1994,81 @@
 				}
 			]
 			title: "{eternalcraft.q.bumblezone.bannieres_ruche.title}"
-			x: 4.8d
-			y: 15.063d
+			x: 12.462d
+			y: 19.402d
 		}
 		{
 			dependencies: [
 				"22BA7D590022B618"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14CE64092BC063D4"
 			optional: true
 			rewards: [
 				{
 					id: "1119368760C303A7"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "1318B82FFC224E06"
 					table_id: 1454536595301159173L
 					type: "random"
 				}
+				{
+					id: "184F7BFF0630EF76"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "281D9E35C57861D6"
 					item: "the_bumblezone:banner_pattern_arrows"
 					type: "item"
 				}
-			]
-			x: 6.4d
-			y: 14.538d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "21AED5A8820A0A9D"
-			optional: true
-			rewards: [
-				{
-					id: "181B2D862ADC56BE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B66D1910D48AD5B"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11EE93C1626EA281"
-					item: "the_bumblezone:banner_pattern_bee"
-					type: "item"
-				}
-			]
-			x: 7.45d
-			y: 14.538d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7A7144FDC291A8A1"
-			optional: true
-			rewards: [
-				{
-					id: "19F9CC0371420D21"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "103D8F5F3F914213"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "12BC1D91F22B9829"
 					item: "the_bumblezone:banner_pattern_eyes"
 					type: "item"
 				}
-			]
-			x: 8.5d
-			y: 14.538d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "172445B671BCC463"
-			optional: true
-			rewards: [
-				{
-					id: "5E01E05717A7FC8D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C52C0914B9D0590"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "191753EC54654ED5"
 					item: "the_bumblezone:banner_pattern_honeycombs"
 					type: "item"
 				}
-			]
-			x: 9.55d
-			y: 14.538d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AD94DDC77EF294B"
-			optional: true
-			rewards: [
-				{
-					id: "6EF31110590CC305"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7C315E36F6DD1ED4"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6ED5A74078EA13F7"
 					item: "the_bumblezone:banner_pattern_peace"
 					type: "item"
 				}
-			]
-			x: 6.4d
-			y: 15.588d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5E8898CB7E2A07D6"
-			optional: true
-			rewards: [
-				{
-					id: "44F2630239880993"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10390285DFCA0B8B"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5420ABAAF1278907"
 					item: "the_bumblezone:banner_pattern_pluses"
 					type: "item"
 				}
-			]
-			x: 7.45d
-			y: 15.588d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "786C838B5C4EFB65"
-			optional: true
-			rewards: [
-				{
-					id: "100AA61F98C4A465"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13A6DF06D095F7FB"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "49F5736A41F7E07D"
 					item: "the_bumblezone:banner_pattern_sun"
 					type: "item"
 				}
-			]
-			x: 8.5d
-			y: 15.588d
-		}
-		{
-			dependencies: [
-				"22BA7D590022B618"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F0829B888AB6CE2"
-			optional: true
-			rewards: [
-				{
-					id: "339E3C33915ED06A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6740E176DE759CA5"
-					table_id: 1454536595301159173L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6C932DA0CBEC51B9"
 					item: "the_bumblezone:banner_pattern_swords"
 					type: "item"
 				}
 			]
-			x: 9.55d
-			y: 15.588d
+			title: "{eternalcraft.q.bumblezone.collection.14CE64092BC063D4}"
+			x: 13.912d
+			y: 19.402d
 		}
 	]
 	subtitle: [

@@ -7,58 +7,626 @@
 	id: "1D963E728BEA3485"
 	images: [
 		{
-			height: 1.1d
+			height: 9.89d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.795d
+			x: -7.948d
+			y: 4.945d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.795d
+			x: -7.948d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.795d
+			x: -7.948d
+			y: 9.89d
+		}
+		{
+			height: 9.89d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.846d
+			y: 4.945d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.846d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.846d
+			y: 9.89d
+		}
+		{
+			height: 9.89d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.051d
+			y: 4.945d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.051d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.051d
+			y: 9.89d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arsenal.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arsenal_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 2.625d
+			width: 13.795d
+			x: -8.398d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.175d
+			x: -11.401d
+			y: 3.2d
+		}
+		{
+			height: 9.89d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 14.697d
+			x: 8.497d
+			y: 4.945d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.697d
+			x: 8.497d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.697d
+			x: 8.497d
+			y: 9.89d
+		}
+		{
+			height: 9.89d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.149d
+			y: 4.945d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.149d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.149d
+			y: 9.89d
+		}
+		{
+			height: 9.89d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.846d
+			y: 4.945d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.846d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.846d
+			y: 9.89d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arsenal.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arsenal_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 9.75d
-			y: 2.625d
+			width: 12.697d
+			x: 8.047d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.549d
+			y: 4.945d
+		}
+		{
+			height: 11.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.229d
+			x: -7.231d
+			y: 16.9d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.229d
+			x: -7.231d
+			y: 11.29d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.229d
+			x: -7.231d
+			y: 22.51d
+		}
+		{
+			height: 11.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.846d
+			y: 16.9d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.846d
+			y: 11.29d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.846d
+			y: 22.51d
+		}
+		{
+			height: 11.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.383d
+			y: 16.9d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.383d
+			y: 11.29d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.383d
+			y: 22.51d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arsenal.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arsenal_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 19.35d
-			y: 2.625d
+			width: 13.671d
+			x: -8.46d
+			y: 12.49d
 		}
 		{
-			height: 1.1d
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 10.59d
+		}
+		{
+			height: 11.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.263d
+			x: 9.215d
+			y: 16.9d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.263d
+			x: 9.215d
+			y: 11.29d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.263d
+			x: 9.215d
+			y: 22.51d
+		}
+		{
+			height: 11.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 2.583d
+			y: 16.9d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 2.583d
+			y: 11.29d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 2.583d
+			y: 22.51d
+		}
+		{
+			height: 11.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.846d
+			y: 16.9d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.846d
+			y: 11.29d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.846d
+			y: 22.51d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arsenal.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arsenal_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 10.6d
+			width: 9.704d
+			x: 7.985d
+			y: 12.49d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.85d
+			x: 7.3d
+			y: 15.205d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.983d
+			y: 16.9d
+		}
+		{
+			height: 35.941d
+			image: "eternalcraft:textures/quests/chapitres/decor_braise.png"
+			order: -5
+			rotation: 0.0d
+			width: 38.893d
+			x: 0.0d
+			y: 7.873d
+		}
+		{
+			height: 4.564d
+			image: "eternalcraft:textures/quests/chapitres/banniere_braise.png"
+			order: 1
+			rotation: 0.0d
+			width: 22.818d
+			x: 0.0d
+			y: -3.582d
+		}
+		{
+			height: 3.377d
+			hover: [
+				"{eternalcraft.ch.arsenal.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_arsenal.png"
+			order: 2
+			rotation: 0.0d
+			width: 11.089d
+			x: 0.0d
+			y: -3.582d
 		}
 	]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "121FE7AFF7BCDA14"
+			linked_quest: "1C653E9F9B044F64"
+			shape: "rsquare"
+			size: 0.9d
+			x: -6.773d
+			y: 8.54d
+		}
+		{
+			id: "14EF64A1DFA95083"
+			linked_quest: "1D5BE4C0568AC004"
+			shape: "rsquare"
+			size: 1.0d
+			x: -5.593d
+			y: 8.54d
+		}
+		{
+			id: "33569CCBB2E52105"
+			linked_quest: "73DBF21FC175BB4E"
+			shape: "rsquare"
+			size: 0.9d
+			x: 5.672d
+			y: 8.54d
+		}
+		{
+			id: "3FC095B59EB0133B"
+			linked_quest: "1E07370F77614626"
+			shape: "rsquare"
+			size: 1.0d
+			x: 6.852d
+			y: 8.54d
+		}
+		{
+			id: "1FDBD62A746F8186"
+			linked_quest: "1AF28A67D2A95A9E"
+			shape: "rsquare"
+			size: 1.0d
+			x: 8.032d
+			y: 8.54d
+		}
+		{
+			id: "11400608A98E2BB7"
+			linked_quest: "15FA2540C4D02003"
+			shape: "rsquare"
+			size: 1.0d
+			x: 9.212d
+			y: 8.54d
+		}
+		{
+			id: "176881FBBDFE53AB"
+			linked_quest: "283EEA749861AF72"
+			shape: "rsquare"
+			size: 0.9d
+			x: -4.081d
+			y: 18.8d
+		}
+		{
+			id: "14172B201EC87B1D"
+			linked_quest: "1B237FB693DA5066"
+			shape: "rsquare"
+			size: 1.0d
+			x: -2.901d
+			y: 18.8d
+		}
+		{
+			id: "11F4E06A86492409"
+			linked_quest: "44537C3A4AEC176B"
+			shape: "rsquare"
+			size: 0.9d
+			x: -11.161d
+			y: 19.98d
+		}
+		{
+			id: "4560CAF5282A2A07"
+			linked_quest: "2CF89A5B5989ABF2"
+			shape: "rsquare"
+			size: 1.0d
+			x: -9.981d
+			y: 19.98d
+		}
+		{
+			id: "104F33FD7E0CB9B4"
+			linked_quest: "1B13DEC51EA673F8"
+			shape: "rsquare"
+			size: 0.9d
+			x: -8.801d
+			y: 19.98d
+		}
+		{
+			id: "12BB3A77F3A57C7B"
+			linked_quest: "104F0231B29A40D0"
+			shape: "rsquare"
+			size: 1.0d
+			x: -7.621d
+			y: 19.98d
+		}
+		{
+			id: "10E54A1DFB78AF6C"
+			linked_quest: "3AF625EC253604DD"
+			shape: "rsquare"
+			size: 0.9d
+			x: -6.441d
+			y: 19.98d
+		}
+		{
+			id: "1CED46B21BD99580"
+			linked_quest: "1391EC9069040031"
+			shape: "rsquare"
+			size: 1.0d
+			x: -5.261d
+			y: 19.98d
+		}
+		{
+			id: "166000F182786116"
+			linked_quest: "14AA7139EA30DB05"
+			shape: "rsquare"
+			size: 0.9d
+			x: -4.081d
+			y: 19.98d
+		}
+		{
+			id: "1BEB3BAE83BF0805"
+			linked_quest: "642002111503F684"
+			shape: "rsquare"
+			size: 1.0d
+			x: -2.901d
+			y: 19.98d
+		}
+		{
+			id: "1F2D9D760A977720"
+			linked_quest: "590598A424C501FB"
+			shape: "rsquare"
+			size: 0.9d
+			x: -11.161d
+			y: 21.16d
+		}
+		{
+			id: "15465E7BBA322534"
+			linked_quest: "18F5A8B2936C5D53"
+			shape: "rsquare"
+			size: 1.0d
+			x: -9.981d
+			y: 21.16d
+		}
+		{
+			id: "1E627CFC65991773"
+			linked_quest: "64E0D1FCABC90F28"
+			shape: "rsquare"
+			size: 0.9d
+			x: -8.801d
+			y: 21.16d
+		}
+		{
+			id: "144E653617DFB379"
+			linked_quest: "3E1E37ECB473FF5C"
+			shape: "rsquare"
+			size: 1.0d
+			x: -7.621d
+			y: 21.16d
+		}
+	]
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_braise.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arsenal.intro.f}"
 				""
 				"{eternalcraft.q.arsenal.intro.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arsenal.p1.title}"
 			]
 			icon: "minecraft:crafting_table"
 			id: "1C68AC3C656DEA83"
@@ -69,12 +637,20 @@
 					xp: 10
 				}
 				{
-					id: "7EB0ED1066740E61"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 3
+					id: "23BD521E37C6FCFD"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "198E3EEF7706DA8C"
+					item: "minecraft:stick"
+					type: "item"
 				}
 			]
 			shape: "square"
+			size: 1.35d
 			tasks: [
 				{
 					id: "17801A105D435CC8"
@@ -83,15 +659,21 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.intro.title}"
-			x: 0.0d
-			y: 2.625d
+			x: -12.488d
+			y: 3.2d
 		}
 		{
 			dependencies: [
 				"1C68AC3C656DEA83"
 			]
 			description: [
+				"{image:item:minecraft:iron_pickaxe width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.arsenal.p1.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.minecraft.iron_ingot}, 2 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arsenal.p2.title}"
 			]
 			id: "18E810CCA772B94D"
 			rewards: [
@@ -111,9 +693,15 @@
 					table_id: 1877102500702446968L
 					type: "choice"
 				}
+				{
+					count: 2
+					id: "174D16B3AB249307"
+					item: "minecraft:stick"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "101C796413157361"
@@ -122,8 +710,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.p1.title}"
-			x: 1.6d
-			y: 2.625d
+			x: -10.313d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -132,6 +720,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3D00C0CC0F2DAC7E"
 			optional: true
 			rewards: [
@@ -155,8 +744,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 0.525d
+			x: -10.313d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -165,6 +754,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1703228B4452A007"
 			optional: true
 			rewards: [
@@ -219,8 +809,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.minecraft.wooden.outils}"
-			x: 4.25d
-			y: 0.525d
+			x: -9.133d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -229,6 +819,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "704ACE79E5035C6C"
 			optional: true
 			rewards: [
@@ -252,8 +843,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 0.525d
+			x: -7.953d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -262,6 +853,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "13D872E42BE0ACAD"
 			optional: true
 			rewards: [
@@ -316,8 +908,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.minecraft.stone.outils}"
-			x: 6.35d
-			y: 0.525d
+			x: -6.773d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -326,6 +918,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "11C5F50762BB1AEF"
 			optional: true
 			rewards: [
@@ -349,8 +942,8 @@
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 0.525d
+			x: -5.593d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -359,6 +952,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "11D31CAF5E8FE607"
 			optional: true
 			rewards: [
@@ -413,8 +1007,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.minecraft.iron.outils}"
-			x: 8.45d
-			y: 0.525d
+			x: -4.413d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -423,6 +1017,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1C7BC5F69EE55A08"
 			optional: true
 			rewards: [
@@ -446,8 +1041,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 1.575d
+			x: -3.233d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -456,6 +1051,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "18E346719A8D2315"
 			optional: true
 			rewards: [
@@ -510,8 +1106,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.minecraft.golden.outils}"
-			x: 4.25d
-			y: 1.575d
+			x: -10.313d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -520,6 +1116,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "154D0123339948DF"
 			optional: true
 			rewards: [
@@ -543,8 +1140,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 1.575d
+			x: -9.133d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -553,6 +1150,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2C45706573A8A3B5"
 			optional: true
 			rewards: [
@@ -607,8 +1205,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.aether.skyroot.outils}"
-			x: 6.35d
-			y: 1.575d
+			x: -7.953d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -617,6 +1215,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14830695055D835C"
 			optional: true
 			rewards: [
@@ -640,8 +1239,8 @@
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 1.575d
+			x: -6.773d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -650,6 +1249,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1966F4405AF536E1"
 			optional: true
 			rewards: [
@@ -704,8 +1304,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.aether.holystone.outils}"
-			x: 8.45d
-			y: 1.575d
+			x: -5.593d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -714,6 +1314,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14B9D1FBB0900F78"
 			optional: true
 			rewards: [
@@ -737,8 +1338,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 2.625d
+			x: -4.413d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -747,6 +1348,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "114D5CB220BEF8FA"
 			optional: true
 			rewards: [
@@ -801,8 +1403,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.embers.lead.outils}"
-			x: 4.25d
-			y: 2.625d
+			x: -3.233d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -811,6 +1413,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "719BC5207497B2C5"
 			optional: true
 			rewards: [
@@ -834,8 +1437,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 2.625d
+			x: -10.313d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -844,6 +1447,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "11649F6D6BAB7B60"
 			optional: true
 			rewards: [
@@ -898,8 +1502,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.embers.silver.outils}"
-			x: 6.35d
-			y: 2.625d
+			x: -9.133d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -908,6 +1512,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1023EAEBE96967F7"
 			optional: true
 			rewards: [
@@ -931,8 +1536,8 @@
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 2.625d
+			x: -7.953d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -941,6 +1546,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7150EF39AB9CEB1E"
 			optional: true
 			rewards: [
@@ -995,8 +1601,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.bronze.outils}"
-			x: 8.45d
-			y: 2.625d
+			x: -6.773d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -1005,6 +1611,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1F518D2EDC383FC0"
 			optional: true
 			rewards: [
@@ -1028,8 +1635,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 3.675d
+			x: -5.593d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -1038,6 +1645,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "6D9C11D0D00296A7"
 			optional: true
 			rewards: [
@@ -1092,8 +1700,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.ae2.certus_quartz.outils}"
-			x: 4.25d
-			y: 3.675d
+			x: -4.413d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -1102,6 +1710,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "16B687921A69D853"
 			optional: true
 			rewards: [
@@ -1125,8 +1734,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 3.675d
+			x: -3.233d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -1135,6 +1744,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "477886E3BA03241C"
 			optional: true
 			rewards: [
@@ -1189,8 +1799,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.ae2.nether_quartz.outils}"
-			x: 6.35d
-			y: 3.675d
+			x: -10.313d
+			y: 8.54d
 		}
 		{
 			dependencies: [
@@ -1199,6 +1809,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14D5A8028A2A2365"
 			optional: true
 			rewards: [
@@ -1222,8 +1833,8 @@
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 3.675d
+			x: -9.133d
+			y: 8.54d
 		}
 		{
 			dependencies: [
@@ -1232,6 +1843,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12A0D15468B02BBB"
 			optional: true
 			rewards: [
@@ -1286,112 +1898,21 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.ae2.fluix.outils}"
-			x: 8.45d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E982CA4BD9528B5"
-			optional: true
-			rewards: [
-				{
-					id: "1445A183859ABED8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "69913B7485992E59"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11A51E2D6495C2EA"
-					item: "undergarden:cloggrum_sword"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 4.725d
-		}
-		{
-			dependencies: [
-				"18E810CCA772B94D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19A845B6D9BD1EF3"
-			optional: true
-			rewards: [
-				{
-					id: "7E9E54BB2FB152A4"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "33433F40EB9F39E7"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-				{
-					id: "4ED3380EE3F9F7AF"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-				{
-					id: "3FF53F7EDBDEBE64"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-				{
-					id: "4A0B4E016F144FB8"
-					table_id: 6459308281414717732L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "148DC00C3D019291"
-					item: "undergarden:cloggrum_pickaxe"
-					type: "item"
-				}
-				{
-					id: "1F12C59EC40DF9B5"
-					item: "undergarden:cloggrum_axe"
-					type: "item"
-				}
-				{
-					id: "111D83FE11DFBE0E"
-					item: "undergarden:cloggrum_shovel"
-					type: "item"
-				}
-				{
-					id: "604C249BF9940017"
-					item: "undergarden:cloggrum_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.undergarden.cloggrum.outils}"
-			x: 4.25d
-			y: 4.725d
+			x: -7.953d
+			y: 8.54d
 		}
 		{
 			dependencies: [
 				"18E810CCA772B94D"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_braise.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arsenal.p2.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.minecraft.diamond}, 2 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arsenal.p3.title}"
 			]
 			hide_dependency_lines: true
 			id: "3ADE9E29B2D3D786"
@@ -1414,7 +1935,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "13546F929F5604C8"
@@ -1423,8 +1944,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.p2.title}"
-			x: 11.2d
-			y: 2.625d
+			x: 5.672d
+			y: 3.2d
 		}
 		{
 			dependencies: [
@@ -1433,6 +1954,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1A8F7E720CA2248F"
 			optional: true
 			rewards: [
@@ -1456,8 +1978,8 @@
 					type: "item"
 				}
 			]
-			x: 12.8d
-			y: 1.05d
+			x: 5.672d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -1466,6 +1988,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D0E1DA32CE883F6"
 			optional: true
 			rewards: [
@@ -1520,8 +2043,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.minecraft.diamond.outils}"
-			x: 13.85d
-			y: 1.05d
+			x: 6.852d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -1530,6 +2053,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "58AB35A533FAA3C3"
 			optional: true
 			rewards: [
@@ -1553,8 +2077,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: 1.05d
+			x: 8.032d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -1563,6 +2087,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "16ED43B0B3D395F7"
 			optional: true
 			rewards: [
@@ -1617,8 +2142,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.osmium.outils}"
-			x: 15.95d
-			y: 1.05d
+			x: 9.212d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -1627,6 +2152,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "10E21BFBAF6092CA"
 			optional: true
 			rewards: [
@@ -1650,8 +2176,8 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: 1.05d
+			x: 10.392d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -1660,6 +2186,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "18CE3B8E9F0EC992"
 			optional: true
 			rewards: [
@@ -1714,8 +2241,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.twilightforest.ironwood.outils}"
-			x: 18.05d
-			y: 1.05d
+			x: 11.572d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -1724,6 +2251,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1305CFBEFB3D84DC"
 			optional: true
 			rewards: [
@@ -1747,8 +2275,8 @@
 					type: "item"
 				}
 			]
-			x: 12.8d
-			y: 2.1d
+			x: 5.672d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -1757,6 +2285,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "5001EB95190A055D"
 			optional: true
 			rewards: [
@@ -1811,8 +2340,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.twilightforest.steeleaf.outils}"
-			x: 13.85d
-			y: 2.1d
+			x: 6.852d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -1821,6 +2350,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1E112466E6B8A666"
 			optional: true
 			rewards: [
@@ -1844,8 +2374,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: 2.1d
+			x: 8.032d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -1854,6 +2384,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "19C31CE4D64DD84D"
 			optional: true
 			rewards: [
@@ -1908,8 +2439,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.aether.zanite.outils}"
-			x: 15.95d
-			y: 2.1d
+			x: 9.212d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -1918,6 +2449,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1986F89B8E849A62"
 			optional: true
 			rewards: [
@@ -1941,8 +2473,8 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
-			y: 2.1d
+			x: 10.392d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -1951,6 +2483,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D74235AE5A28397"
 			optional: true
 			rewards: [
@@ -2005,8 +2538,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.deep_aether.skyjade.outils}"
-			x: 18.05d
-			y: 2.1d
+			x: 11.572d
+			y: 6.18d
 		}
 		{
 			dependencies: [
@@ -2015,6 +2548,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "155117C9AC4CBED0"
 			optional: true
 			rewards: [
@@ -2038,8 +2572,8 @@
 					type: "item"
 				}
 			]
-			x: 12.8d
-			y: 3.15d
+			x: 5.672d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -2048,6 +2582,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "119B269101D0D0BA"
 			optional: true
 			rewards: [
@@ -2102,8 +2637,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.deep_aether.stratus.outils}"
-			x: 13.85d
-			y: 3.15d
+			x: 6.852d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -2112,6 +2647,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "652D4698B6B3E5B8"
 			optional: true
 			rewards: [
@@ -2135,8 +2671,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: 3.15d
+			x: 8.032d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -2145,6 +2681,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "15B731FE49403404"
 			optional: true
 			rewards: [
@@ -2199,8 +2736,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.botania.manasteel.outils}"
-			x: 15.95d
-			y: 3.15d
+			x: 9.212d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -2209,103 +2746,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
-			id: "2235C276A78CAB0C"
-			optional: true
-			rewards: [
-				{
-					id: "26E0021A98EE6F0D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1924AE176113B02C"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EDD764922FC7893"
-					item: "undergarden:froststeel_sword"
-					type: "item"
-				}
-			]
-			x: 17.0d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C8F43DFBBA7D4F2"
-			optional: true
-			rewards: [
-				{
-					id: "17E100F45CE5E3AB"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1518E6C3ED910CC3"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "3C4C1A7855F6DFC8"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "118C9BC0BD111C94"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "6FD42FD8CEC1AF5B"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "12A668EAC1A9E02C"
-					item: "undergarden:froststeel_pickaxe"
-					type: "item"
-				}
-				{
-					id: "12A0BDEB662594DF"
-					item: "undergarden:froststeel_axe"
-					type: "item"
-				}
-				{
-					id: "1EA3F4743FC575DE"
-					item: "undergarden:froststeel_shovel"
-					type: "item"
-				}
-				{
-					id: "1FA9CA874ABE99FC"
-					item: "undergarden:froststeel_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.undergarden.froststeel.outils}"
-			x: 18.05d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1C277EF27E89F0DD"
 			optional: true
 			rewards: [
@@ -2329,8 +2770,8 @@
 					type: "item"
 				}
 			]
-			x: 12.8d
-			y: 4.2d
+			x: 10.392d
+			y: 7.36d
 		}
 		{
 			dependencies: [
@@ -2339,6 +2780,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "15F8CA8EB2DD18A3"
 			optional: true
 			rewards: [
@@ -2393,209 +2835,19 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.embers.dawnstone.outils}"
-			x: 13.85d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EC276AD6F3B7920"
-			optional: true
-			rewards: [
-				{
-					id: "1E21D89D1417E46B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "64C4EE6E767DF789"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "65B9AEFC713826F6"
-					item: "sons_of_sins:flesh_sword"
-					type: "item"
-				}
-			]
-			x: 14.9d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "126FAECF552D2CB7"
-			optional: true
-			rewards: [
-				{
-					id: "1B641111FA0A5380"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1F9EAC28F0200880"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "3DDA80D2CE9ABEAD"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "17E02D1B237A6F9B"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "47EA2B516AFB9CD8"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "152C065692772D29"
-					item: "sons_of_sins:flesh_pickaxe"
-					type: "item"
-				}
-				{
-					id: "24CF2D0C181F42F9"
-					item: "sons_of_sins:flesh_axe"
-					type: "item"
-				}
-				{
-					id: "10255ED537A37CB5"
-					item: "sons_of_sins:flesh_shovel"
-					type: "item"
-				}
-				{
-					id: "30E6313EE7D2BB33"
-					item: "sons_of_sins:flesh_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.sons_of_sins.flesh.outils}"
-			x: 15.95d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CB0FCAACC35C97D"
-			optional: true
-			rewards: [
-				{
-					id: "10BE33600A1302BD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1FFDD1D86EE40287"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E654AFA4BD27575"
-					item: "sons_of_sins:osseous_sword"
-					type: "item"
-				}
-			]
-			x: 17.0d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3ADE9E29B2D3D786"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10BD46F78186B977"
-			optional: true
-			rewards: [
-				{
-					id: "185360FBAD1DE342"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "6322ABB526A1BE95"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "1C0B45B5C33D7188"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "2E6297F764D7119A"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-				{
-					id: "62E6F8D62814169C"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "167F438CF96E4462"
-					item: "sons_of_sins:osseous_pickaxe"
-					type: "item"
-				}
-				{
-					id: "15F5EDAE92EA737B"
-					item: "sons_of_sins:osseous_axe"
-					type: "item"
-				}
-				{
-					id: "1400B12F4FE0209B"
-					item: "sons_of_sins:osseous_shovel"
-					type: "item"
-				}
-				{
-					id: "24D53FD0A68A581B"
-					item: "sons_of_sins:osseous_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.sons_of_sins.osseous.outils}"
-			x: 18.05d
-			y: 4.2d
+			x: 11.572d
+			y: 7.36d
 		}
 		{
 			dependencies: [
 				"3ADE9E29B2D3D786"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_braise.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arsenal.p3.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arsenal.p4.title}"
 			]
 			hide_dependency_lines: true
 			id: "3BEA42DC9133969C"
@@ -2616,9 +2868,21 @@
 					table_id: 2282356547246292141L
 					type: "choice"
 				}
+				{
+					count: 3
+					id: "36B13EB72763C9FA"
+					item: "terramity:ruby"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12E7639AA402F793"
+					item: "minecraft:stick"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1B15C61C230FE41C"
@@ -2627,8 +2891,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.p3.title}"
-			x: 20.8d
-			y: 2.625d
+			x: -11.161d
+			y: 14.64d
 		}
 		{
 			dependencies: [
@@ -2637,6 +2901,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "16591D67064C34B7"
 			optional: true
 			rewards: [
@@ -2660,8 +2925,8 @@
 					type: "item"
 				}
 			]
-			x: 22.4d
-			y: 0.0d
+			x: -11.161d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2670,6 +2935,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "4FB9962481A75C77"
 			optional: true
 			rewards: [
@@ -2724,8 +2990,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.minecraft.netherite.outils}"
-			x: 23.45d
-			y: 0.0d
+			x: -9.981d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2734,6 +3000,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "60736A6078BC83F9"
 			optional: true
 			rewards: [
@@ -2757,8 +3024,8 @@
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -8.801d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2767,6 +3034,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "4568C1C310F1D3C7"
 			optional: true
 			rewards: [
@@ -2821,8 +3089,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.refined_glowstone.outils}"
-			x: 25.55d
-			y: 0.0d
+			x: -7.621d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2831,6 +3099,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "19513B38BF69356A"
 			optional: true
 			rewards: [
@@ -2854,8 +3123,8 @@
 					type: "item"
 				}
 			]
-			x: 26.6d
-			y: 0.0d
+			x: -6.441d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2864,6 +3133,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3E9F7D960F895DF2"
 			optional: true
 			rewards: [
@@ -2918,8 +3188,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.mekanismtools.refined_obsidian.outils}"
-			x: 27.65d
-			y: 0.0d
+			x: -5.261d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2928,6 +3198,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "138D2D047AAC4894"
 			optional: true
 			rewards: [
@@ -2951,8 +3222,8 @@
 					type: "item"
 				}
 			]
-			x: 22.4d
-			y: 1.05d
+			x: -4.081d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -2961,6 +3232,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7463E4CB87A5E95C"
 			optional: true
 			rewards: [
@@ -3015,8 +3287,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.aether.gravitite.outils}"
-			x: 23.45d
-			y: 1.05d
+			x: -2.901d
+			y: 16.44d
 		}
 		{
 			dependencies: [
@@ -3025,6 +3297,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "735163F6CCB323C2"
 			optional: true
 			rewards: [
@@ -3048,8 +3321,8 @@
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 1.05d
+			x: -11.161d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3058,6 +3331,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12464771D10506D7"
 			optional: true
 			rewards: [
@@ -3112,8 +3386,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.aether.valkyrie.outils}"
-			x: 25.55d
-			y: 1.05d
+			x: -9.981d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3122,6 +3396,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14B5AEA6D42E13C4"
 			optional: true
 			rewards: [
@@ -3145,8 +3420,8 @@
 					type: "item"
 				}
 			]
-			x: 26.6d
-			y: 1.05d
+			x: -8.801d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3155,6 +3430,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "53341136B75B2C9B"
 			optional: true
 			rewards: [
@@ -3209,8 +3485,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.lost_aether_content.phoenix.outils}"
-			x: 27.65d
-			y: 1.05d
+			x: -7.621d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3219,6 +3495,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1612EBD2D0673CF5"
 			optional: true
 			rewards: [
@@ -3242,8 +3519,8 @@
 					type: "item"
 				}
 			]
-			x: 22.4d
-			y: 2.1d
+			x: -6.441d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3252,6 +3529,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3ACD1E53AAD3651F"
 			optional: true
 			rewards: [
@@ -3306,8 +3584,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.botania.elementium.outils}"
-			x: 23.45d
-			y: 2.1d
+			x: -5.261d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3316,6 +3594,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B679E0BC142319D"
 			optional: true
 			rewards: [
@@ -3339,8 +3618,8 @@
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 2.1d
+			x: -4.081d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3349,6 +3628,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B274B6AC5C916C8"
 			optional: true
 			rewards: [
@@ -3403,8 +3683,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.malum.soul_stained_steel.outils}"
-			x: 25.55d
-			y: 2.1d
+			x: -2.901d
+			y: 17.62d
 		}
 		{
 			dependencies: [
@@ -3413,394 +3693,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
-			id: "1284D19AFEF4CF7F"
-			optional: true
-			rewards: [
-				{
-					id: "136F84F94EF75314"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "57F1E1FF538175DD"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1986E6AEF646EDBD"
-					item: "undergarden:utherium_sword"
-					type: "item"
-				}
-			]
-			x: 26.6d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "183C03F2D3C87453"
-			optional: true
-			rewards: [
-				{
-					id: "15A6F39DFEF261A5"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1D6717EE25B6DC53"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "18F256E6668B6C95"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "1008E4D03D636B15"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "1241C0D70244C03B"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "11946B9AC0C4092E"
-					item: "undergarden:utherium_pickaxe"
-					type: "item"
-				}
-				{
-					id: "1B9FB654B5DCA3AD"
-					item: "undergarden:utherium_axe"
-					type: "item"
-				}
-				{
-					id: "385E232220C6802D"
-					item: "undergarden:utherium_shovel"
-					type: "item"
-				}
-				{
-					id: "7249186B13F134DB"
-					item: "undergarden:utherium_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.undergarden.utherium.outils}"
-			x: 27.65d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5FB50459290E3D81"
-			optional: true
-			rewards: [
-				{
-					id: "1A8E9524E105E346"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1855D6887A93A374"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10F0C301E0B2A86A"
-					item: "undergarden:forgotten_sword"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2C2E7BC3F49232DB"
-			optional: true
-			rewards: [
-				{
-					id: "7776126CFF22D222"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1D6DB804D0486127"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "681444C5FC319F97"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "17A373AC580ECA1E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "12D96B9198727B73"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "1C6A2DA2D4628AC8"
-					item: "undergarden:forgotten_pickaxe"
-					type: "item"
-				}
-				{
-					id: "693854F66688C96C"
-					item: "undergarden:forgotten_axe"
-					type: "item"
-				}
-				{
-					id: "793962BD0B5DB722"
-					item: "undergarden:forgotten_shovel"
-					type: "item"
-				}
-				{
-					id: "15EF19D786DC4CAD"
-					item: "undergarden:forgotten_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.undergarden.forgotten.outils}"
-			x: 23.45d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4FEC693FCC2168BE"
-			optional: true
-			rewards: [
-				{
-					id: "1712F0D2979C4369"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7475AEC7348F1E0E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2A5E9BA0684E803F"
-					item: "deeperdarker:resonarium_sword"
-					type: "item"
-				}
-			]
-			x: 24.5d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "77D510606067CBB4"
-			optional: true
-			rewards: [
-				{
-					id: "1F14030EEE96C60B"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1E179BBA9546948F"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "15B400884D1495E4"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "4BC02166C993744A"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "2D84236891C45308"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "3548D7AF85A2BBF0"
-					item: "deeperdarker:resonarium_pickaxe"
-					type: "item"
-				}
-				{
-					id: "4E040B1CA2FF43E1"
-					item: "deeperdarker:resonarium_axe"
-					type: "item"
-				}
-				{
-					id: "59C7178F4B8C94B8"
-					item: "deeperdarker:resonarium_shovel"
-					type: "item"
-				}
-				{
-					id: "16E7A66D80947BBE"
-					item: "deeperdarker:resonarium_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.deeperdarker.resonarium.outils}"
-			x: 25.55d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17520738335513FE"
-			optional: true
-			rewards: [
-				{
-					id: "1FB4BEFE0E3B01B3"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1953626269DFB396"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18C78753616FEFA2"
-					item: "deeperdarker:warden_sword"
-					type: "item"
-				}
-			]
-			x: 26.6d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "761A3B029B9719F9"
-			optional: true
-			rewards: [
-				{
-					id: "11B2789B73EDEDE3"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1350C7F7D8C79059"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "1CDA719E02A914D7"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "1156067F08D51ADC"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "146111057A8EE112"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "2940EDB7D2160DDC"
-					item: "deeperdarker:warden_pickaxe"
-					type: "item"
-				}
-				{
-					id: "64C0B8C84D8685EA"
-					item: "deeperdarker:warden_axe"
-					type: "item"
-				}
-				{
-					id: "1D9368FCD862F5EF"
-					item: "deeperdarker:warden_shovel"
-					type: "item"
-				}
-				{
-					id: "2F2F1866F732D70F"
-					item: "deeperdarker:warden_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.deeperdarker.warden.outils}"
-			x: 27.65d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "256E6D480B1A333C"
 			optional: true
 			rewards: [
@@ -3824,8 +3717,8 @@
 					type: "item"
 				}
 			]
-			x: 22.4d
-			y: 4.2d
+			x: -11.161d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -3834,6 +3727,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "24C881C19FCB7392"
 			optional: true
 			rewards: [
@@ -3888,8 +3782,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.forbidden_arcanus.reinforced_deorum.outils}"
-			x: 23.45d
-			y: 4.2d
+			x: -9.981d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -3898,6 +3792,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12E9339808D906A2"
 			optional: true
 			rewards: [
@@ -3921,8 +3816,8 @@
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 4.2d
+			x: -8.801d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -3931,6 +3826,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "19FDE71AF02ECC2F"
 			optional: true
 			rewards: [
@@ -3985,8 +3881,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.forbidden_arcanus.draco_arcanus.outils}"
-			x: 25.55d
-			y: 4.2d
+			x: -7.621d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -3995,6 +3891,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "40B0D9587F458506"
 			optional: true
 			rewards: [
@@ -4018,8 +3915,8 @@
 					type: "item"
 				}
 			]
-			x: 26.6d
-			y: 4.2d
+			x: -6.441d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -4028,6 +3925,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1A0A93869BC69457"
 			optional: true
 			rewards: [
@@ -4082,306 +3980,21 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.aquaculture.neptunium.outils}"
-			x: 27.65d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1025188507DC12C7"
-			optional: true
-			rewards: [
-				{
-					id: "1664D105F36B8E3E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "778C9512C986C34B"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FD9F0C09FCE74E9"
-					item: "enlightened_end:adamantite_sword"
-					type: "item"
-				}
-			]
-			x: 22.4d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "170AED154071CE19"
-			optional: true
-			rewards: [
-				{
-					id: "13948480D43C8118"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1F271CB535C80D7D"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "120BA54BD4038B40"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "180D619B82B1C03E"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "1EA7FADA927E74BB"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "15F61D2599310583"
-					item: "enlightened_end:adamantite_pickaxe"
-					type: "item"
-				}
-				{
-					id: "1B31CBBF0F545E9B"
-					item: "enlightened_end:adamantite_axe"
-					type: "item"
-				}
-				{
-					id: "1D95BF6E13C4D514"
-					item: "enlightened_end:adamantite_shovel"
-					type: "item"
-				}
-				{
-					id: "1FCF83D6078645D0"
-					item: "enlightened_end:adamantite_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.enlightened_end.adamantite.outils}"
-			x: 23.45d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7E9E2EF593016278"
-			optional: true
-			rewards: [
-				{
-					id: "5120267A446ADE92"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "228C06D12ED2E5FC"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C238211E27BE868"
-					item: "nourished_nether:necronium_sword"
-					type: "item"
-				}
-			]
-			x: 24.5d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2174A21906BAEC65"
-			optional: true
-			rewards: [
-				{
-					id: "36ABF4E24083EC90"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "47C25EC1F459C281"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "12ACC40672119700"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "15BBBD3E27E31535"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "12027B7938B3D7B5"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "131734575191F318"
-					item: "nourished_nether:necronium_pickaxe"
-					type: "item"
-				}
-				{
-					id: "1E5EEDDA6181FFFB"
-					item: "nourished_nether:necronium_axe"
-					type: "item"
-				}
-				{
-					id: "1320CE9904D144B1"
-					item: "nourished_nether:necronium_shovel"
-					type: "item"
-				}
-				{
-					id: "1783BD349BC92C60"
-					item: "nourished_nether:necronium_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.nourished_nether.necronium.outils}"
-			x: 25.55d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3AADD017D815E7F1"
-			optional: true
-			rewards: [
-				{
-					id: "1806C11D26A69AE4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "30AD418B862636F4"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EB2B1B068451A69"
-					item: "sons_of_sins:sinful_sword"
-					type: "item"
-				}
-			]
-			x: 26.6d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"3BEA42DC9133969C"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A0AE31D12AC098E"
-			optional: true
-			rewards: [
-				{
-					id: "1743394E878576FB"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1928FE69722AA261"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "47964726BDC7517C"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "19DAECECFF648597"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-				{
-					id: "1C71C1F528C44666"
-					table_id: 3233979279527920330L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [
-				{
-					id: "6DF22CF7D660DBD1"
-					item: "sons_of_sins:sinful_pickaxe"
-					type: "item"
-				}
-				{
-					id: "7AC927933F22770D"
-					item: "sons_of_sins:sinful_axe"
-					type: "item"
-				}
-				{
-					id: "12E915B76D8DE6EF"
-					item: "sons_of_sins:sinful_shovel"
-					type: "item"
-				}
-				{
-					id: "122A34A44E30D43B"
-					item: "sons_of_sins:sinful_hoe"
-					type: "item"
-				}
-			]
-			title: "{eternalcraft.q.arsenal.ensemble.sons_of_sins.sinful.outils}"
-			x: 27.65d
-			y: 5.25d
+			x: -5.261d
+			y: 18.8d
 		}
 		{
 			dependencies: [
 				"3BEA42DC9133969C"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_braise.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arsenal.p4.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.terramity.ruby}, 2 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arsenal.fin.title}"
 			]
 			hide_dependency_lines: true
 			id: "7803A29BBE02C9F9"
@@ -4404,7 +4017,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1B707FAECC58B0C4"
@@ -4413,8 +4026,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.p4.title}"
-			x: 0.0d
-			y: 10.6d
+			x: 5.875d
+			y: 15.205d
 		}
 		{
 			dependencies: [
@@ -4423,6 +4036,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "111F9064393ADB64"
 			optional: true
 			rewards: [
@@ -4446,8 +4060,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 8.5d
+			x: 5.875d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4456,6 +4070,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "13BCEF5741C6290C"
 			optional: true
 			rewards: [
@@ -4510,8 +4125,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.ruby.outils}"
-			x: 2.65d
-			y: 8.5d
+			x: 7.055d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4520,6 +4135,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "65313B447821B260"
 			optional: true
 			rewards: [
@@ -4543,8 +4159,8 @@
 					type: "item"
 				}
 			]
-			x: 3.7d
-			y: 8.5d
+			x: 8.235d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4553,6 +4169,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12BBE886E0EA23E3"
 			optional: true
 			rewards: [
@@ -4607,8 +4224,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.sapphire.outils}"
-			x: 4.75d
-			y: 8.5d
+			x: 9.415d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4617,6 +4234,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3820E9B5AD152AF2"
 			optional: true
 			rewards: [
@@ -4640,8 +4258,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 8.5d
+			x: 10.595d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4650,6 +4268,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1DFEE6AEDC88C904"
 			optional: true
 			rewards: [
@@ -4704,8 +4323,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.topaz.outils}"
-			x: 6.85d
-			y: 8.5d
+			x: 11.775d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4714,6 +4333,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2D41D58780DDCBDC"
 			optional: true
 			rewards: [
@@ -4737,8 +4357,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 9.55d
+			x: 12.955d
+			y: 17.355d
 		}
 		{
 			dependencies: [
@@ -4747,6 +4367,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1C83D58C5AF03385"
 			optional: true
 			rewards: [
@@ -4801,8 +4422,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.iridium.outils}"
-			x: 2.65d
-			y: 9.55d
+			x: 5.875d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -4811,6 +4432,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1A64A7FA6E7809E3"
 			optional: true
 			rewards: [
@@ -4834,8 +4456,8 @@
 					type: "item"
 				}
 			]
-			x: 3.7d
-			y: 9.55d
+			x: 7.055d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -4844,6 +4466,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12226B9B16F238C4"
 			optional: true
 			rewards: [
@@ -4898,8 +4521,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.onyx.outils}"
-			x: 4.75d
-			y: 9.55d
+			x: 8.235d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -4908,6 +4531,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1EE03E1066403222"
 			optional: true
 			rewards: [
@@ -4931,8 +4555,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 9.55d
+			x: 9.415d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -4941,6 +4565,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "755247BC7279E1B6"
 			optional: true
 			rewards: [
@@ -4995,8 +4620,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.dimlite.outils}"
-			x: 6.85d
-			y: 9.55d
+			x: 10.595d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -5005,6 +4630,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1F1796EDE069A8AA"
 			optional: true
 			rewards: [
@@ -5028,8 +4654,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 10.6d
+			x: 11.775d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -5038,6 +4664,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1DF3C7710E2B2C11"
 			optional: true
 			rewards: [
@@ -5092,8 +4719,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.conductite.outils}"
-			x: 2.65d
-			y: 10.6d
+			x: 12.955d
+			y: 18.535d
 		}
 		{
 			dependencies: [
@@ -5102,6 +4729,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "55C4CB279FF3AF7D"
 			optional: true
 			rewards: [
@@ -5125,8 +4753,8 @@
 					type: "item"
 				}
 			]
-			x: 3.7d
-			y: 10.6d
+			x: 5.875d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5135,6 +4763,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "16F4CD4AD4837244"
 			optional: true
 			rewards: [
@@ -5189,8 +4818,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.cosmilite.outils}"
-			x: 4.75d
-			y: 10.6d
+			x: 7.055d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5199,6 +4828,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "172EC322C37B349D"
 			optional: true
 			rewards: [
@@ -5222,8 +4852,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 10.6d
+			x: 8.235d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5232,6 +4862,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14FA06EFFB2CAED0"
 			optional: true
 			rewards: [
@@ -5286,8 +4917,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.hellspec.outils}"
-			x: 6.85d
-			y: 10.6d
+			x: 9.415d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5296,6 +4927,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "125993EEA1F80309"
 			optional: true
 			rewards: [
@@ -5350,8 +4982,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.nyxium.outils}"
-			x: 1.6d
-			y: 11.65d
+			x: 10.595d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5360,6 +4992,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12E4D687D0238AC9"
 			optional: true
 			rewards: [
@@ -5383,8 +5016,8 @@
 					type: "item"
 				}
 			]
-			x: 2.65d
-			y: 11.65d
+			x: 11.775d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5393,6 +5026,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "6787590908F3024E"
 			optional: true
 			rewards: [
@@ -5447,8 +5081,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.reverium.outils}"
-			x: 3.7d
-			y: 11.65d
+			x: 12.955d
+			y: 19.715d
 		}
 		{
 			dependencies: [
@@ -5457,6 +5091,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "11996DE1CE988F6C"
 			optional: true
 			rewards: [
@@ -5480,8 +5115,8 @@
 					type: "item"
 				}
 			]
-			x: 4.75d
-			y: 11.65d
+			x: 5.875d
+			y: 20.895d
 		}
 		{
 			dependencies: [
@@ -5490,6 +5125,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "6387FBCE683E2CB5"
 			optional: true
 			rewards: [
@@ -5544,8 +5180,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.virentium.outils}"
-			x: 5.8d
-			y: 11.65d
+			x: 7.055d
+			y: 20.895d
 		}
 		{
 			dependencies: [
@@ -5554,6 +5190,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "13F2416A79B3D7C6"
 			optional: true
 			rewards: [
@@ -5577,8 +5214,8 @@
 					type: "item"
 				}
 			]
-			x: 6.85d
-			y: 11.65d
+			x: 8.235d
+			y: 20.895d
 		}
 		{
 			dependencies: [
@@ -5587,6 +5224,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1034AB9BC7F79D33"
 			optional: true
 			rewards: [
@@ -5641,8 +5279,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.void.outils}"
-			x: 1.6d
-			y: 12.7d
+			x: 9.415d
+			y: 20.895d
 		}
 		{
 			dependencies: [
@@ -5651,6 +5289,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B3EBE0663D9D891"
 			optional: true
 			rewards: [
@@ -5674,8 +5313,8 @@
 					type: "item"
 				}
 			]
-			x: 2.65d
-			y: 12.7d
+			x: 10.595d
+			y: 20.895d
 		}
 		{
 			dependencies: [
@@ -5684,6 +5323,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "17B075E115EFBF41"
 			optional: true
 			rewards: [
@@ -5728,8 +5368,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.ensemble.terramity.exodium.outils}"
-			x: 3.7d
-			y: 12.7d
+			x: 11.775d
+			y: 20.895d
 		}
 		{
 			dependencies: [
@@ -5758,7 +5398,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "186437A9E5F4B8A2"
@@ -5767,8 +5407,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arsenal.fin.title}"
-			x: 1.6d
-			y: 14.9d
+			x: 8.725d
+			y: 15.205d
 		}
 	]
 	subtitle: [

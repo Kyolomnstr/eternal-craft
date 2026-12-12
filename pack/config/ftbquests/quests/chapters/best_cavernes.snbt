@@ -7,70 +7,592 @@
 	id: "10D9B8EEB557128D"
 	images: [
 		{
-			height: 1.6d
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.857d
+			x: -8.371d
+			y: 3.2d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.857d
+			x: -8.371d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.857d
+			x: -8.371d
+			y: 6.4d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.3d
+			y: 3.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.3d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.3d
+			y: 6.4d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -1.443d
+			y: 3.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.443d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.443d
+			y: 6.4d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_cavernes.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_cavernes_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 0.075d
+			width: 11.015d
+			x: -9.243d
+			y: 1.2d
 		}
 		{
-			height: 1.6d
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.543d
+			x: 7.529d
+			y: 3.2d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.543d
+			x: 7.529d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.543d
+			x: 7.529d
+			y: 6.4d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.243d
+			y: 3.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.243d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.243d
+			y: 6.4d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.3d
+			y: 3.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.3d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.3d
+			y: 6.4d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_cavernes.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_cavernes_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 4.225d
+			width: 11.103d
+			x: 5.859d
+			y: 1.2d
 		}
 		{
-			height: 1.6d
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.45d
+			x: -9.075d
+			y: 11.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.45d
+			x: -9.075d
+			y: 7.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.45d
+			x: -9.075d
+			y: 14.2d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.3d
+			y: 11.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.3d
+			y: 7.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.3d
+			y: 14.2d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -2.85d
+			y: 11.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.85d
+			y: 7.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.85d
+			y: 14.2d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_cavernes.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_cavernes_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 9.375d
+			width: 9.421d
+			x: -10.04d
+			y: 9.0d
 		}
 		{
-			height: 1.6d
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 16.95d
+			x: 6.825d
+			y: 11.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.95d
+			x: 6.825d
+			y: 7.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.95d
+			x: 6.825d
+			y: 14.2d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -1.65d
+			y: 11.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.65d
+			y: 7.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.65d
+			y: 14.2d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.3d
+			y: 11.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.3d
+			y: 7.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.3d
+			y: 14.2d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_cavernes.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_cavernes_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 14.525d
+			width: 10.129d
+			x: 3.965d
+			y: 9.0d
 		}
 		{
-			height: 1.6d
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.7d
+			x: -9.45d
+			y: 18.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.7d
+			x: -9.45d
+			y: 15.6d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.7d
+			x: -9.45d
+			y: 22.0d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.3d
+			y: 18.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.3d
+			y: 15.6d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.3d
+			y: 22.0d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -3.6d
+			y: 18.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -3.6d
+			y: 15.6d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -3.6d
+			y: 22.0d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_cavernes.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_cavernes_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 19.675d
+			width: 8.447d
+			x: -10.527d
+			y: 16.8d
 		}
 		{
-			height: 1.6d
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.7d
+			x: 6.45d
+			y: 18.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.7d
+			x: 6.45d
+			y: 15.6d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.7d
+			x: 6.45d
+			y: 22.0d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -2.4d
+			y: 18.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.4d
+			y: 15.6d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.4d
+			y: 22.0d
+		}
+		{
+			height: 6.4d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.3d
+			y: 18.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.3d
+			y: 15.6d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.3d
+			y: 22.0d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_cavernes.sec5}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_6.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_cavernes_5.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 23.825d
+			width: 10.2d
+			x: 3.25d
+			y: 16.8d
+		}
+		{
+			height: 35.207d
+			image: "eternalcraft:textures/quests/chapitres/decor_grotte.png"
+			order: -5
+			rotation: 0.0d
+			width: 37.736d
+			x: 0.0d
+			y: 7.697d
+		}
+		{
+			height: 4.406d
+			image: "eternalcraft:textures/quests/chapitres/banniere_grotte.png"
+			order: 1
+			rotation: 0.0d
+			width: 22.032d
+			x: 0.0d
+			y: -3.503d
+		}
+		{
+			height: 2.246d
+			hover: [
+				"{eternalcraft.ch.best_cavernes.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_best_cavernes.png"
+			order: 2
+			rotation: 0.0d
+			width: 14.541d
+			x: 0.0d
+			y: -3.503d
 		}
 	]
 	order_index: 5
@@ -113,8 +635,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.teletor}"
-			x: 0.0d
-			y: 0.0d
+			x: -12.721d
+			y: 3.925d
 		}
 		{
 			description: [
@@ -146,8 +668,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.magnetron}"
-			x: 1.5d
-			y: 0.0d
+			x: -11.221d
+			y: 3.925d
 		}
 		{
 			description: [
@@ -186,8 +708,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.boundroid}"
-			x: 3.0d
-			y: 0.0d
+			x: -9.721d
+			y: 3.925d
 		}
 		{
 			description: [
@@ -226,8 +748,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.ferrouslime}"
-			x: 4.5d
-			y: 0.0d
+			x: -8.221d
+			y: 3.925d
 		}
 		{
 			description: [
@@ -265,8 +787,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.notor}"
-			x: 6.0d
-			y: 0.0d
+			x: -6.721d
+			y: 3.925d
 		}
 		{
 			dependencies: [
@@ -320,8 +842,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.d7a482acc1}"
-			x: 17.0d
-			y: 0.075d
+			x: -4.521d
+			y: 4.0d
 		}
 		{
 			description: [
@@ -356,8 +878,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.subterranodon}"
-			x: 0.0d
-			y: 3.15d
+			x: 1.679d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -391,8 +913,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.vallumraptor}"
-			x: 1.5d
-			y: 3.15d
+			x: 3.179d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -428,8 +950,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.grottoceratops}"
-			x: 3.0d
-			y: 3.15d
+			x: 4.679d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -465,8 +987,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.trilocaris}"
-			x: 4.5d
-			y: 3.15d
+			x: 6.179d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -505,8 +1027,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.tremorsaurus}"
-			x: 6.0d
-			y: 3.15d
+			x: 7.679d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -542,8 +1064,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.relicheirus}"
-			x: 7.5d
-			y: 3.15d
+			x: 9.179d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -591,8 +1113,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.luxtructosaurus}"
-			x: 0.25d
-			y: 5.0d
+			x: 1.929d
+			y: 4.8d
 		}
 		{
 			description: [
@@ -628,8 +1150,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.atlatitan}"
-			x: 9.0d
-			y: 3.15d
+			x: 10.679d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -686,8 +1208,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.8c4725273e}"
-			x: 17.0d
-			y: 4.225d
+			x: 12.879d
+			y: 4.025d
 		}
 		{
 			description: [
@@ -728,8 +1250,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.nucleeper}"
-			x: 0.0d
-			y: 8.3d
+			x: -13.425d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -765,8 +1287,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.radgill}"
-			x: 1.5d
-			y: 8.3d
+			x: -11.925d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -805,8 +1327,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.brainiac}"
-			x: 3.0d
-			y: 8.3d
+			x: -10.425d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -842,8 +1364,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gammaroach}"
-			x: 4.5d
-			y: 8.3d
+			x: -8.925d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -879,8 +1401,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.raycat}"
-			x: 6.0d
-			y: 8.3d
+			x: -7.425d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -928,8 +1450,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.tremorzilla}"
-			x: 0.25d
-			y: 10.15d
+			x: -13.175d
+			y: 12.6d
 		}
 		{
 			dependencies: [
@@ -984,8 +1506,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.84c1f8ac69}"
-			x: 17.0d
-			y: 9.375d
+			x: -5.225d
+			y: 11.825d
 		}
 		{
 			description: [
@@ -1021,8 +1543,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.lanternfish}"
-			x: 0.0d
-			y: 13.45d
+			x: 0.225d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1058,8 +1580,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.sea_pig}"
-			x: 1.5d
-			y: 13.45d
+			x: 1.725d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1105,8 +1627,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.hullbreaker}"
-			x: 0.25d
-			y: 15.3d
+			x: 0.475d
+			y: 12.6d
 		}
 		{
 			description: [
@@ -1142,8 +1664,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gossamer_worm}"
-			x: 3.0d
-			y: 13.45d
+			x: 3.225d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1179,8 +1701,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.tripodfish}"
-			x: 4.5d
-			y: 13.45d
+			x: 4.725d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1212,8 +1734,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.deep_one}"
-			x: 6.0d
-			y: 13.45d
+			x: 6.225d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1245,8 +1767,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.deep_one_knight}"
-			x: 7.5d
-			y: 13.45d
+			x: 7.725d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1278,8 +1800,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.deep_one_mage}"
-			x: 9.0d
-			y: 13.45d
+			x: 9.225d
+			y: 10.75d
 		}
 		{
 			description: [
@@ -1318,8 +1840,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.mine_guardian}"
-			x: 10.5d
-			y: 13.45d
+			x: 10.725d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -1377,8 +1899,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.341a78f35b}"
-			x: 17.0d
-			y: 14.525d
+			x: 12.925d
+			y: 11.825d
 		}
 		{
 			description: [
@@ -1414,8 +1936,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gloomoth}"
-			x: 0.0d
-			y: 18.6d
+			x: -13.8d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -1454,8 +1976,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.underzealot}"
-			x: 1.5d
-			y: 18.6d
+			x: -12.3d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -1494,8 +2016,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.watcher}"
-			x: 3.0d
-			y: 18.6d
+			x: -10.8d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -1534,8 +2056,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.corrodent}"
-			x: 4.5d
-			y: 18.6d
+			x: -9.3d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -1574,8 +2096,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.vesper}"
-			x: 6.0d
-			y: 18.6d
+			x: -7.8d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -1623,8 +2145,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.forsaken}"
-			x: 0.25d
-			y: 20.45d
+			x: -13.55d
+			y: 20.4d
 		}
 		{
 			dependencies: [
@@ -1679,8 +2201,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.40d3060df9}"
-			x: 17.0d
-			y: 19.675d
+			x: -5.6d
+			y: 19.625d
 		}
 		{
 			description: [
@@ -1716,8 +2238,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.sweetish_fish}"
-			x: 0.0d
-			y: 23.75d
+			x: -0.9d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1756,8 +2278,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.caniac}"
-			x: 1.5d
-			y: 23.75d
+			x: 0.6d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1796,8 +2318,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gumbeeper}"
-			x: 3.0d
-			y: 23.75d
+			x: 2.1d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1833,8 +2355,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.candicorn}"
-			x: 4.5d
-			y: 23.75d
+			x: 3.6d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1873,8 +2395,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gum_worm}"
-			x: 6.0d
-			y: 23.75d
+			x: 5.1d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1913,8 +2435,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.caramel_cube}"
-			x: 7.5d
-			y: 23.75d
+			x: 6.6d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1950,8 +2472,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gummy_bear}"
-			x: 9.0d
-			y: 23.75d
+			x: 8.1d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -1990,8 +2512,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.licowitch}"
-			x: 10.5d
-			y: 23.75d
+			x: 9.6d
+			y: 19.525d
 		}
 		{
 			description: [
@@ -2027,8 +2549,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.alexscaves.gingerbread_man}"
-			x: 12.0d
-			y: 23.75d
+			x: 11.1d
+			y: 19.525d
 		}
 		{
 			dependencies: [
@@ -2086,8 +2608,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.e7bc6b4bf1}"
-			x: 17.0d
-			y: 23.825d
+			x: 13.3d
+			y: 19.6d
 		}
 	]
 	subtitle: [

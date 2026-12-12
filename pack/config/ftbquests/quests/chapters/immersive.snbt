@@ -7,59 +7,580 @@
 	id: "1D6D168994F5F61E"
 	images: [
 		{
-			height: 1.1d
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 18.029d
+			x: -8.564d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.029d
+			x: -8.564d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.029d
+			x: -8.564d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.579d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.579d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.579d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.45d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.45d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.45d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.immersive.sec0}"
 			]
-			image: "eternalcraft:textures/quests/soleil_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_immersive_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 3.638d
+			width: 5.419d
+			x: -14.319d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 12.75d
+			x: -8.564d
+			y: 4.75d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.929d
+			x: 9.614d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.929d
+			x: 9.614d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.929d
+			x: 9.614d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.65d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.65d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.65d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.579d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.579d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.579d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.immersive.sec1}"
 			]
-			image: "eternalcraft:textures/quests/soleil_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_immersive_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 10.9d
-			y: 3.638d
+			width: 6.446d
+			x: 5.423d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 10.575d
+			x: 9.576d
+			y: 3.975d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.05d
+			y: 3.95d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.218d
+			x: -11.47d
+			y: 15.712d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.218d
+			x: -11.47d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.218d
+			x: -11.47d
+			y: 22.125d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.579d
+			y: 15.712d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.579d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.579d
+			y: 22.125d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -5.361d
+			y: 15.712d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.361d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.361d
+			y: 22.125d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.immersive.sec2}"
 			]
-			image: "eternalcraft:textures/quests/soleil_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_immersive_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 21.65d
-			y: 3.638d
+			width: 10.218d
+			x: -11.92d
+			y: 10.5d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.5d
+			x: -11.47d
+			y: 15.575d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 8.6d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.234d
+			x: 0.956d
+			y: 15.712d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.234d
+			x: 0.956d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.234d
+			x: 0.956d
+			y: 22.125d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -4.161d
+			y: 15.712d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.161d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.161d
+			y: 22.125d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.073d
+			y: 15.712d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.073d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.073d
+			y: 22.125d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.immersive.sec3}"
 			]
-			image: "eternalcraft:textures/quests/soleil_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_immersive_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 12.788d
+			width: 8.234d
+			x: 0.506d
+			y: 10.5d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.325d
+			x: 0.806d
+			y: 16.925d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.761d
+			y: 15.712d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.305d
+			x: 12.426d
+			y: 15.712d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.305d
+			x: 12.426d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.305d
+			x: 12.426d
+			y: 22.125d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 7.273d
+			y: 15.712d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.273d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.273d
+			y: 22.125d
+		}
+		{
+			height: 12.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.579d
+			y: 15.712d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.579d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.579d
+			y: 22.125d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.immersive.sec4}"
 			]
-			image: "eternalcraft:textures/quests/soleil_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_immersive_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 4.5d
-			y: 12.788d
+			width: 8.305d
+			x: 11.976d
+			y: 10.5d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.675d
+			x: 12.463d
+			y: 16.938d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.673d
+			y: 15.712d
+		}
+		{
+			height: 35.778d
+			image: "eternalcraft:textures/quests/chapitres/decor_usine.png"
+			order: -5
+			rotation: 0.0d
+			width: 42.567d
+			x: 0.0d
+			y: 7.562d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_usine.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 1.558d
+			hover: [
+				"{eternalcraft.ch.immersive.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_immersive.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 1
@@ -67,9 +588,15 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_usine.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.immersive.marteau.f}"
 				""
 				"{eternalcraft.q.immersive.marteau.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.iron_ingot}, 2 × {item.minecraft.stick}, 1 × {item.minecraft.string}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.four_coke.title}"
 			]
 			id: "53D394ECC1FEA0B6"
 			rewards: [
@@ -79,11 +606,20 @@
 					xp: 25
 				}
 				{
-					id: "18ABFE264851421B"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "1F4D57E38AE640DF"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4F15C1634E0B9A75"
+					item: "minecraft:brick"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1D1805FB727A3EB2"
@@ -92,8 +628,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.marteau.title}"
-			x: 0.0d
-			y: 3.638d
+			x: -14.939d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -123,15 +659,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.manuel.title}"
-			x: 1.6d
-			y: 1.612d
+			x: -14.939d
+			y: 6.55d
 		}
 		{
 			dependencies: [
 				"53D394ECC1FEA0B6"
 			]
 			description: [
+				"{image:item:immersiveengineering:cokebrick width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.four_coke.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.clay_ball}, 4 × {item.minecraft.brick}, 1 × {block.minecraft.sandstone} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.coke.title}"
 			]
 			id: "73A0F3EBA62E9D9C"
 			rewards: [
@@ -146,6 +688,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 27L
@@ -155,15 +699,19 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.four_coke.title}"
-			x: 1.6d
-			y: 3.638d
+			x: -12.839d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"73A0F3EBA62E9D9C"
 			]
 			description: [
+				"{image:item:immersiveengineering:coal_coke width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.coke.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.haut_fourneau.title}"
 			]
 			id: "688BAB4D6C16905E"
 			rewards: [
@@ -173,11 +721,20 @@
 					xp: 25
 				}
 				{
-					id: "587E55BA27804180"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "1ADD523CFC8B96AD"
+					item: "minecraft:nether_brick"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58CD21935266228E"
+					item: "minecraft:brick"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -187,8 +744,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.coke.title}"
-			x: 3.2d
-			y: 3.638d
+			x: -10.739d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -219,15 +776,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.bois_traite.title}"
-			x: 4.8d
-			y: 2.962d
+			x: -10.739d
+			y: 6.55d
 		}
 		{
 			dependencies: [
 				"688BAB4D6C16905E"
 			]
 			description: [
+				"{image:item:immersiveengineering:blastbrick width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.haut_fourneau.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.nether_brick}, 4 × {item.minecraft.brick}, 1 × {block.minecraft.magma_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.acier.title}"
 			]
 			id: "19A99CFCF7BD1629"
 			rewards: [
@@ -237,11 +800,13 @@
 					xp: 25
 				}
 				{
-					id: "1748EE60942AFE8C"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "15AAF7DD5DB08111"
+					item: "immersiveengineering:dust_steel"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 27L
@@ -251,15 +816,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.haut_fourneau.title}"
-			x: 4.8d
-			y: 4.312d
+			x: -8.639d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"19A99CFCF7BD1629"
 			]
 			description: [
+				"{image:item:immersiveengineering:ingot_steel width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.acier.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.immersiveengineering.dust_steel} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.etabli.title}"
 			]
 			id: "6170710F7939485D"
 			rewards: [
@@ -273,9 +844,20 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					count: 2
+					id: "1C24973A14357C54"
+					item: "immersiveengineering:slab_treated_wood_vertical"
+					type: "item"
+				}
+				{
+					id: "364FA46D8C0C13FA"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 8L
@@ -285,8 +867,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.acier.title}"
-			x: 6.4d
-			y: 4.312d
+			x: -6.464d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -317,8 +899,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.fondeur.title}"
-			x: 1.6d
-			y: 5.663d
+			x: -14.939d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -351,15 +933,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.chanvre.title}"
-			x: 3.2d
-			y: 1.612d
+			x: -13.389d
+			y: 6.55d
 		}
 		{
 			dependencies: [
 				"6170710F7939485D"
 			]
 			description: [
+				"{image:item:immersiveengineering:workbench width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.etabli.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {block.immersiveengineering.slab_treated_wood_vertical}, 1 × {item.minecraft.iron_ingot}, 1 × {block.immersiveengineering.craftingtable}, 1 × {block.immersiveengineering.treated_fence}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.etabli_circuits.title}"
 			]
 			id: "1EDE6B74BFBC6FAB"
 			rewards: [
@@ -369,11 +957,19 @@
 					xp: 25
 				}
 				{
-					id: "17DFDC3F61EC03B7"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 2
+					id: "18D7C0E09B7F81D3"
+					item: "immersiveengineering:slab_treated_wood_vertical"
+					type: "item"
+				}
+				{
+					id: "1D21DD2C0F684DD2"
+					item: "immersiveengineering:screwdriver"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1B8B79495D12DE05"
@@ -382,16 +978,23 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.etabli.title}"
-			x: 8.0d
-			y: 4.312d
+			x: -4.289d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"1EDE6B74BFBC6FAB"
 			]
 			description: [
+				"{image:item:immersiveengineering:circuit_table width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.etabli_circuits.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {block.immersiveengineering.slab_treated_wood_vertical}, 1 × {item.immersiveengineering.screwdriver}, 1 × {block.immersiveengineering.craftingtable}, 1 × {block.immersiveengineering.light_engineering}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.moulin.title}"
 			]
+			hide_until_deps_complete: true
 			id: "1B2B980568F049F7"
 			optional: true
 			rewards: [
@@ -401,12 +1004,19 @@
 					xp: 25
 				}
 				{
-					id: "70EEA3DBDDD6994C"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 8
+					id: "414C5A8611B942EB"
+					item: "immersiveengineering:windmill_blade"
+					type: "item"
+				}
+				{
+					id: "55F52D0F5F84991E"
+					item: "minecraft:iron_ingot"
+					type: "item"
 				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1ADA84450FCDDACF"
@@ -415,15 +1025,23 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.etabli_circuits.title}"
-			x: 9.6d
-			y: 4.312d
+			x: -2.189d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"1C694DD7E1F8C874"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_usine.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.immersive.moulin.f}"
+				""
+				"&6{block.immersiveengineering.windmill} :&r 8 × {item.immersiveengineering.windmill_blade}, 1 × {item.minecraft.iron_ingot}"
+				""
+				"&6{block.immersiveengineering.watermill} :&r 4 × {item.immersiveengineering.waterwheel_segment}, 1 × {item.immersiveengineering.ingot_steel} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.dynamo.title}"
 			]
 			hide_dependency_lines: true
 			id: "15E7BDD56171BEA9"
@@ -434,11 +1052,20 @@
 					xp: 25
 				}
 				{
-					id: "3702DEE51E56EB12"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 2
+					id: "5F1632C41E009DEE"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "15E9ED009F6EE260"
+					item: "minecraft:iron_ingot"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "15E935CFB6C7D88C"
@@ -452,15 +1079,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.moulin.title}"
-			x: 12.35d
-			y: 3.638d
+			x: 4.289d
+			y: 3.975d
 		}
 		{
 			dependencies: [
 				"15E7BDD56171BEA9"
 			]
 			description: [
+				"{image:item:immersiveengineering:dynamo width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.dynamo.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.redstone}, 2 × {item.minecraft.iron_ingot}, 1 × {item.immersiveengineering.component_iron}, 1 × {block.immersiveengineering.coil_lv}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.fils.title}"
 			]
 			id: "162D7AA79E4654FB"
 			rewards: [
@@ -470,11 +1103,18 @@
 					xp: 25
 				}
 				{
-					id: "3B8A7944AD3F6E51"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "1D88012248884249"
+					item: "immersiveengineering:wirecoil_copper_ins"
+					type: "item"
+				}
+				{
+					id: "1742D17B90E4BE88"
+					item: "immersiveengineering:wirecutter"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1E8459B448B50859"
@@ -483,15 +1123,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.dynamo.title}"
-			x: 13.95d
-			y: 3.638d
+			x: 6.389d
+			y: 3.975d
 		}
 		{
 			dependencies: [
 				"162D7AA79E4654FB"
 			]
 			description: [
+				"{image:item:immersiveengineering:wirecoil_copper width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.fils.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.immersiveengineering.wirecoil_copper_ins}, 1 × {item.immersiveengineering.wirecutter}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.condensateur.title}"
 			]
 			id: "41121D5B7EE0CF56"
 			rewards: [
@@ -501,11 +1147,20 @@
 					xp: 25
 				}
 				{
-					id: "300A8D8EF8C553A6"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "1A72EC9B6C37CCAB"
+					item: "immersiveengineering:treated_wood_vertical"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3AEEF3D3C240EF76"
+					item: "immersiveengineering:plate_lead"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -515,15 +1170,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.fils.title}"
-			x: 15.55d
-			y: 2.594d
+			x: 8.489d
+			y: 3.975d
 		}
 		{
 			dependencies: [
 				"41121D5B7EE0CF56"
 			]
 			description: [
+				"{image:item:immersiveengineering:capacitor_lv width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.condensateur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.immersiveengineering.treated_wood_vertical}, 2 × {item.immersiveengineering.plate_lead}, 2 × {item.minecraft.iron_ingot}, 1 × {block.minecraft.barrier}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.electrum.title}"
 			]
 			id: "1C7D7366CF909BCE"
 			rewards: [
@@ -533,11 +1194,18 @@
 					xp: 25
 				}
 				{
-					id: "1ADFB62411EAAB6E"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "1053FD6037127CE7"
+					item: "immersiveengineering:wirecoil_electrum_ins"
+					type: "item"
+				}
+				{
+					id: "11E9EBA078EC1787"
+					item: "immersiveengineering:wirecutter"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "76078DEB174CDE55"
@@ -546,8 +1214,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.condensateur.title}"
-			x: 17.15d
-			y: 1.856d
+			x: 10.589d
+			y: 3.975d
 		}
 		{
 			dependencies: [
@@ -555,6 +1223,12 @@
 			]
 			description: [
 				"{eternalcraft.q.immersive.electrum.f}"
+				""
+				"&6{item.immersiveengineering.wirecoil_electrum} :&r 1 × {item.immersiveengineering.wirecoil_electrum_ins}, 1 × {item.immersiveengineering.wirecutter}"
+				""
+				"&6{block.immersiveengineering.transformer} :&r 2 × {item.minecraft.iron_ingot}, 1 × {block.immersiveengineering.connector_lv}, 1 × {block.immersiveengineering.connector_mv}, 1 × {item.immersiveengineering.component_electronic}, 1 × {block.immersiveengineering.coil_mv}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.haute_tension.title}"
 			]
 			id: "4ECBA854CF3F3965"
 			rewards: [
@@ -569,6 +1243,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -583,8 +1259,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.electrum.title}"
-			x: 18.75d
-			y: 1.856d
+			x: 12.689d
+			y: 3.975d
 		}
 		{
 			dependencies: [
@@ -592,6 +1268,10 @@
 			]
 			description: [
 				"{eternalcraft.q.immersive.haute_tension.f}"
+				""
+				"&6{block.immersiveengineering.capacitor_hv} :&r 4 × {block.immersiveengineering.treated_wood_vertical}, 2 × {item.immersiveengineering.ingot_steel} {eternalcraft.txt.c087201dda}, 1 × {item.immersiveengineering.plate_aluminum}, 1 × {block.minecraft.barrier}, 1 × {item.immersiveengineering.ingot_hop_graphite}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.ingenierie.title}"
 			]
 			id: "10B15A523A77FEA0"
 			rewards: [
@@ -605,9 +1285,21 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					count: 4
+					id: "2F67525C6DA4A6CC"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A499F2C92CBF1FD"
+					item: "immersiveengineering:component_iron"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 4L
@@ -622,8 +1314,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.haute_tension.title}"
-			x: 20.35d
-			y: 1.856d
+			x: 14.864d
+			y: 3.975d
 		}
 		{
 			dependencies: [
@@ -632,6 +1324,7 @@
 			description: [
 				"{eternalcraft.q.immersive.thermo.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1FDEF129D760E1EE"
 			optional: true
 			rewards: [
@@ -655,8 +1348,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.thermo.title}"
-			x: 15.55d
-			y: 4.681d
+			x: 6.389d
+			y: 5.775d
 		}
 		{
 			dependencies: [
@@ -665,6 +1358,7 @@
 			description: [
 				"{eternalcraft.q.immersive.lumiere.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1DFC68D85005ED57"
 			optional: true
 			rewards: [
@@ -693,15 +1387,23 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.lumiere.title}"
-			x: 17.15d
-			y: 3.331d
+			x: 8.489d
+			y: 5.775d
 		}
 		{
 			dependencies: [
 				"6170710F7939485D"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_usine.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.immersive.ingenierie.f}"
+				""
+				"&6{block.immersiveengineering.light_engineering} :&r 4 × {block.immersiveengineering.sheetmetal_iron}, 4 × {item.immersiveengineering.component_iron}, 1 × {item.minecraft.copper_ingot}"
+				""
+				"&6{block.immersiveengineering.heavy_engineering} :&r 4 × {block.immersiveengineering.sheetmetal_steel}, 4 × {item.immersiveengineering.component_steel}, 1 × {item.immersiveengineering.ingot_electrum}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.diesel.title}"
 			]
 			hide_dependency_lines: true
 			id: "1D40767F9AE80F99"
@@ -718,7 +1420,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "41FDF4724237C4E7"
@@ -732,8 +1434,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.ingenierie.title}"
-			x: 23.1d
-			y: 3.638d
+			x: -13.72d
+			y: 15.575d
 		}
 		{
 			dependencies: [
@@ -768,8 +1470,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.presse.title}"
-			x: 24.7d
-			y: 0.0d
+			x: -13.72d
+			y: 17.375d
 		}
 		{
 			dependencies: [
@@ -799,8 +1501,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.broyeur.title}"
-			x: 26.06d
-			y: 0.0d
+			x: -13.72d
+			y: 13.775d
 		}
 		{
 			dependencies: [
@@ -838,8 +1540,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.haut_fourneau_avance.title}"
-			x: 27.42d
-			y: 0.0d
+			x: -12.22d
+			y: 17.375d
 		}
 		{
 			dependencies: [
@@ -848,6 +1550,7 @@
 			description: [
 				"{eternalcraft.q.immersive.scierie.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1C2A14A9030FF6DC"
 			optional: true
 			rewards: [
@@ -871,8 +1574,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.scierie.title}"
-			x: 24.7d
-			y: 1.3d
+			x: -12.22d
+			y: 13.775d
 		}
 		{
 			dependencies: [
@@ -880,6 +1583,8 @@
 			]
 			description: [
 				"{eternalcraft.q.immersive.diesel.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.generateur_diesel.title}"
 			]
 			id: "473A6DA966E04EE1"
 			rewards: [
@@ -895,7 +1600,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "190DAAAE7588DB9F"
@@ -914,15 +1619,19 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.diesel.title}"
-			x: 24.7d
-			y: 5.325d
+			x: -11.47d
+			y: 15.575d
 		}
 		{
 			dependencies: [
 				"473A6DA966E04EE1"
 			]
 			description: [
+				"{image:item:immersiveengineering:diesel_generator width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.generateur_diesel.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.convoyeur.title}"
 			]
 			id: "29C2C1C43028371F"
 			rewards: [
@@ -936,9 +1645,21 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					count: 3
+					id: "2BC2FB7F285D3426"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1D58EE4DC0889D97"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "137EB6F73DB82E14"
@@ -947,8 +1668,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.generateur_diesel.title}"
-			x: 26.3d
-			y: 5.325d
+			x: -9.22d
+			y: 15.575d
 		}
 		{
 			dependencies: [
@@ -988,8 +1709,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.arc.title}"
-			x: 26.06d
-			y: 1.3d
+			x: -13.72d
+			y: 18.775d
 		}
 		{
 			dependencies: [
@@ -1030,8 +1751,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.excavatrice.title}"
-			x: 27.42d
-			y: 1.3d
+			x: -13.72d
+			y: 12.375d
 		}
 		{
 			dependencies: [
@@ -1061,8 +1782,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.echantillon.title}"
-			x: 24.7d
-			y: 2.6d
+			x: -10.92d
+			y: 17.375d
 		}
 		{
 			dependencies: [
@@ -1094,8 +1815,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.cloche.title}"
-			x: 26.06d
-			y: 2.6d
+			x: -10.92d
+			y: 13.775d
 		}
 		{
 			dependencies: [
@@ -1104,6 +1825,7 @@
 			description: [
 				"{eternalcraft.q.immersive.embouteilleuse.f}"
 			]
+			hide_until_deps_complete: true
 			id: "37D507D4F84E816E"
 			optional: true
 			rewards: [
@@ -1127,8 +1849,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.embouteilleuse.title}"
-			x: 27.42d
-			y: 2.6d
+			x: -12.22d
+			y: 18.775d
 		}
 		{
 			dependencies: [
@@ -1168,15 +1890,21 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.grande_machine.title}"
-			x: 24.7d
-			y: 3.9d
+			x: -13.72d
+			y: 20.525d
 		}
 		{
 			dependencies: [
 				"6170710F7939485D"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_usine.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.immersive.convoyeur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.minecraft.leather}, 2 × {item.minecraft.iron_ingot}, 1 × {item.minecraft.redstone}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.railgun.title}"
 			]
 			hide_dependency_lines: true
 			id: "242F1022DDA78D50"
@@ -1187,11 +1915,20 @@
 					xp: 25
 				}
 				{
-					id: "15FBFB51DE9FC1F2"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 2
+					id: "16FE93031E9DAFF9"
+					item: "immersiveengineering:ingot_steel"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1F59E71E4EC9E966"
+					item: "immersiveengineering:coil_mv"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -1201,8 +1938,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.convoyeur.title}"
-			x: 0.0d
-			y: 12.788d
+			x: -0.356d
+			y: 16.925d
 		}
 		{
 			dependencies: [
@@ -1241,8 +1978,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.foreuse.title}"
-			x: 1.6d
-			y: 8.913d
+			x: -0.356d
+			y: 18.725d
 		}
 		{
 			dependencies: [
@@ -1251,6 +1988,7 @@
 			description: [
 				"{eternalcraft.q.immersive.scie_circulaire.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1E796FACD7FEAA48"
 			optional: true
 			rewards: [
@@ -1274,8 +2012,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.scie_circulaire.title}"
-			x: 3.2d
-			y: 8.913d
+			x: 1.194d
+			y: 18.725d
 		}
 		{
 			dependencies: [
@@ -1286,6 +2024,7 @@
 				"{eternalcraft.q.immersive.revolver.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "16A915753B38445C"
 			optional: true
 			rewards: [
@@ -1310,8 +2049,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.revolver.title}"
-			x: 1.6d
-			y: 10.388d
+			x: -0.356d
+			y: 14.775d
 		}
 		{
 			dependencies: [
@@ -1343,8 +2082,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.grappin.title}"
-			x: 1.6d
-			y: 11.863d
+			x: -0.356d
+			y: 20.125d
 		}
 		{
 			dependencies: [
@@ -1378,8 +2117,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.tesla.title}"
-			x: 1.6d
-			y: 13.338d
+			x: -0.356d
+			y: 13.025d
 		}
 		{
 			dependencies: [
@@ -1388,6 +2127,7 @@
 			description: [
 				"{eternalcraft.q.immersive.tourelle.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1AFAFFDD3DAA0672"
 			optional: true
 			rewards: [
@@ -1412,8 +2152,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.tourelle.title}"
-			x: 3.2d
-			y: 10.388d
+			x: 1.244d
+			y: 14.775d
 		}
 		{
 			dependencies: [
@@ -1421,7 +2161,13 @@
 				"10B15A523A77FEA0"
 			]
 			description: [
+				"{image:item:immersiveengineering:railgun width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.railgun.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.immersiveengineering.ingot_steel} {eternalcraft.txt.c087201dda}, 2 × {block.immersiveengineering.coil_mv}, 1 × {block.immersiveengineering.capacitor_hv}, 1 × {item.immersiveengineering.wooden_grip}, 1 × {item.immersiveengineering.component_electronic_adv}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.x_munitions.title}"
 			]
 			hide_dependency_lines: true
 			id: "2CFB69ACE763C87C"
@@ -1444,7 +2190,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "174B313DD2D3274C"
@@ -1453,8 +2199,8 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.railgun.title}"
-			x: 1.6d
-			y: 15.063d
+			x: 1.969d
+			y: 16.925d
 		}
 		{
 			dependencies: [
@@ -1465,6 +2211,7 @@
 				"{eternalcraft.q.immersive.armure_acier.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "1F470463B583B942"
 			optional: true
 			rewards: [
@@ -1503,12 +2250,16 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.armure_acier.title}"
-			x: 1.6d
-			y: 16.663d
+			x: 2.444d
+			y: 18.725d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_usine.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.immersive.x_munitions.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.x_moules.title}"
 			]
 			id: "497E67DB6DCCE4CA"
 			rewards: [
@@ -1528,9 +2279,20 @@
 					table_id: 8775059275471253894L
 					type: "choice"
 				}
+				{
+					count: 3
+					id: "3C3901E8C6B765B1"
+					item: "immersiveengineering:plate_steel"
+					type: "item"
+				}
+				{
+					id: "1ACFA230BD575E5E"
+					item: "immersiveengineering:wirecutter"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1378F86DEDAE6D24"
@@ -1539,437 +2301,149 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.x_munitions.title}"
-			x: 5.95d
-			y: 12.788d
+			x: 9.126d
+			y: 16.938d
 		}
 		{
 			dependencies: [
 				"497E67DB6DCCE4CA"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "4F18E49B3035F851"
 			optional: true
 			rewards: [
 				{
 					id: "17BD0183E9B1D4D4"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "1CD8AF4FE2542F9A"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "6134D3C3F1A654AB"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "196F5408F6A86F17"
 					item: "immersiveengineering:armor_piercing"
 					type: "item"
 				}
-			]
-			x: 7.55d
-			y: 11.738d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10CBF14F125AC518"
-			optional: true
-			rewards: [
-				{
-					id: "7009FAB1CE885175"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3331AC6A875B1CB5"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1BC34FAA94AE5332"
 					item: "immersiveengineering:buckshot"
 					type: "item"
 				}
-			]
-			x: 8.6d
-			y: 11.738d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "70715C72D7F38981"
-			optional: true
-			rewards: [
-				{
-					id: "11A40A662E071AB4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3882E5993999D71B"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "188B5668D5CBCE25"
 					item: "immersiveengineering:silver"
 					type: "item"
 				}
-			]
-			x: 9.65d
-			y: 11.738d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E689B91B10CC41A"
-			optional: true
-			rewards: [
-				{
-					id: "187949A9EA2B75E5"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1944D6503812090D"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5BE6F6F3E3BBF033"
 					item: "immersiveengineering:he"
 					type: "item"
 				}
-			]
-			x: 10.7d
-			y: 11.738d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15AF5579762E9569"
-			optional: true
-			rewards: [
-				{
-					id: "1F591B1DB1D3DC9D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11A34D6B3F77D027"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3522BB85517E3A32"
 					item: "immersiveengineering:dragons_breath"
 					type: "item"
 				}
-			]
-			x: 11.75d
-			y: 11.738d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3B5AB4BA682D91B0"
-			optional: true
-			rewards: [
-				{
-					id: "1E47A433BB07CF0A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B67CCC7140994A6"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5933106DD64F3A6D"
 					item: "immersiveengineering:homing"
 					type: "item"
 				}
-			]
-			x: 7.55d
-			y: 12.788d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6827077A17A82453"
-			optional: true
-			rewards: [
-				{
-					id: "119AE5C156FD830D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "741701DB327FC92D"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3E3BF5246E97E863"
 					item: "immersiveengineering:wolfpack"
 					type: "item"
 				}
 			]
-			x: 8.6d
-			y: 12.788d
+			title: "{eternalcraft.q.immersive.collection.4F18E49B3035F851}"
+			x: 9.126d
+			y: 13.738d
 		}
 		{
 			dependencies: [
 				"497E67DB6DCCE4CA"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7651343982C1879E"
 			optional: true
 			rewards: [
 				{
 					id: "7904A19AC4D5D73B"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "1AA097335564E699"
 					table_id: 1742013479971241108L
 					type: "random"
 				}
+				{
+					id: "27F93820DA6A8CC2"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "102717576D8FD8C7"
 					item: "immersiveengineering:potion"
 					type: "item"
 				}
-			]
-			x: 9.65d
-			y: 12.788d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "118019504C480C5D"
-			optional: true
-			rewards: [
-				{
-					id: "17015891585BEEC9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1DEC06BFDB39ED4C"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1B7DE51C5633979F"
 					item: "immersiveengineering:flare"
 					type: "item"
 				}
-			]
-			x: 10.7d
-			y: 12.788d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "74D77E0B52B766F5"
-			optional: true
-			rewards: [
-				{
-					id: "10B79A039EE6006A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6738A4A55292746F"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C235E3092F17A17"
 					item: "immersiveengineering:firework"
 					type: "item"
 				}
-			]
-			x: 11.75d
-			y: 12.788d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BC767932AEEC64E"
-			optional: true
-			rewards: [
-				{
-					id: "13B9DA6AFB3013CC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "43CD7B5BD964CE11"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5867E6245024EA68"
 					item: "immersiveengineering:speedloader"
 					type: "item"
 				}
-			]
-			x: 7.55d
-			y: 13.838d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "110A400779A4DFD9"
-			optional: true
-			rewards: [
-				{
-					id: "19E02460990FF353"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11FE7244D0DF16A8"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "132C2EA2B8D86630"
 					item: "immersiveengineering:empty_casing"
 					type: "item"
 				}
-			]
-			x: 8.6d
-			y: 13.838d
-		}
-		{
-			dependencies: [
-				"497E67DB6DCCE4CA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "52253C6D0C44E95D"
-			optional: true
-			rewards: [
-				{
-					id: "2652CB057074F0FC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "175742E329CFF24D"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E0955A71A73A627"
 					item: "immersiveengineering:empty_shell"
 					type: "item"
 				}
 			]
-			x: 9.65d
-			y: 13.838d
+			title: "{eternalcraft.q.immersive.collection.7651343982C1879E}"
+			x: 10.406d
+			y: 13.738d
 		}
 		{
 			dependencies: [
@@ -2007,635 +2481,179 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.x_ameliorations.title}"
-			x: 7.55d
-			y: 17.113d
+			x: 9.126d
+			y: 19.087d
 		}
 		{
 			dependencies: [
 				"6C6B9DA468795758"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "20CED8214A380B36"
 			optional: true
 			rewards: [
 				{
 					id: "18D1C876E8AAA4E1"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					id: "1D7E932F71340DF8"
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					id: "3CA27D68F856965A"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "228CB773C95F4F07"
 					item: "immersiveengineering:toolupgrade_drill_lube"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 15.538d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7F57D0C3F05A404D"
-			optional: true
-			rewards: [
-				{
-					id: "14A978F541F1186C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "24F5098664F4EC52"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "324347EEA1D28FE4"
 					item: "immersiveengineering:toolupgrade_drill_damage"
 					type: "item"
 				}
-			]
-			x: 10.2d
-			y: 15.538d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AA3A4F66BA6E2B8"
-			optional: true
-			rewards: [
-				{
-					id: "4012C8D65E0A44ED"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1382689DC9C4F0D7"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "10FA7D830A41CECA"
 					item: "immersiveengineering:toolupgrade_drill_fortune"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 15.538d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "182A8594096E5B67"
-			optional: true
-			rewards: [
-				{
-					id: "1D3F8AF76FBFFA31"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "497C1C2674D3AB7A"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4499AECCD4520A4B"
 					item: "immersiveengineering:toolupgrade_drill_capacity"
 					type: "item"
 				}
-			]
-			x: 12.3d
-			y: 15.538d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11DE7E78776D62DB"
-			optional: true
-			rewards: [
-				{
-					id: "756AEA90ED1CC4CD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15D53C608C181622"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2D3F2D074DEDE38F"
 					item: "immersiveengineering:toolupgrade_revolver_bayonet"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 15.538d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16987F278D635EA0"
-			optional: true
-			rewards: [
-				{
-					id: "14E23231E059BC39"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A33C867EBA923F2"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1895B5713E748D35"
 					item: "immersiveengineering:toolupgrade_revolver_magazine"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 16.588d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "166D908280AD224D"
-			optional: true
-			rewards: [
-				{
-					id: "5A13D72F1EB937D7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "79F2DF27D3C994B4"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "357A4E3875224A1D"
 					item: "immersiveengineering:toolupgrade_revolver_electro"
 					type: "item"
 				}
-			]
-			x: 10.2d
-			y: 16.588d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1576F7D53B3A3984"
-			optional: true
-			rewards: [
-				{
-					id: "2063C08AA9211675"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "486CBA101ED918B7"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1538A50EB66859EF"
 					item: "immersiveengineering:toolupgrade_chemthrower_focus"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 16.588d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BC40B2F826C1BDD"
-			optional: true
-			rewards: [
-				{
-					id: "100F42A24610D1BB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D1AF30B9193E303"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4B9D099BED4EEFFC"
 					item: "immersiveengineering:toolupgrade_chemthrower_multitank"
 					type: "item"
 				}
-			]
-			x: 12.3d
-			y: 16.588d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "57CA1C1DE395D056"
-			optional: true
-			rewards: [
-				{
-					id: "108AFDFA7264F450"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6BD06DD5715F97E1"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "763036C4DE2824A1"
 					item: "immersiveengineering:toolupgrade_railgun_scope"
 					type: "item"
 				}
 			]
-			x: 13.35d
-			y: 16.588d
+			title: "{eternalcraft.q.immersive.collection.20CED8214A380B36}"
+			x: 10.716d
+			y: 19.087d
 		}
 		{
 			dependencies: [
 				"6C6B9DA468795758"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1C5FD3EA23AF9C8A"
 			optional: true
 			rewards: [
 				{
 					id: "1431CD13D2DB6E9B"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					id: "4EC626E25171D20D"
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					id: "1B7A4226A4A8278E"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "147E37BDC5F82788"
 					item: "immersiveengineering:toolupgrade_railgun_capacitors"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 17.638d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "179EA72D148CDAD5"
-			optional: true
-			rewards: [
-				{
-					id: "104A7FA6ECCEA0DC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "168BD9974FAFAF50"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7BAD43F2D9D6C3E6"
 					item: "immersiveengineering:toolupgrade_shield_flash"
 					type: "item"
 				}
-			]
-			x: 10.2d
-			y: 17.638d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CF3AEA9481B47C6"
-			optional: true
-			rewards: [
-				{
-					id: "5F317DCA3423734E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13D1FFA51E3934B6"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7DA0359278400707"
 					item: "immersiveengineering:toolupgrade_shield_shock"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 17.638d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3A4751F3F19260DC"
-			optional: true
-			rewards: [
-				{
-					id: "7F872FD349669335"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B2B368C7A6E624C"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E0626801ECA85A0"
 					item: "immersiveengineering:toolupgrade_shield_magnet"
 					type: "item"
 				}
-			]
-			x: 12.3d
-			y: 17.638d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "33B44C837C83528C"
-			optional: true
-			rewards: [
-				{
-					id: "1F9514FF81999866"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "75BBE05B01B35A7D"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "10BD8C6435E4B93D"
 					item: "immersiveengineering:toolupgrade_buzzsaw_spareblades"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 17.638d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "406E92E0EC00109C"
-			optional: true
-			rewards: [
-				{
-					id: "1CD87E3FD6DE6D3A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A81B8B8FC6F5274"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "755AEE1D19834627"
 					item: "immersiveengineering:toolupgrade_powerpack_antenna"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 18.688d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B13BF67E125AD74"
-			optional: true
-			rewards: [
-				{
-					id: "1F20441737E12AC0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14C4AC8A63FE3190"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "161BF94CC54CC4E2"
 					item: "immersiveengineering:toolupgrade_powerpack_induction"
 					type: "item"
 				}
-			]
-			x: 10.2d
-			y: 18.688d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "58FB8D9B07C848F7"
-			optional: true
-			rewards: [
-				{
-					id: "427FD1E28A343747"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1DA74EC9938901C6"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C911DC0914813FC"
 					item: "immersiveengineering:toolupgrade_powerpack_tesla"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 18.688d
-		}
-		{
-			dependencies: [
-				"6C6B9DA468795758"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "104C5F9A2E307393"
-			optional: true
-			rewards: [
-				{
-					id: "187571A979F2B1A4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "44EACE79806AB946"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "214D17179C36E7A4"
 					item: "immersiveengineering:toolupgrade_powerpack_magnet"
 					type: "item"
 				}
 			]
-			x: 12.3d
-			y: 18.688d
+			title: "{eternalcraft.q.immersive.collection.1C5FD3EA23AF9C8A}"
+			x: 11.996d
+			y: 19.087d
 		}
 		{
 			dependencies: [
@@ -2673,543 +2691,177 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.x_equip.title}"
-			x: 7.55d
-			y: 21.438d
+			x: 9.126d
+			y: 15.137d
 		}
 		{
 			dependencies: [
 				"12F83F5B96E6F2A0"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7DA061DD43E22980"
 			optional: true
 			rewards: [
 				{
 					id: "1FBFD480E6E34510"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "1A8A9ED98F439212"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
+				{
+					id: "13B9FD7FC9FA10BA"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "14B3E4006D7190AF"
 					item: "immersiveengineering:screwdriver"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 20.388d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D0C267658D6AAFD"
-			optional: true
-			rewards: [
-				{
-					id: "5D706C5C9511640E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "30B8D2AFF2C1FAE1"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "122FF781C989DB2C"
 					item: "immersiveengineering:wirecutter"
 					type: "item"
 				}
-			]
-			x: 10.2d
-			y: 20.388d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5F2FC9E3AD7E62A2"
-			optional: true
-			rewards: [
-				{
-					id: "793D57180E3F55E3"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "190DDE1B5427BFA4"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3E07C5E5A9AABDA8"
 					item: "immersiveengineering:voltmeter"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 20.388d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B16A1AB65A15E39"
-			optional: true
-			rewards: [
-				{
-					id: "186F7689BB35C333"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B716D9367E161E5"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "62510574750E3F15"
 					item: "immersiveengineering:survey_tools"
 					type: "item"
 				}
-			]
-			x: 12.3d
-			y: 20.388d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FC23AB818EC8FB6"
-			optional: true
-			rewards: [
-				{
-					id: "7612A3A99350B09D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E775A729171707"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "19C186740E6DB299"
 					item: "immersiveengineering:maintenance_kit"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 20.388d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "159E2877DEAD798F"
-			optional: true
-			rewards: [
-				{
-					id: "5596A32E0D0658B3"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "36C3C1AF20A04E49"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "17D4AE47E051D69B"
 					item: "immersiveengineering:jerrycan"
 					type: "item"
 				}
-			]
-			x: 14.4d
-			y: 20.388d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11BBAAF912602D8B"
-			optional: true
-			rewards: [
-				{
-					id: "2BB2B2E6B9925F67"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6EA633464C6BE534"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2230819635C7C8E6"
 					item: "immersiveengineering:earmuffs"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 21.438d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CB74DBE3E05178F"
-			optional: true
-			rewards: [
-				{
-					id: "177CA31CDB5690BE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "102D0579AF110328"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1ED53219BCC75678"
 					item: "immersiveengineering:glider"
 					type: "item"
 				}
 			]
-			x: 10.2d
-			y: 21.438d
+			title: "{eternalcraft.q.immersive.collection.7DA061DD43E22980}"
+			x: 10.591d
+			y: 15.137d
 		}
 		{
 			dependencies: [
 				"12F83F5B96E6F2A0"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D5E477E65763A3A"
 			optional: true
 			rewards: [
 				{
 					id: "1EE7EBA23C527F39"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "705A28FBF959B3BB"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
+				{
+					id: "1D0AE8F9D283BCAF"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "79E1EE45FF1B0280"
 					item: "immersiveengineering:powerpack"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 21.438d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "131F2A80B70530CB"
-			optional: true
-			rewards: [
-				{
-					id: "1167353F01D05C9A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1CAFAF65CF5F0C06"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "14BCADB9259D018F"
 					item: "immersiveengineering:shield"
 					type: "item"
 				}
-			]
-			x: 12.3d
-			y: 21.438d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "347F63FE5AC8C0A9"
-			optional: true
-			rewards: [
-				{
-					id: "1D649381DC616EA7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "79580C047D0604EE"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "10DC04005292C82E"
 					item: "immersiveengineering:chemthrower"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 21.438d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "27E0D051F785A8C2"
-			optional: true
-			rewards: [
-				{
-					id: "41C46485822EBC9A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14452736B6387C98"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "18018BD4B363769E"
 					item: "immersiveengineering:fluorescent_tube"
 					type: "item"
 				}
-			]
-			x: 14.4d
-			y: 21.438d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1261F7085B477427"
-			optional: true
-			rewards: [
-				{
-					id: "1A0AC087577D15B8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11DC50C6EA544639"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "22BEA45845100B13"
 					item: "immersiveengineering:drillhead_iron"
 					type: "item"
 				}
-			]
-			x: 9.15d
-			y: 22.488d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "119F1A0F2BAD1F2F"
-			optional: true
-			rewards: [
-				{
-					id: "2BC8248CBC4BBCA6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "67B13086713CDDED"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1528BEA63CA11B47"
 					item: "immersiveengineering:sawblade"
 					type: "item"
 				}
-			]
-			x: 10.2d
-			y: 22.488d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11698FEF7426A14C"
-			optional: true
-			rewards: [
-				{
-					id: "5D51652EABC1E78F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18F933A21C94CEDD"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "397253F649EC366B"
 					item: "immersiveengineering:rockcutter"
 					type: "item"
 				}
-			]
-			x: 11.25d
-			y: 22.488d
-		}
-		{
-			dependencies: [
-				"12F83F5B96E6F2A0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DFDE344E08CA1C5"
-			optional: true
-			rewards: [
-				{
-					id: "177AD2EEE934404A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16FDAEBE9C6A2948"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "19D30CADF932860D"
 					item: "immersiveengineering:grindingdisk"
 					type: "item"
 				}
 			]
-			x: 12.3d
-			y: 22.488d
+			title: "{eternalcraft.q.immersive.collection.1D5E477E65763A3A}"
+			x: 11.871d
+			y: 15.137d
 		}
 		{
 			dependencies: [
 				"497E67DB6DCCE4CA"
 			]
 			description: [
+				"{image:item:immersiveengineering:mold_gear width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.x_moules.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.immersiveengineering.plate_steel}, 1 × {item.immersiveengineering.wirecutter} {eternalcraft.txt.d9f20d1ff7} {block.immersiveengineering.workbench})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.x_pieces.title}"
 			]
 			id: "1C6C258A014CCF81"
 			rewards: [
@@ -3229,9 +2881,20 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					count: 4
+					id: "1052A121C7FD61CE"
+					item: "immersiveengineering:plate_iron"
+					type: "item"
+				}
+				{
+					id: "111627B792D357A5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "25C1D454DB9988B8"
@@ -3240,246 +2903,94 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.x_moules.title}"
-			x: 7.55d
-			y: 24.713d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B9D1998269424B8"
-			optional: true
-			rewards: [
-				{
-					id: "119269A124CA56DB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D104F84435739C2"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FEBF072294440B9"
-					item: "immersiveengineering:mold_rod"
-					type: "item"
-				}
-			]
-			x: 9.15d
-			y: 24.188d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "163A790B87F6B236"
-			optional: true
-			rewards: [
-				{
-					id: "106ECCB966C2CDC0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EA242241C31263B"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "154F9EB7FE210D73"
-					item: "immersiveengineering:mold_bullet_casing"
-					type: "item"
-				}
-			]
-			x: 10.2d
-			y: 24.188d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F13B8DB410773C9"
-			optional: true
-			rewards: [
-				{
-					id: "1E22848A511A13F3"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6A7096786A411D80"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "247AAFB17B88DA43"
-					item: "immersiveengineering:mold_wire"
-					type: "item"
-				}
-			]
-			x: 11.25d
-			y: 24.188d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1867736D5F42B432"
-			optional: true
-			rewards: [
-				{
-					id: "1135D21F32FBE1A7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17D5813512BD7D88"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "146EAE5F6BE1F25C"
-					item: "immersiveengineering:mold_packing_4"
-					type: "item"
-				}
-			]
-			x: 12.3d
-			y: 24.188d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1051FB1FB262FFC5"
-			optional: true
-			rewards: [
-				{
-					id: "22CD21DC71CFF68D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1365FCC363F3B802"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "315DDEBDC46A8108"
-					item: "immersiveengineering:mold_packing_9"
-					type: "item"
-				}
-			]
-			x: 9.15d
-			y: 25.238d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "746042C407172B4E"
-			optional: true
-			rewards: [
-				{
-					id: "1A3E449ECB1E6FE8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5D7BAF6E8BCA0B1B"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6B86DBB3CD6A894F"
-					item: "immersiveengineering:mold_unpacking"
-					type: "item"
-				}
-			]
-			x: 10.2d
-			y: 25.238d
-		}
-		{
-			dependencies: [
-				"1C6C258A014CCF81"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19A8F9621849AB17"
-			optional: true
-			rewards: [
-				{
-					id: "11BF7A1AB9CD353A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4321830571D0463D"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3935B84D9F789CEE"
-					item: "immersiveengineering:blueprint"
-					type: "item"
-				}
-			]
-			x: 11.25d
-			y: 25.238d
+			x: 11.376d
+			y: 16.938d
 		}
 		{
 			dependencies: [
 				"1C6C258A014CCF81"
 			]
 			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "1B9D1998269424B8"
+			optional: true
+			rewards: [
+				{
+					id: "119269A124CA56DB"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "1D104F84435739C2"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "33559D162E4966E2"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1FEBF072294440B9"
+					item: "immersiveengineering:mold_rod"
+					type: "item"
+				}
+				{
+					id: "154F9EB7FE210D73"
+					item: "immersiveengineering:mold_bullet_casing"
+					type: "item"
+				}
+				{
+					id: "247AAFB17B88DA43"
+					item: "immersiveengineering:mold_wire"
+					type: "item"
+				}
+				{
+					id: "146EAE5F6BE1F25C"
+					item: "immersiveengineering:mold_packing_4"
+					type: "item"
+				}
+				{
+					id: "315DDEBDC46A8108"
+					item: "immersiveengineering:mold_packing_9"
+					type: "item"
+				}
+				{
+					id: "6B86DBB3CD6A894F"
+					item: "immersiveengineering:mold_unpacking"
+					type: "item"
+				}
+				{
+					id: "3935B84D9F789CEE"
+					item: "immersiveengineering:blueprint"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.collection.1B9D1998269424B8}"
+			x: 13.476d
+			y: 18.738d
+		}
+		{
+			dependencies: [
+				"1C6C258A014CCF81"
+			]
+			description: [
+				"{image:item:immersiveengineering:component_iron width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.x_pieces.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.immersiveengineering.plate_iron} {eternalcraft.txt.c087201dda}, 1 × {item.minecraft.copper_ingot}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.immersive.x_wagonnets.title}"
 			]
 			id: "28F71237CEABE069"
 			rewards: [
@@ -3499,9 +3010,19 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					id: "18B301375FD07B0D"
+					item: "immersiveengineering:crate"
+					type: "item"
+				}
+				{
+					id: "2384A97017ED1C72"
+					item: "minecraft:minecart"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "2CC33F7A619F2E84"
@@ -3510,576 +3031,180 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.x_pieces.title}"
-			x: 9.15d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "68B691A04AB52A20"
-			optional: true
-			rewards: [
-				{
-					id: "2CB03FEB8B843AF6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E39A44EBD2F4DDD"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "108BA4AE274A1A2B"
-					item: "immersiveengineering:component_steel"
-					type: "item"
-				}
-			]
-			x: 10.75d
-			y: 26.938d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "58CC60CF197F39EE"
-			optional: true
-			rewards: [
-				{
-					id: "1C0744249A229457"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4B1E3C3A7556051D"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "26C1C5980C15D843"
-					item: "immersiveengineering:component_electronic"
-					type: "item"
-				}
-			]
-			x: 11.8d
-			y: 26.938d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1891533435FBCAF9"
-			optional: true
-			rewards: [
-				{
-					id: "1DC46B11A3FAA3D1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A2D602E3CBD61AA"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "77F1C2E6912113F3"
-					item: "immersiveengineering:component_electronic_adv"
-					type: "item"
-				}
-			]
-			x: 12.85d
-			y: 26.938d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "143D019925C148F6"
-			optional: true
-			rewards: [
-				{
-					id: "620430351FC03FCC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "195230BEC2CBC7BF"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1541EC08606E3F7B"
-					item: "immersiveengineering:circuit_board"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 26.938d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1744041221BB6B6E"
-			optional: true
-			rewards: [
-				{
-					id: "50B4309C647F04D6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "53207D17BC095AAD"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15EF40580DC41705"
-					item: "immersiveengineering:electron_tube"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 26.938d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16A0AE1AC5956ED3"
-			optional: true
-			rewards: [
-				{
-					id: "1ADFE91614FCB549"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16E582BDD576BD9D"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7AE9AA34EF3427E2"
-					item: "immersiveengineering:light_bulb"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 26.938d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1930F91A2CF11FDE"
-			optional: true
-			rewards: [
-				{
-					id: "15A862575F6794AC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "302E0FFDF810F33C"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13B2935445DCD91C"
-					item: "immersiveengineering:plate_duroplast"
-					type: "item"
-				}
-			]
-			x: 10.75d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2FF2B9001766A9CD"
-			optional: true
-			rewards: [
-				{
-					id: "4E9D2346431A1A73"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15E7DF74816284B9"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16499A11070C8673"
-					item: "immersiveengineering:ersatz_leather"
-					type: "item"
-				}
-			]
-			x: 11.8d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6BA8FAD5E9BBFEBF"
-			optional: true
-			rewards: [
-				{
-					id: "7A6124C9FCA470D2"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "73BA1CFD8238B5A7"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13C2ECBD20478101"
-					item: "immersiveengineering:hemp_fabric"
-					type: "item"
-				}
-			]
-			x: 12.85d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B77F185DB49DE4F"
-			optional: true
-			rewards: [
-				{
-					id: "1AD4B64E481570BF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "73C955D3760BC005"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6BAD8539AA6AA2C8"
-					item: "immersiveengineering:waterwheel_segment"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "194A49E1447622AD"
-			optional: true
-			rewards: [
-				{
-					id: "1E8F3AB19156E935"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12BE62D2413DF611"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "44F38630E8738614"
-					item: "immersiveengineering:windmill_blade"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16054A2248080114"
-			optional: true
-			rewards: [
-				{
-					id: "120A26D1FC63BA6D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "157172A1E02B0066"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4F2BFDDF2A64456B"
-					item: "immersiveengineering:windmill_sail"
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 27.988d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12E3F4C49C6C7455"
-			optional: true
-			rewards: [
-				{
-					id: "15A6B626D5DA05A0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2253C12F058809A1"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "146B43B80AFDDE05"
-					item: "immersiveengineering:wooden_grip"
-					type: "item"
-				}
-			]
-			x: 10.75d
-			y: 29.038d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "178FDF34733FAB0E"
-			optional: true
-			rewards: [
-				{
-					id: "18D289F06DFEBFF9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4AE3661455C0A176"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "37B646F8807CBC31"
-					item: "immersiveengineering:gunpart_barrel"
-					type: "item"
-				}
-			]
-			x: 11.8d
-			y: 29.038d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D9B6B8F1FED4410"
-			optional: true
-			rewards: [
-				{
-					id: "4164B7CD2C8B75F9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1207F3F8A43F7395"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CA68F309183767C"
-					item: "immersiveengineering:gunpart_drum"
-					type: "item"
-				}
-			]
-			x: 12.85d
-			y: 29.038d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3462DEF142549C8A"
-			optional: true
-			rewards: [
-				{
-					id: "47E99B6A8150C239"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1071D73F158181FB"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C9C4D9DC5ED5223"
-					item: "immersiveengineering:gunpart_hammer"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 29.038d
-		}
-		{
-			dependencies: [
-				"28F71237CEABE069"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13A4A8B5AD9E8885"
-			optional: true
-			rewards: [
-				{
-					id: "1B56FD9C733DA083"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E70103CCF943FF9"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6F2D1627E11AFB46"
-					item: "immersiveengineering:ingot_hop_graphite"
-					type: "item"
-				}
-			]
-			x: 14.95d
-			y: 29.038d
+			x: 13.626d
+			y: 16.938d
 		}
 		{
 			dependencies: [
 				"28F71237CEABE069"
 			]
 			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "68B691A04AB52A20"
+			optional: true
+			rewards: [
+				{
+					id: "2CB03FEB8B843AF6"
+					type: "xp"
+					xp: 135
+				}
+				{
+					id: "1E39A44EBD2F4DDD"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "13BF3198DE32B463"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "108BA4AE274A1A2B"
+					item: "immersiveengineering:component_steel"
+					type: "item"
+				}
+				{
+					id: "26C1C5980C15D843"
+					item: "immersiveengineering:component_electronic"
+					type: "item"
+				}
+				{
+					id: "77F1C2E6912113F3"
+					item: "immersiveengineering:component_electronic_adv"
+					type: "item"
+				}
+				{
+					id: "1541EC08606E3F7B"
+					item: "immersiveengineering:circuit_board"
+					type: "item"
+				}
+				{
+					id: "15EF40580DC41705"
+					item: "immersiveengineering:electron_tube"
+					type: "item"
+				}
+				{
+					id: "7AE9AA34EF3427E2"
+					item: "immersiveengineering:light_bulb"
+					type: "item"
+				}
+				{
+					id: "13B2935445DCD91C"
+					item: "immersiveengineering:plate_duroplast"
+					type: "item"
+				}
+				{
+					id: "16499A11070C8673"
+					item: "immersiveengineering:ersatz_leather"
+					type: "item"
+				}
+				{
+					id: "13C2ECBD20478101"
+					item: "immersiveengineering:hemp_fabric"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.collection.68B691A04AB52A20}"
+			x: 13.626d
+			y: 15.137d
+		}
+		{
+			dependencies: [
+				"28F71237CEABE069"
+			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "1B77F185DB49DE4F"
+			optional: true
+			rewards: [
+				{
+					id: "1AD4B64E481570BF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "73C955D3760BC005"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "3B3309C6941EC0C0"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "6BAD8539AA6AA2C8"
+					item: "immersiveengineering:waterwheel_segment"
+					type: "item"
+				}
+				{
+					id: "44F38630E8738614"
+					item: "immersiveengineering:windmill_blade"
+					type: "item"
+				}
+				{
+					id: "4F2BFDDF2A64456B"
+					item: "immersiveengineering:windmill_sail"
+					type: "item"
+				}
+				{
+					id: "146B43B80AFDDE05"
+					item: "immersiveengineering:wooden_grip"
+					type: "item"
+				}
+				{
+					id: "37B646F8807CBC31"
+					item: "immersiveengineering:gunpart_barrel"
+					type: "item"
+				}
+				{
+					id: "1CA68F309183767C"
+					item: "immersiveengineering:gunpart_drum"
+					type: "item"
+				}
+				{
+					id: "1C9C4D9DC5ED5223"
+					item: "immersiveengineering:gunpart_hammer"
+					type: "item"
+				}
+				{
+					id: "6F2D1627E11AFB46"
+					item: "immersiveengineering:ingot_hop_graphite"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.immersive.collection.1B77F185DB49DE4F}"
+			x: 14.906d
+			y: 15.137d
+		}
+		{
+			dependencies: [
+				"28F71237CEABE069"
+			]
+			description: [
+				"{image:item:immersiveengineering:minecart_woodencrate width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.immersive.x_wagonnets.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {block.immersiveengineering.crate}, 1 × {item.minecraft.minecart}"
 			]
 			id: "5D1EB4770178AA70"
 			rewards: [
@@ -4100,6 +3225,8 @@
 					type: "choice"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "172D68B63BA5D090"
@@ -4108,272 +3235,86 @@
 				}
 			]
 			title: "{eternalcraft.q.immersive.x_wagonnets.title}"
-			x: 10.75d
-			y: 31.262d
+			x: 15.801d
+			y: 16.938d
 		}
 		{
 			dependencies: [
 				"5D1EB4770178AA70"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12E8F190148DCECF"
 			optional: true
 			rewards: [
 				{
 					id: "1D4F31CC8813735F"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "18FC2480BBB480AD"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
+				{
+					id: "716D735EFBB8B676"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1A5F65184EF3299A"
 					item: "immersiveengineering:minecart_reinforcedcrate"
 					type: "item"
 				}
-			]
-			x: 12.35d
-			y: 30.738d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "55AAA5B44283BB93"
-			optional: true
-			rewards: [
-				{
-					id: "1D04E3A04953DF91"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6D803114F36881C3"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "10E0F03F1B5FB50A"
 					item: "immersiveengineering:minecart_woodenbarrel"
 					type: "item"
 				}
-			]
-			x: 13.4d
-			y: 30.738d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12B4E28BCBB763B2"
-			optional: true
-			rewards: [
-				{
-					id: "1F4C44EE7D8F54F1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1DAA2111F08226B4"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1895B9C600642E68"
 					item: "immersiveengineering:minecart_metalbarrel"
 					type: "item"
 				}
-			]
-			x: 14.45d
-			y: 30.738d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E85784F3DE16632"
-			optional: true
-			rewards: [
-				{
-					id: "3C04E991D201D070"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "29C04BCC8D3C3781"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3C7B203DDCDF3A6C"
 					item: "immersiveengineering:wirecoil_structure_rope"
 					type: "item"
 				}
-			]
-			x: 15.5d
-			y: 30.738d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2F41610D13A97CB2"
-			optional: true
-			rewards: [
-				{
-					id: "6D27BE14B44D8224"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C52A647271C9C13"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "647D0B6861DA0767"
 					item: "immersiveengineering:wirecoil_structure_steel"
 					type: "item"
 				}
-			]
-			x: 12.35d
-			y: 31.788d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5724A77D9F7E0A25"
-			optional: true
-			rewards: [
-				{
-					id: "354B0A4EE6BECDF0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3E4D7D3F5350828A"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1427FC18B3379E2A"
 					item: "immersiveengineering:wirecoil_redstone"
 					type: "item"
 				}
-			]
-			x: 13.4d
-			y: 31.788d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2D8BB4DA704823F1"
-			optional: true
-			rewards: [
-				{
-					id: "12706259A10472B0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EDF594AD4179F35"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1AB72D923E91115B"
 					item: "immersiveengineering:wirecoil_copper_ins"
 					type: "item"
 				}
-			]
-			x: 14.45d
-			y: 31.788d
-		}
-		{
-			dependencies: [
-				"5D1EB4770178AA70"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "144FF175137B4699"
-			optional: true
-			rewards: [
-				{
-					id: "78FD9AF9601D2BE5"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1084C02077D74C39"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "173FF652A58C5C68"
 					item: "immersiveengineering:wirecoil_electrum_ins"
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: 31.788d
+			title: "{eternalcraft.q.immersive.collection.12E8F190148DCECF}"
+			x: 15.801d
+			y: 18.738d
 		}
 	]
 	subtitle: [

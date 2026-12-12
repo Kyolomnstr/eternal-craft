@@ -7,59 +7,499 @@
 	id: "1857CA466D5D8FE6"
 	images: [
 		{
-			height: 1.6d
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 39.6d
+			x: 0.0d
+			y: 2.85d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 39.6d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 39.6d
+			x: 0.0d
+			y: 5.7d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -19.8d
+			y: 2.85d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -19.8d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -19.8d
+			y: 5.7d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 19.8d
+			y: 2.85d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 19.8d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 19.8d
+			y: 5.7d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_alex.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_alex_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 0.775d
+			width: 9.58d
+			x: -14.46d
+			y: 1.2d
 		}
 		{
-			height: 1.6d
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.2d
+			x: -10.2d
+			y: 9.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: -10.2d
+			y: 7.1d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: -10.2d
+			y: 12.8d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -19.8d
+			y: 9.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -19.8d
+			y: 7.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -19.8d
+			y: 12.8d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.6d
+			y: 9.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.6d
+			y: 7.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.6d
+			y: 12.8d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_alex.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_alex_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 5.325d
+			width: 8.854d
+			x: -14.823d
+			y: 8.3d
 		}
 		{
-			height: 1.6d
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.2d
+			x: 10.2d
+			y: 9.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: 10.2d
+			y: 7.1d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: 10.2d
+			y: 12.8d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.6d
+			y: 9.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.6d
+			y: 7.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.6d
+			y: 12.8d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 19.8d
+			y: 9.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 19.8d
+			y: 7.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 19.8d
+			y: 12.8d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_alex.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_alex_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 9.875d
+			width: 8.571d
+			x: 5.435d
+			y: 8.3d
 		}
 		{
-			height: 1.6d
+			height: 7.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.2d
+			x: -10.2d
+			y: 18.1d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: -10.2d
+			y: 14.2d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: -10.2d
+			y: 22.0d
+		}
+		{
+			height: 7.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -19.8d
+			y: 18.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -19.8d
+			y: 14.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -19.8d
+			y: 22.0d
+		}
+		{
+			height: 7.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.6d
+			y: 18.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.6d
+			y: 14.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.6d
+			y: 22.0d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_alex.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_alex_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 14.425d
+			width: 7.685d
+			x: -15.407d
+			y: 15.4d
 		}
 		{
-			height: 1.6d
+			height: 7.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.2d
+			x: 10.2d
+			y: 18.1d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: 10.2d
+			y: 14.2d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: 10.2d
+			y: 22.0d
+		}
+		{
+			height: 7.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.6d
+			y: 18.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.6d
+			y: 14.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.6d
+			y: 22.0d
+		}
+		{
+			height: 7.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 19.8d
+			y: 18.1d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 19.8d
+			y: 14.2d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 19.8d
+			y: 22.0d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_alex.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_alex_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 19.975d
+			width: 13.228d
+			x: 7.764d
+			y: 15.4d
+		}
+		{
+			height: 35.64d
+			image: "eternalcraft:textures/quests/chapitres/decor_foret.png"
+			order: -5
+			rotation: 0.0d
+			width: 47.276d
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_foret.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.284d
+			hover: [
+				"{eternalcraft.ch.best_alex.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_best_alex.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 3
@@ -101,8 +541,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.grizzly_bear}"
-			x: 0.0d
-			y: 0.0d
+			x: -8.1d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -140,8 +580,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.raccoon}"
-			x: 1.5d
-			y: 0.0d
+			x: -6.6d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -177,8 +617,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.moose}"
-			x: 3.0d
-			y: 0.0d
+			x: -5.1d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -214,8 +654,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.blue_jay}"
-			x: 4.5d
-			y: 0.0d
+			x: -3.6d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -253,8 +693,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.crow}"
-			x: 6.0d
-			y: 0.0d
+			x: -2.1d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -292,8 +732,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.bald_eagle}"
-			x: 7.5d
-			y: 0.0d
+			x: -0.6d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -328,8 +768,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.skunk}"
-			x: 9.0d
-			y: 0.0d
+			x: 0.9d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -364,8 +804,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.snow_leopard}"
-			x: 10.5d
-			y: 0.0d
+			x: 2.4d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -400,8 +840,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.sugar_glider}"
-			x: 12.0d
-			y: 0.0d
+			x: 3.9d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -437,8 +877,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.potoo}"
-			x: 13.5d
-			y: 0.0d
+			x: 5.4d
+			y: 2.95d
 		}
 		{
 			description: [
@@ -474,8 +914,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.banana_slug}"
-			x: 0.0d
-			y: 1.4d
+			x: -8.1d
+			y: 4.35d
 		}
 		{
 			description: [
@@ -510,8 +950,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.leafcutter_ant}"
-			x: 1.5d
-			y: 1.4d
+			x: -6.6d
+			y: 4.35d
 		}
 		{
 			description: [
@@ -547,8 +987,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.fly}"
-			x: 3.0d
-			y: 1.4d
+			x: -5.1d
+			y: 4.35d
 		}
 		{
 			description: [
@@ -584,8 +1024,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.cockroach}"
-			x: 4.5d
-			y: 1.4d
+			x: -3.6d
+			y: 4.35d
 		}
 		{
 			description: [
@@ -620,8 +1060,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.hummingbird}"
-			x: 6.0d
-			y: 1.4d
+			x: -2.1d
+			y: 4.35d
 		}
 		{
 			description: [
@@ -656,8 +1096,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.sunbird}"
-			x: 7.5d
-			y: 1.4d
+			x: -0.6d
+			y: 4.35d
 		}
 		{
 			dependencies: [
@@ -722,8 +1162,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.6ecae7ff06}"
-			x: 17.0d
-			y: 0.775d
+			x: 7.6d
+			y: 3.725d
 		}
 		{
 			description: [
@@ -758,8 +1198,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.elephant}"
-			x: 0.0d
-			y: 4.55d
+			x: -18.3d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -795,8 +1235,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.gazelle}"
-			x: 1.5d
-			y: 4.55d
+			x: -16.8d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -831,8 +1271,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.rhinoceros}"
-			x: 3.0d
-			y: 4.55d
+			x: -15.3d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -868,8 +1308,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.roadrunner}"
-			x: 4.5d
-			y: 4.55d
+			x: -13.8d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -904,8 +1344,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.jerboa}"
-			x: 6.0d
-			y: 4.55d
+			x: -12.3d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -941,8 +1381,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.emu}"
-			x: 7.5d
-			y: 4.55d
+			x: -10.8d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -978,8 +1418,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.kangaroo}"
-			x: 9.0d
-			y: 4.55d
+			x: -9.3d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1014,8 +1454,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.maned_wolf}"
-			x: 10.5d
-			y: 4.55d
+			x: -7.8d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1050,8 +1490,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.gelada_monkey}"
-			x: 12.0d
-			y: 4.55d
+			x: -6.3d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1087,8 +1527,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.bison}"
-			x: 13.5d
-			y: 4.55d
+			x: -4.8d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1129,8 +1569,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.rattlesnake}"
-			x: 0.0d
-			y: 5.95d
+			x: -18.3d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1169,8 +1609,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.guster}"
-			x: 1.5d
-			y: 5.95d
+			x: -16.8d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1209,8 +1649,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.tusklin}"
-			x: 3.0d
-			y: 5.95d
+			x: -15.3d
+			y: 11.45d
 		}
 		{
 			dependencies: [
@@ -1272,8 +1712,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.e3ae80fc07}"
-			x: 17.0d
-			y: 5.325d
+			x: -2.6d
+			y: 10.825d
 		}
 		{
 			description: [
@@ -1308,8 +1748,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.gorilla}"
-			x: 0.0d
-			y: 9.1d
+			x: 2.1d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1344,8 +1784,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.capuchin_monkey}"
-			x: 1.5d
-			y: 9.1d
+			x: 3.6d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1380,8 +1820,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.tiger}"
-			x: 3.0d
-			y: 9.1d
+			x: 5.1d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1417,8 +1857,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.toucan}"
-			x: 4.5d
-			y: 9.1d
+			x: 6.6d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1450,8 +1890,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.anaconda}"
-			x: 6.0d
-			y: 9.1d
+			x: 8.1d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1486,8 +1926,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.anteater}"
-			x: 7.5d
-			y: 9.1d
+			x: 9.6d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1519,8 +1959,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.komodo_dragon}"
-			x: 9.0d
-			y: 9.1d
+			x: 11.1d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1556,8 +1996,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.shoebill}"
-			x: 10.5d
-			y: 9.1d
+			x: 12.6d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1598,8 +2038,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.crocodile}"
-			x: 12.0d
-			y: 9.1d
+			x: 14.1d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1634,8 +2074,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.caiman}"
-			x: 13.5d
-			y: 9.1d
+			x: 15.6d
+			y: 10.05d
 		}
 		{
 			description: [
@@ -1670,8 +2110,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.alligator_snapping_turtle}"
-			x: 0.0d
-			y: 10.5d
+			x: 2.1d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1706,8 +2146,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.rain_frog}"
-			x: 1.5d
-			y: 10.5d
+			x: 3.6d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1742,8 +2182,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.terrapin}"
-			x: 3.0d
-			y: 10.5d
+			x: 5.1d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1778,8 +2218,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.platypus}"
-			x: 4.5d
-			y: 10.5d
+			x: 6.6d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1815,8 +2255,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.mudskipper}"
-			x: 6.0d
-			y: 10.5d
+			x: 8.1d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1852,8 +2292,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.warped_toad}"
-			x: 7.5d
-			y: 10.5d
+			x: 9.6d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1892,8 +2332,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.dropbear}"
-			x: 9.0d
-			y: 10.5d
+			x: 11.1d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1932,8 +2372,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.tarantula_hawk}"
-			x: 10.5d
-			y: 10.5d
+			x: 12.6d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -1968,8 +2408,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.tasmanian_devil}"
-			x: 12.0d
-			y: 10.5d
+			x: 14.1d
+			y: 11.45d
 		}
 		{
 			description: [
@@ -2010,8 +2450,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.crimson_mosquito}"
-			x: 13.5d
-			y: 10.5d
+			x: 15.6d
+			y: 11.45d
 		}
 		{
 			dependencies: [
@@ -2080,8 +2520,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.aa7a4baf87}"
-			x: 17.0d
-			y: 9.875d
+			x: 17.8d
+			y: 10.825d
 		}
 		{
 			description: [
@@ -2116,8 +2556,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.seal}"
-			x: 0.0d
-			y: 13.65d
+			x: -18.3d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2152,8 +2592,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.orca}"
-			x: 1.5d
-			y: 13.65d
+			x: -16.8d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2191,8 +2631,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.seagull}"
-			x: 3.0d
-			y: 13.65d
+			x: -15.3d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2224,8 +2664,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.hammerhead_shark}"
-			x: 4.5d
-			y: 13.65d
+			x: -13.8d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2262,8 +2702,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.cachalot_whale}"
-			x: 6.0d
-			y: 13.65d
+			x: -12.3d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2302,8 +2742,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.giant_squid}"
-			x: 7.5d
-			y: 13.65d
+			x: -10.8d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2339,8 +2779,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.lobster}"
-			x: 9.0d
-			y: 13.65d
+			x: -9.3d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2375,8 +2815,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.mantis_shrimp}"
-			x: 10.5d
-			y: 13.65d
+			x: -7.8d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2412,8 +2852,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.mimic_octopus}"
-			x: 12.0d
-			y: 13.65d
+			x: -6.3d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2449,8 +2889,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.blobfish}"
-			x: 13.5d
-			y: 13.65d
+			x: -4.8d
+			y: 18.2d
 		}
 		{
 			description: [
@@ -2482,8 +2922,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.frilled_shark}"
-			x: 0.0d
-			y: 15.05d
+			x: -18.3d
+			y: 19.6d
 		}
 		{
 			description: [
@@ -2519,8 +2959,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.comb_jelly}"
-			x: 1.5d
-			y: 15.05d
+			x: -16.8d
+			y: 19.6d
 		}
 		{
 			description: [
@@ -2556,8 +2996,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.flying_fish}"
-			x: 3.0d
-			y: 15.05d
+			x: -15.3d
+			y: 19.6d
 		}
 		{
 			description: [
@@ -2593,8 +3033,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.catfish}"
-			x: 4.5d
-			y: 15.05d
+			x: -13.8d
+			y: 19.6d
 		}
 		{
 			description: [
@@ -2629,8 +3069,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.devils_hole_pupfish}"
-			x: 6.0d
-			y: 15.05d
+			x: -12.3d
+			y: 19.6d
 		}
 		{
 			description: [
@@ -2665,8 +3105,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.triops}"
-			x: 7.5d
-			y: 15.05d
+			x: -10.8d
+			y: 19.6d
 		}
 		{
 			description: [
@@ -2705,8 +3145,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.skelewag}"
-			x: 9.0d
-			y: 15.05d
+			x: -9.3d
+			y: 19.6d
 		}
 		{
 			dependencies: [
@@ -2772,8 +3212,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.b5d0728f00}"
-			x: 17.0d
-			y: 14.425d
+			x: -2.6d
+			y: 18.975d
 		}
 		{
 			description: [
@@ -2814,8 +3254,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.bone_serpent}"
-			x: 0.0d
-			y: 18.2d
+			x: 2.1d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -2854,8 +3294,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.straddler}"
-			x: 1.5d
-			y: 18.2d
+			x: 3.6d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -2893,8 +3333,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.laviathan}"
-			x: 3.0d
-			y: 18.2d
+			x: 5.1d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -2933,8 +3373,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.soul_vulture}"
-			x: 4.5d
-			y: 18.2d
+			x: 6.6d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -2982,8 +3422,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.warped_mosco}"
-			x: 0.25d
-			y: 21.45d
+			x: 2.35d
+			y: 20.4d
 		}
 		{
 			description: [
@@ -3018,8 +3458,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.endergrade}"
-			x: 6.0d
-			y: 18.2d
+			x: 8.1d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -3058,8 +3498,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.enderiophage}"
-			x: 7.5d
-			y: 18.2d
+			x: 9.6d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -3097,8 +3537,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.cosmaw}"
-			x: 9.0d
-			y: 18.2d
+			x: 11.1d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -3134,8 +3574,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.cosmic_cod}"
-			x: 10.5d
-			y: 18.2d
+			x: 12.6d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -3174,8 +3614,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.mimicube}"
-			x: 12.0d
-			y: 18.2d
+			x: 14.1d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -3210,8 +3650,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.spectre}"
-			x: 13.5d
-			y: 18.2d
+			x: 15.6d
+			y: 17.15d
 		}
 		{
 			description: [
@@ -3246,8 +3686,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.mungus}"
-			x: 0.0d
-			y: 19.6d
+			x: 2.1d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3283,8 +3723,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.bunfungus}"
-			x: 1.5d
-			y: 19.6d
+			x: 3.6d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3323,8 +3763,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.rocky_roller}"
-			x: 3.0d
-			y: 19.6d
+			x: 5.1d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3360,8 +3800,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.flutter}"
-			x: 4.5d
-			y: 19.6d
+			x: 6.6d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3400,8 +3840,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.froststalker}"
-			x: 6.0d
-			y: 19.6d
+			x: 8.1d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3440,8 +3880,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.skreecher}"
-			x: 7.5d
-			y: 19.6d
+			x: 9.6d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3473,8 +3913,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.underminer}"
-			x: 9.0d
-			y: 19.6d
+			x: 11.1d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3513,8 +3953,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.murmur}"
-			x: 10.5d
-			y: 19.6d
+			x: 12.6d
+			y: 18.55d
 		}
 		{
 			description: [
@@ -3562,8 +4002,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.farseer}"
-			x: 2.25d
-			y: 21.45d
+			x: 4.35d
+			y: 20.4d
 		}
 		{
 			description: [
@@ -3611,8 +4051,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.void_worm}"
-			x: 4.25d
-			y: 21.45d
+			x: 6.35d
+			y: 20.4d
 		}
 		{
 			description: [
@@ -3653,8 +4093,8 @@
 				}
 			]
 			title: "{entity.alexsmobs.centipede_head}"
-			x: 12.0d
-			y: 19.6d
+			x: 14.1d
+			y: 18.55d
 		}
 		{
 			dependencies: [
@@ -3725,8 +4165,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.abcede2af9}"
-			x: 17.0d
-			y: 19.975d
+			x: 17.8d
+			y: 18.925d
 		}
 	]
 	subtitle: [

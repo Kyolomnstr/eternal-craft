@@ -7,59 +7,580 @@
 	id: "7F825F32DAAD1A57"
 	images: [
 		{
-			height: 1.1d
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.447d
+			x: -13.1d
+			y: 7.137d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.447d
+			x: -13.1d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.447d
+			x: -13.1d
+			y: 14.275d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.323d
+			y: 7.137d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.323d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.323d
+			y: 14.275d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -7.877d
+			y: 7.137d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.877d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.877d
+			y: 14.275d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.energie.sec0}"
 			]
-			image: "eternalcraft:textures/quests/soleil_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_energie_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 4.725d
+			width: 8.447d
+			x: -13.55d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.3d
+			x: -13.1d
+			y: 11.125d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.8d
+			x: -0.277d
+			y: 7.137d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.8d
+			x: -0.277d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.8d
+			x: -0.277d
+			y: 14.275d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -6.677d
+			y: 7.137d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.677d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.677d
+			y: 14.275d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.123d
+			y: 7.137d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.123d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.123d
+			y: 14.275d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.energie.sec1}"
 			]
-			image: "eternalcraft:textures/quests/soleil_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_energie_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 4.725d
+			width: 9.385d
+			x: -1.434d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 9.225d
+			x: -0.389d
+			y: 7.175d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.277d
+			y: 7.137d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.0d
+			x: 12.823d
+			y: 7.137d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.0d
+			x: 12.823d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.0d
+			x: 12.823d
+			y: 14.275d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 7.323d
+			y: 7.137d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.323d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.323d
+			y: 14.275d
+		}
+		{
+			height: 14.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.323d
+			y: 7.137d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.323d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.323d
+			y: 14.275d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.energie.sec2}"
 			]
-			image: "eternalcraft:textures/quests/soleil_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_energie_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 15.25d
-			y: 4.725d
+			width: 8.677d
+			x: 12.212d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 7.425d
+			x: 12.71d
+			y: 8.706d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.723d
+			y: 7.137d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.728d
+			x: -9.46d
+			y: 19.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.728d
+			x: -9.46d
+			y: 15.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.728d
+			x: -9.46d
+			y: 23.675d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.323d
+			y: 19.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.323d
+			y: 15.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.323d
+			y: 23.675d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.596d
+			y: 19.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.596d
+			y: 15.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.596d
+			y: 23.675d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.energie.sec3}"
 			]
-			image: "eternalcraft:textures/quests/soleil_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_energie_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 13.5d
+			width: 7.473d
+			x: -14.037d
+			y: 16.875d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.775d
+			x: -9.572d
+			y: 19.775d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 14.975d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.719d
+			x: 9.464d
+			y: 19.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.719d
+			x: 9.464d
+			y: 15.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.719d
+			x: 9.464d
+			y: 23.675d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.604d
+			y: 19.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.604d
+			y: 15.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.604d
+			y: 23.675d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.323d
+			y: 19.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.323d
+			y: 15.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_soleil_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.323d
+			y: 23.675d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.energie.sec4}"
 			]
-			image: "eternalcraft:textures/quests/soleil_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_energie_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 7.7d
-			y: 13.5d
+			width: 10.342d
+			x: 6.325d
+			y: 16.875d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.65d
+			x: 9.389d
+			y: 20.475d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.004d
+			y: 19.675d
+		}
+		{
+			height: 37.483d
+			image: "eternalcraft:textures/quests/chapitres/decor_reseau.png"
+			order: -5
+			rotation: 0.0d
+			width: 44.146d
+			x: 0.0d
+			y: 8.337d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_reseau.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 3.552d
+			hover: [
+				"{eternalcraft.ch.energie.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_energie.png"
+			order: 2
+			rotation: 0.0d
+			width: 8.122d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 0
@@ -67,9 +588,15 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_reseau.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.energie.livre_powah.f}"
 				""
 				"{eternalcraft.q.energie.livre_powah.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.powah.dielectric_paste}, 1 × {item.minecraft.book}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.orbe.title}"
 			]
 			id: "477350D961D7D9EF"
 			rewards: [
@@ -79,12 +606,20 @@
 					xp: 10
 				}
 				{
-					id: "11556C744FC7A188"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 5
+					id: "1A7A1B3558131C28"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1C30DC818BDD5128"
+					item: "powah:dielectric_rod_horizontal"
+					type: "item"
 				}
 			]
 			shape: "square"
+			size: 1.35d
 			tasks: [
 				{
 					id: "69A5C80F39029694"
@@ -93,8 +628,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.livre_powah.title}"
-			x: 0.0d
-			y: 4.725d
+			x: -16.25d
+			y: 11.125d
 		}
 		{
 			dependencies: [
@@ -127,8 +662,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.uraninite.title}"
-			x: 1.6d
-			y: 0.0d
+			x: -16.25d
+			y: 12.925d
 		}
 		{
 			dependencies: [
@@ -159,15 +694,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.pate.title}"
-			x: 1.6d
-			y: 5.062d
+			x: -16.25d
+			y: 6.525d
 		}
 		{
 			dependencies: [
 				"477350D961D7D9EF"
 			]
 			description: [
+				"{image:item:powah:energizing_orb width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.orbe.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 5 × {block.minecraft.glass} {eternalcraft.txt.c087201dda}, 3 × {item.powah.dielectric_rod_horizontal}, 1 × {item.powah.dielectric_casing}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.tige.title}"
 			]
 			id: "16A73C95679996A1"
 			rewards: [
@@ -177,11 +718,19 @@
 					xp: 25
 				}
 				{
-					id: "168F26F5866B0332"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 2
+					id: "7DC5EEB64108A77C"
+					item: "powah:capacitor_basic_tiny"
+					type: "item"
+				}
+				{
+					id: "72F062D7C6D91F1E"
+					item: "minecraft:quartz"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "520F278E63DE9423"
@@ -190,15 +739,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.orbe.title}"
-			x: 1.6d
-			y: 9.45d
+			x: -14.15d
+			y: 11.125d
 		}
 		{
 			dependencies: [
 				"16A73C95679996A1"
 			]
 			description: [
+				"{image:item:powah:energizing_rod_starter width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.tige.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.powah.capacitor_basic_tiny}, 1 × {item.minecraft.quartz}, 1 × {item.powah.dielectric_casing}, 1 × {item.powah.dielectric_rod}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.acier_energise.title}"
 			]
 			id: "1E41E4AB6115B615"
 			rewards: [
@@ -208,11 +763,18 @@
 					xp: 25
 				}
 				{
-					id: "617E9E9E3D1C7A80"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "117A8FE4FB9416D0"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "11DE117CDA5C48CB"
+					item: "minecraft:gold_ingot"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -222,15 +784,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.tige.title}"
-			x: 3.2d
-			y: 9.45d
+			x: -12.05d
+			y: 11.125d
 		}
 		{
 			dependencies: [
 				"1E41E4AB6115B615"
 			]
 			description: [
+				"{image:item:powah:steel_energized width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.acier_energise.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.minecraft.iron_ingot}, 1 × {item.minecraft.gold_ingot} {eternalcraft.txt.d9f20d1ff7} {block.powah.energizing_orb})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.blazing.title}"
 			]
 			id: "13C02DDEB175C9D1"
 			rewards: [
@@ -240,11 +808,14 @@
 					xp: 25
 				}
 				{
-					id: "219FCD05AF12AAB6"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "71CFF52310167A6E"
+					item: "minecraft:blaze_powder"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -254,8 +825,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.acier_energise.title}"
-			x: 4.8d
-			y: 9.45d
+			x: -9.95d
+			y: 11.125d
 		}
 		{
 			dependencies: [
@@ -285,8 +856,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.cellule.title}"
-			x: 3.2d
-			y: 2.025d
+			x: -14.7d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -317,8 +888,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.cables_powah.title}"
-			x: 3.2d
-			y: 4.05d
+			x: -14.7d
+			y: 5.55d
 		}
 		{
 			dependencies: [
@@ -348,8 +919,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.solaire.title}"
-			x: 3.2d
-			y: 5.4d
+			x: -14.7d
+			y: 6.85d
 		}
 		{
 			dependencies: [
@@ -379,8 +950,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.thermo.title}"
-			x: 3.2d
-			y: 6.75d
+			x: -14.7d
+			y: 8.15d
 		}
 		{
 			dependencies: [
@@ -415,8 +986,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.furnator.title}"
-			x: 3.2d
-			y: 8.1d
+			x: -14.7d
+			y: 9.45d
 		}
 		{
 			dependencies: [
@@ -425,6 +996,7 @@
 			description: [
 				"{eternalcraft.q.energie.transmetteur.f}"
 			]
+			hide_until_deps_complete: true
 			id: "4D596FB19EA81984"
 			optional: true
 			rewards: [
@@ -448,8 +1020,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.transmetteur.title}"
-			x: 4.8d
-			y: 1.35d
+			x: -13.15d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -458,6 +1030,7 @@
 			description: [
 				"{eternalcraft.q.energie.ender.f}"
 			]
+			hide_until_deps_complete: true
 			id: "5AFD9D6D80F45982"
 			optional: true
 			rewards: [
@@ -486,15 +1059,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.ender.title}"
-			x: 4.8d
-			y: 2.7d
+			x: -13.15d
+			y: 4.25d
 		}
 		{
 			dependencies: [
 				"13C02DDEB175C9D1"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_reseau.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.energie.blazing.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.blaze_powder} {eternalcraft.txt.d9f20d1ff7} {block.powah.energizing_orb})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.niotic.title}"
 			]
 			hide_dependency_lines: true
 			id: "1CDD21868ACFA8EF"
@@ -510,6 +1089,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -519,15 +1100,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.blazing.title}"
-			x: 7.55d
-			y: 4.725d
+			x: -5.002d
+			y: 7.175d
 		}
 		{
 			dependencies: [
 				"1CDD21868ACFA8EF"
 			]
 			description: [
+				"{image:item:powah:crystal_niotic width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.niotic.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.minecraft.diamond} {eternalcraft.txt.d9f20d1ff7} {block.powah.energizing_orb})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.spirited.title}"
 			]
 			id: "58108B21EB23446B"
 			rewards: [
@@ -537,11 +1124,13 @@
 					xp: 25
 				}
 				{
-					id: "1C34701227F58F50"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "58489F64278D294A"
+					item: "minecraft:emerald"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -551,15 +1140,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.niotic.title}"
-			x: 9.15d
-			y: 3.862d
+			x: -2.902d
+			y: 7.175d
 		}
 		{
 			dependencies: [
 				"58108B21EB23446B"
 			]
 			description: [
+				"{image:item:powah:crystal_spirited width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.spirited.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.minecraft.emerald} {eternalcraft.txt.d9f20d1ff7} {block.powah.energizing_orb})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.nitro.title}"
 			]
 			id: "1D703D675EE151A1"
 			rewards: [
@@ -575,7 +1170,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 4L
@@ -585,15 +1180,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.spirited.title}"
-			x: 10.75d
-			y: 3.862d
+			x: -0.727d
+			y: 7.175d
 		}
 		{
 			dependencies: [
 				"1D703D675EE151A1"
 			]
 			description: [
+				"{image:item:powah:crystal_nitro width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.nitro.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {block.minecraft.redstone_block}, 1 × {item.minecraft.nether_star}, 1 × {block.powah.blazing_crystal_block} {eternalcraft.txt.d9f20d1ff7} {block.powah.energizing_orb})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.reacteur_nitro.title}"
 			]
 			id: "1D336B0888BC089E"
 			rewards: [
@@ -613,9 +1214,21 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					count: 4
+					id: "3BE095AE9C762994"
+					item: "powah:reactor_spirited"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2EFAA12AE4D4843B"
+					item: "powah:capacitor_nitro"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					count: 4L
@@ -625,8 +1238,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.nitro.title}"
-			x: 12.35d
-			y: 3.862d
+			x: 1.673d
+			y: 7.175d
 		}
 		{
 			dependencies: [
@@ -662,8 +1275,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.reacteur_powah.title}"
-			x: 9.15d
-			y: 5.587d
+			x: -5.002d
+			y: 8.975d
 		}
 		{
 			dependencies: [
@@ -671,8 +1284,15 @@
 				"1B3A8E8666DBD710"
 			]
 			description: [
+				"{image:item:powah:reactor_nitro width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.reacteur_nitro.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.powah.reactor_spirited}, 4 × {item.powah.capacitor_nitro}, 1 × {item.powah.uraninite}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.yellorium.title}"
 			]
+			hide_until_deps_complete: true
 			id: "4550033DB85A9991"
 			optional: true
 			rewards: [
@@ -692,9 +1312,14 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					id: "1DD14B4AF1023116"
+					item: "bigreactors:yellorium_dust"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					count: 36L
@@ -704,14 +1329,20 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.reacteur_nitro.title}"
-			x: 13.95d
-			y: 3.862d
+			x: 4.223d
+			y: 7.175d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_reseau.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.energie.yellorium.f}"
 				""
 				"{eternalcraft.q.energie.yellorium.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.bigreactors.yellorium_dust} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.reacteur.title}"
 			]
 			id: "17731235C0E79F0E"
 			rewards: [
@@ -721,11 +1352,18 @@
 					xp: 25
 				}
 				{
-					id: "115681F7E12E2F05"
-					table_id: 1790351251110755744L
-					type: "random"
+					id: "7A6FCD50AE84E15E"
+					item: "minecraft:comparator"
+					type: "item"
+				}
+				{
+					id: "1C0B500E59681ECC"
+					item: "minecraft:redstone"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -735,8 +1373,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.yellorium.title}"
-			x: 16.7d
-			y: 4.725d
+			x: 8.998d
+			y: 8.706d
 		}
 		{
 			dependencies: [
@@ -767,8 +1405,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.graphite.title}"
-			x: 18.3d
-			y: 2.912d
+			x: 8.998d
+			y: 10.506d
 		}
 		{
 			dependencies: [
@@ -776,6 +1414,12 @@
 			]
 			description: [
 				"{eternalcraft.q.energie.reacteur.f}"
+				""
+				"&6{block.bigreactors.basic_reactorcontroller} :&r 4 × {block.bigreactors.basic_reactorcasing}, 2 × {item.bigreactors.yellorium_ingot}, 1 × {block.minecraft.comparator}, 1 × {item.minecraft.diamond}, 1 × {item.minecraft.redstone}"
+				""
+				"&6{block.bigreactors.basic_reactorcasing} :&r 1 × {block.bigreactors.basic_reactorcontroller} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.turbine.title}"
 			]
 			id: "12C3C6C9A87DA1C5"
 			rewards: [
@@ -795,9 +1439,19 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					id: "5892E682335EB491"
+					item: "minecraft:comparator"
+					type: "item"
+				}
+				{
+					id: "163497A68A0989E5"
+					item: "minecraft:redstone"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "141AEFD77B32940C"
@@ -817,8 +1471,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.reacteur.title}"
-			x: 18.3d
-			y: 6.537d
+			x: 11.323d
+			y: 8.706d
 		}
 		{
 			dependencies: [
@@ -858,8 +1512,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.barres.title}"
-			x: 19.9d
-			y: 4.262d
+			x: 11.323d
+			y: 10.506d
 		}
 		{
 			dependencies: [
@@ -890,8 +1544,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.cyanite.title}"
-			x: 19.9d
-			y: 6.475d
+			x: 11.323d
+			y: 6.206d
 		}
 		{
 			dependencies: [
@@ -924,8 +1578,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.blutonium.title}"
-			x: 21.5d
-			y: 5.737d
+			x: 12.873d
+			y: 5.494d
 		}
 		{
 			dependencies: [
@@ -933,6 +1587,12 @@
 			]
 			description: [
 				"{eternalcraft.q.energie.turbine.f}"
+				""
+				"&6{block.bigreactors.basic_turbinecontroller} :&r 4 × {block.bigreactors.basic_turbinecasing}, 2 × {block.bigreactors.cyanite_block}, 1 × {block.minecraft.comparator}, 1 × {item.minecraft.diamond}, 1 × {item.minecraft.redstone}"
+				""
+				"&6{block.bigreactors.basic_turbinecasing} :&r 1 × {block.bigreactors.basic_turbinecontroller} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.reacteur_renforce.title}"
 			]
 			id: "314F6353C0E3BE67"
 			rewards: [
@@ -952,9 +1612,20 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					count: 2
+					id: "1B66EAE464778E6C"
+					item: "bigreactors:yellorium_ingot"
+					type: "item"
+				}
+				{
+					id: "16BA8F9CA839D466"
+					item: "minecraft:comparator"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1373C15CF3AFEF2A"
@@ -986,8 +1657,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.turbine.title}"
-			x: 19.9d
-			y: 8.812d
+			x: 13.873d
+			y: 8.706d
 		}
 		{
 			dependencies: [
@@ -996,6 +1667,7 @@
 			description: [
 				"{eternalcraft.q.energie.retraitement.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1B898096E37E4195"
 			optional: true
 			rewards: [
@@ -1025,8 +1697,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.retraitement.title}"
-			x: 21.5d
-			y: 7.213d
+			x: 12.873d
+			y: 6.919d
 		}
 		{
 			dependencies: [
@@ -1035,6 +1707,7 @@
 			description: [
 				"{eternalcraft.q.energie.ludicrite.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1A8AB5C3BC12045F"
 			optional: true
 			rewards: [
@@ -1060,8 +1733,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.ludicrite.title}"
-			x: 23.1d
-			y: 5.737d
+			x: 14.473d
+			y: 5.494d
 		}
 		{
 			dependencies: [
@@ -1069,6 +1742,12 @@
 			]
 			description: [
 				"{eternalcraft.q.energie.reacteur_renforce.f}"
+				""
+				"&6{block.bigreactors.reinforced_reactorcontroller} :&r 4 × {block.bigreactors.reinforced_reactorcasing}, 2 × {item.bigreactors.yellorium_ingot}, 1 × {block.minecraft.comparator}, 1 × {block.minecraft.diamond_block}, 1 × {item.minecraft.redstone}"
+				""
+				"&6{block.bigreactors.reinforced_reactorcasing} :&r 1 × {block.bigreactors.reinforced_reactorcontroller} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.flux.title}"
 			]
 			id: "1158053B2A6C848B"
 			rewards: [
@@ -1090,7 +1769,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "110B6BE5B64DBDDA"
@@ -1105,14 +1784,18 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.reacteur_renforce.title}"
-			x: 21.5d
-			y: 8.812d
+			x: 16.423d
+			y: 8.706d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_reseau.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.energie.flux.f}"
 				""
 				"{eternalcraft.q.energie.flux.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.coeur_flux.title}"
 			]
 			id: "6FB2378C60474A9F"
 			rewards: [
@@ -1122,11 +1805,19 @@
 					xp: 25
 				}
 				{
-					id: "1644DE4249F08690"
-					table_id: 1790351251110755744L
-					type: "random"
+					count: 4
+					id: "10AE537AD2EC04BC"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "11BAAD0DCF3F54A9"
+					item: "minecraft:ender_eye"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -1136,15 +1827,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.flux.title}"
-			x: 0.0d
-			y: 13.5d
+			x: -13.96d
+			y: 19.775d
 		}
 		{
 			dependencies: [
 				"6FB2378C60474A9F"
 			]
 			description: [
+				"{image:item:fluxnetworks:flux_core width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.coeur_flux.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.fluxnetworks.flux_dust}, 4 × {block.minecraft.obsidian}, 1 × {item.minecraft.ender_eye}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.prises.title}"
 			]
 			id: "1B6ECF17195EAB40"
 			rewards: [
@@ -1159,6 +1856,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 2L
@@ -1168,8 +1867,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.coeur_flux.title}"
-			x: 1.6d
-			y: 13.5d
+			x: -11.86d
+			y: 19.775d
 		}
 		{
 			dependencies: [
@@ -1177,6 +1876,12 @@
 			]
 			description: [
 				"{eternalcraft.q.energie.prises.f}"
+				""
+				"&6{block.fluxnetworks.flux_plug} :&r 4 × {item.fluxnetworks.flux_core}, 1 × {block.fluxnetworks.flux_block}"
+				""
+				"&6{block.fluxnetworks.flux_point} :&r 4 × {item.fluxnetworks.flux_core}, 1 × {block.minecraft.redstone_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.stockage_flux.title}"
 			]
 			id: "167C57B49EF97305"
 			rewards: [
@@ -1190,9 +1895,15 @@
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					count: 2
+					id: "151C4471CCFF5A6D"
+					item: "minecraft:glass_pane"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1331CF1CFBEA6C24"
@@ -1206,15 +1917,21 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.prises.title}"
-			x: 3.2d
-			y: 13.5d
+			x: -9.685d
+			y: 19.775d
 		}
 		{
 			dependencies: [
 				"167C57B49EF97305"
 			]
 			description: [
+				"{image:item:fluxnetworks:basic_flux_storage width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.stockage_flux.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 6 × {block.fluxnetworks.flux_block}, 2 × {block.minecraft.glass_pane} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.reseau_flux.title}"
 			]
 			id: "16BC276AD9C4D88D"
 			rewards: [
@@ -1229,6 +1946,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1071973D9B35351E"
@@ -1237,8 +1956,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.stockage_flux.title}"
-			x: 4.8d
-			y: 12.7d
+			x: -7.51d
+			y: 19.775d
 		}
 		{
 			dependencies: [
@@ -1247,6 +1966,7 @@
 			description: [
 				"{eternalcraft.q.energie.controleur_flux.f}"
 			]
+			hide_until_deps_complete: true
 			id: "3A1EC0E93CC4BF47"
 			optional: true
 			rewards: [
@@ -1270,8 +1990,8 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.controleur_flux.title}"
-			x: 4.8d
-			y: 14.3d
+			x: -9.685d
+			y: 21.575d
 		}
 		{
 			dependencies: [
@@ -1280,6 +2000,8 @@
 			]
 			description: [
 				"{eternalcraft.q.energie.reseau_flux.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.x_batteries.title}"
 			]
 			hide_dependency_lines: true
 			id: "5DDC1945AA17B59B"
@@ -1300,9 +2022,21 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					count: 4
+					id: "1CE41DDBD933B2EF"
+					item: "powah:dielectric_paste"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5900AF8DC11B7B0D"
+					item: "powah:capacitor_basic"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "18CF5B2C5C2E9E73"
@@ -1311,12 +2045,18 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.reseau_flux.title}"
-			x: 6.4d
-			y: 12.7d
+			x: -5.185d
+			y: 19.775d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_reseau.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.energie.x_batteries.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.powah.dielectric_paste}, 4 × {item.powah.capacitor_basic}, 1 × {block.minecraft.redstone_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.x_condensateurs.title}"
 			]
 			id: "1B69D2E61BEC8154"
 			rewards: [
@@ -1336,9 +2076,14 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					id: "1F710AAC4EDD7D9D"
+					item: "powah:capacitor_basic"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "785FB6ADFF2C0F16"
@@ -1347,213 +2092,89 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.x_batteries.title}"
-			x: 9.15d
-			y: 13.5d
-		}
-		{
-			dependencies: [
-				"1B69D2E61BEC8154"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4BAED61CAE0C0F99"
-			optional: true
-			rewards: [
-				{
-					id: "7E171820DDD1051B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "19D710D4E3F55571"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "23E703F85E937040"
-					item: "powah:battery_basic"
-					type: "item"
-				}
-			]
-			x: 10.75d
-			y: 12.975d
-		}
-		{
-			dependencies: [
-				"1B69D2E61BEC8154"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7277E165E25F90BB"
-			optional: true
-			rewards: [
-				{
-					id: "187041151FB2C1AC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11BEBE6040D2ACD4"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2734C08010946736"
-					item: "powah:battery_hardened"
-					type: "item"
-				}
-			]
-			x: 11.8d
-			y: 12.975d
-		}
-		{
-			dependencies: [
-				"1B69D2E61BEC8154"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A17A5BE5468B838"
-			optional: true
-			rewards: [
-				{
-					id: "14EC7BD157DA90CB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "165D462FB9989625"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1517A63FA61896ED"
-					item: "powah:battery_blazing"
-					type: "item"
-				}
-			]
-			x: 12.85d
-			y: 12.975d
-		}
-		{
-			dependencies: [
-				"1B69D2E61BEC8154"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "246B82ED887B6412"
-			optional: true
-			rewards: [
-				{
-					id: "19F9D7239807DD6E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1284F4ADBC445FA0"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "120E6BD3DAD08D70"
-					item: "powah:battery_niotic"
-					type: "item"
-				}
-			]
-			x: 13.9d
-			y: 12.975d
-		}
-		{
-			dependencies: [
-				"1B69D2E61BEC8154"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2D175E1A2620C81C"
-			optional: true
-			rewards: [
-				{
-					id: "43D8ABD7318D0D5D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "607395515E8B9B71"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14A36A92D70BE0CD"
-					item: "powah:battery_spirited"
-					type: "item"
-				}
-			]
-			x: 10.75d
-			y: 14.025d
-		}
-		{
-			dependencies: [
-				"1B69D2E61BEC8154"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "187B6CE3AD1363E5"
-			optional: true
-			rewards: [
-				{
-					id: "1C9DF35D056D1AD4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "189DC492742A09DC"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11342289A8973F71"
-					item: "powah:battery_nitro"
-					type: "item"
-				}
-			]
-			x: 11.8d
-			y: 14.025d
+			x: 7.064d
+			y: 20.475d
 		}
 		{
 			dependencies: [
 				"1B69D2E61BEC8154"
 			]
 			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "4BAED61CAE0C0F99"
+			optional: true
+			rewards: [
+				{
+					id: "7E171820DDD1051B"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "19D710D4E3F55571"
+					table_id: 1790351251110755744L
+					type: "random"
+				}
+				{
+					id: "2A0BE83BD87F8F20"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "23E703F85E937040"
+					item: "powah:battery_basic"
+					type: "item"
+				}
+				{
+					id: "2734C08010946736"
+					item: "powah:battery_hardened"
+					type: "item"
+				}
+				{
+					id: "1517A63FA61896ED"
+					item: "powah:battery_blazing"
+					type: "item"
+				}
+				{
+					id: "120E6BD3DAD08D70"
+					item: "powah:battery_niotic"
+					type: "item"
+				}
+				{
+					id: "14A36A92D70BE0CD"
+					item: "powah:battery_spirited"
+					type: "item"
+				}
+				{
+					id: "11342289A8973F71"
+					item: "powah:battery_nitro"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.energie.collection.4BAED61CAE0C0F99}"
+			x: 7.064d
+			y: 18.675d
+		}
+		{
+			dependencies: [
+				"1B69D2E61BEC8154"
+			]
+			description: [
+				"{image:item:powah:capacitor_basic_tiny width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.x_condensateurs.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.powah.capacitor_basic}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.energie.x_bigreactors.title}"
 			]
 			id: "151CF6BB49F67BCA"
 			rewards: [
@@ -1573,9 +2194,14 @@
 					table_id: 1472178909972197074L
 					type: "choice"
 				}
+				{
+					id: "164804E93DABA04C"
+					item: "bigreactors:magentite_dust"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "10F53C1DA7D561C0"
@@ -1584,371 +2210,139 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.x_condensateurs.title}"
-			x: 10.75d
-			y: 16.775d
+			x: 9.314d
+			y: 20.475d
 		}
 		{
 			dependencies: [
 				"151CF6BB49F67BCA"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1DF414F8A243F8ED"
 			optional: true
 			rewards: [
 				{
 					id: "1659E392F2FCB182"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "1D406F34477CE209"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
+				{
+					id: "71C4E210B865F87D"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "6CADBC0F40F6435A"
 					item: "powah:capacitor_basic"
 					type: "item"
 				}
-			]
-			x: 12.35d
-			y: 15.725d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "73490807BDF0B270"
-			optional: true
-			rewards: [
-				{
-					id: "54A470B199D462CD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4B33DB953D9F1AFF"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "218BCD3C356E5EB1"
 					item: "powah:capacitor_basic_large"
 					type: "item"
 				}
-			]
-			x: 13.4d
-			y: 15.725d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1285F4DD7125A960"
-			optional: true
-			rewards: [
-				{
-					id: "1BCE6B72ADD5BB5A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "146CEE97EB0726B6"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7C1EBE4C30031790"
 					item: "powah:capacitor_hardened"
 					type: "item"
 				}
-			]
-			x: 14.45d
-			y: 15.725d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "335D7940A13159EB"
-			optional: true
-			rewards: [
-				{
-					id: "11DDD7E484307DCC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15FB5BA36C539687"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16C90AD772E7924A"
 					item: "powah:capacitor_blazing"
 					type: "item"
 				}
-			]
-			x: 15.5d
-			y: 15.725d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7A72FBBF3DB33BEA"
-			optional: true
-			rewards: [
-				{
-					id: "7176EA38086D4503"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "56A2FB9B9FE249B0"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1994C00C35ED319A"
 					item: "powah:capacitor_niotic"
 					type: "item"
 				}
-			]
-			x: 16.55d
-			y: 15.725d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "161BD7D02CC086EC"
-			optional: true
-			rewards: [
-				{
-					id: "4BA24ABA060125CD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3D1B159CA753CC1D"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3CE2DA41F021CEED"
 					item: "powah:capacitor_spirited"
 					type: "item"
 				}
 			]
-			x: 12.35d
-			y: 16.775d
+			title: "{eternalcraft.q.energie.collection.1DF414F8A243F8ED}"
+			x: 9.314d
+			y: 18.675d
 		}
 		{
 			dependencies: [
 				"151CF6BB49F67BCA"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D2DEF1242EAE564"
 			optional: true
 			rewards: [
 				{
 					id: "73E502A9B2EC4D7D"
 					type: "xp"
-					xp: 5
+					xp: 75
 				}
 				{
 					id: "3516ACE2FE1046F2"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
+				{
+					id: "1FFD1CD6589E8919"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "4356F6B9D81AAAE7"
 					item: "powah:capacitor_nitro"
 					type: "item"
 				}
-			]
-			x: 13.4d
-			y: 16.775d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "62D724955D56A605"
-			optional: true
-			rewards: [
-				{
-					id: "1230AEA35415C95B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A6B02BDBAD18F49"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "44721A092ADF6EE8"
 					item: "powah:dielectric_rod"
 					type: "item"
 				}
-			]
-			x: 14.45d
-			y: 16.775d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "53BA99ECC66A0A03"
-			optional: true
-			rewards: [
-				{
-					id: "2F5CE1D9ADA8F8D2"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4B3ACE5350B85F34"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1DA1CD1D391AC22B"
 					item: "powah:dielectric_casing"
 					type: "item"
 				}
-			]
-			x: 15.5d
-			y: 16.775d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F97218D7B5FACCF"
-			optional: true
-			rewards: [
-				{
-					id: "142145C957A742A4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5CA0C948917E8778"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F512202B49C4CAC"
 					item: "powah:photoelectric_pane"
 					type: "item"
 				}
-			]
-			x: 16.55d
-			y: 16.775d
-		}
-		{
-			dependencies: [
-				"151CF6BB49F67BCA"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AD51DC796320D35"
-			optional: true
-			rewards: [
-				{
-					id: "5761990153DB0A28"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1021E43748A66065"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "105E7A8B83AFF4E5"
 					item: "powah:thermoelectric_plate"
 					type: "item"
 				}
 			]
-			x: 12.35d
-			y: 17.825d
+			title: "{eternalcraft.q.energie.collection.1D2DEF1242EAE564}"
+			x: 10.594d
+			y: 18.675d
 		}
 		{
 			dependencies: [
@@ -1984,139 +2378,65 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.x_perles.title}"
-			x: 10.75d
+			x: 7.064d
 			y: 22.275d
 		}
 		{
 			dependencies: [
 				"1A8BCB6114E4822B"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "193DE9427B1956EE"
 			optional: true
 			rewards: [
 				{
 					id: "1F7D05157FE07620"
 					type: "xp"
-					xp: 5
+					xp: 60
 				}
 				{
 					id: "1383B6904B8E2993"
 					table_id: 1790351251110755744L
 					type: "random"
 				}
+				{
+					id: "2E1ECE8C7911B743"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "41C143753B369D5D"
 					item: "powah:aerial_pearl"
 					type: "item"
 				}
-			]
-			x: 12.35d
-			y: 22.275d
-		}
-		{
-			dependencies: [
-				"1A8BCB6114E4822B"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CC51CF30FE22176"
-			optional: true
-			rewards: [
-				{
-					id: "6F48E174402F5BB7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10D27ED2AD055A73"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3A56E646F8D0C336"
 					item: "powah:blank_card"
 					type: "item"
 				}
-			]
-			x: 13.4d
-			y: 22.275d
-		}
-		{
-			dependencies: [
-				"1A8BCB6114E4822B"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D3F3CB2B3EA33D3"
-			optional: true
-			rewards: [
-				{
-					id: "19D824C20ABB8675"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11F4E484D517ABCC"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1D537645F7D013C5"
 					item: "powah:binding_card"
 					type: "item"
 				}
-			]
-			x: 14.45d
-			y: 22.275d
-		}
-		{
-			dependencies: [
-				"1A8BCB6114E4822B"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "171159F40B86A457"
-			optional: true
-			rewards: [
-				{
-					id: "196D5F89826A3EFA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15214E8F4BEA8BFD"
-					table_id: 1790351251110755744L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1221FC5ED6C730DF"
 					item: "powah:charged_snowball"
 					type: "item"
 				}
 			]
-			x: 15.5d
+			title: "{eternalcraft.q.energie.collection.193DE9427B1956EE}"
+			x: 8.514d
 			y: 22.275d
 		}
 		{
@@ -2124,7 +2444,11 @@
 				"151CF6BB49F67BCA"
 			]
 			description: [
+				"{image:item:bigreactors:magentite_ingot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.energie.x_bigreactors.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.bigreactors.magentite_dust} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
 			]
 			id: "1DFFDC51FCD17406"
 			rewards: [
@@ -2146,7 +2470,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1079ECE6BF0FE0F2"
@@ -2155,206 +2479,76 @@
 				}
 			]
 			title: "{eternalcraft.q.energie.x_bigreactors.title}"
-			x: 12.35d
-			y: 20.05d
+			x: 11.714d
+			y: 20.475d
 		}
 		{
 			dependencies: [
 				"1DFFDC51FCD17406"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "4C664E8F7C046324"
 			optional: true
 			rewards: [
 				{
 					id: "149D7FDB235E9934"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "1FEC8EBD75FF4BB7"
 					table_id: 1678651733283522648L
 					type: "random"
 				}
+				{
+					id: "1D1410239D8BFAD7"
+					table_id: 1678651733283522648L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1955AA03F0DCE3F0"
 					item: "bigreactors:ridiculite_ingot"
 					type: "item"
 				}
-			]
-			x: 13.95d
-			y: 19.525d
-		}
-		{
-			dependencies: [
-				"1DFFDC51FCD17406"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12F1BC94775836B4"
-			optional: true
-			rewards: [
-				{
-					id: "1187DB0F396EAEED"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6441BCB08113CA87"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2E6F663FB9899873"
 					item: "bigreactors:inanite_ingot"
 					type: "item"
 				}
-			]
-			x: 15.0d
-			y: 19.525d
-		}
-		{
-			dependencies: [
-				"1DFFDC51FCD17406"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "183D0E5C78EA643E"
-			optional: true
-			rewards: [
-				{
-					id: "1090A0CE5C1385AF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17F6A8ECD975D4EF"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1B80E1D7C5E566A2"
 					item: "bigreactors:insanite_ingot"
 					type: "item"
 				}
-			]
-			x: 16.05d
-			y: 19.525d
-		}
-		{
-			dependencies: [
-				"1DFFDC51FCD17406"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A569DDD9CE3B325"
-			optional: true
-			rewards: [
-				{
-					id: "2E504ADCDC5B6AED"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "185D144DE186EE4E"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5D4E92338FDEDBC8"
 					item: "bigreactors:anglesite_crystal"
 					type: "item"
 				}
-			]
-			x: 17.1d
-			y: 19.525d
-		}
-		{
-			dependencies: [
-				"1DFFDC51FCD17406"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "59A41D13020AA36B"
-			optional: true
-			rewards: [
-				{
-					id: "14E62A7BACEA8398"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C35D7EA27DA2B7C"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F64702429A3DA6E"
 					item: "bigreactors:benitoite_crystal"
 					type: "item"
 				}
-			]
-			x: 13.95d
-			y: 20.575d
-		}
-		{
-			dependencies: [
-				"1DFFDC51FCD17406"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A315A194C27DFB1"
-			optional: true
-			rewards: [
-				{
-					id: "14FE1C1C03845073"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "121325D229877A7E"
-					table_id: 1678651733283522648L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "188C8683C52FEDA1"
 					item: "bigreactors:energycore"
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 20.575d
+			title: "{eternalcraft.q.energie.collection.4C664E8F7C046324}"
+			x: 11.714d
+			y: 22.275d
 		}
 	]
 	subtitle: [

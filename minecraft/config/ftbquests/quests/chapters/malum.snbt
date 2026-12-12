@@ -7,70 +7,691 @@
 	id: "7C0EABBBC134CBB9"
 	images: [
 		{
-			height: 1.1d
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.9d
+			x: -11.904d
+			y: 5.412d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.9d
+			x: -11.904d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.9d
+			x: -11.904d
+			y: 10.825d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.854d
+			y: 5.412d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.854d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.854d
+			y: 10.825d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -5.954d
+			y: 5.412d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.954d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.954d
+			y: 10.825d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.malum.sec0}"
 			]
-			image: "eternalcraft:textures/quests/lune_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_malum_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 4.162d
+			width: 6.074d
+			x: -14.267d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.55d
+			x: -11.904d
+			y: 6.212d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.304d
+			x: -0.602d
+			y: 5.412d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.304d
+			x: -0.602d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.304d
+			x: -0.602d
+			y: 10.825d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -4.754d
+			y: 5.412d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.754d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.754d
+			y: 10.825d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 3.551d
+			y: 5.412d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 3.551d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 3.551d
+			y: 10.825d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.malum.sec1}"
 			]
-			image: "eternalcraft:textures/quests/lune_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_malum_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 7.7d
-			y: 4.162d
+			width: 6.304d
+			x: -1.052d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.2d
+			x: -0.602d
+			y: 6.212d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.354d
+			y: 5.412d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.103d
+			x: 11.302d
+			y: 5.412d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.103d
+			x: 11.302d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.103d
+			x: 11.302d
+			y: 10.825d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 4.751d
+			y: 5.412d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 4.751d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 4.751d
+			y: 10.825d
+		}
+		{
+			height: 10.825d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.854d
+			y: 5.412d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.854d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.854d
+			y: 10.825d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.malum.sec2}"
 			]
-			image: "eternalcraft:textures/quests/lune_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_malum_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 13.65d
-			y: 4.162d
+			width: 11.103d
+			x: 10.852d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 9.45d
+			x: 11.227d
+			y: 6.15d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.151d
+			y: 5.412d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.787d
+			x: -11.96d
+			y: 18.191d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.787d
+			x: -11.96d
+			y: 12.225d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.787d
+			x: -11.96d
+			y: 24.157d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.854d
+			y: 18.191d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.854d
+			y: 12.225d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.854d
+			y: 24.157d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -6.066d
+			y: 18.191d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.066d
+			y: 12.225d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.066d
+			y: 24.157d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.malum.sec3}"
 			]
-			image: "eternalcraft:textures/quests/lune_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_malum_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 12.125d
+			width: 9.545d
+			x: -12.531d
+			y: 13.425d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.7d
+			x: -12.185d
+			y: 18.416d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 11.525d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.327d
+			x: 0.797d
+			y: 18.191d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.327d
+			x: 0.797d
+			y: 12.225d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.327d
+			x: 0.797d
+			y: 24.157d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -4.866d
+			y: 18.191d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.866d
+			y: 12.225d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.866d
+			y: 24.157d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.46d
+			y: 18.191d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.46d
+			y: 12.225d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.46d
+			y: 24.157d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.malum.sec4}"
 			]
-			image: "eternalcraft:textures/quests/lune_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_malum_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 11.3d
-			y: 12.125d
+			width: 9.084d
+			x: 0.226d
+			y: 13.425d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.55d
+			x: 0.332d
+			y: 18.991d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.466d
+			y: 18.191d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.193d
+			x: 12.757d
+			y: 18.191d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.193d
+			x: 12.757d
+			y: 12.225d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.193d
+			x: 12.757d
+			y: 24.157d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 7.66d
+			y: 18.191d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.66d
+			y: 12.225d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.66d
+			y: 24.157d
+		}
+		{
+			height: 11.932d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.854d
+			y: 18.191d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.854d
+			y: 12.225d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.854d
+			y: 24.157d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.malum.sec5}"
 			]
-			image: "eternalcraft:textures/quests/lune_6.png"
+			image: "eternalcraft:textures/quests/chapitres/section_malum_5.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 21.275d
+			width: 7.951d
+			x: 12.186d
+			y: 13.425d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.55d
+			x: 11.012d
+			y: 19.125d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.06d
+			y: 18.191d
+		}
+		{
+			height: 38.013d
+			image: "eternalcraft:textures/quests/chapitres/decor_arcanes.png"
+			order: -5
+			rotation: 0.0d
+			width: 43.15d
+			x: 0.0d
+			y: 8.579d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_arcanes.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 3.552d
+			hover: [
+				"{eternalcraft.ch.malum.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_malum.png"
+			order: 2
+			rotation: 0.0d
+			width: 13.673d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 2
@@ -78,9 +699,15 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_arcanes.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.malum.faux.f}"
 				""
 				"{eternalcraft.q.malum.faux.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.minecraft.iron_ingot}, 2 × {item.minecraft.stick}, 1 × {item.malum.processed_soulstone}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.esprits.title}"
 			]
 			id: "70D1049745766A6F"
 			rewards: [
@@ -95,6 +722,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "13180764FF68CD68"
@@ -103,8 +732,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.faux.title}"
-			x: 0.0d
-			y: 4.162d
+			x: -16.179d
+			y: 6.212d
 		}
 		{
 			dependencies: [
@@ -135,8 +764,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.encyclopedie.title}"
-			x: 1.6d
-			y: 2.137d
+			x: -16.179d
+			y: 4.412d
 		}
 		{
 			dependencies: [
@@ -144,6 +773,8 @@
 			]
 			description: [
 				"{eternalcraft.q.malum.esprits.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.autel.title}"
 			]
 			id: "1CF4F7DA9356B788"
 			rewards: [
@@ -153,11 +784,20 @@
 					xp: 25
 				}
 				{
-					id: "1F163A6BF0A9865F"
-					table_id: 1725206299581434786L
-					type: "random"
+					count: 4
+					id: "1747AFA35E01EB95"
+					item: "malum:runewood_planks"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3633BBAE78D52D87"
+					item: "minecraft:gold_ingot"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -175,8 +815,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.esprits.title}"
-			x: 1.6d
-			y: 3.487d
+			x: -14.079d
+			y: 6.212d
 		}
 		{
 			dependencies: [
@@ -209,8 +849,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.pierre_ame.title}"
-			x: 1.6d
-			y: 4.837d
+			x: -14.679d
+			y: 4.412d
 		}
 		{
 			dependencies: [
@@ -241,15 +881,21 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.charbon.title}"
-			x: 3.2d
-			y: 6.188d
+			x: -14.629d
+			y: 8.012d
 		}
 		{
 			dependencies: [
 				"1CF4F7DA9356B788"
 			]
 			description: [
+				"{image:item:malum:spirit_altar width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.autel.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.malum.runewood_planks}, 2 × {item.minecraft.gold_ingot}, 1 × {item.malum.processed_soulstone}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.tissu.title}"
 			]
 			id: "57759AB83D707D62"
 			rewards: [
@@ -265,7 +911,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "59AB573CF83514C9"
@@ -274,8 +920,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.autel.title}"
-			x: 3.2d
-			y: 3.487d
+			x: -11.904d
+			y: 6.212d
 		}
 		{
 			dependencies: [
@@ -306,15 +952,19 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.runewood.title}"
-			x: 1.6d
-			y: 6.188d
+			x: -16.179d
+			y: 8.012d
 		}
 		{
 			dependencies: [
 				"57759AB83D707D62"
 			]
 			description: [
+				"{image:item:malum:spirit_fabric width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.tissu.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.bourse.title}"
 			]
 			id: "1BC3C609354AE475"
 			rewards: [
@@ -324,11 +974,18 @@
 					xp: 25
 				}
 				{
-					id: "1D3E02923E0B216D"
-					table_id: 1725206299581434786L
-					type: "random"
+					id: "19ED9D47AB83A5EE"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "69F9013ACB6A4ABC"
+					item: "minecraft:soul_sand"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -338,15 +995,21 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.tissu.title}"
-			x: 4.8d
-			y: 3.487d
+			x: -9.729d
+			y: 6.212d
 		}
 		{
 			dependencies: [
 				"1BC3C609354AE475"
 			]
 			description: [
+				"{image:item:malum:spirit_pouch width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.bourse.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.malum.spirit_fabric}, 1 × {item.minecraft.string}, 1 × {block.minecraft.soul_sand} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.acier.title}"
 			]
 			id: "14E62D628923F567"
 			rewards: [
@@ -361,6 +1024,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "5D4F72159BF782FB"
@@ -369,15 +1034,19 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.bourse.title}"
-			x: 6.4d
-			y: 3.487d
+			x: -7.629d
+			y: 6.212d
 		}
 		{
 			dependencies: [
 				"57759AB83D707D62"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_arcanes.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.malum.acier.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.or.title}"
 			]
 			hide_dependency_lines: true
 			id: "19BA97E2F0F8875E"
@@ -393,6 +1062,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -402,8 +1073,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.acier.title}"
-			x: 9.15d
-			y: 4.162d
+			x: -2.702d
+			y: 6.212d
 		}
 		{
 			dependencies: [
@@ -411,7 +1082,11 @@
 				"57759AB83D707D62"
 			]
 			description: [
+				"{image:item:malum:hallowed_gold_ingot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.or.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.jarre.title}"
 			]
 			hide_dependency_lines: true
 			id: "16EF346F78756DA9"
@@ -422,11 +1097,14 @@
 					xp: 25
 				}
 				{
-					id: "1B97CC165976BF8D"
-					table_id: 1725206299581434786L
-					type: "random"
+					count: 7
+					id: "3964361B33C4DB59"
+					item: "minecraft:glass_pane"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -436,15 +1114,21 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.or.title}"
-			x: 10.75d
-			y: 2.137d
+			x: -0.602d
+			y: 6.212d
 		}
 		{
 			dependencies: [
 				"16EF346F78756DA9"
 			]
 			description: [
+				"{image:item:malum:spirit_jar width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.jarre.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 7 × {block.minecraft.glass_pane} {eternalcraft.txt.c087201dda}, 1 × {item.malum.hallowed_gold_ingot}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.creuset.title}"
 			]
 			id: "76F9C3CAE52E672F"
 			rewards: [
@@ -459,6 +1143,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "745BCFE14F40B847"
@@ -467,8 +1153,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.jarre.title}"
-			x: 12.35d
-			y: 2.137d
+			x: 1.498d
+			y: 6.212d
 		}
 		{
 			dependencies: [
@@ -498,8 +1184,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.faux_acier.title}"
-			x: 10.75d
-			y: 3.487d
+			x: -2.702d
+			y: 8.012d
 		}
 		{
 			dependencies: [
@@ -510,6 +1196,7 @@
 				"{eternalcraft.q.malum.chasseur.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "4620564B51D6BFE0"
 			optional: true
 			rewards: [
@@ -538,8 +1225,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.chasseur.title}"
-			x: 10.75d
-			y: 4.837d
+			x: -2.702d
+			y: 4.412d
 		}
 		{
 			dependencies: [
@@ -548,6 +1235,7 @@
 			description: [
 				"{eternalcraft.q.malum.armure.f}"
 			]
+			hide_until_deps_complete: true
 			id: "27106492F28B9730"
 			optional: true
 			rewards: [
@@ -576,8 +1264,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.armure.title}"
-			x: 10.75d
-			y: 6.188d
+			x: -1.202d
+			y: 8.012d
 		}
 		{
 			dependencies: [
@@ -585,7 +1273,11 @@
 				"16EF346F78756DA9"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_arcanes.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.malum.creuset.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.rituel.title}"
 			]
 			hide_dependency_lines: true
 			id: "2B7EB84B9F3D31A5"
@@ -602,7 +1294,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "15B797C513B8525A"
@@ -611,8 +1303,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.creuset.title}"
-			x: 15.1d
-			y: 4.162d
+			x: 6.502d
+			y: 6.15d
 		}
 		{
 			dependencies: [
@@ -642,8 +1334,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.catalyseur.title}"
-			x: 16.7d
-			y: 0.0d
+			x: 6.502d
+			y: 7.95d
 		}
 		{
 			dependencies: [
@@ -673,8 +1365,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.diapason.title}"
-			x: 18.06d
-			y: 0.0d
+			x: 6.502d
+			y: 4.35d
 		}
 		{
 			dependencies: [
@@ -708,8 +1400,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.plinthe.title}"
-			x: 16.7d
-			y: 1.3d
+			x: 6.502d
+			y: 9.35d
 		}
 		{
 			dependencies: [
@@ -741,8 +1433,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.totem.title}"
-			x: 18.06d
-			y: 1.3d
+			x: 8.002d
+			y: 7.95d
 		}
 		{
 			dependencies: [
@@ -772,8 +1464,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.etabli_runes.title}"
-			x: 16.7d
-			y: 2.6d
+			x: 8.002d
+			y: 4.35d
 		}
 		{
 			dependencies: [
@@ -784,6 +1476,7 @@
 				"{eternalcraft.q.malum.anneau.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "1CAB94A098C9BBE6"
 			optional: true
 			rewards: [
@@ -812,15 +1505,19 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.anneau.title}"
-			x: 18.06d
-			y: 2.6d
+			x: 6.502d
+			y: 2.95d
 		}
 		{
 			dependencies: [
 				"2B7EB84B9F3D31A5"
 			]
 			description: [
+				"{image:item:malum:block_of_soul_stained_steel width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.rituel.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.etain.title}"
 			]
 			id: "14BA9CD66AF684FF"
 			rewards: [
@@ -842,7 +1539,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "2EB588709F6411CA"
@@ -851,8 +1548,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.rituel.title}"
-			x: 16.7d
-			y: 6.375d
+			x: 8.902d
+			y: 6.15d
 		}
 		{
 			dependencies: [
@@ -863,6 +1560,7 @@
 				"{eternalcraft.q.malum.ether.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "110EA64B7453964D"
 			optional: true
 			rewards: [
@@ -887,15 +1585,19 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.ether.title}"
-			x: 16.7d
-			y: 3.9d
+			x: 9.302d
+			y: 7.95d
 		}
 		{
 			dependencies: [
 				"14BA9CD66AF684FF"
 			]
 			description: [
+				"{image:item:malum:malignant_lead width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.etain.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.etain_malin.title}"
 			]
 			id: "19285A0B81DB438C"
 			rewards: [
@@ -911,7 +1613,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 4L
@@ -921,15 +1623,19 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.etain.title}"
-			x: 18.3d
-			y: 6.375d
+			x: 11.302d
+			y: 6.15d
 		}
 		{
 			dependencies: [
 				"19285A0B81DB438C"
 			]
 			description: [
+				"{image:item:malum:malignant_pewter_ingot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.etain_malin.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.forteresse.title}"
 			]
 			id: "1FB0ADAAC67A4C2F"
 			rewards: [
@@ -945,7 +1651,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 4L
@@ -955,8 +1661,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.etain_malin.title}"
-			x: 19.9d
-			y: 6.375d
+			x: 13.552d
+			y: 6.15d
 		}
 		{
 			dependencies: [
@@ -964,6 +1670,8 @@
 			]
 			description: [
 				"{eternalcraft.q.malum.forteresse.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.esprits_tous.title}"
 			]
 			id: "143358F2CC9AAA75"
 			rewards: [
@@ -985,7 +1693,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "3605A8E63F52F9BC"
@@ -1009,8 +1717,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.forteresse.title}"
-			x: 21.5d
-			y: 5.45d
+			x: 15.952d
+			y: 6.15d
 		}
 		{
 			dependencies: [
@@ -1049,17 +1757,21 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.ombre.title}"
-			x: 21.5d
-			y: 7.3d
+			x: 13.552d
+			y: 8.3d
 		}
 		{
 			dependencies: [
 				"1CF4F7DA9356B788"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_arcanes.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.malum.esprits_tous.f}"
 				""
 				"{eternalcraft.q.malum.esprits_tous.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.maitre_ames.title}"
 			]
 			hide_dependency_lines: true
 			id: "1C7E49CC0EF5F80A"
@@ -1076,7 +1788,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "16338236107B18A6"
@@ -1085,305 +1797,81 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.esprits_tous.title}"
-			x: 0.0d
-			y: 12.125d
+			x: -13.535d
+			y: 18.416d
 		}
 		{
 			dependencies: [
 				"1C7E49CC0EF5F80A"
 			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EE9028B884031C1"
-			optional: true
-			rewards: [
-				{
-					id: "7DF60FDAB3FD8263"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2C5CA8F23786CCA9"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "39D8FF7E5574BC1C"
-					item: "malum:sacred_spirit"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
 			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "13358F194176E95F"
 			optional: true
 			rewards: [
 				{
 					id: "1891EADB1D6B8D24"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "65E18CB85F4C8D27"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "3028DC82755C072D"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1925888328B2B769"
 					item: "malum:wicked_spirit"
 					type: "item"
 				}
-			]
-			x: 2.65d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D661739BD08AC75"
-			optional: true
-			rewards: [
-				{
-					id: "15EC20C3F02E2F1A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E5E14EAF709C0F6"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "15CF40DC64A1F714"
 					item: "malum:arcane_spirit"
 					type: "item"
 				}
-			]
-			x: 3.7d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "485A9E10F6A13C41"
-			optional: true
-			rewards: [
-				{
-					id: "25C3DEEE3104D1A9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1758F95F1CC53459"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "172023D4B8EB62C8"
 					item: "malum:eldritch_spirit"
 					type: "item"
 				}
-			]
-			x: 4.75d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14314482970876EC"
-			optional: true
-			rewards: [
-				{
-					id: "103C569EEDD86D9C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F4C9BFEE2A7E910"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1FF8A193791C8C0F"
 					item: "malum:aerial_spirit"
 					type: "item"
 				}
-			]
-			x: 5.8d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "552BAD9A02F1AC59"
-			optional: true
-			rewards: [
-				{
-					id: "4C2BDD9F694F1153"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "110509914A7A0B97"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3AB016465151DE97"
 					item: "malum:aqueous_spirit"
 					type: "item"
 				}
-			]
-			x: 6.85d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "152957B1ECD763A6"
-			optional: true
-			rewards: [
-				{
-					id: "115C175C3F09B964"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A01013A9A264FA5"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1B54433741EC920F"
 					item: "malum:earthen_spirit"
 					type: "item"
 				}
-			]
-			x: 7.9d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A62C710A07ACA2"
-			optional: true
-			rewards: [
-				{
-					id: "49CE64EC67296282"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5120EACE356F24D8"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A68A8CA142F7AC5"
 					item: "malum:infernal_spirit"
 					type: "item"
 				}
 			]
-			x: 8.95d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"1C7E49CC0EF5F80A"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D7FE6ACAF43989D"
-			optional: true
-			rewards: [
-				{
-					id: "3778FD8E4F90D0CB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "67164DB8C55D9695"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C909675FAF7CBB4"
-					item: "malum:umbral_spirit"
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 12.125d
+			title: "{eternalcraft.q.malum.collection.13358F194176E95F}"
+			x: -13.535d
+			y: 20.216d
 		}
 		{
 			dependencies: [
@@ -1392,6 +1880,8 @@
 			]
 			description: [
 				"{eternalcraft.q.malum.maitre_ames.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.x_runes.title}"
 			]
 			hide_dependency_lines: true
 			id: "2A41BF7F03861021"
@@ -1414,7 +1904,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "124B477B55485388"
@@ -1423,12 +1913,16 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.maitre_ames.title}"
-			x: 1.6d
-			y: 14.325d
+			x: -10.835d
+			y: 18.416d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_arcanes.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.malum.x_runes.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.x_bijoux.title}"
 			]
 			id: "18CAEDE5DF3AA6B0"
 			rewards: [
@@ -1448,9 +1942,20 @@
 					table_id: 1730037918384132629L
 					type: "choice"
 				}
+				{
+					count: 4
+					id: "13B4EAA3578941F1"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "5AF7C982D40D8A78"
+					item: "malum:soul_stained_steel_ingot"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "161C24F031FC80E3"
@@ -1459,774 +1964,250 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_runes.title}"
-			x: 12.75d
-			y: 12.125d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "174B0FC751877FAE"
-			optional: true
-			rewards: [
-				{
-					id: "179AD622E37D2440"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18986A1439557087"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "79811EF303803249"
-					item: "malum:rune_of_culling"
-					type: "item"
-				}
-			]
-			x: 14.35d
-			y: 10.55d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1451F6AEECF78779"
-			optional: true
-			rewards: [
-				{
-					id: "19A3BC1D35D3710B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "257656B99CF88F9E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B5E43EB5197B84A"
-					item: "malum:rune_of_reinforcement"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 10.55d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "75814C3881F7DA81"
-			optional: true
-			rewards: [
-				{
-					id: "204D894B8A03F61E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1901D7F3738246A5"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2368294F5001C9C9"
-					item: "malum:rune_of_volatile_distortion"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 10.55d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ADD16A40153EFF4"
-			optional: true
-			rewards: [
-				{
-					id: "38932248708AC698"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "11F258C9720C2DB0"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "246882A0D42EA92C"
-					item: "malum:rune_of_dexterity"
-					type: "item"
-				}
-			]
-			x: 17.5d
-			y: 10.55d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "601061E6161AFEB2"
-			optional: true
-			rewards: [
-				{
-					id: "628E2B6F1229FED6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "332DB37B90D5C357"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E2251FFF0F52837"
-					item: "malum:rune_of_aliment_cleansing"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 10.55d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13D6A36EF04C3629"
-			optional: true
-			rewards: [
-				{
-					id: "17684F51A147AF8D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "66D9EE7D6E0E78AE"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1AC142F27289FEDC"
-					item: "malum:rune_of_reactive_shielding"
-					type: "item"
-				}
-			]
-			x: 19.6d
-			y: 10.55d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10F9442255495941"
-			optional: true
-			rewards: [
-				{
-					id: "1D0E69C72000B2B1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A39AABCE582E01D"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "51BA91231ED23D5E"
-					item: "malum:rune_of_fervor"
-					type: "item"
-				}
-			]
-			x: 14.35d
-			y: 11.6d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5D7E580A935446A2"
-			optional: true
-			rewards: [
-				{
-					id: "1F14536D7115C32E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17EB27F7461CC03C"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1830D879799006D0"
-					item: "malum:rune_of_motion"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 11.6d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A4C3C7C8C812AE6"
-			optional: true
-			rewards: [
-				{
-					id: "160ECF27A6AE40BD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B8A57BBA0C9079D"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18A56852C97CB0DE"
-					item: "malum:rune_of_loyalty"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 11.6d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "400C1C8A8516FB05"
-			optional: true
-			rewards: [
-				{
-					id: "7BD2D4D2FDF4C00F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EA079FD461CE37A"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18BB7033CAA40E04"
-					item: "malum:rune_of_warding"
-					type: "item"
-				}
-			]
-			x: 17.5d
-			y: 11.6d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19057084DA274499"
-			optional: true
-			rewards: [
-				{
-					id: "1A5678CE3C7F4ED4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "180C75F096F9E0EE"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "64B4360B6C38B084"
-					item: "malum:rune_of_haste"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 11.6d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B8AE03C398A5794"
-			optional: true
-			rewards: [
-				{
-					id: "4B3EE9198EABD1CD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "110ED1E8032A085E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16424F29B88E8CAC"
-					item: "malum:rune_of_the_aether"
-					type: "item"
-				}
-			]
-			x: 19.6d
-			y: 11.6d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "264A56328D6F5655"
-			optional: true
-			rewards: [
-				{
-					id: "11F47E0AAF7AD6E7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "103540A650D917E7"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4CFBF69B02295BCB"
-					item: "malum:rune_of_the_seas"
-					type: "item"
-				}
-			]
-			x: 14.35d
-			y: 12.65d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15D705EFE16D5A7A"
-			optional: true
-			rewards: [
-				{
-					id: "4CC999DB9DBBBD54"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "62D932D8DA1D2286"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B948E71555682A0"
-					item: "malum:rune_of_the_arena"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 12.65d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4F56C3AB1820BA8C"
-			optional: true
-			rewards: [
-				{
-					id: "1F43EE0A08CA0C38"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1ED92345A571E9C4"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3927923D8AC18ED7"
-					item: "malum:rune_of_the_hells"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 12.65d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "736D5D30A2D2C23A"
-			optional: true
-			rewards: [
-				{
-					id: "18C4B0AB1EE6AE1B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2AE1A9E64F8EC17A"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "602885834AAFD341"
-					item: "malum:rune_of_bolstering"
-					type: "item"
-				}
-			]
-			x: 17.5d
-			y: 12.65d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "108F038D8EAC22D4"
-			optional: true
-			rewards: [
-				{
-					id: "19B08CF2CA68F651"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C1DEA05DA5929EA"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FABAF1CF69E3A2A"
-					item: "malum:rune_of_sacrificial_empowerment"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 12.65d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BD465E910476C32"
-			optional: true
-			rewards: [
-				{
-					id: "1B72659A2E229A53"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7C4C7011FED6B855"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B282D3B3F55DC1B"
-					item: "malum:rune_of_spell_mastery"
-					type: "item"
-				}
-			]
-			x: 19.6d
-			y: 12.65d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5128619EDEA01607"
-			optional: true
-			rewards: [
-				{
-					id: "17D1D26F4770FB98"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "476BF183E7CE9BAF"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "75D6A7471EDFE95C"
-					item: "malum:rune_of_the_heretic"
-					type: "item"
-				}
-			]
-			x: 14.35d
-			y: 13.7d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6A47FF21C024519A"
-			optional: true
-			rewards: [
-				{
-					id: "4E73417AD6B0C512"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "47DC23FFB7D9F734"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D1B550BA6781CA5"
-					item: "malum:rune_of_unnatural_stamina"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 13.7d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6A6917890460A099"
-			optional: true
-			rewards: [
-				{
-					id: "48B2A8B3B4C565B5"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15B401D434CFEF7E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1952A644261B1DE1"
-					item: "malum:rune_of_twinned_duration"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 13.7d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11381E377EF51C99"
-			optional: true
-			rewards: [
-				{
-					id: "166749514F681386"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18D197540B1E88F3"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11378ECA1F07EB90"
-					item: "malum:rune_of_toughness"
-					type: "item"
-				}
-			]
-			x: 17.5d
-			y: 13.7d
-		}
-		{
-			dependencies: [
-				"18CAEDE5DF3AA6B0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "21CF08D3F7DEE41D"
-			optional: true
-			rewards: [
-				{
-					id: "388B986A0A4AEB24"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A63F50786AB7B5B"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A22AF039ACFA39A"
-					item: "malum:rune_of_igneous_solace"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 13.7d
+			x: -0.943d
+			y: 18.991d
 		}
 		{
 			dependencies: [
 				"18CAEDE5DF3AA6B0"
 			]
 			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "174B0FC751877FAE"
+			optional: true
+			rewards: [
+				{
+					id: "179AD622E37D2440"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "18986A1439557087"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+				{
+					id: "167739E0EEDBEE0E"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "79811EF303803249"
+					item: "malum:rune_of_culling"
+					type: "item"
+				}
+				{
+					id: "1B5E43EB5197B84A"
+					item: "malum:rune_of_reinforcement"
+					type: "item"
+				}
+				{
+					id: "2368294F5001C9C9"
+					item: "malum:rune_of_volatile_distortion"
+					type: "item"
+				}
+				{
+					id: "246882A0D42EA92C"
+					item: "malum:rune_of_dexterity"
+					type: "item"
+				}
+				{
+					id: "1E2251FFF0F52837"
+					item: "malum:rune_of_aliment_cleansing"
+					type: "item"
+				}
+				{
+					id: "1AC142F27289FEDC"
+					item: "malum:rune_of_reactive_shielding"
+					type: "item"
+				}
+				{
+					id: "51BA91231ED23D5E"
+					item: "malum:rune_of_fervor"
+					type: "item"
+				}
+				{
+					id: "1830D879799006D0"
+					item: "malum:rune_of_motion"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.collection.174B0FC751877FAE}"
+			x: -0.943d
+			y: 20.791d
+		}
+		{
+			dependencies: [
+				"18CAEDE5DF3AA6B0"
+			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "1A4C3C7C8C812AE6"
+			optional: true
+			rewards: [
+				{
+					id: "160ECF27A6AE40BD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1B8A57BBA0C9079D"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+				{
+					id: "616AB79B83924524"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "18A56852C97CB0DE"
+					item: "malum:rune_of_loyalty"
+					type: "item"
+				}
+				{
+					id: "18BB7033CAA40E04"
+					item: "malum:rune_of_warding"
+					type: "item"
+				}
+				{
+					id: "64B4360B6C38B084"
+					item: "malum:rune_of_haste"
+					type: "item"
+				}
+				{
+					id: "16424F29B88E8CAC"
+					item: "malum:rune_of_the_aether"
+					type: "item"
+				}
+				{
+					id: "4CFBF69B02295BCB"
+					item: "malum:rune_of_the_seas"
+					type: "item"
+				}
+				{
+					id: "1B948E71555682A0"
+					item: "malum:rune_of_the_arena"
+					type: "item"
+				}
+				{
+					id: "3927923D8AC18ED7"
+					item: "malum:rune_of_the_hells"
+					type: "item"
+				}
+				{
+					id: "602885834AAFD341"
+					item: "malum:rune_of_bolstering"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.collection.1A4C3C7C8C812AE6}"
+			x: 0.337d
+			y: 20.791d
+		}
+		{
+			dependencies: [
+				"18CAEDE5DF3AA6B0"
+			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "108F038D8EAC22D4"
+			optional: true
+			rewards: [
+				{
+					id: "19B08CF2CA68F651"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "1C1DEA05DA5929EA"
+					table_id: 2239146639540038034L
+					type: "random"
+				}
+				{
+					id: "681F27EDDFEB358C"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "1FABAF1CF69E3A2A"
+					item: "malum:rune_of_sacrificial_empowerment"
+					type: "item"
+				}
+				{
+					id: "1B282D3B3F55DC1B"
+					item: "malum:rune_of_spell_mastery"
+					type: "item"
+				}
+				{
+					id: "75D6A7471EDFE95C"
+					item: "malum:rune_of_the_heretic"
+					type: "item"
+				}
+				{
+					id: "1D1B550BA6781CA5"
+					item: "malum:rune_of_unnatural_stamina"
+					type: "item"
+				}
+				{
+					id: "1952A644261B1DE1"
+					item: "malum:rune_of_twinned_duration"
+					type: "item"
+				}
+				{
+					id: "11378ECA1F07EB90"
+					item: "malum:rune_of_toughness"
+					type: "item"
+				}
+				{
+					id: "1A22AF039ACFA39A"
+					item: "malum:rune_of_igneous_solace"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.malum.collection.108F038D8EAC22D4}"
+			x: 1.617d
+			y: 20.791d
+		}
+		{
+			dependencies: [
+				"18CAEDE5DF3AA6B0"
+			]
+			description: [
+				"{image:item:malum:ornate_ring width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.x_bijoux.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.leather}, 1 × {item.malum.soul_stained_steel_ingot}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.x_vide.title}"
 			]
 			id: "191F7B9EF2A1C7F6"
 			rewards: [
@@ -2248,7 +2229,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1FFD2969AA10B130"
@@ -2257,672 +2238,192 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_bijoux.title}"
-			x: 14.35d
-			y: 16.45d
+			x: 1.607d
+			y: 18.991d
 		}
 		{
 			dependencies: [
 				"191F7B9EF2A1C7F6"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1E24F6485AB9CEBB"
 			optional: true
 			rewards: [
 				{
 					id: "1217BAD7970DD0D8"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					id: "1C9DFD6406EB19A4"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "12F9A307E599B51B"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "7ACC9D51FA85515C"
 					item: "malum:ornate_necklace"
 					type: "item"
 				}
-			]
-			x: 15.95d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3C76E10376C23AAB"
-			optional: true
-			rewards: [
-				{
-					id: "1966ECEEEC16D76A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "771E8D64FC00106E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "18501298CC01E1EC"
 					item: "malum:gilded_belt"
 					type: "item"
 				}
-			]
-			x: 17.0d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BC9A075F03C7C21"
-			optional: true
-			rewards: [
-				{
-					id: "4D79A7353C286A6A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7FCC76CBF4994220"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7E321D59253B9C4B"
 					item: "malum:runic_brooch"
 					type: "item"
 				}
-			]
-			x: 18.05d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BEAA48C6C03717E"
-			optional: true
-			rewards: [
-				{
-					id: "15AA7C1E65FA52AF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14D03D0D211C6922"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "15CD69AA1565BECD"
 					item: "malum:elaborate_brooch"
 					type: "item"
 				}
-			]
-			x: 19.1d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D4A7B541761AE22"
-			optional: true
-			rewards: [
-				{
-					id: "108056FD6394206E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15E2C58F421FDBB6"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "177ACDD0FB82B5D6"
 					item: "malum:glass_brooch"
 					type: "item"
 				}
-			]
-			x: 20.15d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3F43419734ED5630"
-			optional: true
-			rewards: [
-				{
-					id: "5CD0B9E12AC0A754"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2658DE491A592D49"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "33ED755AAFB2E333"
 					item: "malum:gluttonous_brooch"
 					type: "item"
 				}
-			]
-			x: 21.2d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E219BECBB0C2516"
-			optional: true
-			rewards: [
-				{
-					id: "6AC4E7D2A727FACA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "67EB91696C4DBC30"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F36A30810731ED1"
 					item: "malum:ring_of_curative_talent"
 					type: "item"
 				}
-			]
-			x: 22.25d
-			y: 15.4d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "135195CC0C25A4FB"
-			optional: true
-			rewards: [
-				{
-					id: "1971978CB16E2F55"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "286F1FE3CCBADE6A"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4723F2F63CC3BC39"
 					item: "malum:ring_of_arcane_prowess"
 					type: "item"
 				}
-			]
-			x: 15.95d
-			y: 16.45d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17C02A5AA41E6B55"
-			optional: true
-			rewards: [
-				{
-					id: "1BAD513010327DDA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5531F9C0986722B4"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "76C79BB8C3C517D8"
 					item: "malum:ring_of_manaweaving"
 					type: "item"
 				}
-			]
-			x: 17.0d
-			y: 16.45d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EC48B7315996D58"
-			optional: true
-			rewards: [
-				{
-					id: "1961EBD5D3948397"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B106F0656AA2F60"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1DCE2F61DDD617ED"
 					item: "malum:ring_of_alchemical_mastery"
 					type: "item"
 				}
 			]
-			x: 18.05d
-			y: 16.45d
+			title: "{eternalcraft.q.malum.collection.1E24F6485AB9CEBB}"
+			x: 1.607d
+			y: 17.191d
 		}
 		{
 			dependencies: [
 				"191F7B9EF2A1C7F6"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "164F5FA1BCEB8233"
 			optional: true
 			rewards: [
 				{
 					id: "147BEDDC9615FD80"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					id: "1C362E8DD76B4F4B"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "1A075456BC5D4239"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1F534E3A0BC5A807"
 					item: "malum:ring_of_desperate_voracity"
 					type: "item"
 				}
-			]
-			x: 19.1d
-			y: 16.45d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BB08355D641B168"
-			optional: true
-			rewards: [
-				{
-					id: "585D3B11BB445D15"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16768D94B48BA71B"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1DBF8123BD164B16"
 					item: "malum:ring_of_the_hoarder"
 					type: "item"
 				}
-			]
-			x: 20.15d
-			y: 16.45d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "730C847F94A70103"
-			optional: true
-			rewards: [
-				{
-					id: "13C9DC6A0096AD06"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F4E486752F65807"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C8A35312794484E"
 					item: "malum:ring_of_the_demolitionist"
 					type: "item"
 				}
-			]
-			x: 21.2d
-			y: 16.45d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "138C2F80ABF61C61"
-			optional: true
-			rewards: [
-				{
-					id: "13C3DA172AE4331B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12A2CBD14C3AC7D8"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16D17687A6A1E21A"
 					item: "malum:necklace_of_the_mystic_mirror"
 					type: "item"
 				}
-			]
-			x: 22.25d
-			y: 16.45d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CC5090644C210AA"
-			optional: true
-			rewards: [
-				{
-					id: "1943C96B6CF142BD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "370EACEF11432998"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2A609AC172BDA9AF"
 					item: "malum:necklace_of_tidal_affinity"
 					type: "item"
 				}
-			]
-			x: 15.95d
-			y: 17.5d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14F7F3B5EDD020AA"
-			optional: true
-			rewards: [
-				{
-					id: "1A3EA3F978694790"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5D2EF7E8249EE632"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6C700113C2841DBA"
 					item: "malum:necklace_of_the_narrow_edge"
 					type: "item"
 				}
-			]
-			x: 17.0d
-			y: 17.5d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17B3C8AB67B0F6F8"
-			optional: true
-			rewards: [
-				{
-					id: "1804C634A01D31EC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "142CFA190BE0D774"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C275D0207FC7BBC"
 					item: "malum:necklace_of_blissful_harmony"
 					type: "item"
 				}
-			]
-			x: 18.05d
-			y: 17.5d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1492E19B08D1E8B1"
-			optional: true
-			rewards: [
-				{
-					id: "2D771A76FF612F40"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3F7E0C7DAD62102B"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C0741089261FE50"
 					item: "malum:belt_of_the_starved"
 					type: "item"
 				}
-			]
-			x: 19.1d
-			y: 17.5d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4C13652401786F5A"
-			optional: true
-			rewards: [
-				{
-					id: "17FFE88CFA5A56FE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18988AD706108136"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1FA6EB4193B5B059"
 					item: "malum:belt_of_the_prospector"
 					type: "item"
 				}
-			]
-			x: 20.15d
-			y: 17.5d
-		}
-		{
-			dependencies: [
-				"191F7B9EF2A1C7F6"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6C659F55D1CD7151"
-			optional: true
-			rewards: [
-				{
-					id: "1AF374601AD18FFF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E97873628CE1848"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4259A7D549F7C0A3"
 					item: "malum:belt_of_the_magebane"
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: 17.5d
+			title: "{eternalcraft.q.malum.collection.164F5FA1BCEB8233}"
+			x: 2.887d
+			y: 17.191d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_arcanes.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.malum.x_vide.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.malum.x_vide_armes.title}"
 			]
 			id: "6FDCED4E8BE9D962"
 			rewards: [
@@ -2944,7 +2445,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "6051AE61D1328073"
@@ -2953,239 +2454,81 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_vide.title}"
-			x: 0.0d
-			y: 21.275d
+			x: 9.737d
+			y: 19.125d
 		}
 		{
 			dependencies: [
 				"6FDCED4E8BE9D962"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D7A6E7F1776BF8E"
 			optional: true
 			rewards: [
 				{
 					id: "191841579EFAA49C"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "1865CA173B910AF5"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "10440969CDE8FFC0"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "12C2120F9B7241B6"
 					item: "malum:null_slate"
 					type: "item"
 				}
-			]
-			x: 1.6d
-			y: 20.75d
-		}
-		{
-			dependencies: [
-				"6FDCED4E8BE9D962"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "772A0FA764401AFE"
-			optional: true
-			rewards: [
-				{
-					id: "1E2D4BED15D3785E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E741731B672352F"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3B885C59ECC54A1E"
 					item: "malum:mnemonic_fragment"
 					type: "item"
 				}
-			]
-			x: 2.65d
-			y: 20.75d
-		}
-		{
-			dependencies: [
-				"6FDCED4E8BE9D962"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14C77799144419B6"
-			optional: true
-			rewards: [
-				{
-					id: "1628C627E7CEAAFF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7B387C417FEAF70F"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1D9D93FAB4945D57"
 					item: "malum:auric_embers"
 					type: "item"
 				}
-			]
-			x: 3.7d
-			y: 20.75d
-		}
-		{
-			dependencies: [
-				"6FDCED4E8BE9D962"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "30BE790EA39A7593"
-			optional: true
-			rewards: [
-				{
-					id: "42918C9DBAAE0163"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1279C4399A7311B8"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A2E940F49B0B2E9"
 					item: "malum:malignant_pewter_plating"
 					type: "item"
 				}
-			]
-			x: 4.75d
-			y: 20.75d
-		}
-		{
-			dependencies: [
-				"6FDCED4E8BE9D962"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10C6F010F8ABA791"
-			optional: true
-			rewards: [
-				{
-					id: "4481CD0A3A63DF09"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1199CB7508CBAF7E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "138EAEFAB4B7CF33"
 					item: "malum:anomalous_design"
 					type: "item"
 				}
-			]
-			x: 1.6d
-			y: 21.8d
-		}
-		{
-			dependencies: [
-				"6FDCED4E8BE9D962"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2A2EE14BB7F006CD"
-			optional: true
-			rewards: [
-				{
-					id: "1DE2C9E6D896AA10"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "112790099B16424D"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "188A5D50A5454C69"
 					item: "malum:complete_design"
 					type: "item"
 				}
-			]
-			x: 2.65d
-			y: 21.8d
-		}
-		{
-			dependencies: [
-				"6FDCED4E8BE9D962"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3F05D65750DB21C2"
-			optional: true
-			rewards: [
-				{
-					id: "11C1E7E1FE7A20F1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14D1DD174F0EA642"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "15C40B4C38B2665B"
 					item: "malum:fused_consciousness"
 					type: "item"
 				}
 			]
-			x: 3.7d
-			y: 21.8d
+			title: "{eternalcraft.q.malum.collection.1D7A6E7F1776BF8E}"
+			x: 9.737d
+			y: 15.225d
 		}
 		{
 			dependencies: [
@@ -3223,212 +2566,84 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_vide_bijoux.title}"
-			x: 1.6d
-			y: 24.025d
+			x: 9.737d
+			y: 16.975d
 		}
 		{
 			dependencies: [
 				"157C95745A3F6F1E"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "319C58BFF7EFAED0"
 			optional: true
 			rewards: [
 				{
 					id: "2C7051EDE0AF23BA"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "1FC8AE26A0A00F81"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "1AC80949ECE0C821"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "17DAE2B4D63B37A5"
 					item: "malum:ring_of_echoing_arcana"
 					type: "item"
 				}
-			]
-			x: 3.2d
-			y: 23.5d
-		}
-		{
-			dependencies: [
-				"157C95745A3F6F1E"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1897B24A2FCAA2E6"
-			optional: true
-			rewards: [
-				{
-					id: "1AF6A3E4CF10F43A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6250702BCE043B18"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1259026A8C8921D2"
 					item: "malum:ring_of_growing_flesh"
 					type: "item"
 				}
-			]
-			x: 4.25d
-			y: 23.5d
-		}
-		{
-			dependencies: [
-				"157C95745A3F6F1E"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1504828703FF0FA4"
-			optional: true
-			rewards: [
-				{
-					id: "1E76856DC1F37472"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3EED135C5B5459AA"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "14C2A859C4C27CFD"
 					item: "malum:ring_of_gruesome_concentration"
 					type: "item"
 				}
-			]
-			x: 5.3d
-			y: 23.5d
-		}
-		{
-			dependencies: [
-				"157C95745A3F6F1E"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2CFF0DE0D774A4D3"
-			optional: true
-			rewards: [
-				{
-					id: "1C34A4A139B73ED1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14C50899A8FB2C4D"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F8FFC88AFF02F99"
 					item: "malum:necklace_of_the_hidden_blade"
 					type: "item"
 				}
-			]
-			x: 6.35d
-			y: 23.5d
-		}
-		{
-			dependencies: [
-				"157C95745A3F6F1E"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1370B3461EBC259D"
-			optional: true
-			rewards: [
-				{
-					id: "33B37F3E9ACF8478"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "402085A7AA9DE292"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6C3B6B1F9F0EAAE0"
 					item: "malum:necklace_of_the_watcher"
 					type: "item"
 				}
-			]
-			x: 3.2d
-			y: 24.55d
-		}
-		{
-			dependencies: [
-				"157C95745A3F6F1E"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C0DF81874916B40"
-			optional: true
-			rewards: [
-				{
-					id: "121472087684E53D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17AA1F717C048DD9"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4C2E2A35AB594C5D"
 					item: "malum:belt_of_the_limitless"
 					type: "item"
 				}
 			]
-			x: 4.25d
-			y: 24.55d
+			title: "{eternalcraft.q.malum.collection.319C58BFF7EFAED0}"
+			x: 11.327d
+			y: 16.975d
 		}
 		{
 			dependencies: [
 				"6FDCED4E8BE9D962"
 			]
 			description: [
+				"{image:item:malum:weight_of_worlds width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.malum.x_vide_armes.f}"
 			]
 			id: "1A544B4995DCA8B0"
@@ -3451,7 +2666,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "13B39E4B4EA142F0"
@@ -3460,8 +2675,8 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_vide_armes.title}"
-			x: 1.6d
-			y: 26.775d
+			x: 12.287d
+			y: 19.125d
 		}
 		{
 			dependencies: [
@@ -3470,6 +2685,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7FB3FED1489385F2"
 			optional: true
 			rewards: [
@@ -3493,8 +2709,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 26.25d
+			x: 12.987d
+			y: 16.245d
 		}
 		{
 			dependencies: [
@@ -3503,6 +2719,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1532D00E2F62E406"
 			optional: true
 			rewards: [
@@ -3526,8 +2743,8 @@
 					type: "item"
 				}
 			]
-			x: 4.25d
-			y: 26.25d
+			x: 14.067d
+			y: 16.245d
 		}
 		{
 			dependencies: [
@@ -3536,6 +2753,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "5D8AF42272F6EE2E"
 			optional: true
 			rewards: [
@@ -3559,8 +2777,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 26.25d
+			x: 15.147d
+			y: 16.245d
 		}
 		{
 			dependencies: [
@@ -3569,6 +2787,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1004B25A2D0CFEEB"
 			optional: true
 			rewards: [
@@ -3592,8 +2811,8 @@
 					type: "item"
 				}
 			]
-			x: 6.35d
-			y: 26.25d
+			x: 16.227d
+			y: 16.245d
 		}
 		{
 			dependencies: [
@@ -3602,6 +2821,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "183A199FB0C34A3A"
 			optional: true
 			rewards: [
@@ -3625,8 +2845,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 27.3d
+			x: 12.987d
+			y: 17.325d
 		}
 		{
 			dependencies: [
@@ -3635,6 +2855,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "70E7DA0174F4E518"
 			optional: true
 			rewards: [
@@ -3658,8 +2879,8 @@
 					type: "item"
 				}
 			]
-			x: 4.25d
-			y: 27.3d
+			x: 14.067d
+			y: 17.325d
 		}
 		{
 			dependencies: [
@@ -3668,6 +2889,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "169F65F15041A5A3"
 			optional: true
 			rewards: [
@@ -3691,8 +2913,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 27.3d
+			x: 15.147d
+			y: 17.325d
 		}
 		{
 			dependencies: [
@@ -3730,338 +2952,96 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_artifice.title}"
-			x: 1.6d
-			y: 29.525d
+			x: 9.737d
+			y: 21.975d
 		}
 		{
 			dependencies: [
 				"1D92890CA4049C91"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "17F1A4165DE881DE"
 			optional: true
 			rewards: [
 				{
 					id: "7A486BEED9F24E7C"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					id: "13CD3DD6F7CFB660"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "1C849DBDC726CB33"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "14221D9BDA2F88D1"
 					item: "malum:impurity_stabilizer"
 					type: "item"
 				}
-			]
-			x: 3.2d
-			y: 29.0d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1331D90D4FF04C4C"
-			optional: true
-			rewards: [
-				{
-					id: "199A1E8005F28CFA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "198726EECD3D7A81"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "73C7456F5DD41D38"
 					item: "malum:shielding_apparatus"
 					type: "item"
 				}
-			]
-			x: 4.25d
-			y: 29.0d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1095408A44DA7C59"
-			optional: true
-			rewards: [
-				{
-					id: "12F45CB55DB349AA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A1A8545F54BF1F9"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C52AC7A3ED1CBF8"
 					item: "malum:warping_engine"
 					type: "item"
 				}
-			]
-			x: 5.3d
-			y: 29.0d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "66CBDBD69999AFA5"
-			optional: true
-			rewards: [
-				{
-					id: "1376F47755B35AF8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A9BC4B367022259"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A48CF2F8488AEC7"
 					item: "malum:accelerating_inlay"
 					type: "item"
 				}
-			]
-			x: 6.35d
-			y: 29.0d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3E6D84DC4F8AE2EB"
-			optional: true
-			rewards: [
-				{
-					id: "6EDBB11091091742"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4E614022AFB1DEB4"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C1012AB70A6A7AD"
 					item: "malum:prismatic_focus_lens"
 					type: "item"
 				}
-			]
-			x: 7.4d
-			y: 29.0d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "39DEDEA915A43D00"
-			optional: true
-			rewards: [
-				{
-					id: "374ED0553C947F0A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7B2049433DDC4DA0"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1CE4DAABD3AF2E54"
 					item: "malum:blazing_diode"
 					type: "item"
 				}
-			]
-			x: 3.2d
-			y: 30.05d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A6D7979A930728D"
-			optional: true
-			rewards: [
-				{
-					id: "1FD98FCE09E7A4DB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1045674F78952FB2"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "10FC491BCE536386"
 					item: "malum:intricate_assembly"
 					type: "item"
 				}
-			]
-			x: 4.25d
-			y: 30.05d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "61A4B0930CE84442"
-			optional: true
-			rewards: [
-				{
-					id: "6CD1D717B9ADD803"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "17DD88F4D2DEDF46"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7FA6040E7CD2D27F"
 					item: "malum:stellar_mechanism"
 					type: "item"
 				}
-			]
-			x: 5.3d
-			y: 30.05d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "22325C1EF091A9E8"
-			optional: true
-			rewards: [
-				{
-					id: "14BD5F7E7CDE8EDA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13CC2EFC2FDA6F00"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5CF34CF8DFDCD01A"
 					item: "malum:spectral_lens"
 					type: "item"
 				}
-			]
-			x: 6.35d
-			y: 30.05d
-		}
-		{
-			dependencies: [
-				"1D92890CA4049C91"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1980C54CCD347083"
-			optional: true
-			rewards: [
-				{
-					id: "1D0DE3F58F08D632"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EBBAC1A6D14535C"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4F99C13EA07EDA71"
 					item: "malum:spectral_optic"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 30.05d
+			title: "{eternalcraft.q.malum.collection.17F1A4165DE881DE}"
+			x: 11.202d
+			y: 22.757d
 		}
 		{
 			dependencies: [
@@ -4099,470 +3079,154 @@
 				}
 			]
 			title: "{eternalcraft.q.malum.x_matieres.title}"
-			x: 3.2d
-			y: 32.8d
+			x: 11.337d
+			y: 21.192d
 		}
 		{
 			dependencies: [
 				"1A0DD11BDA0DA281"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "187DD97A6D09C361"
 			optional: true
 			rewards: [
 				{
 					id: "68B65260099AB7DC"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "1E4CAAD85807465A"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "117583A2E9DA484C"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "12FE7C9A9B673600"
 					item: "malum:grim_talc"
 					type: "item"
 				}
-			]
-			x: 4.8d
-			y: 31.75d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16E04A38FAAD6409"
-			optional: true
-			rewards: [
-				{
-					id: "19A9267C9BCAA7FD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5FF55C1DE057D294"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "134D3AB09835BF7C"
 					item: "malum:astral_weave"
 					type: "item"
 				}
-			]
-			x: 5.85d
-			y: 31.75d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "597E05A192B8D9B8"
-			optional: true
-			rewards: [
-				{
-					id: "3AE13FDD7350F355"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "15396CC6C8505295"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1FBC530601C60447"
 					item: "malum:living_flesh"
 					type: "item"
 				}
-			]
-			x: 6.9d
-			y: 31.75d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12930A680EE270FF"
-			optional: true
-			rewards: [
-				{
-					id: "16D9093D15657BAE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "39FE4EC915A8F86E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1161763D1FCEFE50"
 					item: "malum:alchemical_calx"
 					type: "item"
 				}
-			]
-			x: 7.95d
-			y: 31.75d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "20A9384DC6175C52"
-			optional: true
-			rewards: [
-				{
-					id: "441CE7B35BCD7D63"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B5B4335686619FE"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1C15A018D7E4476E"
 					item: "malum:cthonic_gold"
 					type: "item"
 				}
-			]
-			x: 9.0d
-			y: 31.75d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "41329B5566C0B65C"
-			optional: true
-			rewards: [
-				{
-					id: "132B3CF081236886"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6C0359BE3935C8E7"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E225823B24B92AA"
 					item: "malum:cluster_of_brilliance"
 					type: "item"
 				}
-			]
-			x: 4.8d
-			y: 32.8d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18845DA0A82C155F"
-			optional: true
-			rewards: [
-				{
-					id: "103F70ECB2E6AF8D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "189388C60FB0D4BD"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "733F09CE8858F900"
 					item: "malum:chunk_of_brilliance"
 					type: "item"
 				}
 			]
-			x: 5.85d
-			y: 32.8d
+			title: "{eternalcraft.q.malum.collection.187DD97A6D09C361}"
+			x: 12.802d
+			y: 21.192d
 		}
 		{
 			dependencies: [
 				"1A0DD11BDA0DA281"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3FE2EC7CED803A8E"
 			optional: true
 			rewards: [
 				{
 					id: "23060C22696944B1"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "51B2B480AACDCE42"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "22C543B0E8506F39"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "7802A8C5BC4D2D9C"
 					item: "malum:blazing_quartz_fragment"
 					type: "item"
 				}
-			]
-			x: 6.9d
-			y: 32.8d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11DF154CB01C30BF"
-			optional: true
-			rewards: [
-				{
-					id: "2BA9B0296AF2F72D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E71CD0D216FB1CE"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1DB62E81A1E3C180"
 					item: "malum:poppet"
 					type: "item"
 				}
-			]
-			x: 7.95d
-			y: 32.8d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A83AC10AB11B225"
-			optional: true
-			rewards: [
-				{
-					id: "4F859A90DA105CD9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1CC7A900CF137405"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5C44C32D44DE9EC9"
 					item: "malum:concentrated_gluttony"
 					type: "item"
 				}
-			]
-			x: 9.0d
-			y: 32.8d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "219FA42A02A5C04D"
-			optional: true
-			rewards: [
-				{
-					id: "1BE847DD6FEDF93B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "625065769C1D7FE9"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1646BEF80186817E"
 					item: "malum:splash_of_gluttony"
 					type: "item"
 				}
-			]
-			x: 4.8d
-			y: 33.85d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17E2DB723EB0CBBE"
-			optional: true
-			rewards: [
-				{
-					id: "1774CC1D58FE3F43"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14934057EB84356F"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "172A50106493D353"
 					item: "malum:lamplighters_tongs"
 					type: "item"
 				}
-			]
-			x: 5.85d
-			y: 33.85d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5ABDF7D5BB57C6E4"
-			optional: true
-			rewards: [
-				{
-					id: "1BCFF90AD30ABB57"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "163BAD929BCF820E"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "13F186F7906A7C5D"
 					item: "malum:esoteric_spool"
 					type: "item"
 				}
-			]
-			x: 6.9d
-			y: 33.85d
-		}
-		{
-			dependencies: [
-				"1A0DD11BDA0DA281"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "32480EB4F8A7CD00"
-			optional: true
-			rewards: [
-				{
-					id: "1EC54CBB6914963B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2BF5BAB273B4A992"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1531843A10EEE815"
 					item: "malum:tophat"
 					type: "item"
 				}
 			]
-			x: 7.95d
-			y: 33.85d
+			title: "{eternalcraft.q.malum.collection.3FE2EC7CED803A8E}"
+			x: 14.082d
+			y: 21.192d
 		}
 	]
 	subtitle: [

@@ -7,59 +7,580 @@
 	id: "7768AF9555136396"
 	images: [
 		{
-			height: 1.1d
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.919d
+			x: -8.94d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.919d
+			x: -8.94d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.919d
+			x: -8.94d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -16.9d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -16.9d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -16.9d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.981d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.981d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.981d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_abeilles_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 2.95d
+			width: 9.987d
+			x: -11.356d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.45d
+			x: -8.94d
+			y: 3.3d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 16.681d
+			x: 8.56d
+			y: 3.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.681d
+			x: 8.56d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.681d
+			x: 8.56d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.219d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.219d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.219d
+			y: 7.9d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 16.9d
+			y: 3.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 16.9d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 16.9d
+			y: 7.9d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_abeilles_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 2.95d
+			width: 10.749d
+			x: 6.144d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.25d
+			x: 8.56d
+			y: 4.75d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.381d
+			y: 3.95d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.4d
+			x: -11.7d
+			y: 13.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.4d
+			x: -11.7d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.4d
+			x: -11.7d
+			y: 18.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -16.9d
+			y: 13.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -16.9d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -16.9d
+			y: 18.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -6.5d
+			y: 13.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.5d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.5d
+			y: 18.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_abeilles_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 12.05d
-			y: 2.95d
+			width: 8.075d
+			x: -12.312d
+			y: 10.5d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.75d
+			x: -11.775d
+			y: 14.687d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 8.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.2d
+			x: 0.8d
+			y: 13.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.2d
+			x: 0.8d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.2d
+			x: 0.8d
+			y: 18.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -5.3d
+			y: 13.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.3d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.3d
+			y: 18.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.9d
+			y: 13.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.9d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.9d
+			y: 18.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_abeilles_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 19.6d
-			y: 2.95d
+			width: 6.304d
+			x: -1.598d
+			y: 10.5d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.625d
+			x: 0.688d
+			y: 14.05d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.9d
+			y: 13.95d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.8d
+			x: 12.5d
+			y: 13.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.8d
+			x: 12.5d
+			y: 9.3d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.8d
+			x: 12.5d
+			y: 18.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 8.1d
+			y: 13.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 8.1d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 8.1d
+			y: 18.6d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 16.9d
+			y: 13.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 16.9d
+			y: 9.3d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 16.9d
+			y: 18.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.abeilles.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_abeilles_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 9.825d
+			width: 6.8d
+			x: 12.05d
+			y: 10.5d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1d
+			x: 12.5d
+			y: 13.937d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 13.95d
+		}
+		{
+			height: 31.9d
+			image: "eternalcraft:textures/quests/chapitres/decor_ruche.png"
+			order: -5
+			rotation: 0.0d
+			width: 41.128d
+			x: 0.0d
+			y: 5.8d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_ruche.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.835d
+			hover: [
+				"{eternalcraft.ch.abeilles.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_abeilles.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 1
@@ -67,9 +588,15 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.abeilles.miel.f}"
 				""
 				"{eternalcraft.q.abeilles.miel.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.glass_bottle}, 1 × {block.minecraft.honey_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.rayon.title}"
 			]
 			id: "1A5CB311CE56C491"
 			rewards: [
@@ -84,6 +611,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -93,15 +622,19 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.miel.title}"
-			x: 0.0d
-			y: 2.95d
+			x: -12.165d
+			y: 3.3d
 		}
 		{
 			dependencies: [
 				"1A5CB311CE56C491"
 			]
 			description: [
+				"{image:item:minecraft:honeycomb width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.rayon.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.ruche_avancee.title}"
 			]
 			id: "13B8843527A01697"
 			rewards: [
@@ -111,11 +644,19 @@
 					xp: 25
 				}
 				{
-					id: "25F6A63335775821"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "7A185F6649FFB29E"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "1DB3FC60902246BB"
+					item: "minecraft:beehive"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -125,8 +666,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.rayon.title}"
-			x: 1.6d
-			y: 2.95d
+			x: -10.065d
+			y: 3.3d
 		}
 		{
 			dependencies: [
@@ -158,15 +699,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.cage.title}"
-			x: 3.2d
-			y: 1.938d
+			x: -10.065d
+			y: 5.8d
 		}
 		{
 			dependencies: [
 				"13B8843527A01697"
 			]
 			description: [
+				"{image:item:productivebees:advanced_oak_beehive width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.ruche_avancee.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.minecraft.oak_planks}, 2 × {item.minecraft.honeycomb} {eternalcraft.txt.c087201dda}, 1 × {block.minecraft.beehive}, 1 × {block.minecraft.campfire}, 1 × {item.minecraft.shears} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.extension.title}"
 			]
 			id: "676195F1B68E1431"
 			rewards: [
@@ -180,9 +727,20 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 8
+					id: "23BCB4A99B0BEAED"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "664C071194C51C5D"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1E5E6747D422F91A"
@@ -191,15 +749,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.ruche_avancee.title}"
-			x: 3.2d
-			y: 3.963d
+			x: -7.89d
+			y: 3.3d
 		}
 		{
 			dependencies: [
 				"676195F1B68E1431"
 			]
 			description: [
+				"{image:item:productivebees:expansion_box_oak width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.extension.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {block.minecraft.oak_planks}, 1 × {item.minecraft.honeycomb} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.centrifugeuse.title}"
 			]
 			id: "1E9F3609D3DB3F37"
 			rewards: [
@@ -209,11 +773,19 @@
 					xp: 25
 				}
 				{
-					id: "64ED1C59A357E56E"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 7
+					id: "14EEE366A75810E6"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "1143450DB262E56A"
+					item: "minecraft:grindstone"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1D2AE7E6461E2460"
@@ -222,8 +794,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.extension.title}"
-			x: 4.8d
-			y: 3.963d
+			x: -5.715d
+			y: 3.3d
 		}
 		{
 			dependencies: [
@@ -253,8 +825,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.localisateur.title}"
-			x: 4.8d
-			y: 1.263d
+			x: -8.515d
+			y: 5.15d
 		}
 		{
 			dependencies: [
@@ -285,15 +857,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.friandise.title}"
-			x: 4.8d
-			y: 2.613d
+			x: -8.515d
+			y: 6.45d
 		}
 		{
 			dependencies: [
 				"676195F1B68E1431"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.abeilles.centrifugeuse.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 7 × {item.minecraft.iron_ingot}, 1 × {block.minecraft.grindstone}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.centrifugeuse_elec.title}"
 			]
 			hide_dependency_lines: true
 			id: "16116A413FC218B5"
@@ -308,9 +886,21 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 4
+					id: "175665ED1DE0F409"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "50429D584B547D57"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "2C30787DE2D17930"
@@ -319,8 +909,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.centrifugeuse.title}"
-			x: 7.55d
-			y: 2.95d
+			x: 7.435d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -351,15 +941,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.cire.title}"
-			x: 9.15d
-			y: 1.475d
+			x: 7.435d
+			y: 2.95d
 		}
 		{
 			dependencies: [
 				"16116A413FC218B5"
 			]
 			description: [
+				"{image:item:productivebees:powered_centrifuge width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.centrifugeuse_elec.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.redstone}, 2 × {item.mekanism.basic_control_circuit}, 2 × {item.minecraft.iron_ingot}, 1 × {block.productivebees.centrifuge}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.incubateur.title}"
 			]
 			id: "5820D5B4EBC91058"
 			rewards: [
@@ -373,9 +969,20 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 7
+					id: "6DD16117AB681474"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "1FC11D0A7F19A7BD"
+					item: "minecraft:daylight_detector"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "6D15FD9E5B1896BC"
@@ -384,8 +991,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.centrifugeuse_elec.title}"
-			x: 9.15d
-			y: 2.95d
+			x: 9.685d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -415,8 +1022,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.embouteilleur.title}"
-			x: 9.15d
-			y: 4.425d
+			x: 7.435d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -425,6 +1032,7 @@
 			description: [
 				"{eternalcraft.q.abeilles.generateur_miel.f}"
 			]
+			hide_until_deps_complete: true
 			id: "186ED7B6AE49E4D5"
 			optional: true
 			rewards: [
@@ -448,15 +1056,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.generateur_miel.title}"
-			x: 10.75d
-			y: 4.425d
+			x: 8.985d
+			y: 6.55d
 		}
 		{
 			dependencies: [
 				"7D65A60B59EAF5B6"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.abeilles.incubateur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 7 × {item.minecraft.iron_ingot}, 1 × {block.minecraft.daylight_detector}, 1 × {block.minecraft.hay_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.amelio_prod.title}"
 			]
 			hide_dependency_lines: true
 			id: "625A0DBE60D8F86B"
@@ -471,9 +1085,20 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 2
+					id: "3BEC8E707C145561"
+					item: "productivebees:draconic_chunk"
+					type: "item"
+				}
+				{
+					id: "1B569D5FC7717D86"
+					item: "productivebees:upgrade_base"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1426167B5A0F7846"
@@ -482,8 +1107,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.incubateur.title}"
-			x: 13.5d
-			y: 2.95d
+			x: -15.15d
+			y: 14.687d
 		}
 		{
 			dependencies: [
@@ -515,8 +1140,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.chambre_reprod.title}"
-			x: 15.1d
-			y: 1.413d
+			x: -15.15d
+			y: 16.487d
 		}
 		{
 			dependencies: [
@@ -546,8 +1171,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.gene.title}"
-			x: 15.1d
-			y: 2.888d
+			x: -15.15d
+			y: 12.887d
 		}
 		{
 			dependencies: [
@@ -555,7 +1180,13 @@
 				"676195F1B68E1431"
 			]
 			description: [
+				"{image:item:productivebees:upgrade_productivity width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.amelio_prod.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {block.minecraft.honeycomb_block} {eternalcraft.txt.c087201dda}, 2 × {block.minecraft.honey_block}, 2 × {item.productivebees.draconic_chunk}, 1 × {item.productivebees.upgrade_base}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.amelio_prod4.title}"
 			]
 			hide_dependency_lines: true
 			id: "42FC197FB05B8A83"
@@ -566,11 +1197,14 @@
 					xp: 25
 				}
 				{
-					id: "67A592E31AC9B6A2"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "11CDCE8237762362"
+					item: "productivebees:upgrade_productivity_3"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1B768F4F57499069"
@@ -579,15 +1213,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.amelio_prod.title}"
-			x: 15.1d
-			y: 4.488d
+			x: -12.975d
+			y: 14.687d
 		}
 		{
 			dependencies: [
 				"42FC197FB05B8A83"
 			]
 			description: [
+				"{image:item:productivebees:upgrade_productivity_4 width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.amelio_prod4.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.productivebees.upgrade_productivity_3}, 4 × {item.minecraft.heart_of_the_sea}, 1 × {item.productivebees.upgrade_comb_block}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.ruche_reine.title}"
 			]
 			id: "1BA52D460ED3BDC7"
 			rewards: [
@@ -603,7 +1243,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1946029E59EEB9E7"
@@ -612,8 +1252,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.amelio_prod4.title}"
-			x: 16.7d
-			y: 4.488d
+			x: -10.8d
+			y: 14.687d
 		}
 		{
 			dependencies: [
@@ -623,6 +1263,8 @@
 			]
 			description: [
 				"{eternalcraft.q.abeilles.ruche_reine.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.pollen.title}"
 			]
 			hide_dependency_lines: true
 			id: "11DD015EB898313C"
@@ -645,7 +1287,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1F2194ED9DA22258"
@@ -654,14 +1296,18 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.ruche_reine.title}"
-			x: 18.3d
-			y: 4.488d
+			x: -8.4d
+			y: 14.687d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.abeilles.pollen.f}"
 				""
 				"{eternalcraft.q.abeilles.pollen.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.agrumes.title}"
 			]
 			id: "77ABC9E1AA1F0D06"
 			rewards: [
@@ -676,6 +1322,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "43EF21DB52992980"
@@ -684,8 +1332,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.pollen.title}"
-			x: 21.05d
-			y: 2.95d
+			x: -3.625d
+			y: 14.05d
 		}
 		{
 			dependencies: [
@@ -715,8 +1363,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.tamis.title}"
-			x: 22.65d
-			y: 0.0d
+			x: -3.625d
+			y: 12.25d
 		}
 		{
 			dependencies: [
@@ -751,8 +1399,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.pomme.title}"
-			x: 22.65d
-			y: 1.35d
+			x: -2.125d
+			y: 12.25d
 		}
 		{
 			dependencies: [
@@ -760,6 +1408,8 @@
 			]
 			description: [
 				"{eternalcraft.q.abeilles.agrumes.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.exotiques.title}"
 			]
 			id: "104DD411C1938B15"
 			rewards: [
@@ -774,6 +1424,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "14D035743B4E36F9"
@@ -792,8 +1444,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.agrumes.title}"
-			x: 22.65d
-			y: 2.95d
+			x: -1.525d
+			y: 14.05d
 		}
 		{
 			dependencies: [
@@ -833,8 +1485,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.noix.title}"
-			x: 22.65d
-			y: 4.55d
+			x: -3.625d
+			y: 17.25d
 		}
 		{
 			dependencies: [
@@ -842,6 +1494,8 @@
 			]
 			description: [
 				"{eternalcraft.q.abeilles.exotiques.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.cafe.title}"
 			]
 			id: "197E003D1C1B54C5"
 			rewards: [
@@ -851,11 +1505,13 @@
 					xp: 25
 				}
 				{
-					id: "16E49045D0598218"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "2D409CE79D40D948"
+					item: "productivetrees:coffee_bean"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "15BF25E37BBEAD19"
@@ -874,15 +1530,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.exotiques.title}"
-			x: 24.25d
-			y: 2.95d
+			x: 0.575d
+			y: 14.05d
 		}
 		{
 			dependencies: [
 				"197E003D1C1B54C5"
 			]
 			description: [
+				"{image:item:productivetrees:roasted_coffee_bean width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.cafe.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.productivetrees.coffee_bean} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.verger.title}"
 			]
 			id: "1A73A51D5A8EA3DF"
 			rewards: [
@@ -897,6 +1559,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1446E011AD02DED5"
@@ -905,8 +1569,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.cafe.title}"
-			x: 25.85d
-			y: 2.95d
+			x: 2.675d
+			y: 14.05d
 		}
 		{
 			dependencies: [
@@ -936,8 +1600,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.scierie.title}"
-			x: 22.65d
-			y: 5.9d
+			x: -3.625d
+			y: 15.85d
 		}
 		{
 			dependencies: [
@@ -967,8 +1631,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.sirop.title}"
-			x: 24.25d
-			y: 5.9d
+			x: -2.075d
+			y: 15.85d
 		}
 		{
 			dependencies: [
@@ -979,6 +1643,8 @@
 			]
 			description: [
 				"{eternalcraft.q.abeilles.verger.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.lampe_miel.title}"
 			]
 			id: "1BB92BD68E0302CA"
 			rewards: [
@@ -998,9 +1664,19 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					id: "1F2A3115A97DEFEE"
+					item: "minecraft:end_rod"
+					type: "item"
+				}
+				{
+					id: "1A14E1AF995C9232"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1C48DDF3FD46E252"
@@ -1009,15 +1685,21 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.verger.title}"
-			x: 27.45d
-			y: 2.95d
+			x: 5.0d
+			y: 14.05d
 		}
 		{
 			dependencies: [
 				"1A5CB311CE56C491"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_ruche.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.abeilles.lampe_miel.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {block.minecraft.end_rod}, 1 × {item.minecraft.honey_bottle}, 1 × {item.minecraft.gold_nugget}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.abeilles.pomme_miel.title}"
 			]
 			hide_dependency_lines: true
 			id: "113C2BD467FEE9D0"
@@ -1028,11 +1710,18 @@
 					xp: 25
 				}
 				{
-					id: "1C28D94AD18D9807"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "1A1B5CDEE4FB9EE3"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					id: "13C56F88AE615827"
+					item: "minecraft:apple"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "45664868FA23B944"
@@ -1041,8 +1730,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.lampe_miel.title}"
-			x: 0.0d
-			y: 9.825d
+			x: 11.45d
+			y: 13.937d
 		}
 		{
 			dependencies: [
@@ -1053,6 +1742,7 @@
 				"{eternalcraft.q.abeilles.trefle.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "69B334BEE92E9A5B"
 			optional: true
 			rewards: [
@@ -1076,8 +1766,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.trefle.title}"
-			x: 1.6d
-			y: 9.15d
+			x: 11.45d
+			y: 15.737d
 		}
 		{
 			dependencies: [
@@ -1085,7 +1775,11 @@
 				"1A5CB311CE56C491"
 			]
 			description: [
+				"{image:item:buzzier_bees:honey_apple width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.abeilles.pomme_miel.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.minecraft.honey_bottle}, 1 × {item.minecraft.apple}"
 			]
 			hide_dependency_lines: true
 			id: "451220AD97EF6C23"
@@ -1100,7 +1794,15 @@
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1992317A3E7BCAAD"
+					table_id: 1932869735640287033L
+					type: "choice"
+				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "54616EC383C68522"
@@ -1109,8 +1811,8 @@
 				}
 			]
 			title: "{eternalcraft.q.abeilles.pomme_miel.title}"
-			x: 1.6d
-			y: 10.5d
+			x: 13.55d
+			y: 13.937d
 		}
 	]
 	subtitle: [

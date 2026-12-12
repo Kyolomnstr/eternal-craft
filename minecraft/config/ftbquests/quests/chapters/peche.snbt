@@ -7,48 +7,469 @@
 	id: "1CB024CFCD97065F"
 	images: [
 		{
-			height: 1.1d
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.324d
+			x: -6.129d
+			y: 4.65d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.324d
+			x: -6.129d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.324d
+			x: -6.129d
+			y: 9.3d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -12.791d
+			y: 4.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.791d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.791d
+			y: 9.3d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.533d
+			y: 4.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.533d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.533d
+			y: 9.3d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peche.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peche_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 2.7d
+			width: 9.031d
+			x: -7.726d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.375d
+			x: -6.166d
+			y: 5.45d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.058d
+			x: 7.262d
+			y: 4.65d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.058d
+			x: 7.262d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.058d
+			x: 7.262d
+			y: 9.3d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.733d
+			y: 4.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.733d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.733d
+			y: 9.3d
+		}
+		{
+			height: 9.3d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 12.791d
+			y: 4.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.791d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.791d
+			y: 9.3d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peche.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peche_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 7.7d
-			y: 2.7d
+			width: 6.765d
+			x: 5.666d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.35d
+			x: 7.262d
+			y: 4.75d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.133d
+			y: 4.65d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.74d
+			x: -6.921d
+			y: 14.65d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.74d
+			x: -6.921d
+			y: 10.7d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.74d
+			x: -6.921d
+			y: 18.6d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -12.791d
+			y: 14.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.791d
+			y: 10.7d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.791d
+			y: 18.6d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -1.052d
+			y: 14.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.052d
+			y: 10.7d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.052d
+			y: 18.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peche.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peche_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 13.65d
-			y: 2.7d
+			width: 9.74d
+			x: -7.371d
+			y: 11.9d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.825d
+			x: -7.034d
+			y: 15.45d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.643d
+			x: 6.47d
+			y: 14.65d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.643d
+			x: 6.47d
+			y: 10.7d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.643d
+			x: 6.47d
+			y: 18.6d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.148d
+			y: 14.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.148d
+			y: 10.7d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.148d
+			y: 18.6d
+		}
+		{
+			height: 7.9d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 12.791d
+			y: 14.65d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.791d
+			y: 10.7d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.791d
+			y: 18.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peche.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peche_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 21.2d
-			y: 2.7d
+			width: 10.643d
+			x: 6.02d
+			y: 11.9d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.975d
+			x: 6.208d
+			y: 15.45d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.452d
+			y: 14.65d
+		}
+		{
+			height: 30.672d
+			image: "eternalcraft:textures/quests/chapitres/decor_mer.png"
+			order: -5
+			rotation: 0.0d
+			width: 32.417d
+			x: 0.0d
+			y: 6.358d
+		}
+		{
+			height: 3.684d
+			image: "eternalcraft:textures/quests/chapitres/banniere_mer.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.419d
+			x: 0.0d
+			y: -3.142d
+		}
+		{
+			height: 2.381d
+			hover: [
+				"{eternalcraft.ch.peche.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_peche.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.157d
+			x: 0.0d
+			y: -3.142d
 		}
 	]
 	order_index: 2
@@ -56,7 +477,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_mer.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peche.canne.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.minecraft.stick}, 2 × {item.minecraft.string}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.canne_fer.title}"
 			]
 			id: "16EF127EC5EBEB77"
 			rewards: [
@@ -66,11 +493,20 @@
 					xp: 25
 				}
 				{
-					id: "301B053E3E95A2C0"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "1BFAA41C1BD246DC"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3E2C0A499F47A572"
+					item: "minecraft:string"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "362A6797480CB51E"
@@ -79,8 +515,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne.title}"
-			x: 0.0d
-			y: 2.7d
+			x: -9.354d
+			y: 5.45d
 		}
 		{
 			dependencies: [
@@ -113,8 +549,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.ver.title}"
-			x: 1.6d
-			y: 1.656d
+			x: -9.354d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -144,15 +580,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.ferme_vers.title}"
-			x: 3.2d
-			y: 1.656d
+			x: -7.804d
+			y: 7.25d
 		}
 		{
 			dependencies: [
 				"16EF127EC5EBEB77"
 			]
 			description: [
+				"{image:item:aquaculture:iron_fishing_rod width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.canne_fer.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.iron_ingot}, 2 × {item.minecraft.string}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.canne_or.title}"
 			]
 			id: "30101A84089F1124"
 			rewards: [
@@ -162,11 +604,20 @@
 					xp: 25
 				}
 				{
-					id: "6735284BF5C7AE06"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "15E419AEAB8BAD93"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4326C221715C294D"
+					item: "minecraft:string"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "14BE85625939CEE2"
@@ -175,8 +626,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne_fer.title}"
-			x: 1.6d
-			y: 3.744d
+			x: -7.254d
+			y: 5.45d
 		}
 		{
 			dependencies: [
@@ -206,8 +657,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.boite.title}"
-			x: 3.2d
-			y: 3.006d
+			x: -7.254d
+			y: 3.65d
 		}
 		{
 			dependencies: [
@@ -242,8 +693,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.hamecon.title}"
-			x: 4.8d
-			y: 3.006d
+			x: -5.704d
+			y: 3.65d
 		}
 		{
 			dependencies: [
@@ -252,6 +703,7 @@
 			description: [
 				"{eternalcraft.q.peche.hamecon_lumineux.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1B129B1FBBA2A80C"
 			optional: true
 			rewards: [
@@ -275,15 +727,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.hamecon_lumineux.title}"
-			x: 6.4d
-			y: 3.006d
+			x: -4.154d
+			y: 3.65d
 		}
 		{
 			dependencies: [
 				"30101A84089F1124"
 			]
 			description: [
+				"{image:item:aquaculture:gold_fishing_rod width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.canne_or.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.gold_ingot}, 2 × {item.minecraft.string}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.canne_diamant.title}"
 			]
 			id: "1FF08B75565DE136"
 			rewards: [
@@ -293,11 +751,19 @@
 					xp: 25
 				}
 				{
-					id: "2D9C4280127EF697"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 2
+					id: "2B0EBE006F65EFD6"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "197A8723A16D888D"
+					item: "minecraft:stick"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "4C1D7CBBC3FA1B29"
@@ -306,15 +772,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne_or.title}"
-			x: 3.2d
-			y: 4.481d
+			x: -5.154d
+			y: 5.45d
 		}
 		{
 			dependencies: [
 				"1FF08B75565DE136"
 			]
 			description: [
+				"{image:item:aquaculture:diamond_fishing_rod width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.canne_diamant.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.diamond}, 2 × {item.minecraft.string}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.couteau_filet.title}"
 			]
 			id: "16B5A63354FA6CA6"
 			rewards: [
@@ -328,9 +800,20 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 2
+					id: "15D0584C8757C819"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "66BDF5AF24B30DF5"
+					item: "minecraft:stick"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "11F0750E9E600BEC"
@@ -339,15 +822,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.canne_diamant.title}"
-			x: 4.8d
-			y: 4.481d
+			x: -2.979d
+			y: 5.45d
 		}
 		{
 			dependencies: [
 				"16EF127EC5EBEB77"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_mer.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peche.couteau_filet.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.iron_ingot}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.arapaima.title}"
 			]
 			hide_dependency_lines: true
 			id: "192E64BDB3A30BFB"
@@ -363,6 +852,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "459FF30CB3DBD836"
@@ -371,8 +862,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.couteau_filet.title}"
-			x: 9.15d
-			y: 2.7d
+			x: 5.087d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -403,8 +894,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.filet.title}"
-			x: 10.75d
-			y: 0.0d
+			x: 5.087d
+			y: 6.55d
 		}
 		{
 			dependencies: [
@@ -436,8 +927,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.truite.title}"
-			x: 10.75d
-			y: 1.35d
+			x: 5.087d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -469,8 +960,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.thon.title}"
-			x: 10.75d
-			y: 2.7d
+			x: 6.587d
+			y: 2.95d
 		}
 		{
 			dependencies: [
@@ -502,8 +993,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.piranha.title}"
-			x: 10.75d
-			y: 4.05d
+			x: 5.087d
+			y: 7.95d
 		}
 		{
 			dependencies: [
@@ -511,7 +1002,11 @@
 				"1FF08B75565DE136"
 			]
 			description: [
+				"{image:item:aquaculture:arapaima width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.arapaima.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.trophee.title}"
 			]
 			hide_dependency_lines: true
 			id: "7286A085137FF0F4"
@@ -526,9 +1021,20 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 5
+					id: "15E425C8B09D0F24"
+					item: "minecraft:oak_button"
+					type: "item"
+				}
+				{
+					id: "1C2BC9D931F5226B"
+					item: "aquaculture:iron_hook"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1BCC9BCA32858B76"
@@ -537,8 +1043,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.arapaima.title}"
-			x: 10.75d
-			y: 5.4d
+			x: 7.262d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -568,15 +1074,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.sushi.title}"
-			x: 12.35d
-			y: 0.0d
+			x: 6.637d
+			y: 6.55d
 		}
 		{
 			dependencies: [
 				"7286A085137FF0F4"
 			]
 			description: [
+				"{image:item:aquaculture:oak_fish_mount width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.trophee.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 5 × {block.minecraft.oak_button}, 1 × {item.aquaculture.iron_hook}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.bouteille.title}"
 			]
 			id: "112B67BE0633272A"
 			rewards: [
@@ -591,6 +1103,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1DD02ED3651D0340"
@@ -599,15 +1113,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.trophee.title}"
-			x: 12.35d
-			y: 5.4d
+			x: 9.437d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"30101A84089F1124"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_mer.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peche.bouteille.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.coffre_tresor.title}"
 			]
 			hide_dependency_lines: true
 			id: "169E800CDED3DBAF"
@@ -624,7 +1142,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "59ED133BE84C1D59"
@@ -633,8 +1152,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.bouteille.title}"
-			x: 15.1d
-			y: 2.7d
+			x: -10.446d
+			y: 15.45d
 		}
 		{
 			dependencies: [
@@ -642,7 +1161,11 @@
 				"1FF08B75565DE136"
 			]
 			description: [
+				"{image:item:aquaculture:treasure_chest width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.coffre_tresor.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.neptunium.title}"
 			]
 			hide_dependency_lines: true
 			id: "3E1F5C802EF934DA"
@@ -657,9 +1180,19 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "10D26A38F68E34D4"
+					item: "aquaculture:neptunium_axe"
+					type: "item"
+				}
+				{
+					id: "14E42250917E8E42"
+					item: "aquaculture:neptunium_boots"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1224837337A3A247"
@@ -668,15 +1201,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.coffre_tresor.title}"
-			x: 16.7d
-			y: 2.7d
+			x: -8.271d
+			y: 15.45d
 		}
 		{
 			dependencies: [
 				"3E1F5C802EF934DA"
 			]
 			description: [
+				"{image:item:aquaculture:neptunium_ingot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.neptunium.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.equip_neptune.title}"
 			]
 			id: "1EA5F63DFEEE70FC"
 			rewards: [
@@ -692,7 +1229,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 4L
@@ -702,8 +1239,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.neptunium.title}"
-			x: 18.3d
-			y: 2.7d
+			x: -6.021d
+			y: 15.45d
 		}
 		{
 			dependencies: [
@@ -711,6 +1248,12 @@
 			]
 			description: [
 				"{eternalcraft.q.peche.equip_neptune.f}"
+				""
+				"&6{item.aquaculture.neptunium_chestplate} :&r 8 × {item.aquaculture.neptunium_ingot}"
+				""
+				"&6{item.aquaculture.neptunium_fishing_rod} :&r 2 × {item.aquaculture.neptunium_ingot}, 2 × {item.minecraft.string}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.brochet.title}"
 			]
 			id: "409C9C8B6C8BCCB0"
 			rewards: [
@@ -732,7 +1275,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "43B666ED22ABE766"
@@ -746,15 +1289,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.equip_neptune.title}"
-			x: 19.9d
-			y: 2.7d
+			x: -3.621d
+			y: 15.45d
 		}
 		{
 			dependencies: [
 				"16EF127EC5EBEB77"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_mer.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peche.brochet.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.dent.title}"
 			]
 			hide_dependency_lines: true
 			id: "1D11801B54E3C649"
@@ -770,6 +1317,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "2BB21AB21352223A"
@@ -778,8 +1327,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.brochet.title}"
-			x: 22.65d
-			y: 2.7d
+			x: 2.72d
+			y: 15.45d
 		}
 		{
 			dependencies: [
@@ -788,6 +1337,7 @@
 			description: [
 				"{eternalcraft.q.peche.meduse.f}"
 			]
+			hide_until_deps_complete: true
 			id: "10061C31B1465D46"
 			optional: true
 			rewards: [
@@ -811,15 +1361,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.meduse.title}"
-			x: 24.25d
-			y: 0.175d
+			x: 2.72d
+			y: 17.25d
 		}
 		{
 			dependencies: [
 				"1D11801B54E3C649"
 			]
 			description: [
+				"{image:item:upgrade_aquatic:thrasher_tooth width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.dent.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.prismarine.title}"
 			]
 			id: "128B94D50AED7F8A"
 			rewards: [
@@ -833,9 +1387,20 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 8
+					id: "25399856F8DC23F9"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "125AE934EA91E924"
+					item: "minecraft:glow_ink_sac"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1F3B3A0D78A3F1C4"
@@ -844,15 +1409,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.dent.title}"
-			x: 24.25d
-			y: 2.025d
+			x: 4.895d
+			y: 15.45d
 		}
 		{
 			dependencies: [
 				"128B94D50AED7F8A"
 			]
 			description: [
+				"{image:item:upgrade_aquatic:luminous_prismarine width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peche.prismarine.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.prismarine_shard}, 1 × {item.minecraft.glow_ink_sac}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peche.grand_pecheur.title}"
 			]
 			id: "19E5174731031EB8"
 			rewards: [
@@ -867,6 +1438,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1FEEDB33796F33C2"
@@ -875,8 +1448,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.prismarine.title}"
-			x: 25.85d
-			y: 2.025d
+			x: 7.07d
+			y: 15.45d
 		}
 		{
 			dependencies: [
@@ -908,8 +1481,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.koi.title}"
-			x: 24.25d
-			y: 3.875d
+			x: 2.72d
+			y: 13.65d
 		}
 		{
 			dependencies: [
@@ -918,6 +1491,7 @@
 			description: [
 				"{eternalcraft.q.peche.perle.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1252435641AA480B"
 			optional: true
 			rewards: [
@@ -941,8 +1515,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.perle.title}"
-			x: 24.25d
-			y: 5.225d
+			x: 4.22d
+			y: 17.25d
 		}
 		{
 			dependencies: [
@@ -975,7 +1549,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "18A673E5D935BC8C"
@@ -984,8 +1558,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peche.grand_pecheur.title}"
-			x: 27.45d
-			y: 2.025d
+			x: 9.695d
+			y: 15.45d
 		}
 	]
 	subtitle: [

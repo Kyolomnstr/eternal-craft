@@ -7,59 +7,580 @@
 	id: "688BB78FCF6FB46C"
 	images: [
 		{
-			height: 1.1d
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.5d
+			x: -12.24d
+			y: 5.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.5d
+			x: -12.24d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.5d
+			x: -12.24d
+			y: 11.6d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.49d
+			y: 5.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.49d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.49d
+			y: 11.6d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -5.99d
+			y: 5.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.99d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -5.99d
+			y: 11.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.stockage.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_stockage_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 4.144d
+			width: 7.172d
+			x: -14.354d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 9.075d
+			x: -12.277d
+			y: 4.75d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.297d
+			x: 0.858d
+			y: 5.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.297d
+			x: 0.858d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.297d
+			x: 0.858d
+			y: 11.6d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -4.79d
+			y: 5.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.79d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -4.79d
+			y: 11.6d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.507d
+			y: 5.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.507d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.507d
+			y: 11.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.stockage.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_stockage_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 7.7d
-			y: 4.144d
+			width: 9.297d
+			x: 0.408d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.375d
+			x: 0.821d
+			y: 6.6d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.39d
+			y: 5.8d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.783d
+			x: 13.098d
+			y: 5.8d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.783d
+			x: 13.098d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.783d
+			x: 13.098d
+			y: 11.6d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 7.707d
+			y: 5.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.707d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 7.707d
+			y: 11.6d
+		}
+		{
+			height: 11.6d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.49d
+			y: 5.8d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.49d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.49d
+			y: 11.6d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.stockage.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_stockage_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 15.25d
-			y: 4.144d
+			width: 8.783d
+			x: 12.648d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.575d
+			x: 12.986d
+			y: 5.894d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.107d
+			y: 5.8d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 18.66d
+			x: -9.16d
+			y: 17.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.66d
+			x: -9.16d
+			y: 13.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.66d
+			x: -9.16d
+			y: 21.0d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.49d
+			y: 17.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.49d
+			y: 13.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.49d
+			y: 21.0d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.17d
+			y: 17.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.17d
+			y: 13.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.17d
+			y: 21.0d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.stockage.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_stockage_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 11.519d
+			width: 13.6d
+			x: -11.14d
+			y: 14.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.65d
+			x: -9.7d
+			y: 17.8d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 12.3d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.12d
+			x: 9.93d
+			y: 17.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.12d
+			x: 9.93d
+			y: 13.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.12d
+			x: 9.93d
+			y: 21.0d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.37d
+			y: 17.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.37d
+			y: 13.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.37d
+			y: 21.0d
+		}
+		{
+			height: 8.0d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.49d
+			y: 17.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.49d
+			y: 13.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.49d
+			y: 21.0d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.stockage.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_stockage_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 10.3d
-			y: 11.519d
+			width: 12.059d
+			x: 7.95d
+			y: 14.2d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.4d
+			x: 8.4d
+			y: 17.8d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.77d
+			y: 17.0d
+		}
+		{
+			height: 34.54d
+			image: "eternalcraft:textures/quests/chapitres/decor_bibliotheque.png"
+			order: -5
+			rotation: 0.0d
+			width: 44.499d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_bibliotheque.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 3.552d
+			hover: [
+				"{eternalcraft.ch.stockage.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_stockage.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.465d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 2
@@ -67,9 +588,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_bibliotheque.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.stockage.sac.f}"
 				""
 				"{eternalcraft.q.stockage.sac.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.sac_fer.title}"
 			]
 			id: "12CF49A1D31B46D6"
 			rewards: [
@@ -79,11 +604,14 @@
 					xp: 25
 				}
 				{
-					id: "1DE641C7BF82FE2A"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 8
+					id: "4D75C88C0771D2C8"
+					item: "minecraft:iron_ingot"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1DF63AA8CE1782F1"
@@ -92,8 +620,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.sac.title}"
-			x: 0.0d
-			y: 4.144d
+			x: -16.815d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -123,8 +651,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.base_amelio.title}"
-			x: 1.6d
-			y: 2.025d
+			x: -16.815d
+			y: 8.3d
 		}
 		{
 			dependencies: [
@@ -154,8 +682,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.ramassage.title}"
-			x: 3.2d
-			y: 0.0d
+			x: -15.265d
+			y: 6.35d
 		}
 		{
 			dependencies: [
@@ -185,8 +713,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.aimant.title}"
-			x: 4.8d
-			y: 0.0d
+			x: -13.715d
+			y: 6.35d
 		}
 		{
 			dependencies: [
@@ -221,8 +749,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.refill.title}"
-			x: 3.2d
-			y: 1.35d
+			x: -15.265d
+			y: 7.65d
 		}
 		{
 			dependencies: [
@@ -252,8 +780,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.outils_sac.title}"
-			x: 3.2d
-			y: 2.7d
+			x: -15.265d
+			y: 8.95d
 		}
 		{
 			dependencies: [
@@ -262,6 +790,7 @@
 			description: [
 				"{eternalcraft.q.stockage.four_sac.f}"
 			]
+			hide_until_deps_complete: true
 			id: "185A98FFEC90F148"
 			optional: true
 			rewards: [
@@ -285,15 +814,21 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.four_sac.title}"
-			x: 3.2d
-			y: 4.05d
+			x: -15.265d
+			y: 10.25d
 		}
 		{
 			dependencies: [
 				"12CF49A1D31B46D6"
 			]
 			description: [
+				"{image:item:sophisticatedbackpacks:iron_backpack width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.sac_fer.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.iron_ingot}, 1 × {item.sophisticatedbackpacks.backpack}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.sac_or.title}"
 			]
 			id: "4D3CF1ABBF2974AB"
 			rewards: [
@@ -303,11 +838,14 @@
 					xp: 25
 				}
 				{
-					id: "1A8E65A9F42D7257"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 8
+					id: "1ACEE2BC3C2A7E86"
+					item: "minecraft:gold_ingot"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "140FF5DF2CE30165"
@@ -316,15 +854,21 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.sac_fer.title}"
-			x: 1.6d
-			y: 6.263d
+			x: -14.715d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"4D3CF1ABBF2974AB"
 			]
 			description: [
+				"{image:item:sophisticatedbackpacks:gold_backpack width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.sac_or.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.gold_ingot}, 1 × {item.sophisticatedbackpacks.iron_backpack}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.sac_diamant.title}"
 			]
 			id: "5F1B643368A43565"
 			rewards: [
@@ -340,7 +884,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1BE47AE2662AAA44"
@@ -349,15 +893,21 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.sac_or.title}"
-			x: 3.2d
-			y: 5.525d
+			x: -12.54d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"5F1B643368A43565"
 			]
 			description: [
+				"{image:item:sophisticatedbackpacks:diamond_backpack width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.sac_diamant.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.diamond}, 1 × {item.sophisticatedbackpacks.gold_backpack}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.sac_netherite.title}"
 			]
 			id: "17F4983C14D8CC34"
 			rewards: [
@@ -379,7 +929,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "109C1F9CAE024256"
@@ -388,16 +938,21 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.sac_diamant.title}"
-			x: 4.8d
-			y: 5.525d
+			x: -10.14d
+			y: 4.75d
 		}
 		{
 			dependencies: [
 				"17F4983C14D8CC34"
 			]
 			description: [
+				"{image:item:sophisticatedbackpacks:netherite_backpack width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.sac_netherite.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.coffre.title}"
 			]
+			hide_until_deps_complete: true
 			id: "1E36797C7546CE59"
 			optional: true
 			rewards: [
@@ -413,7 +968,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "2199A96B35032644"
@@ -422,8 +977,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.sac_netherite.title}"
-			x: 6.4d
-			y: 5.525d
+			x: -7.74d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -453,14 +1008,18 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.pile.title}"
-			x: 3.2d
-			y: 7.0d
+			x: -14.715d
+			y: 2.95d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_bibliotheque.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.stockage.coffre.f}"
 				""
 				"{eternalcraft.q.stockage.coffre.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.coffre_fer.title}"
 			]
 			id: "143836B3CF49EB02"
 			rewards: [
@@ -470,11 +1029,19 @@
 					xp: 25
 				}
 				{
-					id: "388A857BDB5AA38D"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 4
+					id: "1EECCBF108112B07"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "51BF083357826BD1"
+					item: "sophisticatedstorage:basic_to_copper_tier_upgrade"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1A720D83CA1381D6"
@@ -483,15 +1050,21 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.coffre.title}"
-			x: 9.15d
-			y: 4.144d
+			x: -2.367d
+			y: 6.6d
 		}
 		{
 			dependencies: [
 				"143836B3CF49EB02"
 			]
 			description: [
+				"{image:item:sophisticatedstorage:basic_to_iron_tier_upgrade width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.coffre_fer.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.iron_ingot}, 1 × {item.sophisticatedstorage.basic_to_copper_tier_upgrade}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.coffre_or.title}"
 			]
 			id: "119939D5E3616C90"
 			rewards: [
@@ -501,11 +1074,19 @@
 					xp: 25
 				}
 				{
-					id: "1C8035BC62C74001"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 8
+					id: "1FDBFA3CD55F59BC"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "13CE6AA3B347D0AC"
+					item: "minecraft:lever"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "12034765E75CD636"
@@ -514,8 +1095,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.coffre_fer.title}"
-			x: 10.75d
-			y: 2.731d
+			x: -0.267d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -545,8 +1126,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.tonneau.title}"
-			x: 10.75d
-			y: 4.206d
+			x: -2.367d
+			y: 8.4d
 		}
 		{
 			dependencies: [
@@ -576,15 +1157,21 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.tonneau_limite.title}"
-			x: 12.35d
-			y: 4.206d
+			x: -0.817d
+			y: 8.4d
 		}
 		{
 			dependencies: [
 				"119939D5E3616C90"
 			]
 			description: [
+				"{image:item:sophisticatedstorage:iron_to_gold_tier_upgrade width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.coffre_or.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.minecraft.gold_ingot}, 1 × {block.minecraft.lever}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.controleur_coffres.title}"
 			]
 			id: "118614A636514401"
 			rewards: [
@@ -599,6 +1186,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "10E57D0B9E24ABDF"
@@ -607,8 +1196,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.coffre_or.title}"
-			x: 12.35d
-			y: 2.731d
+			x: 1.833d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -638,8 +1227,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.ruban.title}"
-			x: 10.75d
-			y: 5.556d
+			x: -2.367d
+			y: 4.8d
 		}
 		{
 			dependencies: [
@@ -647,6 +1236,10 @@
 			]
 			description: [
 				"{eternalcraft.q.stockage.controleur_coffres.f}"
+				""
+				"&6{item.sophisticatedstorage.storage_link} :&r 1 × {item.sophisticatedstorage.controller}, 1 × {item.minecraft.ender_pearl} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.tiroirs.title}"
 			]
 			id: "1427051CD4EDD132"
 			rewards: [
@@ -662,7 +1255,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "14ACE1929755CE7D"
@@ -677,12 +1270,16 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.controleur_coffres.title}"
-			x: 13.95d
-			y: 2.731d
+			x: 4.008d
+			y: 6.6d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_bibliotheque.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.stockage.tiroirs.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.controleur.title}"
 			]
 			id: "1EAA91A14C16752B"
 			rewards: [
@@ -697,6 +1294,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -706,8 +1305,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.tiroirs.title}"
-			x: 16.7d
-			y: 4.144d
+			x: 10.698d
+			y: 5.894d
 		}
 		{
 			dependencies: [
@@ -737,15 +1336,19 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.compacteur.title}"
-			x: 18.3d
-			y: 1.069d
+			x: 10.698d
+			y: 4.094d
 		}
 		{
 			dependencies: [
 				"1EAA91A14C16752B"
 			]
 			description: [
+				"{image:item:storagedrawers:controller width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.controleur.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.rangement_parfait.title}"
 			]
 			id: "759E41067194CD2B"
 			rewards: [
@@ -761,7 +1364,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "14C531EFA38E0DE0"
@@ -770,8 +1373,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.controleur.title}"
-			x: 18.3d
-			y: 2.669d
+			x: 12.873d
+			y: 5.894d
 		}
 		{
 			dependencies: [
@@ -801,8 +1404,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.amelio_tiroir.title}"
-			x: 18.3d
-			y: 5.131d
+			x: 10.698d
+			y: 8.394d
 		}
 		{
 			dependencies: [
@@ -834,8 +1437,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.tiroir_diamant.title}"
-			x: 19.9d
-			y: 4.394d
+			x: 12.248d
+			y: 7.681d
 		}
 		{
 			dependencies: [
@@ -844,6 +1447,7 @@
 			description: [
 				"{eternalcraft.q.stockage.vide.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1F5A33D83CFE8B71"
 			optional: true
 			rewards: [
@@ -867,8 +1471,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.vide.title}"
-			x: 19.9d
-			y: 5.869d
+			x: 12.248d
+			y: 9.106d
 		}
 		{
 			dependencies: [
@@ -898,8 +1502,8 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.etagere.title}"
-			x: 18.3d
-			y: 7.219d
+			x: 12.198d
+			y: 4.094d
 		}
 		{
 			dependencies: [
@@ -909,6 +1513,8 @@
 			]
 			description: [
 				"{eternalcraft.q.stockage.rangement_parfait.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.x_sac.title}"
 			]
 			hide_dependency_lines: true
 			id: "1040303B4350D097"
@@ -929,9 +1535,19 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					id: "33A5B8BFF9E8A711"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "1571753AD1169E11"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1EF632330F5D640B"
@@ -940,12 +1556,18 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.rangement_parfait.title}"
-			x: 19.9d
-			y: 2.669d
+			x: 15.273d
+			y: 5.894d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_bibliotheque.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.stockage.x_sac.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.minecraft.golden_carrot}, 1 × {item.minecraft.golden_apple}, 1 × {item.sophisticatedbackpacks.upgrade_base}, 1 × {item.minecraft.glistering_melon_slice}, 1 × {item.minecraft.ender_pearl} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.x_sac_atelier.title}"
 			]
 			id: "51A3E5A8AC136989"
 			rewards: [
@@ -965,9 +1587,20 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					count: 2
+					id: "16F885E18E2DAAED"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "181C595430C5C262"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "5BCFC946A924C310"
@@ -976,477 +1609,167 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.x_sac.title}"
-			x: 0.0d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B46DC28998E27A8"
-			optional: true
-			rewards: [
-				{
-					id: "3178396FEDAD6BB5"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1FF7B5A8A16BCFFC"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11097C7004D29BF5"
-					item: "sophisticatedbackpacks:advanced_feeding_upgrade"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10E9960DCE644BC6"
-			optional: true
-			rewards: [
-				{
-					id: "113BCC46E111B062"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10694C3428BEEFC3"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1276C8D0CC1772BC"
-					item: "sophisticatedbackpacks:advanced_pickup_upgrade"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12412209218974FE"
-			optional: true
-			rewards: [
-				{
-					id: "113573D3A91EC171"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "174F6CF82BE9CB2B"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1298EDFE4D91BA76"
-					item: "sophisticatedbackpacks:advanced_magnet_upgrade"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AB3C9639399E192"
-			optional: true
-			rewards: [
-				{
-					id: "523EC6DD1F76EE11"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12589F2EB261EEA0"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FE9A9851542E22A"
-					item: "sophisticatedbackpacks:advanced_refill_upgrade"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "78E46C3C94F18CA1"
-			optional: true
-			rewards: [
-				{
-					id: "1938B76107AE2531"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13B85999502B4ACB"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "114B75D62994C739"
-					item: "sophisticatedbackpacks:filter_upgrade"
-					type: "item"
-				}
-			]
-			x: 5.8d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1261A0AE271DBB43"
-			optional: true
-			rewards: [
-				{
-					id: "79BC54B147B62FD6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "23B58A61F8C8A9AA"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18DB7B4798BB402E"
-					item: "sophisticatedbackpacks:advanced_filter_upgrade"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6BB3FA34469396BB"
-			optional: true
-			rewards: [
-				{
-					id: "1B50B151C3E71B96"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F11FECE63796737"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7AD00BC530E2269A"
-					item: "sophisticatedbackpacks:compacting_upgrade"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "195902E1F3607169"
-			optional: true
-			rewards: [
-				{
-					id: "5E25D582673852EE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10B006CBEF938B41"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "63ABAC2113377DD7"
-					item: "sophisticatedbackpacks:advanced_compacting_upgrade"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12B4F0FA64A019CA"
-			optional: true
-			rewards: [
-				{
-					id: "1BD1B101DD4FD511"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5ECBD4759718ACF9"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2200AA625F77E34B"
-					item: "sophisticatedbackpacks:void_upgrade"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "158D372A8FC52E42"
-			optional: true
-			rewards: [
-				{
-					id: "424E70A200805531"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6DDD574EA9E7B9A1"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1238C7AB2F69A6FE"
-					item: "sophisticatedbackpacks:advanced_void_upgrade"
-					type: "item"
-				}
-			]
-			x: 5.8d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11698FCBED5F525E"
-			optional: true
-			rewards: [
-				{
-					id: "19CEE0AED72321AF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "4B218799F559CFAC"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FD37DEA1522966E"
-					item: "sophisticatedbackpacks:deposit_upgrade"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 12.569d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7B41708DD492497A"
-			optional: true
-			rewards: [
-				{
-					id: "721DDC559A79B1C4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D7EE1EF3DAE1F27"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F3570988F0C5355"
-					item: "sophisticatedbackpacks:advanced_deposit_upgrade"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 12.569d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7D5916560082889B"
-			optional: true
-			rewards: [
-				{
-					id: "4C5DE60B16DE0DE1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "71DD2BD0D90DFBEC"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "65DE55A6FC63A352"
-					item: "sophisticatedbackpacks:advanced_restock_upgrade"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 12.569d
-		}
-		{
-			dependencies: [
-				"51A3E5A8AC136989"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13183A11FAED7957"
-			optional: true
-			rewards: [
-				{
-					id: "120F9B6138ECE229"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1630DB0C2A9B9F41"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2B2EC16DAE892566"
-					item: "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 12.569d
+			x: -12.025d
+			y: 17.8d
 		}
 		{
 			dependencies: [
 				"51A3E5A8AC136989"
 			]
 			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "1B46DC28998E27A8"
+			optional: true
+			rewards: [
+				{
+					id: "3178396FEDAD6BB5"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "1FF7B5A8A16BCFFC"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "1AB7B25BA11F72B5"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "11097C7004D29BF5"
+					item: "sophisticatedbackpacks:advanced_feeding_upgrade"
+					type: "item"
+				}
+				{
+					id: "1276C8D0CC1772BC"
+					item: "sophisticatedbackpacks:advanced_pickup_upgrade"
+					type: "item"
+				}
+				{
+					id: "1298EDFE4D91BA76"
+					item: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					type: "item"
+				}
+				{
+					id: "1FE9A9851542E22A"
+					item: "sophisticatedbackpacks:advanced_refill_upgrade"
+					type: "item"
+				}
+				{
+					id: "114B75D62994C739"
+					item: "sophisticatedbackpacks:filter_upgrade"
+					type: "item"
+				}
+				{
+					id: "18DB7B4798BB402E"
+					item: "sophisticatedbackpacks:advanced_filter_upgrade"
+					type: "item"
+				}
+				{
+					id: "7AD00BC530E2269A"
+					item: "sophisticatedbackpacks:compacting_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.collection.1B46DC28998E27A8}"
+			x: -12.025d
+			y: 19.6d
+		}
+		{
+			dependencies: [
+				"51A3E5A8AC136989"
+			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "195902E1F3607169"
+			optional: true
+			rewards: [
+				{
+					id: "5E25D582673852EE"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "10B006CBEF938B41"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "18FDE99BB5D99D17"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "63ABAC2113377DD7"
+					item: "sophisticatedbackpacks:advanced_compacting_upgrade"
+					type: "item"
+				}
+				{
+					id: "2200AA625F77E34B"
+					item: "sophisticatedbackpacks:void_upgrade"
+					type: "item"
+				}
+				{
+					id: "1238C7AB2F69A6FE"
+					item: "sophisticatedbackpacks:advanced_void_upgrade"
+					type: "item"
+				}
+				{
+					id: "1FD37DEA1522966E"
+					item: "sophisticatedbackpacks:deposit_upgrade"
+					type: "item"
+				}
+				{
+					id: "1F3570988F0C5355"
+					item: "sophisticatedbackpacks:advanced_deposit_upgrade"
+					type: "item"
+				}
+				{
+					id: "65DE55A6FC63A352"
+					item: "sophisticatedbackpacks:advanced_restock_upgrade"
+					type: "item"
+				}
+				{
+					id: "2B2EC16DAE892566"
+					item: "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.collection.195902E1F3607169}"
+			x: -10.745d
+			y: 19.6d
+		}
+		{
+			dependencies: [
+				"51A3E5A8AC136989"
+			]
+			description: [
+				"{image:item:sophisticatedbackpacks:crafting_upgrade width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.x_sac_atelier.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.minecraft.iron_ingot}, 1 × {block.minecraft.crafting_table}, 1 × {item.sophisticatedbackpacks.upgrade_base}, 1 × {block.minecraft.chest} {eternalcraft.txt.c087201dda}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.x_sac_extreme.title}"
 			]
 			id: "135638081A3F1649"
 			rewards: [
@@ -1466,9 +1789,14 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					id: "758713C799B2DBA5"
+					item: "sophisticatedbackpacks:upgrade_base"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "17115EA50DD699D5"
@@ -1477,444 +1805,162 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.x_sac_atelier.title}"
-			x: 1.6d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "128AA361724112C6"
-			optional: true
-			rewards: [
-				{
-					id: "1A655FEC5EE3E47B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E985D316FD9377"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "31F52505A82FE997"
-					item: "sophisticatedbackpacks:stonecutter_upgrade"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "130AF6BB3A240425"
-			optional: true
-			rewards: [
-				{
-					id: "120255227AA551A7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12CBD9AB4F9BF636"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "48D38A90E36DF2C3"
-					item: "sophisticatedbackpacks:smoking_upgrade"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "173EADEBAA425A6B"
-			optional: true
-			rewards: [
-				{
-					id: "15210F4FA04C912E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1948468008E201EB"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "128BCC69C3A9D3D7"
-					item: "sophisticatedbackpacks:blasting_upgrade"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11F39CAB6E217C20"
-			optional: true
-			rewards: [
-				{
-					id: "18354D30602FE2DE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "28ECC04FE7FC57B3"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3E90A1412C30798A"
-					item: "sophisticatedbackpacks:auto_smelting_upgrade"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17169EC85F30CDDC"
-			optional: true
-			rewards: [
-				{
-					id: "707738EA77981F76"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D85E0C3FDF275A4"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "785CDE4A84758C9D"
-					item: "sophisticatedbackpacks:auto_smoking_upgrade"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D57FB5630E4CA20"
-			optional: true
-			rewards: [
-				{
-					id: "1BA6C96E21C1373C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "79C144EA67A2C83D"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CDE9B4DB0D57586"
-					item: "sophisticatedbackpacks:auto_blasting_upgrade"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ECBD32E95F288B7"
-			optional: true
-			rewards: [
-				{
-					id: "13CA97CE0551968D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16816234FCB54098"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19EC533C73C36247"
-					item: "sophisticatedbackpacks:anvil_upgrade"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EA082DFCB804BF5"
-			optional: true
-			rewards: [
-				{
-					id: "18540F44190C6CE7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5450E34C9ACEB8BE"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "679F1EA4AE829BA8"
-					item: "sophisticatedbackpacks:smithing_upgrade"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "554CAB888E6482C3"
-			optional: true
-			rewards: [
-				{
-					id: "13B2C62021A5ECCB"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5BB60CB611FBB314"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19600E559A75E77D"
-					item: "sophisticatedbackpacks:alchemy_upgrade"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16E414BE80297BF0"
-			optional: true
-			rewards: [
-				{
-					id: "1FC424B789D02D9D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7255C0F6A7AC9D5D"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13ABBB3AEEB4AD8D"
-					item: "sophisticatedbackpacks:advanced_alchemy_upgrade"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7D4874FB4F607ECD"
-			optional: true
-			rewards: [
-				{
-					id: "7DD5F97B41201371"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A1C52363C182A18"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "31C6658DE23FCA50"
-					item: "sophisticatedbackpacks:jukebox_upgrade"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 16.369d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7402B1D4BF10BD77"
-			optional: true
-			rewards: [
-				{
-					id: "1E1A817A0DAC158D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2E6DC99C72B6A072"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1222D0802C3B191B"
-					item: "sophisticatedbackpacks:advanced_jukebox_upgrade"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 16.369d
-		}
-		{
-			dependencies: [
-				"135638081A3F1649"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10F5CCB539043E7F"
-			optional: true
-			rewards: [
-				{
-					id: "513FC7C9F6D4E9F0"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6A31747FC449943E"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1234888A601F29D4"
-					item: "sophisticatedbackpacks:sleeping_upgrade"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 16.369d
+			x: -9.775d
+			y: 17.8d
 		}
 		{
 			dependencies: [
 				"135638081A3F1649"
 			]
 			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "128AA361724112C6"
+			optional: true
+			rewards: [
+				{
+					id: "1A655FEC5EE3E47B"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "12E985D316FD9377"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "13BCE788D9C88137"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "31F52505A82FE997"
+					item: "sophisticatedbackpacks:stonecutter_upgrade"
+					type: "item"
+				}
+				{
+					id: "48D38A90E36DF2C3"
+					item: "sophisticatedbackpacks:smoking_upgrade"
+					type: "item"
+				}
+				{
+					id: "128BCC69C3A9D3D7"
+					item: "sophisticatedbackpacks:blasting_upgrade"
+					type: "item"
+				}
+				{
+					id: "3E90A1412C30798A"
+					item: "sophisticatedbackpacks:auto_smelting_upgrade"
+					type: "item"
+				}
+				{
+					id: "785CDE4A84758C9D"
+					item: "sophisticatedbackpacks:auto_smoking_upgrade"
+					type: "item"
+				}
+				{
+					id: "1CDE9B4DB0D57586"
+					item: "sophisticatedbackpacks:auto_blasting_upgrade"
+					type: "item"
+				}
+				{
+					id: "19EC533C73C36247"
+					item: "sophisticatedbackpacks:anvil_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.collection.128AA361724112C6}"
+			x: -9.775d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"135638081A3F1649"
+			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "1EA082DFCB804BF5"
+			optional: true
+			rewards: [
+				{
+					id: "18540F44190C6CE7"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "5450E34C9ACEB8BE"
+					table_id: 4833822449178303800L
+					type: "random"
+				}
+				{
+					id: "46FE8C4F49B01A75"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [
+				{
+					id: "679F1EA4AE829BA8"
+					item: "sophisticatedbackpacks:smithing_upgrade"
+					type: "item"
+				}
+				{
+					id: "19600E559A75E77D"
+					item: "sophisticatedbackpacks:alchemy_upgrade"
+					type: "item"
+				}
+				{
+					id: "13ABBB3AEEB4AD8D"
+					item: "sophisticatedbackpacks:advanced_alchemy_upgrade"
+					type: "item"
+				}
+				{
+					id: "31C6658DE23FCA50"
+					item: "sophisticatedbackpacks:jukebox_upgrade"
+					type: "item"
+				}
+				{
+					id: "1222D0802C3B191B"
+					item: "sophisticatedbackpacks:advanced_jukebox_upgrade"
+					type: "item"
+				}
+				{
+					id: "1234888A601F29D4"
+					item: "sophisticatedbackpacks:sleeping_upgrade"
+					type: "item"
+				}
+			]
+			title: "{eternalcraft.q.stockage.collection.1EA082DFCB804BF5}"
+			x: -8.495d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"135638081A3F1649"
+			]
+			description: [
+				"{image:item:sophisticatedbackpacks:stack_upgrade_starter_tier width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.x_sac_extreme.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {block.minecraft.copper_block}, 1 × {item.sophisticatedbackpacks.upgrade_base}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.x_tiroirs.title}"
 			]
 			id: "676404C8657061FC"
 			rewards: [
@@ -1934,9 +1980,21 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					count: 6
+					id: "6491C5481BD24648"
+					item: "minecraft:stick"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "16D9C1C95A857224"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "16D4EC5BD2E5A03D"
@@ -1945,474 +2003,164 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.x_sac_extreme.title}"
-			x: 3.2d
-			y: 19.119d
+			x: -7.375d
+			y: 17.8d
 		}
 		{
 			dependencies: [
 				"676404C8657061FC"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3164A55BE8A72DF8"
 			optional: true
 			rewards: [
 				{
 					id: "11137239A25C05F5"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "111740DFB28387A3"
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "15C4E82B436D6F85"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "41780D30689BA424"
 					item: "sophisticatedbackpacks:stack_upgrade_tier_2"
 					type: "item"
 				}
-			]
-			x: 4.8d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E2EA7F3077A7F06"
-			optional: true
-			rewards: [
-				{
-					id: "1AD2254D00480099"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16B134FB9A65457C"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "69672B00777162D6"
 					item: "sophisticatedbackpacks:stack_upgrade_tier_3"
 					type: "item"
 				}
-			]
-			x: 5.85d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F9D276AE19BBA01"
-			optional: true
-			rewards: [
-				{
-					id: "5CF5493F37393F30"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "121896557407BE77"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6F4B8A96A69DBD75"
 					item: "sophisticatedbackpacks:stack_upgrade_tier_4"
 					type: "item"
 				}
-			]
-			x: 6.9d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1399F0F556D20A63"
-			optional: true
-			rewards: [
-				{
-					id: "7AE8840634774CDE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E794E8F510D2CA5"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A50C01E1D23E40B"
 					item: "sophisticatedbackpacks:stack_upgrade_omega_tier"
 					type: "item"
 				}
-			]
-			x: 7.95d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1EF8259050B0DC5D"
-			optional: true
-			rewards: [
-				{
-					id: "180EED16C454BACF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2AAC337E22457713"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1856D5A35F0A4CC4"
 					item: "sophisticatedbackpacks:inception_upgrade"
 					type: "item"
 				}
-			]
-			x: 9.0d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "621E22B75453F423"
-			optional: true
-			rewards: [
-				{
-					id: "398350F2944A1DD7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A28445DB548AFCA"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E91477134E62E25"
 					item: "sophisticatedbackpacks:everlasting_upgrade"
 					type: "item"
 				}
-			]
-			x: 4.8d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2746E29FDF5577DB"
-			optional: true
-			rewards: [
-				{
-					id: "14E24A73EAAFB95B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E175A551658956E"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "187F5AED1592A57D"
 					item: "sophisticatedbackpacks:tank_upgrade"
 					type: "item"
 				}
 			]
-			x: 5.85d
-			y: 19.119d
+			title: "{eternalcraft.q.stockage.collection.3164A55BE8A72DF8}"
+			x: -7.375d
+			y: 19.6d
 		}
 		{
 			dependencies: [
 				"676404C8657061FC"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "49E12D3524F05C71"
 			optional: true
 			rewards: [
 				{
 					id: "16E1DB069E526B4E"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "3536A1B155DFF442"
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "7B111398A5D26353"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1F75FC700209AFA3"
 					item: "sophisticatedbackpacks:battery_upgrade"
 					type: "item"
 				}
-			]
-			x: 6.9d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5549630ACCE8E410"
-			optional: true
-			rewards: [
-				{
-					id: "7A04F7B2203F0F1F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "148123AAC63D61ED"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A8A9164152EC8DD"
 					item: "sophisticatedbackpacks:pump_upgrade"
 					type: "item"
 				}
-			]
-			x: 7.95d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2F472FF363F4CDDC"
-			optional: true
-			rewards: [
-				{
-					id: "23E6FC7E75F428A4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C597272942B9D39"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1DB21BDE299F6460"
 					item: "sophisticatedbackpacks:advanced_pump_upgrade"
 					type: "item"
 				}
-			]
-			x: 9.0d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17B6FD145CF542E2"
-			optional: true
-			rewards: [
-				{
-					id: "1B8730A9F7656808"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "6ABB742B17F3C7A6"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1B8B650E90BBBABD"
 					item: "sophisticatedbackpacks:xp_pump_upgrade"
 					type: "item"
 				}
-			]
-			x: 4.8d
-			y: 20.169d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2EA49203046C0BD9"
-			optional: true
-			rewards: [
-				{
-					id: "1FE66094CE3E6063"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "190AFCDEFA77DD06"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2FBE79E3988A729C"
 					item: "sophisticatedbackpacks:mob_catcher_upgrade"
 					type: "item"
 				}
-			]
-			x: 5.85d
-			y: 20.169d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1438D477560B4E23"
-			optional: true
-			rewards: [
-				{
-					id: "794F5E93DC4C6C82"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E38F9D8325B553C"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1E5EEEA140FBFA98"
 					item: "sophisticatedbackpacks:advanced_mob_catcher_upgrade"
 					type: "item"
 				}
-			]
-			x: 6.9d
-			y: 20.169d
-		}
-		{
-			dependencies: [
-				"676404C8657061FC"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6DAE1105B6130760"
-			optional: true
-			rewards: [
-				{
-					id: "4244CB9BE3B03A9D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3BF8C67B31317BE7"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "13AD6E7C04DCD732"
 					item: "sophisticatedbackpacks:copper_backpack"
 					type: "item"
 				}
 			]
-			x: 7.95d
-			y: 20.169d
+			title: "{eternalcraft.q.stockage.collection.49E12D3524F05C71}"
+			x: -6.095d
+			y: 19.6d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_bibliotheque.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.stockage.x_tiroirs.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 6 × {item.minecraft.stick}, 2 × {item.minecraft.copper_ingot}, 1 × {item.storagedrawers.upgrade_template}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.stockage.x_coffres.title}"
 			]
 			id: "12DD10BB568E51F2"
 			rewards: [
@@ -2432,9 +2180,20 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					count: 5
+					id: "1508584FF74CAFB8"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "10CF2C6AA92192EC"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "17D94234A3ACC81D"
@@ -2443,536 +2202,164 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.x_tiroirs.title}"
-			x: 11.75d
-			y: 11.519d
+			x: 7.2d
+			y: 17.8d
 		}
 		{
 			dependencies: [
 				"12DD10BB568E51F2"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "4BB95D5FE15CF397"
 			optional: true
 			rewards: [
 				{
 					id: "1FE1267747F4A4B4"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "35584F33F33A9D59"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					id: "4561E821A475D941"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1F9327ABFFBC8E81"
 					item: "storagedrawers:gold_storage_upgrade"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18DB01F05F417B34"
-			optional: true
-			rewards: [
-				{
-					id: "1C98CA9059BA71DE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A28B5A232E70257"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "13330AE41EB7EFF0"
 					item: "storagedrawers:obsidian_storage_upgrade"
 					type: "item"
 				}
-			]
-			x: 14.4d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C4914FDC1E93602"
-			optional: true
-			rewards: [
-				{
-					id: "1B3744BCC67204A4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3B514C8664946F6C"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3FFC0C2CE91CC44A"
 					item: "storagedrawers:emerald_storage_upgrade"
 					type: "item"
 				}
-			]
-			x: 15.45d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16D0C9A66A9CF9EE"
-			optional: true
-			rewards: [
-				{
-					id: "175928CB660BB60A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2C16882AE25FF888"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "59A9C9D002C65B9A"
 					item: "storagedrawers:netherite_storage_upgrade"
 					type: "item"
 				}
-			]
-			x: 16.5d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5BA5F29E1528CA11"
-			optional: true
-			rewards: [
-				{
-					id: "1E3E67633EBDB5E8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7409C08BF2D3BF2F"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "683CC1761A5D2613"
 					item: "storagedrawers:one_stack_upgrade"
 					type: "item"
 				}
-			]
-			x: 17.55d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "176D2B2E95377B26"
-			optional: true
-			rewards: [
-				{
-					id: "2B6E61F3452410CA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3871CC6A635095FB"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7ACF5CE9DF9FDDCF"
 					item: "storagedrawers:conversion_upgrade"
 					type: "item"
 				}
-			]
-			x: 18.6d
-			y: 10.469d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DBE1DB1E572BF05"
-			optional: true
-			rewards: [
-				{
-					id: "1ADDFCB7078E6357"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "120C60EBCF069466"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A2A51CE34824204"
 					item: "storagedrawers:redstone_upgrade"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D4B4953CA69661D"
-			optional: true
-			rewards: [
-				{
-					id: "10D6559FF9EF49D9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "52DB79EDE2909015"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "5A84A55688ED0FE7"
 					item: "storagedrawers:illumination_upgrade"
 					type: "item"
 				}
 			]
-			x: 14.4d
-			y: 11.519d
+			title: "{eternalcraft.q.stockage.collection.4BB95D5FE15CF397}"
+			x: 7.2d
+			y: 16.0d
 		}
 		{
 			dependencies: [
 				"12DD10BB568E51F2"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1EC541C7EB3CD325"
 			optional: true
 			rewards: [
 				{
 					id: "7D2AEA097DD671AF"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "14DAA0BE5ADA9133"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					id: "1E6A9C3647FA4039"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1F6E116D32822259"
 					item: "storagedrawers:fill_level_upgrade"
 					type: "item"
 				}
-			]
-			x: 15.45d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "170FC29E3E7E13D1"
-			optional: true
-			rewards: [
-				{
-					id: "12B3004EAAC5F5C9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "62CC5B8315B3A392"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1EEA27D9F54D6F81"
 					item: "storagedrawers:balance_fill_upgrade"
 					type: "item"
 				}
-			]
-			x: 16.5d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7059ED5543DCC6A5"
-			optional: true
-			rewards: [
-				{
-					id: "154FDD81CB9694FD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D2935444E1569A7"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "110EBA03D3FD1A1D"
 					item: "storagedrawers:portability_upgrade"
 					type: "item"
 				}
-			]
-			x: 17.55d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "147419BD01E44604"
-			optional: true
-			rewards: [
-				{
-					id: "108E076A30CC16C8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "36C52A35FF7B15C2"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "190FFAEE0ECB5AA3"
 					item: "storagedrawers:remote_upgrade"
 					type: "item"
 				}
-			]
-			x: 18.6d
-			y: 11.519d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1342981EE7E9468B"
-			optional: true
-			rewards: [
-				{
-					id: "660FFD0EC652E8BD"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C1DA4B3D00AF75B"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "32F36DDADAB695EF"
 					item: "storagedrawers:hopper_upgrade"
 					type: "item"
 				}
-			]
-			x: 13.35d
-			y: 12.569d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1210AAEB94BE59CC"
-			optional: true
-			rewards: [
-				{
-					id: "63D833D223B8AF0C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7C6BCE2E6B9199FA"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "501A808A66A4BD7A"
 					item: "storagedrawers:magnet_upgrade"
 					type: "item"
 				}
-			]
-			x: 14.4d
-			y: 12.569d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1850623C197E029A"
-			optional: true
-			rewards: [
-				{
-					id: "147CDD4734AD53D9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "141456BFF699583C"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1913073B0D5F407E"
 					item: "storagedrawers:pull_upgrade"
 					type: "item"
 				}
-			]
-			x: 15.45d
-			y: 12.569d
-		}
-		{
-			dependencies: [
-				"12DD10BB568E51F2"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3FEDAA92EC3701D3"
-			optional: true
-			rewards: [
-				{
-					id: "15566A4902465994"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1052C9CE145DFA99"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "4C92FCDC085624F7"
 					item: "storagedrawers:push_upgrade"
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: 12.569d
+			title: "{eternalcraft.q.stockage.collection.1EC541C7EB3CD325}"
+			x: 8.48d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -3008,246 +2395,92 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.x_cles.title}"
-			x: 13.35d
-			y: 14.794d
+			x: 7.2d
+			y: 19.6d
 		}
 		{
 			dependencies: [
 				"570547CD091F11F9"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14801693D594806E"
 			optional: true
 			rewards: [
 				{
 					id: "13953E851405A55B"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "11BF29380BC6EFA8"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					id: "1D00698F69176ABD"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1CCA2F80D152952A"
 					item: "storagedrawers:quantify_key"
 					type: "item"
 				}
-			]
-			x: 14.95d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"570547CD091F11F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1737A03376C3D75E"
-			optional: true
-			rewards: [
-				{
-					id: "130A533B7F4C3C30"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16A89BD26113569A"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A89BBB9B51D1F09"
 					item: "storagedrawers:shroud_key"
 					type: "item"
 				}
-			]
-			x: 16.0d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"570547CD091F11F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BA3E25A5F1ED0C7"
-			optional: true
-			rewards: [
-				{
-					id: "2C9D7FB448D02063"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18C4870B18A6EAC5"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "282E7766A7BDB661"
 					item: "storagedrawers:personal_key"
 					type: "item"
 				}
-			]
-			x: 17.05d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"570547CD091F11F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5DB52A48E4E1DDC3"
-			optional: true
-			rewards: [
-				{
-					id: "1F56006B93E7528D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1BD919CF316C7E29"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "18FC902E61BDFA5D"
 					item: "storagedrawers:priority_key"
 					type: "item"
 				}
-			]
-			x: 18.1d
-			y: 14.269d
-		}
-		{
-			dependencies: [
-				"570547CD091F11F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6E64254B6B251A03"
-			optional: true
-			rewards: [
-				{
-					id: "1D00884F1B1B1E83"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2AF5252E4D80375C"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1014F26FA405BE6A"
 					item: "storagedrawers:suspend_key"
 					type: "item"
 				}
-			]
-			x: 14.95d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"570547CD091F11F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "156E44A0C573BA05"
-			optional: true
-			rewards: [
-				{
-					id: "52EF00E1885F2EBE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "10CB78FF36B43F00"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1D95B55FE96E38AA"
 					item: "storagedrawers:connection_key"
 					type: "item"
 				}
-			]
-			x: 16.0d
-			y: 15.319d
-		}
-		{
-			dependencies: [
-				"570547CD091F11F9"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A66641717822563"
-			optional: true
-			rewards: [
-				{
-					id: "18EBC3EF0964EBDC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "169BC6AE072C5F5F"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "79193E2F8239D9E0"
 					item: "storagedrawers:drawer_puller"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 15.319d
+			title: "{eternalcraft.q.stockage.collection.14801693D594806E}"
+			x: 8.65d
+			y: 19.6d
 		}
 		{
 			dependencies: [
 				"12DD10BB568E51F2"
 			]
 			description: [
+				"{image:item:sophisticatedstorage:pickup_upgrade width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.stockage.x_coffres.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 5 × {block.minecraft.oak_planks} {eternalcraft.txt.c087201dda}, 1 × {item.sophisticatedbackpacks.pickup_upgrade}"
 			]
 			id: "1626525C0333DEBD"
 			rewards: [
@@ -3269,7 +2502,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "162D45EFBCBB912D"
@@ -3278,734 +2511,232 @@
 				}
 			]
 			title: "{eternalcraft.q.stockage.x_coffres.title}"
-			x: 13.35d
-			y: 18.594d
+			x: 9.6d
+			y: 17.8d
 		}
 		{
 			dependencies: [
 				"1626525C0333DEBD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1E931B95A77018B9"
 			optional: true
 			rewards: [
 				{
 					id: "1BDF59C03BB20FDF"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "4941A525DBE33BE6"
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "12A238A90DAE91CF"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1BE04D5D69CC5FD2"
 					item: "sophisticatedstorage:magnet_upgrade"
 					type: "item"
 				}
-			]
-			x: 14.95d
-			y: 17.019d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "158623A09B995F08"
-			optional: true
-			rewards: [
-				{
-					id: "1162E15A779A0EA9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "24CFF85B83725A2D"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F8A82EBBD2DB619"
 					item: "sophisticatedstorage:filter_upgrade"
 					type: "item"
 				}
-			]
-			x: 16.0d
-			y: 17.019d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "394167A8CE3D5CDF"
-			optional: true
-			rewards: [
-				{
-					id: "434143D6F6C67531"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "23313473DA131625"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "18516DE5228DDF90"
 					item: "sophisticatedstorage:feeding_upgrade"
 					type: "item"
 				}
-			]
-			x: 17.05d
-			y: 17.019d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B825A82AC2E6C88"
-			optional: true
-			rewards: [
-				{
-					id: "561F1ABB15319050"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2AAEE08987105FE4"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2BBC92510022D7CF"
 					item: "sophisticatedstorage:compacting_upgrade"
 					type: "item"
 				}
-			]
-			x: 18.1d
-			y: 17.019d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "175150F09997D264"
-			optional: true
-			rewards: [
-				{
-					id: "1383D17E05071FFF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "140B15500F95D0B3"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "11A3455E2F8224B2"
 					item: "sophisticatedstorage:void_upgrade"
 					type: "item"
 				}
-			]
-			x: 19.15d
-			y: 17.019d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "64D46E4AABEC19F4"
-			optional: true
-			rewards: [
-				{
-					id: "1C2D3587ABC0FFC4"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "19A69F239585EFE9"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "186FD4286D864B84"
 					item: "sophisticatedstorage:smelting_upgrade"
 					type: "item"
 				}
-			]
-			x: 20.2d
-			y: 17.019d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1014058B7D2D175F"
-			optional: true
-			rewards: [
-				{
-					id: "1A689D1D080D1429"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18C7C718557B8186"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "10A2B089821721F7"
 					item: "sophisticatedstorage:smoking_upgrade"
 					type: "item"
 				}
-			]
-			x: 14.95d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A0F3157E720C6B6"
-			optional: true
-			rewards: [
-				{
-					id: "599060AA4190E897"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12A999CB6FDED15B"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16A70183097D62A8"
 					item: "sophisticatedstorage:blasting_upgrade"
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 18.069d
+			title: "{eternalcraft.q.stockage.collection.1E931B95A77018B9}"
+			x: 10.3d
+			y: 19.6d
 		}
 		{
 			dependencies: [
 				"1626525C0333DEBD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12F46BBAFACB8979"
 			optional: true
 			rewards: [
 				{
 					id: "576AA578155564F8"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "324364DACBD9A092"
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "74D69FEB543E2B15"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "1F40B9C461C17E59"
 					item: "sophisticatedstorage:crafting_upgrade"
 					type: "item"
 				}
-			]
-			x: 17.05d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17DE6F8031B95743"
-			optional: true
-			rewards: [
-				{
-					id: "12E7A0C0B874F1E5"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1A2CC7BA1EC6A6B4"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6C2AD703837297BA"
 					item: "sophisticatedstorage:stonecutter_upgrade"
 					type: "item"
 				}
-			]
-			x: 18.1d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "139604306E4430BB"
-			optional: true
-			rewards: [
-				{
-					id: "1F3CEE10CB504EDF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "149B2940DB8F16B6"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "14BC5250E3D85F15"
 					item: "sophisticatedstorage:compression_upgrade"
 					type: "item"
 				}
-			]
-			x: 19.15d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1714EE2DD55A055F"
-			optional: true
-			rewards: [
-				{
-					id: "1E46D4A40C718FD1"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C8A8DC85D9CE7E6"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1AF37660EEA2456F"
 					item: "sophisticatedstorage:hopper_upgrade"
 					type: "item"
 				}
-			]
-			x: 20.2d
-			y: 18.069d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "197ECCD605644F21"
-			optional: true
-			rewards: [
-				{
-					id: "66A0C4012566C677"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "140D777E27F806EF"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "19739C572BE3DFFD"
 					item: "sophisticatedstorage:alchemy_upgrade"
 					type: "item"
 				}
-			]
-			x: 14.95d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19F2E501D480A9BE"
-			optional: true
-			rewards: [
-				{
-					id: "14664DAA41E1FC6D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "541CE9CCE1047D19"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1443886FA9D04C66"
 					item: "sophisticatedstorage:jukebox_upgrade"
 					type: "item"
 				}
-			]
-			x: 16.0d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6087A0F061B369F9"
-			optional: true
-			rewards: [
-				{
-					id: "5A7FD6C64F1745A9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C0F0D4E1C0DC018"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "11FBA0C2FAA7D030"
 					item: "sophisticatedstorage:stack_upgrade_tier_1"
 					type: "item"
 				}
 			]
-			x: 17.05d
-			y: 19.119d
+			title: "{eternalcraft.q.stockage.collection.12F46BBAFACB8979}"
+			x: 11.58d
+			y: 19.6d
 		}
 		{
 			dependencies: [
 				"1626525C0333DEBD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "18C46AF6FB0EBAE3"
 			optional: true
 			rewards: [
 				{
 					id: "5707171E50087716"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					id: "51D2D5BCE6DB4FD9"
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					id: "1B70EC5BD041F575"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "56D48B2D57F500E4"
 					item: "sophisticatedstorage:stack_upgrade_tier_2"
 					type: "item"
 				}
-			]
-			x: 18.1d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1095B36979F9B799"
-			optional: true
-			rewards: [
-				{
-					id: "45ED3EEF89B1768A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C6FC7C5A8065470"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "6C08CCEFE990E354"
 					item: "sophisticatedstorage:stack_upgrade_tier_3"
 					type: "item"
 				}
-			]
-			x: 19.15d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15FF74670F6ABA6C"
-			optional: true
-			rewards: [
-				{
-					id: "15A4CE31FD5875B9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1681CC1662175F0E"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "15F154C70C0C5D74"
 					item: "sophisticatedstorage:stack_upgrade_tier_4"
 					type: "item"
 				}
-			]
-			x: 20.2d
-			y: 19.119d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7FE36BBD61A569FE"
-			optional: true
-			rewards: [
-				{
-					id: "110C1B0F9F413AD3"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "16C321A2D7270D63"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "115B9495277FE709"
 					item: "sophisticatedstorage:stack_upgrade_tier_5"
 					type: "item"
 				}
-			]
-			x: 14.95d
-			y: 20.169d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CC29A2639866F5E"
-			optional: true
-			rewards: [
-				{
-					id: "49C3ABD6D1C9C281"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7945767CE6284504"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1D86048C9F0D29C7"
 					item: "sophisticatedstorage:stack_upgrade_omega_tier"
 					type: "item"
 				}
-			]
-			x: 16.0d
-			y: 20.169d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17BE4D6BC2CEFF53"
-			optional: true
-			rewards: [
-				{
-					id: "10FF8D8E57AFF182"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "174650E72EDE52A8"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "13AED1F8243A0B8D"
 					item: "sophisticatedstorage:storage_tool"
 					type: "item"
 				}
-			]
-			x: 17.05d
-			y: 20.169d
-		}
-		{
-			dependencies: [
-				"1626525C0333DEBD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1606B5FE47ECF092"
-			optional: true
-			rewards: [
-				{
-					id: "6B91FCE226A00D09"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "62EA19934D1DBA5A"
-					table_id: 1410957008786808058L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "62D1B534615A103B"
 					item: "sophisticatedstorage:paintbrush"
 					type: "item"
 				}
 			]
-			x: 18.1d
-			y: 20.169d
+			title: "{eternalcraft.q.stockage.collection.18C46AF6FB0EBAE3}"
+			x: 12.86d
+			y: 19.6d
 		}
 	]
 	subtitle: [

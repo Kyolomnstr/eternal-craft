@@ -7,59 +7,571 @@
 	id: "164F614F36047AE4"
 	images: [
 		{
-			height: 1.1d
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.428d
+			x: -13.12d
+			y: 4.713d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.428d
+			x: -13.12d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.428d
+			x: -13.12d
+			y: 9.425d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.334d
+			y: 4.713d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.334d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.334d
+			y: 9.425d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -8.906d
+			y: 4.713d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -8.906d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -8.906d
+			y: 9.425d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_undergarden_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 3.138d
+			width: 6.428d
+			x: -13.57d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.2d
+			x: -13.12d
+			y: 5.512d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.95d
+			x: -1.231d
+			y: 4.713d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.95d
+			x: -1.231d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.95d
+			x: -1.231d
+			y: 9.425d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -7.706d
+			y: 4.713d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.706d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.706d
+			y: 9.425d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 5.244d
+			y: 4.713d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.244d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.244d
+			y: 9.425d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_undergarden_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 3.138d
+			width: 9.137d
+			x: -2.587d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 9.375d
+			x: -1.343d
+			y: 4.875d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -8.306d
+			y: 4.713d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.89d
+			x: 11.889d
+			y: 4.713d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.89d
+			x: 11.889d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.89d
+			x: 11.889d
+			y: 9.425d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.444d
+			y: 4.713d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.444d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.444d
+			y: 9.425d
+		}
+		{
+			height: 9.425d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.334d
+			y: 4.713d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.334d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.334d
+			y: 9.425d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_undergarden_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 15.25d
-			y: 3.138d
+			width: 8.89d
+			x: 11.439d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.375d
+			x: 11.851d
+			y: 5.512d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.844d
+			y: 4.713d
+		}
+		{
+			height: 10.26d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.778d
+			x: -9.445d
+			y: 15.955d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.778d
+			x: -9.445d
+			y: 10.825d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.778d
+			x: -9.445d
+			y: 21.085d
+		}
+		{
+			height: 10.26d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.334d
+			y: 15.955d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.334d
+			y: 10.825d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.334d
+			y: 21.085d
+		}
+		{
+			height: 10.26d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -1.556d
+			y: 15.955d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.556d
+			y: 10.825d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.556d
+			y: 21.085d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_undergarden_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 11.153d
+			width: 10.076d
+			x: -11.746d
+			y: 12.025d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.25d
+			x: -10.85d
+			y: 16.755d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 10.125d
+		}
+		{
+			height: 10.26d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 17.69d
+			x: 8.489d
+			y: 15.955d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.69d
+			x: 8.489d
+			y: 10.825d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 17.69d
+			x: 8.489d
+			y: 21.085d
+		}
+		{
+			height: 10.26d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.356d
+			y: 15.955d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.356d
+			y: 10.825d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.356d
+			y: 21.085d
+		}
+		{
+			height: 10.26d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.334d
+			y: 15.955d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.334d
+			y: 10.825d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.334d
+			y: 21.085d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.undergarden.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_undergarden_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 8.7d
-			y: 11.153d
+			width: 11.989d
+			x: 6.188d
+			y: 12.025d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.956d
+			y: 15.955d
+		}
+		{
+			height: 34.634d
+			image: "eternalcraft:textures/quests/chapitres/decor_grotte.png"
+			order: -5
+			rotation: 0.0d
+			width: 42.048d
+			x: 0.0d
+			y: 7.043d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_grotte.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 3.552d
+			hover: [
+				"{eternalcraft.ch.undergarden.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_undergarden.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.658d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 5
@@ -67,9 +579,15 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_grotte.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.undergarden.catalyseur.f}"
 				""
 				"{eternalcraft.q.undergarden.catalyseur.i}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.minecraft.gold_ingot}, 4 × {item.minecraft.iron_ingot}, 1 × {item.minecraft.diamond}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.baies.title}"
 			]
 			id: "53CEC90CE232FF5E"
 			rewards: [
@@ -84,6 +602,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "378618BB1AB300FD"
@@ -92,8 +612,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.catalyseur.title}"
-			x: 0.0d
-			y: 3.138d
+			x: -15.22d
+			y: 5.512d
 		}
 		{
 			dependencies: [
@@ -124,8 +644,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.pierre_profonde.title}"
-			x: 1.6d
-			y: 1.788d
+			x: -15.22d
+			y: 3.712d
 		}
 		{
 			dependencies: [
@@ -165,15 +685,19 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.champignons.title}"
-			x: 1.6d
-			y: 3.138d
+			x: -15.22d
+			y: 7.312d
 		}
 		{
 			dependencies: [
 				"53CEC90CE232FF5E"
 			]
 			description: [
+				"{image:item:undergarden:blisterberry width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.baies.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.fronde.title}"
 			]
 			id: "1BA95F50C92F1034"
 			rewards: [
@@ -183,11 +707,19 @@
 					xp: 25
 				}
 				{
-					id: "3E999FD26302CA79"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 6
+					id: "5003EEFAEB29D1DE"
+					item: "minecraft:stick"
+					type: "item"
+				}
+				{
+					id: "4B5C6D319E8FF03F"
+					item: "undergarden:twistytwig"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -197,15 +729,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.baies.title}"
-			x: 1.6d
-			y: 4.488d
+			x: -13.12d
+			y: 5.512d
 		}
 		{
 			dependencies: [
 				"1BA95F50C92F1034"
 			]
 			description: [
+				"{image:item:undergarden:slingshot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.fronde.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 6 × {item.minecraft.stick}, 1 × {item.undergarden.twistytwig}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.cloggrum.title}"
 			]
 			id: "18ACC14F301D8460"
 			rewards: [
@@ -215,11 +753,13 @@
 					xp: 25
 				}
 				{
-					id: "2DA55CCE944F80BB"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "1F1B1226EBF970D1"
+					item: "undergarden:raw_cloggrum"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "14F52193016B7031"
@@ -228,8 +768,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.fronde.title}"
-			x: 3.2d
-			y: 4.488d
+			x: -11.02d
+			y: 5.512d
 		}
 		{
 			dependencies: [
@@ -259,8 +799,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.courge.title}"
-			x: 3.2d
-			y: 3.138d
+			x: -13.67d
+			y: 7.312d
 		}
 		{
 			dependencies: [
@@ -269,6 +809,7 @@
 			description: [
 				"{eternalcraft.q.undergarden.tarte.f}"
 			]
+			hide_until_deps_complete: true
 			id: "1B9B0758C7D3A672"
 			optional: true
 			rewards: [
@@ -292,15 +833,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.tarte.title}"
-			x: 4.8d
-			y: 3.138d
+			x: -12.12d
+			y: 7.312d
 		}
 		{
 			dependencies: [
 				"197DBD2D22308AAA"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_grotte.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.undergarden.cloggrum.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.undergarden.raw_cloggrum} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.froststeel.title}"
 			]
 			hide_dependency_lines: true
 			id: "7B893469E97C44E8"
@@ -311,11 +858,13 @@
 					xp: 25
 				}
 				{
-					id: "1281482AC4D7BAA1"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "2422F3AB430F5946"
+					item: "undergarden:froststeel_axe"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 8L
@@ -325,8 +874,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.cloggrum.title}"
-			x: 7.55d
-			y: 3.138d
+			x: -6.031d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -356,8 +905,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.armure_cloggrum.title}"
-			x: 9.15d
-			y: 0.0d
+			x: -6.031d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -387,15 +936,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.bouclier.title}"
-			x: 9.15d
-			y: 1.475d
+			x: -6.031d
+			y: 3.075d
 		}
 		{
 			dependencies: [
 				"7B893469E97C44E8"
 			]
 			description: [
+				"{image:item:undergarden:froststeel_ingot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.froststeel.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.undergarden.froststeel_axe} {eternalcraft.txt.c087201dda} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.oublie.title}"
 			]
 			id: "1BF27FA8900ADEFA"
 			rewards: [
@@ -411,7 +966,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					count: 8L
@@ -421,8 +976,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.froststeel.title}"
-			x: 9.15d
-			y: 3.075d
+			x: -3.856d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -455,8 +1010,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.utheric.title}"
-			x: 9.15d
-			y: 4.8d
+			x: -4.531d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -487,8 +1042,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.regalium.title}"
-			x: 9.15d
-			y: 6.275d
+			x: -6.031d
+			y: 8.075d
 		}
 		{
 			dependencies: [
@@ -496,7 +1051,11 @@
 				"1C0C2FA7A56B9A5A"
 			]
 			description: [
+				"{image:item:undergarden:forgotten_ingot width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.oublie.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.hache_oubliee.title}"
 			]
 			id: "155385082C2CDCED"
 			rewards: [
@@ -518,7 +1077,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					count: 2L
@@ -528,15 +1087,19 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.oublie.title}"
-			x: 10.75d
-			y: 3.075d
+			x: -1.456d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"155385082C2CDCED"
 			]
 			description: [
+				"{image:item:undergarden:forgotten_battleaxe width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.hache_oubliee.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.maitre_profondeurs.title}"
 			]
 			id: "1915A0F3115F0AAA"
 			rewards: [
@@ -552,7 +1115,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1122C1EB14AD41C5"
@@ -561,8 +1124,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.hache_oubliee.title}"
-			x: 12.35d
-			y: 3.075d
+			x: 0.944d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -594,8 +1157,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.masticateur.title}"
-			x: 10.75d
-			y: 0.0d
+			x: -4.481d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -606,6 +1169,8 @@
 			]
 			description: [
 				"{eternalcraft.q.undergarden.maitre_profondeurs.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.torche_eclat.title}"
 			]
 			hide_dependency_lines: true
 			id: "1838E91F4D9176D0"
@@ -626,9 +1191,19 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					id: "5BA7500B44269275"
+					item: "undergarden:utheric_shard"
+					type: "item"
+				}
+				{
+					id: "1C67A8C15074E8CE"
+					item: "minecraft:stick"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "2A6E73BE5DE4091F"
@@ -637,15 +1212,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.maitre_profondeurs.title}"
-			x: 13.95d
-			y: 3.075d
+			x: 3.344d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"1C0C2FA7A56B9A5A"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_grotte.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.undergarden.torche_eclat.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.undergarden.utheric_shard}, 1 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.lit_roche.title}"
 			]
 			hide_dependency_lines: true
 			id: "6789225D8A52243B"
@@ -656,11 +1237,20 @@
 					xp: 25
 				}
 				{
-					id: "1B04196111A15FD0"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 3
+					id: "188FA827DEB624AB"
+					item: "undergarden:mogmoss"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "197419A7BCF8C328"
+					item: "undergarden:depthrock"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 16L
@@ -670,8 +1260,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.torche_eclat.title}"
-			x: 16.7d
-			y: 3.138d
+			x: 8.664d
+			y: 5.512d
 		}
 		{
 			dependencies: [
@@ -680,6 +1270,7 @@
 			description: [
 				"{eternalcraft.q.undergarden.lanterne.f}"
 			]
+			hide_until_deps_complete: true
 			id: "17703A74E3806FA5"
 			optional: true
 			rewards: [
@@ -713,15 +1304,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.lanterne.title}"
-			x: 18.3d
-			y: 1.203d
+			x: 8.664d
+			y: 7.312d
 		}
 		{
 			dependencies: [
 				"6789225D8A52243B"
 			]
 			description: [
+				"{image:item:undergarden:depthrock_bed width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.lit_roche.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.undergarden.mogmoss}, 3 × {block.undergarden.depthrock}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.graines.title}"
 			]
 			id: "1C7ADD090169AB6B"
 			rewards: [
@@ -731,11 +1328,13 @@
 					xp: 25
 				}
 				{
-					id: "1C83B2843F09A277"
-					table_id: 4833822449178303800L
-					type: "random"
+					id: "5E91E6B7E8B27808"
+					item: "undergarden:gloomgourd"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1A58DBD2DCD2C4D7"
@@ -744,8 +1343,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.lit_roche.title}"
-			x: 18.3d
-			y: 5.072d
+			x: 10.764d
+			y: 5.512d
 		}
 		{
 			dependencies: [
@@ -753,6 +1352,10 @@
 			]
 			description: [
 				"{eternalcraft.q.undergarden.graines.f}"
+				""
+				"&6{item.undergarden.gloomgourd_seeds} :&r 1 × {block.undergarden.gloomgourd}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.ragouts.title}"
 			]
 			id: "1D53772AAB262359"
 			rewards: [
@@ -762,11 +1365,19 @@
 					xp: 25
 				}
 				{
-					id: "79A1EF8FC5B7CC35"
-					table_id: 4833822449178303800L
-					type: "random"
+					count: 3
+					id: "6F2F31E80BDAD063"
+					item: "undergarden:blood_mushroom"
+					type: "item"
+				}
+				{
+					id: "14523713D072DE14"
+					item: "minecraft:bowl"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "174EA0DD9DECE150"
@@ -780,8 +1391,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.graines.title}"
-			x: 19.9d
-			y: 3.291d
+			x: 12.864d
+			y: 5.512d
 		}
 		{
 			dependencies: [
@@ -812,8 +1423,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.haricots.title}"
-			x: 21.5d
-			y: 2.553d
+			x: 12.864d
+			y: 7.312d
 		}
 		{
 			dependencies: [
@@ -821,6 +1432,12 @@
 			]
 			description: [
 				"{eternalcraft.q.undergarden.ragouts.f}"
+				""
+				"&6{item.undergarden.bloody_stew} :&r 3 × {block.undergarden.blood_mushroom}, 1 × {item.minecraft.bowl}"
+				""
+				"&6{item.undergarden.inky_stew} :&r 3 × {block.undergarden.ink_mushroom}, 1 × {item.minecraft.bowl}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.outils_bas.title}"
 			]
 			id: "107B07AA75A6D01F"
 			rewards: [
@@ -834,9 +1451,21 @@
 					table_id: 1410957008786808058L
 					type: "random"
 				}
+				{
+					count: 3
+					id: "119AC51CA3D504D7"
+					item: "undergarden:froststeel_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1A71AB304EEE251B"
+					item: "minecraft:stick"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1FC94B7B5CBF0DD2"
@@ -855,8 +1484,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ragouts.title}"
-			x: 21.5d
-			y: 4.028d
+			x: 15.039d
+			y: 5.512d
 		}
 		{
 			dependencies: [
@@ -896,8 +1525,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.grillades.title}"
-			x: 19.9d
-			y: 5.503d
+			x: 10.764d
+			y: 7.312d
 		}
 		{
 			dependencies: [
@@ -937,15 +1566,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.arbres.title}"
-			x: 19.9d
-			y: 6.853d
+			x: 10.764d
+			y: 3.712d
 		}
 		{
 			dependencies: [
 				"1BF27FA8900ADEFA"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_grotte.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.undergarden.outils_bas.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.undergarden.froststeel_ingot}, 2 × {item.minecraft.stick}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.armures_bas.title}"
 			]
 			hide_dependency_lines: true
 			id: "15D9451D2E732BBC"
@@ -966,9 +1601,15 @@
 					table_id: 8775059275471253894L
 					type: "choice"
 				}
+				{
+					count: 8
+					id: "25C41EDF365D4FF5"
+					item: "undergarden:utherium_crystal"
+					type: "item"
+				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "10CDDCC10A67535C"
@@ -977,8 +1618,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.outils_bas.title}"
-			x: 0.0d
-			y: 11.153d
+			x: -11.975d
+			y: 16.755d
 		}
 		{
 			dependencies: [
@@ -987,6 +1628,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1C653E9F9B044F64"
 			optional: true
 			rewards: [
@@ -1010,8 +1652,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 10.628d
+			x: -11.975d
+			y: 18.555d
 		}
 		{
 			dependencies: [
@@ -1020,6 +1662,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1D5BE4C0568AC004"
 			optional: true
 			rewards: [
@@ -1074,8 +1717,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.cloggrum.outils}"
-			x: 2.65d
-			y: 10.628d
+			x: -10.795d
+			y: 18.555d
 		}
 		{
 			dependencies: [
@@ -1084,6 +1727,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "73DBF21FC175BB4E"
 			optional: true
 			rewards: [
@@ -1107,8 +1751,8 @@
 					type: "item"
 				}
 			]
-			x: 3.7d
-			y: 10.628d
+			x: -9.615d
+			y: 18.555d
 		}
 		{
 			dependencies: [
@@ -1117,6 +1761,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1E07370F77614626"
 			optional: true
 			rewards: [
@@ -1171,8 +1816,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.froststeel.outils}"
-			x: 4.75d
-			y: 10.628d
+			x: -8.435d
+			y: 18.555d
 		}
 		{
 			dependencies: [
@@ -1181,6 +1826,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "283EEA749861AF72"
 			optional: true
 			rewards: [
@@ -1204,8 +1850,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 10.628d
+			x: -11.975d
+			y: 19.735d
 		}
 		{
 			dependencies: [
@@ -1214,6 +1860,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B237FB693DA5066"
 			optional: true
 			rewards: [
@@ -1268,8 +1915,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.utherium.outils}"
-			x: 1.6d
-			y: 11.678d
+			x: -10.795d
+			y: 19.735d
 		}
 		{
 			dependencies: [
@@ -1278,6 +1925,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "44537C3A4AEC176B"
 			optional: true
 			rewards: [
@@ -1301,8 +1949,8 @@
 					type: "item"
 				}
 			]
-			x: 2.65d
-			y: 11.678d
+			x: -9.615d
+			y: 19.735d
 		}
 		{
 			dependencies: [
@@ -1311,6 +1959,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2CF89A5B5989ABF2"
 			optional: true
 			rewards: [
@@ -1365,15 +2014,21 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.forgotten.outils}"
-			x: 3.7d
-			y: 11.678d
+			x: -8.435d
+			y: 19.735d
 		}
 		{
 			dependencies: [
 				"15D9451D2E732BBC"
 			]
 			description: [
+				"{image:item:undergarden:utherium_chestplate width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.undergarden.armures_bas.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 8 × {item.undergarden.utherium_crystal}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.undergarden.x_restes.title}"
 			]
 			id: "1690CEED846AA911"
 			rewards: [
@@ -1395,7 +2050,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "29FC6E9EB1DC6EB2"
@@ -1404,8 +2059,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.armures_bas.title}"
-			x: 1.6d
-			y: 13.903d
+			x: -9.725d
+			y: 16.755d
 		}
 		{
 			dependencies: [
@@ -1414,6 +2069,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3C940C4D581D7FDF"
 			optional: true
 			rewards: [
@@ -1468,8 +2124,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.cloggrum.armure}"
-			x: 3.2d
-			y: 13.378d
+			x: -9.025d
+			y: 13.775d
 		}
 		{
 			dependencies: [
@@ -1478,6 +2134,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1ED4CAA0D8A8461C"
 			optional: true
 			rewards: [
@@ -1532,8 +2189,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.froststeel.armure}"
-			x: 4.25d
-			y: 13.378d
+			x: -7.845d
+			y: 13.775d
 		}
 		{
 			dependencies: [
@@ -1542,6 +2199,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B2BE4FED7E0D8F3"
 			optional: true
 			rewards: [
@@ -1596,8 +2254,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.utherium.armure}"
-			x: 5.3d
-			y: 13.378d
+			x: -6.665d
+			y: 13.775d
 		}
 		{
 			dependencies: [
@@ -1606,6 +2264,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1AB288A05E7126A6"
 			optional: true
 			rewards: [
@@ -1650,8 +2309,8 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.ensemble.undergarden.ancient_helmet.special}"
-			x: 6.35d
-			y: 13.378d
+			x: -9.025d
+			y: 14.955d
 		}
 		{
 			dependencies: [
@@ -1660,6 +2319,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "647C9D9028CDAAEC"
 			optional: true
 			rewards: [
@@ -1683,8 +2343,8 @@
 					type: "item"
 				}
 			]
-			x: 3.2d
-			y: 14.428d
+			x: -7.845d
+			y: 14.955d
 		}
 		{
 			dependencies: [
@@ -1695,6 +2355,7 @@
 				"{eternalcraft.q.undergarden.disques_bas.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "66A9424DB4E3A1C7"
 			optional: true
 			rewards: [
@@ -1725,176 +2386,71 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.disques_bas.title}"
-			x: 1.6d
-			y: 16.128d
+			x: -11.975d
+			y: 14.955d
 		}
 		{
 			dependencies: [
 				"66A9424DB4E3A1C7"
 			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BC32F2BA827164B"
-			optional: true
-			rewards: [
-				{
-					id: "173A9BD6B47B5126"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "13DDEF29AE7B191F"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E011AC820F7177B"
-					item: "undergarden:music_disc_mammoth"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 16.128d
-		}
-		{
-			dependencies: [
-				"66A9424DB4E3A1C7"
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
 			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "117E8CF45D817316"
 			optional: true
 			rewards: [
 				{
 					id: "1D69CABB2EDC3C54"
 					type: "xp"
-					xp: 5
+					xp: 60
 				}
 				{
 					id: "1B3847CE3FCD9AF5"
 					table_id: 1945682236337799821L
 					type: "random"
 				}
+				{
+					id: "16E93FBF63F069CE"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "14E20B7456A1E4F6"
 					item: "undergarden:music_disc_limax_maximus"
 					type: "item"
 				}
-			]
-			x: 4.25d
-			y: 16.128d
-		}
-		{
-			dependencies: [
-				"66A9424DB4E3A1C7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B722432AD1B8D6C"
-			optional: true
-			rewards: [
-				{
-					id: "35D23B8C8B50F50F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "30BF5D7CDD333F3A"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "7A8989BBFD453B06"
 					item: "undergarden:music_disc_relict"
 					type: "item"
 				}
-			]
-			x: 5.3d
-			y: 16.128d
-		}
-		{
-			dependencies: [
-				"66A9424DB4E3A1C7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19739EEC5F2AEB18"
-			optional: true
-			rewards: [
-				{
-					id: "3AAFDC296C674BFA"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "12E84633E39A7CFE"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F08F5477E649A11"
 					item: "undergarden:music_disc_gloomper_anthem"
 					type: "item"
 				}
-			]
-			x: 6.35d
-			y: 16.128d
-		}
-		{
-			dependencies: [
-				"66A9424DB4E3A1C7"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AB2E46D21B291D7"
-			optional: true
-			rewards: [
-				{
-					id: "1E1313F680771FE8"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1958220908AB49F4"
-					table_id: 1945682236337799821L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "21C5501AEDA109C0"
 					item: "undergarden:music_disc_gloomper_secret"
 					type: "item"
 				}
 			]
-			x: 7.4d
-			y: 16.128d
+			title: "{eternalcraft.q.undergarden.collection.117E8CF45D817316}"
+			x: -10.51d
+			y: 14.955d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_grotte.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.undergarden.x_restes.f}"
 			]
 			id: "7D1B3A9ACBE8B1F4"
@@ -1917,7 +2473,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "3E5DFB4F2920F1DC"
@@ -1926,404 +2482,144 @@
 				}
 			]
 			title: "{eternalcraft.q.undergarden.x_restes.title}"
-			x: 10.15d
-			y: 11.153d
+			x: 7.949d
+			y: 15.955d
 		}
 		{
 			dependencies: [
 				"7D1B3A9ACBE8B1F4"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3DDF197D8191F2ED"
 			optional: true
 			rewards: [
 				{
 					id: "19CB57AA7EA05C33"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "1DF6DECE831DCC95"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					id: "1D713CBB9374281A"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "2A509884DF2A3159"
 					item: "undergarden:forgotten_upgrade_smithing_template"
 					type: "item"
 				}
-			]
-			x: 11.75d
-			y: 10.103d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "40FD1B468FDA4E03"
-			optional: true
-			rewards: [
-				{
-					id: "22BACB3EC1B63238"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1DBB0F1CB2B69622"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "2E0242C4001100A8"
 					item: "undergarden:brute_tusk"
 					type: "item"
 				}
-			]
-			x: 12.8d
-			y: 10.103d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AA3B263B0D80C4F"
-			optional: true
-			rewards: [
-				{
-					id: "4F82DEA04A291079"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2AD41C4879C2009B"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1EDF2B9AA3E856AA"
 					item: "undergarden:mogmoss"
 					type: "item"
 				}
-			]
-			x: 13.85d
-			y: 10.103d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "142A43B95BD3AE97"
-			optional: true
-			rewards: [
-				{
-					id: "6C9272C30FBE74C6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18252EB45BDA1B42"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1F45C38AA0B97D0B"
 					item: "undergarden:blue_mogmoss"
 					type: "item"
 				}
-			]
-			x: 14.9d
-			y: 10.103d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "187B3D734AD27AD1"
-			optional: true
-			rewards: [
-				{
-					id: "1DC6DF87B7509596"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1ADF6E3F48313D2C"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "522D3581A08D944C"
 					item: "undergarden:blisterbomb"
 					type: "item"
 				}
-			]
-			x: 15.95d
-			y: 10.103d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BC2653CA85EDD2A"
-			optional: true
-			rewards: [
-				{
-					id: "3A07F11F9443E4A9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "14DA9B5AD7B3AAD7"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "1A1901A4DA68C969"
 					item: "undergarden:goo_ball"
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: 11.153d
+			title: "{eternalcraft.q.undergarden.collection.3DDF197D8191F2ED}"
+			x: 7.949d
+			y: 17.755d
 		}
 		{
 			dependencies: [
 				"7D1B3A9ACBE8B1F4"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1C6307206D11DDA7"
 			optional: true
 			rewards: [
 				{
 					id: "4F204C31DCBBB810"
 					type: "xp"
-					xp: 5
+					xp: 90
 				}
 				{
 					id: "105B37DE1AC44756"
 					table_id: 4833822449178303800L
 					type: "random"
 				}
+				{
+					id: "5A5A5B2D149F92B4"
+					table_id: 1410957008786808058L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "22D4F73C7BD68DA3"
 					item: "undergarden:blood_globule"
 					type: "item"
 				}
-			]
-			x: 12.8d
-			y: 11.153d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10B7EE86C44131B7"
-			optional: true
-			rewards: [
-				{
-					id: "255889AD3F5D5569"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "137EF0F6E49E4231"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "3738AD3FE78CC61A"
 					item: "undergarden:ditchbulb_paste"
 					type: "item"
 				}
-			]
-			x: 13.85d
-			y: 11.153d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "191109C16BD7FE02"
-			optional: true
-			rewards: [
-				{
-					id: "17AC20C29423206E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "5BEFC5D91056B933"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "12421E5A85B2C280"
 					item: "undergarden:veiled_stew"
 					type: "item"
 				}
-			]
-			x: 14.9d
-			y: 11.153d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "138D315FC8818918"
-			optional: true
-			rewards: [
-				{
-					id: "7F71702565BE0E3F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "3A294BF8F3250600"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "149B2727C1CB1B21"
 					item: "undergarden:underbean_on_a_stick"
 					type: "item"
 				}
-			]
-			x: 15.95d
-			y: 11.153d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1662BC43C4E035D3"
-			optional: true
-			rewards: [
-				{
-					id: "13F21E40520AA9C6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1F0CFF022911DACD"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16B0CBC0DF8A2464"
 					item: "undergarden:twistytwig"
 					type: "item"
 				}
-			]
-			x: 11.75d
-			y: 12.203d
-		}
-		{
-			dependencies: [
-				"7D1B3A9ACBE8B1F4"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1707222D0663F6BF"
-			optional: true
-			rewards: [
-				{
-					id: "59BCBDE18EE1D967"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1611739E646BD0A7"
-					table_id: 4833822449178303800L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "11B1359581E63DC6"
 					item: "undergarden:slop_bowl"
 					type: "item"
 				}
 			]
-			x: 12.8d
-			y: 12.203d
+			title: "{eternalcraft.q.undergarden.collection.1C6307206D11DDA7}"
+			x: 9.229d
+			y: 17.755d
 		}
 	]
 	subtitle: [

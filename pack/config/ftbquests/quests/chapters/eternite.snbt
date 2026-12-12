@@ -5,13 +5,140 @@
 	group: "29C43DE79CC6E1F5"
 	icon: "minecraft:nether_star"
 	id: "17F0326DA9F909B1"
-	images: [ ]
+	images: [
+		{
+			height: 9.35d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: 4.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: 9.35d
+		}
+		{
+			height: 9.35d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -8.0d
+			y: 4.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -8.0d
+			y: 9.35d
+		}
+		{
+			height: 9.35d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 8.0d
+			y: 4.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 8.0d
+			y: 9.35d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 8.55d
+			x: -0.15d
+			y: 3.9d
+		}
+		{
+			height: 20.405d
+			image: "eternalcraft:textures/quests/chapitres/decor_equinoxe.png"
+			order: -5
+			rotation: 0.0d
+			width: 22.26d
+			x: 0.0d
+			y: 1.775d
+		}
+		{
+			height: 3.6d
+			image: "eternalcraft:textures/quests/chapitres/banniere_equinoxe.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.0d
+			x: 0.0d
+			y: -3.1d
+		}
+		{
+			height: 2.664d
+			hover: [
+				"{eternalcraft.ch.eternite.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_eternite.png"
+			order: 2
+			rotation: 0.0d
+			width: 8.122d
+			x: 0.0d
+			y: -3.1d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_equinoxe.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.eternite.part_soleil.f}"
+				""
+				"&6{item.mekanism.ultimate_control_circuit} :&r 2 × {item.mekanism.alloy_atomic}, 1 × {item.mekanism.elite_control_circuit}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.eternite.part_lune.title}"
 			]
 			id: "1AFF2F4925FA0955"
 			rewards: [
@@ -31,9 +158,19 @@
 					table_id: 1932869735640287033L
 					type: "choice"
 				}
+				{
+					id: "1996F71C38879605"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+				{
+					id: "1FBC631F642DBD4E"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					count: 4L
@@ -58,8 +195,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_soleil.title}"
-			x: 0.0d
-			y: 2.85d
+			x: -4.425d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -67,6 +204,10 @@
 			]
 			description: [
 				"{eternalcraft.q.eternite.part_lune.f}"
+				""
+				"&6{item.botania.terrasteel_ingot} :&r 1 × {item.botania.manasteel_ingot}, 1 × {item.botania.mana_pearl}, 1 × {item.botania.mana_diamond} {eternalcraft.txt.d9f20d1ff7} {block.botania.terra_plate})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.eternite.eternite.title}"
 			]
 			id: "7DE7F4A040546AFE"
 			rewards: [
@@ -88,7 +229,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1165AD42272D6D04"
@@ -112,8 +253,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_lune.title}"
-			x: 1.6d
-			y: 4.4d
+			x: -1.875d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -166,8 +307,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_equinoxe.title}"
-			x: 1.6d
-			y: 0.0d
+			x: -4.425d
+			y: 6.05d
 		}
 		{
 			dependencies: [
@@ -176,6 +317,7 @@
 			description: [
 				"{eternalcraft.q.eternite.part_mondes.f}"
 			]
+			hide_until_deps_complete: true
 			id: "13BF83A5B2E6F8E1"
 			optional: true
 			rewards: [
@@ -221,8 +363,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_mondes.title}"
-			x: 2.96d
-			y: 0.0d
+			x: -4.425d
+			y: 1.75d
 		}
 		{
 			dependencies: [
@@ -234,6 +376,8 @@
 				"{eternalcraft.q.eternite.eternite.f}"
 				""
 				"{eternalcraft.q.eternite.eternite.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.eternite.deux_astres.title}"
 			]
 			id: "199E18DAEC989092"
 			rewards: [
@@ -255,7 +399,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "17D11056B77C0340"
@@ -264,8 +408,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.eternite.title}"
-			x: 3.2d
-			y: 4.4d
+			x: 0.975d
+			y: 3.9d
 		}
 		{
 			dependencies: [
@@ -274,6 +418,7 @@
 			description: [
 				"{eternalcraft.q.eternite.part_table.f}"
 			]
+			hide_until_deps_complete: true
 			id: "125AC65B68D87E1C"
 			optional: true
 			rewards: [
@@ -314,8 +459,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_table.title}"
-			x: 1.6d
-			y: 1.3d
+			x: -2.325d
+			y: 6.05d
 		}
 		{
 			dependencies: [
@@ -324,6 +469,7 @@
 			description: [
 				"{eternalcraft.q.eternite.part_bestiaire.f}"
 			]
+			hide_until_deps_complete: true
 			id: "15B3175F992B26E9"
 			optional: true
 			rewards: [
@@ -364,8 +510,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_bestiaire.title}"
-			x: 2.96d
-			y: 1.3d
+			x: -2.325d
+			y: 1.75d
 		}
 		{
 			dependencies: [
@@ -374,6 +520,7 @@
 			description: [
 				"{eternalcraft.q.eternite.part_forge.f}"
 			]
+			hide_until_deps_complete: true
 			id: "127BC7FD15911CDD"
 			optional: true
 			rewards: [
@@ -415,8 +562,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.part_forge.title}"
-			x: 1.6d
-			y: 2.6d
+			x: -4.425d
+			y: 7.8d
 		}
 		{
 			dependencies: [
@@ -427,6 +574,7 @@
 				""
 				"{eternalcraft.q.eternite.deux_astres.i}"
 			]
+			hide_until_deps_complete: true
 			id: "11648DA24436D541"
 			optional: true
 			rewards: [
@@ -448,7 +596,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "1C0913F1AB6BADD7"
@@ -457,8 +605,8 @@
 				}
 			]
 			title: "{eternalcraft.q.eternite.deux_astres.title}"
-			x: 4.8d
-			y: 4.4d
+			x: 4.125d
+			y: 3.9d
 		}
 	]
 	subtitle: [

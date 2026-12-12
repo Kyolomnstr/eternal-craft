@@ -7,56 +7,481 @@
 	id: "46EC7EBAC7805BAE"
 	images: [
 		{
-			height: 1.1d
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.059d
+			x: -6.779d
+			y: 4.075d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.059d
+			x: -6.779d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.059d
+			x: -6.779d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -12.809d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.809d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.809d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.75d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.75d
+			y: 8.15d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peches.sec0}"
 			]
-			image: "eternalcraft:textures/quests/lune_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peches_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 4.0d
+			width: 6.924d
+			x: -8.797d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.525d
+			x: -6.817d
+			y: 3.6d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 12.359d
+			x: 6.629d
+			y: 4.075d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.359d
+			x: 6.629d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 12.359d
+			x: 6.629d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.45d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.45d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.45d
+			y: 8.15d
+		}
+		{
+			height: 8.15d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 12.809d
+			y: 4.075d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.809d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.809d
+			y: 8.15d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peches.sec1}"
 			]
-			image: "eternalcraft:textures/quests/lune_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peches_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 4.0d
+			width: 4.746d
+			x: 3.373d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 6.675d
+			x: 6.516d
+			y: 4.875d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.15d
+			y: 4.075d
+		}
+		{
+			height: 10.53d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.748d
+			x: -7.435d
+			y: 14.815d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.748d
+			x: -7.435d
+			y: 9.55d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.748d
+			x: -7.435d
+			y: 20.08d
+		}
+		{
+			height: 10.53d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -12.809d
+			y: 14.815d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.809d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -12.809d
+			y: 20.08d
+		}
+		{
+			height: 10.53d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -2.061d
+			y: 14.815d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.061d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.061d
+			y: 20.08d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peches.sec2}"
 			]
-			image: "eternalcraft:textures/quests/lune_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peches_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 13.65d
-			y: 4.0d
+			width: 8.748d
+			x: -7.885d
+			y: 10.75d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1d
+			x: -7.435d
+			y: 15.615d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 8.85d
+		}
+		{
+			height: 10.53d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.67d
+			x: 5.974d
+			y: 14.815d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.67d
+			x: 5.974d
+			y: 9.55d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.67d
+			x: 5.974d
+			y: 20.08d
+		}
+		{
+			height: 10.53d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.861d
+			y: 14.815d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.861d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.861d
+			y: 20.08d
+		}
+		{
+			height: 10.53d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 12.809d
+			y: 14.815d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.809d
+			y: 9.55d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_lune_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 12.809d
+			y: 20.08d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.peches.sec3}"
 			]
-			image: "eternalcraft:textures/quests/lune_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_peches_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 18.0d
-			y: 4.0d
+			width: 11.67d
+			x: 5.524d
+			y: 10.75d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.65d
+			x: 5.899d
+			y: 15.48d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.461d
+			y: 14.815d
+		}
+		{
+			height: 32.306d
+			image: "eternalcraft:textures/quests/chapitres/decor_nether.png"
+			order: -5
+			rotation: 0.0d
+			width: 32.455d
+			x: 0.0d
+			y: 7.096d
+		}
+		{
+			height: 3.689d
+			image: "eternalcraft:textures/quests/chapitres/banniere_nether.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.445d
+			x: 0.0d
+			y: -3.144d
+		}
+		{
+			height: 1.562d
+			hover: [
+				"{eternalcraft.ch.peches.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_peches.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.174d
+			x: 0.0d
+			y: -3.144d
 		}
 	]
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_nether.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peches.coeur.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.sang.title}"
 			]
 			id: "12619A4F6CAD419E"
 			rewards: [
@@ -71,6 +496,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "66254DC21D3E1391"
@@ -79,8 +506,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.coeur.title}"
-			x: 0.0d
-			y: 4.0d
+			x: -10.079d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -115,15 +542,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.muscle.title}"
-			x: 1.6d
-			y: 2.925d
+			x: -10.079d
+			y: 5.75d
 		}
 		{
 			dependencies: [
 				"12619A4F6CAD419E"
 			]
 			description: [
+				"{image:item:sons_of_sins:bottle_of_blood width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peches.sang.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.boucher.title}"
 			]
 			id: "1AC9F3774B3A5EBB"
 			rewards: [
@@ -138,6 +569,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "7162C9362B1ABF2C"
@@ -146,8 +579,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.sang.title}"
-			x: 1.6d
-			y: 5.075d
+			x: -7.979d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -182,8 +615,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.outils_chair.title}"
-			x: 3.2d
-			y: 2.25d
+			x: -8.529d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -192,6 +625,7 @@
 			description: [
 				"{eternalcraft.q.peches.os.f}"
 			]
+			hide_until_deps_complete: true
 			id: "30FF3CEAEE434F89"
 			optional: true
 			rewards: [
@@ -220,8 +654,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.os.title}"
-			x: 3.2d
-			y: 3.6d
+			x: -8.529d
+			y: 6.4d
 		}
 		{
 			dependencies: [
@@ -229,6 +663,8 @@
 			]
 			description: [
 				"{eternalcraft.q.peches.boucher.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.devoreur.title}"
 			]
 			id: "14BDFDB2AE3384F0"
 			rewards: [
@@ -244,7 +680,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					entity: "sons_of_sins:butcher"
@@ -255,8 +691,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.boucher.title}"
-			x: 3.2d
-			y: 5.075d
+			x: -5.804d
+			y: 3.6d
 		}
 		{
 			dependencies: [
@@ -264,7 +700,10 @@
 			]
 			description: [
 				"{eternalcraft.q.peches.devoreur.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.ether.title}"
 			]
+			hide_until_deps_complete: true
 			id: "7BAA44F9FCE7B46D"
 			optional: true
 			rewards: [
@@ -280,7 +719,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					entity: "sons_of_sins:devourer"
@@ -290,15 +729,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.devoreur.title}"
-			x: 4.8d
-			y: 5.075d
+			x: -3.554d
+			y: 3.6d
 		}
 		{
 			dependencies: [
 				"12619A4F6CAD419E"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_nether.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peches.ether.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.acier_ame.title}"
 			]
 			hide_dependency_lines: true
 			id: "38075696625C326C"
@@ -309,11 +752,13 @@
 					xp: 25
 				}
 				{
-					id: "4A257E5CAEC06C67"
-					table_id: 1725206299581434786L
-					type: "random"
+					id: "10ECDE097BD8C342"
+					item: "sons_of_sins:iron_and_ether"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "181A29784D0118C0"
@@ -322,15 +767,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.ether.title}"
-			x: 7.55d
-			y: 4.0d
+			x: 3.179d
+			y: 4.875d
 		}
 		{
 			dependencies: [
 				"38075696625C326C"
 			]
 			description: [
+				"{image:item:sons_of_sins:soul_steel width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peches.acier_ame.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 1 × {item.sons_of_sins.iron_and_ether} {eternalcraft.txt.d9f20d1ff7} {block.minecraft.furnace})&r"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.epee_ether.title}"
 			]
 			id: "1C02D9EF62A4E3F9"
 			rewards: [
@@ -340,11 +791,14 @@
 					xp: 25
 				}
 				{
-					id: "337D1BA537B59B4F"
-					table_id: 1725206299581434786L
-					type: "random"
+					count: 2
+					id: "4D58F2365AA1F7CC"
+					item: "sons_of_sins:crystallized_ether"
+					type: "item"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -354,8 +808,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.acier_ame.title}"
-			x: 9.15d
-			y: 1.725d
+			x: 5.279d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -387,8 +841,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.moteur.title}"
-			x: 10.75d
-			y: 0.0d
+			x: 5.279d
+			y: 6.675d
 		}
 		{
 			dependencies: [
@@ -397,6 +851,7 @@
 			description: [
 				"{eternalcraft.q.peches.lanterne.f}"
 			]
+			hide_until_deps_complete: true
 			id: "17E7A4139F243559"
 			optional: true
 			rewards: [
@@ -420,15 +875,21 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.lanterne.title}"
-			x: 9.15d
-			y: 4.925d
+			x: 3.179d
+			y: 6.675d
 		}
 		{
 			dependencies: [
 				"1C02D9EF62A4E3F9"
 			]
 			description: [
+				"{image:item:sons_of_sins:ether_sword width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peches.epee_ether.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 2 × {item.sons_of_sins.crystallized_ether}, 1 × {item.sons_of_sins.soul_steel}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.sept.title}"
 			]
 			id: "1F1C580F439337AF"
 			rewards: [
@@ -444,7 +905,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "142ABF09DF7A80D8"
@@ -453,8 +914,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.epee_ether.title}"
-			x: 10.75d
-			y: 1.725d
+			x: 7.454d
+			y: 4.875d
 		}
 		{
 			dependencies: [
@@ -463,6 +924,7 @@
 			description: [
 				"{eternalcraft.q.peches.armure.f}"
 			]
+			hide_until_deps_complete: true
 			id: "7C06B33DC47D3A23"
 			optional: true
 			rewards: [
@@ -502,8 +964,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.armure.title}"
-			x: 10.75d
-			y: 3.45d
+			x: 5.279d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -512,6 +974,7 @@
 			description: [
 				"{eternalcraft.q.peches.urne.f}"
 			]
+			hide_until_deps_complete: true
 			id: "36FE06B11B7289D0"
 			optional: true
 			rewards: [
@@ -535,8 +998,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.urne.title}"
-			x: 9.15d
-			y: 6.275d
+			x: 3.179d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -545,6 +1008,8 @@
 			]
 			description: [
 				"{eternalcraft.q.peches.sept.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.champignon.title}"
 			]
 			hide_dependency_lines: true
 			id: "129EFB8BCD9594BF"
@@ -567,7 +1032,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "69D9AD02E3E03A47"
@@ -586,12 +1051,16 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.sept.title}"
-			x: 12.35d
-			y: 1.725d
+			x: 9.854d
+			y: 4.875d
 		}
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_nether.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peches.champignon.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.spores.title}"
 			]
 			id: "2D95984206E7C9B5"
 			rewards: [
@@ -606,6 +1075,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					id: "1599FD5AD9E8BFC0"
@@ -614,15 +1085,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.champignon.title}"
-			x: 15.1d
-			y: 4.0d
+			x: -8.485d
+			y: 15.615d
 		}
 		{
 			dependencies: [
 				"2D95984206E7C9B5"
 			]
 			description: [
+				"{image:item:gardens_of_the_dead:soul_spore width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peches.spores.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.organes.title}"
 			]
 			id: "159C25BF7B4694DA"
 			rewards: [
@@ -637,6 +1112,8 @@
 					type: "random"
 				}
 			]
+			shape: "circle"
+			size: 1.35d
 			tasks: [
 				{
 					count: 4L
@@ -646,8 +1123,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.spores.title}"
-			x: 16.7d
-			y: 2.65d
+			x: -6.385d
+			y: 15.615d
 		}
 		{
 			dependencies: [
@@ -656,6 +1133,7 @@
 			description: [
 				"{eternalcraft.q.peches.couronne.f}"
 			]
+			hide_until_deps_complete: true
 			id: "185163FFD4EB415B"
 			optional: true
 			rewards: [
@@ -679,8 +1157,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.couronne.title}"
-			x: 16.7d
-			y: 4.0d
+			x: -8.485d
+			y: 17.415d
 		}
 		{
 			dependencies: [
@@ -689,6 +1167,7 @@
 			description: [
 				"{eternalcraft.q.peches.roseau.f}"
 			]
+			hide_until_deps_complete: true
 			id: "17646BAD196250A1"
 			optional: true
 			rewards: [
@@ -713,15 +1192,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.roseau.title}"
-			x: 16.7d
-			y: 5.35d
+			x: -8.485d
+			y: 13.815d
 		}
 		{
 			dependencies: [
 				"14BDFDB2AE3384F0"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_nether.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.peches.organes.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.pecheur.title}"
 			]
 			hide_dependency_lines: true
 			id: "10AF4DA0E67A6B59"
@@ -736,9 +1219,20 @@
 					table_id: 1251988094966341825L
 					type: "random"
 				}
+				{
+					count: 4
+					id: "181F72E6A00D9F35"
+					item: "sons_of_sins:bloody_bone"
+					type: "item"
+				}
+				{
+					id: "21D78F6C97C3BA77"
+					item: "minecraft:string"
+					type: "item"
+				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "19D54B4EDA3FE211"
@@ -747,404 +1241,86 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.organes.title}"
-			x: 19.45d
-			y: 4.0d
+			x: 3.574d
+			y: 15.48d
 		}
 		{
 			dependencies: [
 				"10AF4DA0E67A6B59"
 			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4DF0A28C246D4032"
-			optional: true
-			rewards: [
-				{
-					id: "1AAF21A704467B8D"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1FC00DFE43BAD68A"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17BB1586EA533E8C"
-					item: "sons_of_sins:heart"
-					type: "item"
-				}
-			]
-			x: 21.05d
-			y: 3.475d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
 			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
-			id: "10ACFB3ADC775D1F"
-			optional: true
-			rewards: [
-				{
-					id: "1CDC4AAC5671A151"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "2EDC5F2F364D4A15"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B8F25509AB52BEF"
-					item: "sons_of_sins:spider_heart"
-					type: "item"
-				}
-			]
-			x: 22.1d
-			y: 3.475d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "68FC8F5151D90832"
 			optional: true
 			rewards: [
 				{
 					id: "1DEB30A99F8403A2"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					id: "1AAD1D4617FD8261"
 					table_id: 2239146639540038034L
 					type: "random"
 				}
+				{
+					id: "14F49809E505B789"
+					table_id: 1251988094966341825L
+					type: "random"
+				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
 				{
 					id: "18156D99467BC51B"
 					item: "sons_of_sins:ice_heart"
 					type: "item"
 				}
-			]
-			x: 23.15d
-			y: 3.475d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "576141D3602FBF1C"
-			optional: true
-			rewards: [
-				{
-					id: "1F8AF58B6DDFC0FE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D353595729130F1"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16A8F48936C441B6"
 					item: "sons_of_sins:blazing_heart"
 					type: "item"
 				}
-			]
-			x: 24.2d
-			y: 3.475d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15699D2D0441CFF0"
-			optional: true
-			rewards: [
-				{
-					id: "191A1726BB9B8469"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1C391F9EE2147FB8"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CDE7BFFAFEB6BF7"
-					item: "sons_of_sins:ribs"
-					type: "item"
-				}
-			]
-			x: 25.25d
-			y: 3.475d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2350FA7FF50DD2E2"
-			optional: true
-			rewards: [
-				{
-					id: "1E61725A3314181F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1EBD51BEB98804B5"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "16432930E1348E4A"
 					item: "sons_of_sins:creeper_ribs"
 					type: "item"
 				}
-			]
-			x: 26.3d
-			y: 3.475d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7863F9AF125249EF"
-			optional: true
-			rewards: [
-				{
-					id: "173A4B0447584FA9"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1D8C4354E1E432C9"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "101613DFAA48FEBC"
 					item: "sons_of_sins:charged_creeper_ribs"
 					type: "item"
 				}
-			]
-			x: 21.05d
-			y: 4.525d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "24E7F8FA5AEBA095"
-			optional: true
-			rewards: [
-				{
-					id: "161DA32E02DD1270"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "161F73F94F3B341B"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19944AAA2E8B19F3"
-					item: "sons_of_sins:muscle"
-					type: "item"
-				}
-			]
-			x: 22.1d
-			y: 4.525d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F0B62173C87B6EB"
-			optional: true
-			rewards: [
-				{
-					id: "76740683EF8D348C"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1E18D02A46C652E8"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "160AE8EE020FEF91"
 					item: "sons_of_sins:enderman_muscle"
 					type: "item"
 				}
-			]
-			x: 23.15d
-			y: 4.525d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1DC5EEC00B10C2E2"
-			optional: true
-			rewards: [
-				{
-					id: "17611380FA75CD31"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "185A004DF49AA28D"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "61F27F77AEC4A105"
 					item: "sons_of_sins:ravager_muscle"
 					type: "item"
 				}
-			]
-			x: 24.2d
-			y: 4.525d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1435E500FD28C600"
-			optional: true
-			rewards: [
-				{
-					id: "1EDA2DC23084528B"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "18034EF025A0EF31"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "634A7C6832CC00C5"
 					item: "sons_of_sins:strider_muscle"
 					type: "item"
 				}
-			]
-			x: 25.25d
-			y: 4.525d
-		}
-		{
-			dependencies: [
-				"10AF4DA0E67A6B59"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C96EEA3DBB75EBF"
-			optional: true
-			rewards: [
-				{
-					id: "1E66B7DFC60A772A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "64A0E12AD8460EFA"
-					table_id: 2239146639540038034L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
 				{
 					id: "391501419D26C495"
 					item: "sons_of_sins:golem_cuirass"
 					type: "item"
 				}
 			]
-			x: 26.3d
-			y: 4.525d
+			title: "{eternalcraft.q.peches.collection.68FC8F5151D90832}"
+			x: 3.574d
+			y: 18.68d
 		}
 		{
 			dependencies: [
@@ -1152,7 +1328,13 @@
 				"1C02D9EF62A4E3F9"
 			]
 			description: [
+				"{image:item:sons_of_sins:sinful_pickaxe width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peches.pecheur.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 4 × {item.sons_of_sins.bloody_bone}, 1 × {item.minecraft.string}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.peches.outil_changeant.title}"
 			]
 			hide_dependency_lines: true
 			id: "157B15FEE2BD1258"
@@ -1167,9 +1349,21 @@
 					table_id: 1251988094966341825L
 					type: "random"
 				}
+				{
+					count: 3
+					id: "10D77D151017853E"
+					item: "sons_of_sins:crystallized_ether"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "28134B86195C13AC"
+					item: "sons_of_sins:soul_steel"
+					type: "item"
+				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "35CBF8A423D4B5AA"
@@ -1178,8 +1372,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.pecheur.title}"
-			x: 21.05d
-			y: 6.75d
+			x: 5.824d
+			y: 15.48d
 		}
 		{
 			dependencies: [
@@ -1188,39 +1382,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
-			id: "6E0B6FF824C9B020"
-			optional: true
-			rewards: [
-				{
-					id: "5DBF554539ABB005"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "1B60409E85577CC7"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7C782E5153DE2954"
-					item: "sons_of_sins:flesh_sword"
-					type: "item"
-				}
-			]
-			x: 22.65d
-			y: 6.225d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1AF28A67D2A95A9E"
 			optional: true
 			rewards: [
@@ -1275,8 +1437,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.ensemble.sons_of_sins.flesh.outils}"
-			x: 23.7d
-			y: 6.225d
+			x: 5.824d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -1285,39 +1447,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
-			id: "1268506D945A468F"
-			optional: true
-			rewards: [
-				{
-					id: "1D4D7124C8CC0E24"
-					type: "xp"
-					xp: 5
-				}
-				{
-					id: "7F433F4A38901DB7"
-					table_id: 1742013479971241108L
-					type: "random"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4C3ED0D96D91279A"
-					item: "sons_of_sins:osseous_sword"
-					type: "item"
-				}
-			]
-			x: 24.75d
-			y: 6.225d
-		}
-		{
-			dependencies: [
-				"157B15FEE2BD1258"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "15FA2540C4D02003"
 			optional: true
 			rewards: [
@@ -1372,8 +1502,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.ensemble.sons_of_sins.osseous.outils}"
-			x: 25.8d
-			y: 6.225d
+			x: 7.004d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -1382,6 +1512,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "64E0D1FCABC90F28"
 			optional: true
 			rewards: [
@@ -1405,8 +1536,8 @@
 					type: "item"
 				}
 			]
-			x: 26.85d
-			y: 6.225d
+			x: 8.184d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -1415,6 +1546,7 @@
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "3E1E37ECB473FF5C"
 			optional: true
 			rewards: [
@@ -1469,8 +1601,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.ensemble.sons_of_sins.sinful.outils}"
-			x: 22.65d
-			y: 7.275d
+			x: 5.824d
+			y: 13.68d
 		}
 		{
 			dependencies: [
@@ -1479,6 +1611,7 @@
 			description: [
 				"{eternalcraft.q.peches.demise.f}"
 			]
+			hide_until_deps_complete: true
 			id: "10856EC566EE93A4"
 			optional: true
 			rewards: [
@@ -1503,15 +1636,19 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.demise.title}"
-			x: 21.05d
-			y: 10.95d
+			x: 3.574d
+			y: 17.28d
 		}
 		{
 			dependencies: [
 				"157B15FEE2BD1258"
 			]
 			description: [
+				"{image:item:sons_of_sins:shape_shifting_tool width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.peches.outil_changeant.f}"
+				""
+				"{eternalcraft.txt.c66cc059a3} 3 × {item.sons_of_sins.crystallized_ether}, 2 × {item.sons_of_sins.soul_steel}"
 			]
 			id: "1624B11D0FC0D156"
 			rewards: [
@@ -1533,7 +1670,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "1267E23096F22717"
@@ -1542,8 +1679,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.outil_changeant.title}"
-			x: 22.65d
-			y: 9.225d
+			x: 8.224d
+			y: 15.48d
 		}
 		{
 			dependencies: [
@@ -1583,8 +1720,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.marionnette.title}"
-			x: 21.05d
-			y: 12.675d
+			x: 3.574d
+			y: 13.33d
 		}
 		{
 			dependencies: [
@@ -1595,6 +1732,7 @@
 				"{eternalcraft.q.peches.disque_peches.f}"
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "3741B2778FFC880C"
 			optional: true
 			rewards: [
@@ -1619,8 +1757,8 @@
 				}
 			]
 			title: "{eternalcraft.q.peches.disque_peches.title}"
-			x: 21.05d
-			y: 14.4d
+			x: 5.074d
+			y: 17.28d
 		}
 	]
 	subtitle: [

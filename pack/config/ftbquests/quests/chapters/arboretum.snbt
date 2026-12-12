@@ -7,48 +7,460 @@
 	id: "126D4AD4AB5A6142"
 	images: [
 		{
-			height: 1.1d
+			height: 10.56d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 13.776d
+			x: -8.506d
+			y: 5.28d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.776d
+			x: -8.506d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 13.776d
+			x: -8.506d
+			y: 10.56d
+		}
+		{
+			height: 10.56d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.394d
+			y: 5.28d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.394d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.394d
+			y: 10.56d
+		}
+		{
+			height: 10.56d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -1.618d
+			y: 5.28d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.618d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.618d
+			y: 10.56d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arboretum.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arboretum_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 2.625d
+			width: 8.642d
+			x: -10.523d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.425d
+			x: -9.723d
+			y: 6.08d
+		}
+		{
+			height: 10.56d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.813d
+			x: 7.488d
+			y: 5.28d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.813d
+			x: 7.488d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.813d
+			x: 7.488d
+			y: 10.56d
+		}
+		{
+			height: 10.56d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.418d
+			y: 5.28d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.418d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.418d
+			y: 10.56d
+		}
+		{
+			height: 10.56d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.394d
+			y: 5.28d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.394d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.394d
+			y: 10.56d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arboretum.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arboretum_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 15.55d
-			y: 2.625d
+			width: 10.678d
+			x: 5.471d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.25d
+			x: 6.948d
+			y: 6.08d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.018d
+			y: 5.28d
+		}
+		{
+			height: 7.83d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 14.661d
+			x: -8.064d
+			y: 15.875d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.661d
+			x: -8.064d
+			y: 11.96d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.661d
+			x: -8.064d
+			y: 19.79d
+		}
+		{
+			height: 7.83d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -15.394d
+			y: 15.875d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.394d
+			y: 11.96d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.394d
+			y: 19.79d
+		}
+		{
+			height: 7.83d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.733d
+			y: 15.875d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.733d
+			y: 11.96d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.733d
+			y: 19.79d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arboretum.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arboretum_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 18.6d
+			width: 12.661d
+			x: -8.514d
+			y: 13.16d
 		}
 		{
-			height: 1.1d
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 90.0d
+			width: 1.0d
+			x: 0.0d
+			y: 11.26d
+		}
+		{
+			height: 7.83d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 14.927d
+			x: 7.931d
+			y: 15.875d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.927d
+			x: 7.931d
+			y: 11.96d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.927d
+			x: 7.931d
+			y: 19.79d
+		}
+		{
+			height: 7.83d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 0.467d
+			y: 15.875d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.467d
+			y: 11.96d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.467d
+			y: 19.79d
+		}
+		{
+			height: 7.83d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 15.394d
+			y: 15.875d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.394d
+			y: 11.96d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 15.394d
+			y: 19.79d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.arboretum.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_arboretum_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 12.35d
-			y: 18.6d
+			width: 12.927d
+			x: 7.481d
+			y: 13.16d
+		}
+		{
+			height: 0.6d
+			image: "eternalcraft:textures/quests/chapitres/chemin.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.85d
+			x: 7.781d
+			y: 15.925d
+		}
+		{
+			height: 1.0d
+			image: "eternalcraft:textures/quests/chapitres/fleche.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.133d
+			y: 15.875d
+		}
+		{
+			height: 32.806d
+			image: "eternalcraft:textures/quests/chapitres/decor_foret.png"
+			order: -5
+			rotation: 0.0d
+			width: 37.936d
+			x: 0.0d
+			y: 6.578d
+		}
+		{
+			height: 4.434d
+			image: "eternalcraft:textures/quests/chapitres/banniere_foret.png"
+			order: 1
+			rotation: 0.0d
+			width: 22.168d
+			x: 0.0d
+			y: -3.517d
+		}
+		{
+			height: 3.281d
+			hover: [
+				"{eternalcraft.ch.arboretum.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_arboretum.png"
+			order: 2
+			rotation: 0.0d
+			width: 14.394d
+			x: 0.0d
+			y: -3.517d
 		}
 	]
 	order_index: 4
@@ -56,9 +468,13 @@
 	quests: [
 		{
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_foret.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arboretum.intro.f}"
 				""
 				"{eternalcraft.q.arboretum.intro.i}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.verger.title}"
 			]
 			icon: "productivetrees:pollen"
 			id: "68DFEF89041EFF69"
@@ -75,6 +491,7 @@
 				}
 			]
 			shape: "square"
+			size: 1.35d
 			tasks: [
 				{
 					id: "2979B7F8AEB5C8F2"
@@ -83,15 +500,19 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.intro.title}"
-			x: 0.0d
-			y: 2.625d
+			x: -11.936d
+			y: 6.08d
 		}
 		{
 			dependencies: [
 				"68DFEF89041EFF69"
 			]
 			description: [
+				"{image:item:productivetrees:orange_sapling width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.arboretum.verger.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.fruits.title}"
 			]
 			id: "142E080F97B10280"
 			rewards: [
@@ -113,7 +534,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1824A59C4569A3CD"
@@ -122,23 +543,27 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.verger.title}"
-			x: 1.6d
-			y: 2.625d
+			x: -9.761d
+			y: 6.08d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "278FEE635B00FCD5"
 			optional: true
 			rewards: [
 				{
 					id: "17243E1E7DF42278"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 16
@@ -146,67 +571,11 @@
 					item: "productivetrees:apricot_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F012B7147696C08"
-					item: "productivetrees:apricot_sapling"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "285AD3EC1F54E458"
-			optional: true
-			rewards: [
-				{
-					id: "1B568C59304C725B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1875DB06800899B6"
 					item: "productivetrees:asai_palm_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5BFC7BFDDD871900"
-					item: "productivetrees:asai_palm_sapling"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "186FB1CD359689E5"
-			optional: true
-			rewards: [
-				{
-					id: "1B2A697FC7FC6F36"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -214,67 +583,11 @@
 					item: "productivetrees:avocado_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1030FBAC6987160F"
-					item: "productivetrees:avocado_sapling"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B9C4B94D64FB2DE"
-			optional: true
-			rewards: [
-				{
-					id: "19AB54C6F300EE40"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "120DF1F2FB67BC35"
 					item: "productivetrees:banana_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17C9AB1C3B1000D6"
-					item: "productivetrees:banana_sapling"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7407020EBE87E461"
-			optional: true
-			rewards: [
-				{
-					id: "10870DBE41D4901A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -282,67 +595,11 @@
 					item: "productivetrees:beliy_naliv_apple_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1538FAA467AE65DD"
-					item: "productivetrees:beliy_naliv_apple_sapling"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2D61BDC0A0B067E3"
-			optional: true
-			rewards: [
-				{
-					id: "1A852A7C79692CC8"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "4D749FE268A7C4AA"
 					item: "productivetrees:blackthorn_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A7BE5F08E39840D"
-					item: "productivetrees:blackthorn_sapling"
-					type: "item"
-				}
-			]
-			x: 8.45d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D924E5C6255E956"
-			optional: true
-			rewards: [
-				{
-					id: "1B9DA4C1E6277C1D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -350,101 +607,17 @@
 					item: "productivetrees:black_cherry_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1654F55001C67950"
-					item: "productivetrees:black_cherry_sapling"
-					type: "item"
-				}
-			]
-			x: 9.5d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1568320310CE59F6"
-			optional: true
-			rewards: [
-				{
-					id: "677618AB99DA0DCC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "18275F91A1A8139F"
 					item: "productivetrees:breadfruit_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EAD6243D91977DC"
-					item: "productivetrees:breadfruit_sapling"
-					type: "item"
-				}
-			]
-			x: 10.55d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16EC533952074162"
-			optional: true
-			rewards: [
-				{
-					id: "663CD5CCB317DDB6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "45EF6B777D7B5580"
 					item: "productivetrees:buddhas_hand_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D6F76820F7DEF76"
-					item: "productivetrees:buddhas_hand_sapling"
-					type: "item"
-				}
-			]
-			x: 11.6d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3D25CDC396AEEA0D"
-			optional: true
-			rewards: [
-				{
-					id: "1F6AFBBD0AABBD51"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -453,32 +626,82 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1F012B7147696C08"
+					item: "productivetrees:apricot_sapling"
+					type: "item"
+				}
+				{
+					id: "5BFC7BFDDD871900"
+					item: "productivetrees:asai_palm_sapling"
+					type: "item"
+				}
+				{
+					id: "1030FBAC6987160F"
+					item: "productivetrees:avocado_sapling"
+					type: "item"
+				}
+				{
+					id: "17C9AB1C3B1000D6"
+					item: "productivetrees:banana_sapling"
+					type: "item"
+				}
+				{
+					id: "1538FAA467AE65DD"
+					item: "productivetrees:beliy_naliv_apple_sapling"
+					type: "item"
+				}
+				{
+					id: "1A7BE5F08E39840D"
+					item: "productivetrees:blackthorn_sapling"
+					type: "item"
+				}
+				{
+					id: "1654F55001C67950"
+					item: "productivetrees:black_cherry_sapling"
+					type: "item"
+				}
+				{
+					id: "1EAD6243D91977DC"
+					item: "productivetrees:breadfruit_sapling"
+					type: "item"
+				}
+				{
+					id: "1D6F76820F7DEF76"
+					item: "productivetrees:buddhas_hand_sapling"
+					type: "item"
+				}
 				{
 					id: "12E928514FCC4F30"
 					item: "productivetrees:cempedak_sapling"
 					type: "item"
 				}
 			]
-			x: 12.65d
-			y: 0.0d
+			title: "{eternalcraft.q.arboretum.collection.278FEE635B00FCD5}"
+			x: -9.761d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1496B325385D8A5C"
 			optional: true
 			rewards: [
 				{
 					id: "12CBCD362AAEC9E7"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 16
@@ -486,67 +709,11 @@
 					item: "productivetrees:cherry_plum_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "173F7D9A467852CB"
-					item: "productivetrees:cherry_plum_sapling"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11A08181E6D2EC70"
-			optional: true
-			rewards: [
-				{
-					id: "120C9112CCD7E668"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1D1E54C9A8FA4AF8"
 					item: "productivetrees:citron_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4CC8B3B5D5A6DD18"
-					item: "productivetrees:citron_sapling"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "42DFD7BD4F0C888D"
-			optional: true
-			rewards: [
-				{
-					id: "1F97474A6934DA50"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -554,67 +721,11 @@
 					item: "productivetrees:copoazu_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "667C2077394B8438"
-					item: "productivetrees:copoazu_sapling"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15DB034917F3EC1D"
-			optional: true
-			rewards: [
-				{
-					id: "12BB1B8D6A3815EE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1B312C2B9E192D60"
 					item: "productivetrees:cultivated_pear_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "76D3D3037993A85E"
-					item: "productivetrees:cultivated_pear_sapling"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4EDD5B5B5702BB62"
-			optional: true
-			rewards: [
-				{
-					id: "1C04F686B9EF728E"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -622,67 +733,11 @@
 					item: "productivetrees:date_palm_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1000352BE6936DA3"
-					item: "productivetrees:date_palm_sapling"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "40800BE04E5E5A00"
-			optional: true
-			rewards: [
-				{
-					id: "105A4B0070B1596C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "10A58BD5881EF847"
 					item: "productivetrees:elderberry_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6C2C3610EACC3475"
-					item: "productivetrees:elderberry_sapling"
-					type: "item"
-				}
-			]
-			x: 8.45d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3863840FC7393DCE"
-			optional: true
-			rewards: [
-				{
-					id: "529EE1A96A1DF166"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -690,101 +745,17 @@
 					item: "productivetrees:finger_lime_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7C611FDE43E7DE64"
-					item: "productivetrees:finger_lime_sapling"
-					type: "item"
-				}
-			]
-			x: 9.5d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2459256FF52CBD1B"
-			optional: true
-			rewards: [
-				{
-					id: "13F1B1F7E30CB565"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "13C1725BE46ACBE3"
 					item: "productivetrees:flowering_crabapple_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14944EB8F1DD4167"
-					item: "productivetrees:flowering_crabapple_sapling"
-					type: "item"
-				}
-			]
-			x: 10.55d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A1C7816CCF3A0BB"
-			optional: true
-			rewards: [
-				{
-					id: "16B485C401445972"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "3A005341ED1FC5ED"
 					item: "productivetrees:golden_delicious_apple_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B3654611030F22F"
-					item: "productivetrees:golden_delicious_apple_sapling"
-					type: "item"
-				}
-			]
-			x: 11.6d
-			y: 1.05d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3554767AF79EB326"
-			optional: true
-			rewards: [
-				{
-					id: "62409E950DEBCA04"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -793,32 +764,82 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "173F7D9A467852CB"
+					item: "productivetrees:cherry_plum_sapling"
+					type: "item"
+				}
+				{
+					id: "4CC8B3B5D5A6DD18"
+					item: "productivetrees:citron_sapling"
+					type: "item"
+				}
+				{
+					id: "667C2077394B8438"
+					item: "productivetrees:copoazu_sapling"
+					type: "item"
+				}
+				{
+					id: "76D3D3037993A85E"
+					item: "productivetrees:cultivated_pear_sapling"
+					type: "item"
+				}
+				{
+					id: "1000352BE6936DA3"
+					item: "productivetrees:date_palm_sapling"
+					type: "item"
+				}
+				{
+					id: "6C2C3610EACC3475"
+					item: "productivetrees:elderberry_sapling"
+					type: "item"
+				}
+				{
+					id: "7C611FDE43E7DE64"
+					item: "productivetrees:finger_lime_sapling"
+					type: "item"
+				}
+				{
+					id: "14944EB8F1DD4167"
+					item: "productivetrees:flowering_crabapple_sapling"
+					type: "item"
+				}
+				{
+					id: "1B3654611030F22F"
+					item: "productivetrees:golden_delicious_apple_sapling"
+					type: "item"
+				}
 				{
 					id: "18AEC3A3BCEC8095"
 					item: "productivetrees:grandidiers_baobab_sapling"
 					type: "item"
 				}
 			]
-			x: 12.65d
-			y: 1.05d
+			title: "{eternalcraft.q.arboretum.collection.1496B325385D8A5C}"
+			x: -8.481d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1E279C8386A42F5D"
 			optional: true
 			rewards: [
 				{
 					id: "1EB643FA1D5312C8"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -826,67 +847,11 @@
 					item: "productivetrees:granny_smith_apple_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14BC0F77B634B5D9"
-					item: "productivetrees:granny_smith_apple_sapling"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6FD64CCDB31F5F6C"
-			optional: true
-			rewards: [
-				{
-					id: "1BB1BADD4A236A25"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "125627142BA22660"
 					item: "productivetrees:grapefruit_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "135F4D75355B7D1C"
-					item: "productivetrees:grapefruit_sapling"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13B4C5D9FE0E9DD8"
-			optional: true
-			rewards: [
-				{
-					id: "17FE8AC410F2ABB2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -894,67 +859,11 @@
 					item: "productivetrees:hawthorn_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1402EA8E5F8EFB4A"
-					item: "productivetrees:hawthorn_sapling"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18165920202FD298"
-			optional: true
-			rewards: [
-				{
-					id: "1862108D74D350DC"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "75FBF0181A540B66"
 					item: "productivetrees:jackfruit_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12959F432A332903"
-					item: "productivetrees:jackfruit_sapling"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14AE8996608181BA"
-			optional: true
-			rewards: [
-				{
-					id: "1D973448FB3EB26F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -962,67 +871,11 @@
 					item: "productivetrees:key_lime_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E8DE62AA81D97F0"
-					item: "productivetrees:key_lime_sapling"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "57A3597F3918F43D"
-			optional: true
-			rewards: [
-				{
-					id: "117D94F5CA176E14"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2F357296404BD787"
 					item: "productivetrees:kumquat_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3C85002AB541E10A"
-					item: "productivetrees:kumquat_sapling"
-					type: "item"
-				}
-			]
-			x: 8.45d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13D300A9FA3F2509"
-			optional: true
-			rewards: [
-				{
-					id: "1DAF0D309E9DCB71"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1030,67 +883,11 @@
 					item: "productivetrees:lemon_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E7D6AE20437CE7A"
-					item: "productivetrees:lemon_sapling"
-					type: "item"
-				}
-			]
-			x: 9.5d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7714516BD008A2F7"
-			optional: true
-			rewards: [
-				{
-					id: "1A584397F34E26A5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1F80DB69318A7252"
 					item: "productivetrees:lime_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "20A7C2D6B92E91BA"
-					item: "productivetrees:lime_sapling"
-					type: "item"
-				}
-			]
-			x: 10.55d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7CA20818BB44FED5"
-			optional: true
-			rewards: [
-				{
-					id: "4758B600E9FFE808"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1099,32 +896,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "14BC0F77B634B5D9"
+					item: "productivetrees:granny_smith_apple_sapling"
+					type: "item"
+				}
+				{
+					id: "135F4D75355B7D1C"
+					item: "productivetrees:grapefruit_sapling"
+					type: "item"
+				}
+				{
+					id: "1402EA8E5F8EFB4A"
+					item: "productivetrees:hawthorn_sapling"
+					type: "item"
+				}
+				{
+					id: "12959F432A332903"
+					item: "productivetrees:jackfruit_sapling"
+					type: "item"
+				}
+				{
+					id: "1E8DE62AA81D97F0"
+					item: "productivetrees:key_lime_sapling"
+					type: "item"
+				}
+				{
+					id: "3C85002AB541E10A"
+					item: "productivetrees:kumquat_sapling"
+					type: "item"
+				}
+				{
+					id: "1E7D6AE20437CE7A"
+					item: "productivetrees:lemon_sapling"
+					type: "item"
+				}
+				{
+					id: "20A7C2D6B92E91BA"
+					item: "productivetrees:lime_sapling"
+					type: "item"
+				}
 				{
 					id: "7CEAE2DDC8FA4095"
 					item: "productivetrees:mandarin_sapling"
 					type: "item"
 				}
 			]
-			x: 11.6d
-			y: 2.1d
+			title: "{eternalcraft.q.arboretum.collection.1E279C8386A42F5D}"
+			x: -7.201d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "13F5A33497BEB538"
 			optional: true
 			rewards: [
 				{
 					id: "2A8AF8C5CAC12115"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -1132,101 +974,11 @@
 					item: "productivetrees:mango_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DC2602E6664AE0F"
-					item: "productivetrees:mango_sapling"
-					type: "item"
-				}
-			]
-			x: 12.65d
-			y: 2.1d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AE448E4FD29B287"
-			optional: true
-			rewards: [
-				{
-					id: "115FF7637D0B0D06"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "17FAA20A5E7E6B1A"
 					item: "productivetrees:nectarine_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "49C86E93AF8104DE"
-					item: "productivetrees:nectarine_sapling"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1341BF1B2E6BB385"
-			optional: true
-			rewards: [
-				{
-					id: "1BAE9463687F90BE"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 16
-					id: "17407AD82038978B"
-					item: "productivetrees:orange_log"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D00DB45C5B6483A"
-					item: "productivetrees:orange_sapling"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19AF01EE022AF744"
-			optional: true
-			rewards: [
-				{
-					id: "1BA7AC132F647D75"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1234,67 +986,11 @@
 					item: "productivetrees:osange_orange_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EDBD00F4343A5C7"
-					item: "productivetrees:osange_orange_sapling"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1938C48BC9CC6937"
-			optional: true
-			rewards: [
-				{
-					id: "121EBE798A2AD8F6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1C5C915A07BAF568"
 					item: "productivetrees:pandanus_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4C14EBDDD718CF09"
-					item: "productivetrees:pandanus_sapling"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6380D1A6F8C84E0C"
-			optional: true
-			rewards: [
-				{
-					id: "5D7304AF1CB2919A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1302,67 +998,11 @@
 					item: "productivetrees:papaya_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B9E419111DEE8FD"
-					item: "productivetrees:papaya_sapling"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2255C76C05A94E3C"
-			optional: true
-			rewards: [
-				{
-					id: "4B520302E5777B51"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "167FC597C4DBA7DD"
 					item: "productivetrees:peach_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "79EC6EE4EA75E7C5"
-					item: "productivetrees:peach_sapling"
-					type: "item"
-				}
-			]
-			x: 8.45d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1002842E234F29D1"
-			optional: true
-			rewards: [
-				{
-					id: "15D9BA0570B72F93"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1370,67 +1010,11 @@
 					item: "productivetrees:persimmon_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1716D36C8CF784D2"
-					item: "productivetrees:persimmon_sapling"
-					type: "item"
-				}
-			]
-			x: 9.5d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "190F839D3513EE36"
-			optional: true
-			rewards: [
-				{
-					id: "719CC5166D282933"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "64C89A747178D2B4"
 					item: "productivetrees:plantain_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "67BEF09689D020C6"
-					item: "productivetrees:plantain_sapling"
-					type: "item"
-				}
-			]
-			x: 10.55d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "281351608C3BA9F1"
-			optional: true
-			rewards: [
-				{
-					id: "584B424B23A07B42"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1439,32 +1023,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1DC2602E6664AE0F"
+					item: "productivetrees:mango_sapling"
+					type: "item"
+				}
+				{
+					id: "49C86E93AF8104DE"
+					item: "productivetrees:nectarine_sapling"
+					type: "item"
+				}
+				{
+					id: "1EDBD00F4343A5C7"
+					item: "productivetrees:osange_orange_sapling"
+					type: "item"
+				}
+				{
+					id: "4C14EBDDD718CF09"
+					item: "productivetrees:pandanus_sapling"
+					type: "item"
+				}
+				{
+					id: "1B9E419111DEE8FD"
+					item: "productivetrees:papaya_sapling"
+					type: "item"
+				}
+				{
+					id: "79EC6EE4EA75E7C5"
+					item: "productivetrees:peach_sapling"
+					type: "item"
+				}
+				{
+					id: "1716D36C8CF784D2"
+					item: "productivetrees:persimmon_sapling"
+					type: "item"
+				}
+				{
+					id: "67BEF09689D020C6"
+					item: "productivetrees:plantain_sapling"
+					type: "item"
+				}
 				{
 					id: "1BF5902B7C5E3E23"
 					item: "productivetrees:plum_sapling"
 					type: "item"
 				}
 			]
-			x: 11.6d
-			y: 3.15d
+			title: "{eternalcraft.q.arboretum.collection.13F5A33497BEB538}"
+			x: -5.921d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1ECD170D32BA5B24"
 			optional: true
 			rewards: [
 				{
 					id: "133421EB74286702"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -1472,67 +1101,11 @@
 					item: "productivetrees:pomegranate_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B0ABEFB6A2536E5"
-					item: "productivetrees:pomegranate_sapling"
-					type: "item"
-				}
-			]
-			x: 12.65d
-			y: 3.15d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16546AC699A9E1F1"
-			optional: true
-			rewards: [
-				{
-					id: "456C6A4BDBF9D3FD"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "315FA11CCF073590"
 					item: "productivetrees:pomelo_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1206D90CBD4CDD99"
-					item: "productivetrees:pomelo_sapling"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BAC526DCB0C7797"
-			optional: true
-			rewards: [
-				{
-					id: "15FDD67D726A23FE"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1540,67 +1113,11 @@
 					item: "productivetrees:prairie_crabapple_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1138BD5F853E6CB1"
-					item: "productivetrees:prairie_crabapple_sapling"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "564C78EB02B0BDE2"
-			optional: true
-			rewards: [
-				{
-					id: "193698B8014D3E13"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1FDD1ACBA63D8EC4"
 					item: "productivetrees:purple_blackthorn_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "249968E85EEB845D"
-					item: "productivetrees:purple_blackthorn_sapling"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12554F488BF3F6C4"
-			optional: true
-			rewards: [
-				{
-					id: "30C10664E01A8FD7"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1608,67 +1125,11 @@
 					item: "productivetrees:red_banana_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1652799A9CA9C3FA"
-					item: "productivetrees:red_banana_sapling"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5CA4AFBB5104919C"
-			optional: true
-			rewards: [
-				{
-					id: "196E0BF24EA34FF9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2643D5FBEA2A2C6E"
 					item: "productivetrees:red_delicious_apple_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "67FB82F58C7ACD5A"
-					item: "productivetrees:red_delicious_apple_sapling"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A404F3425C93AF3"
-			optional: true
-			rewards: [
-				{
-					id: "1D37195F8953E359"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1676,67 +1137,11 @@
 					item: "productivetrees:rowan_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "555123269963E1DD"
-					item: "productivetrees:rowan_sapling"
-					type: "item"
-				}
-			]
-			x: 8.45d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1471C129B72DB428"
-			optional: true
-			rewards: [
-				{
-					id: "1C758E75BCCD0117"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "7BB525F3E6237BA0"
 					item: "productivetrees:salak_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D6FE236F819290A"
-					item: "productivetrees:salak_sapling"
-					type: "item"
-				}
-			]
-			x: 9.5d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1117E102C6B92CAA"
-			optional: true
-			rewards: [
-				{
-					id: "747F4DBE873BE7FB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1745,32 +1150,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1B0ABEFB6A2536E5"
+					item: "productivetrees:pomegranate_sapling"
+					type: "item"
+				}
+				{
+					id: "1206D90CBD4CDD99"
+					item: "productivetrees:pomelo_sapling"
+					type: "item"
+				}
+				{
+					id: "1138BD5F853E6CB1"
+					item: "productivetrees:prairie_crabapple_sapling"
+					type: "item"
+				}
+				{
+					id: "249968E85EEB845D"
+					item: "productivetrees:purple_blackthorn_sapling"
+					type: "item"
+				}
+				{
+					id: "1652799A9CA9C3FA"
+					item: "productivetrees:red_banana_sapling"
+					type: "item"
+				}
+				{
+					id: "67FB82F58C7ACD5A"
+					item: "productivetrees:red_delicious_apple_sapling"
+					type: "item"
+				}
+				{
+					id: "555123269963E1DD"
+					item: "productivetrees:rowan_sapling"
+					type: "item"
+				}
+				{
+					id: "1D6FE236F819290A"
+					item: "productivetrees:salak_sapling"
+					type: "item"
+				}
 				{
 					id: "1E6B7D7A17C10B7F"
 					item: "productivetrees:sand_pear_sapling"
 					type: "item"
 				}
 			]
-			x: 10.55d
-			y: 4.2d
+			title: "{eternalcraft.q.arboretum.collection.1ECD170D32BA5B24}"
+			x: -9.761d
+			y: 9.16d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2336638B4F37C681"
 			optional: true
 			rewards: [
 				{
 					id: "15E60CBA3F018A42"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -1778,67 +1228,11 @@
 					item: "productivetrees:satsuma_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F236E0DA11B169C"
-					item: "productivetrees:satsuma_sapling"
-					type: "item"
-				}
-			]
-			x: 11.6d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1961BB5BE9A13F63"
-			optional: true
-			rewards: [
-				{
-					id: "6A495C3FCA0CCF13"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "5A9EAED25500DAFC"
 					item: "productivetrees:soursop_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DDDD5F6C8858117"
-					item: "productivetrees:soursop_sapling"
-					type: "item"
-				}
-			]
-			x: 12.65d
-			y: 4.2d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BF10B349C0CDB6E"
-			optional: true
-			rewards: [
-				{
-					id: "1B928BFF0DB1A4C6"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1846,67 +1240,11 @@
 					item: "productivetrees:sour_cherry_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "23359ED6D1E328E5"
-					item: "productivetrees:sour_cherry_sapling"
-					type: "item"
-				}
-			]
-			x: 3.2d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E2D6EF01833A998"
-			optional: true
-			rewards: [
-				{
-					id: "1ABF78AF595AC6A7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "5CF15C6D9C383902"
 					item: "productivetrees:star_fruit_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C0FD78B4AAEADAA"
-					item: "productivetrees:star_fruit_sapling"
-					type: "item"
-				}
-			]
-			x: 4.25d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11E69C91C5A08EB0"
-			optional: true
-			rewards: [
-				{
-					id: "1EB416B92DC1A2CC"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1914,67 +1252,11 @@
 					item: "productivetrees:sugar_apple_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "147AFE92718BAA52"
-					item: "productivetrees:sugar_apple_sapling"
-					type: "item"
-				}
-			]
-			x: 5.3d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1297B2B802DEC0D2"
-			optional: true
-			rewards: [
-				{
-					id: "14FF11E79353843D"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1DBA9EE88D5DC73D"
 					item: "productivetrees:sweet_crabapple_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F561BC167A68EA6"
-					item: "productivetrees:sweet_crabapple_sapling"
-					type: "item"
-				}
-			]
-			x: 6.35d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1311D0DB8624E8B7"
-			optional: true
-			rewards: [
-				{
-					id: "6940542889310DC7"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -1982,67 +1264,11 @@
 					item: "productivetrees:sycamore_fig_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "191148DFA6192BFF"
-					item: "productivetrees:sycamore_fig_sapling"
-					type: "item"
-				}
-			]
-			x: 7.4d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D22BE914790EE1A"
-			optional: true
-			rewards: [
-				{
-					id: "1A7BCD9B29528A55"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "10155947DF98B9F3"
 					item: "productivetrees:tangerine_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15F64B2D093FADD2"
-					item: "productivetrees:tangerine_sapling"
-					type: "item"
-				}
-			]
-			x: 8.45d
-			y: 5.25d
-		}
-		{
-			dependencies: [
-				"142E080F97B10280"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16A29973D74AB315"
-			optional: true
-			rewards: [
-				{
-					id: "16A85CF7E3F7DBF2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -2051,24 +1277,69 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1F236E0DA11B169C"
+					item: "productivetrees:satsuma_sapling"
+					type: "item"
+				}
+				{
+					id: "1DDDD5F6C8858117"
+					item: "productivetrees:soursop_sapling"
+					type: "item"
+				}
+				{
+					id: "23359ED6D1E328E5"
+					item: "productivetrees:sour_cherry_sapling"
+					type: "item"
+				}
+				{
+					id: "1C0FD78B4AAEADAA"
+					item: "productivetrees:star_fruit_sapling"
+					type: "item"
+				}
+				{
+					id: "147AFE92718BAA52"
+					item: "productivetrees:sugar_apple_sapling"
+					type: "item"
+				}
+				{
+					id: "1F561BC167A68EA6"
+					item: "productivetrees:sweet_crabapple_sapling"
+					type: "item"
+				}
+				{
+					id: "191148DFA6192BFF"
+					item: "productivetrees:sycamore_fig_sapling"
+					type: "item"
+				}
+				{
+					id: "15F64B2D093FADD2"
+					item: "productivetrees:tangerine_sapling"
+					type: "item"
+				}
 				{
 					id: "1D173789F87E2578"
 					item: "productivetrees:wild_cherry_sapling"
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 5.25d
+			title: "{eternalcraft.q.arboretum.collection.2336638B4F37C681}"
+			x: -8.481d
+			y: 9.16d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
 			description: [
+				"{image:item:productivetrees:mango width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.arboretum.fruits.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.noix.title}"
 			]
 			id: "133211E2B66D2243"
 			rewards: [
@@ -2090,7 +1361,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "62F062B695363F53"
@@ -2099,23 +1370,27 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.fruits.title}"
-			x: 3.2d
-			y: 9.575d
+			x: -7.511d
+			y: 6.08d
 		}
 		{
 			dependencies: [
 				"133211E2B66D2243"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "17FD0B7A78CD0193"
 			optional: true
 			rewards: [
 				{
 					id: "1CD965F059C11393"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 8
@@ -2123,67 +1398,11 @@
 					item: "productivetrees:apricot"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "539E5DD295BE9527"
-					item: "productivetrees:apricot"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E9789B775F98AB7"
-			optional: true
-			rewards: [
-				{
-					id: "306ECBDBE35150A9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1AF99F9CCD7499D5"
 					item: "productivetrees:asai_berry"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "51FA8A55630E627A"
-					item: "productivetrees:asai_berry"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A1E73BF5D489B66"
-			optional: true
-			rewards: [
-				{
-					id: "22D70AD4B013FBC2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2191,101 +1410,11 @@
 					item: "productivetrees:avocado"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "36052F80C50527F4"
-					item: "productivetrees:avocado"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12EDDC0E1E25514C"
-			optional: true
-			rewards: [
-				{
-					id: "4E81EE61AD96BAE7"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "145595F0411E1BBA"
-					item: "productivetrees:banana"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "609F06A94F1E1DB7"
-					item: "productivetrees:banana"
-					type: "item"
-				}
-			]
-			x: 7.95d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BC5D6FFD5B09267"
-			optional: true
-			rewards: [
-				{
-					id: "1051E66A989F62F5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1A51C90517BF9D7C"
 					item: "productivetrees:beliy_naliv_apple"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1BB487217A9842B4"
-					item: "productivetrees:beliy_naliv_apple"
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6D200DB4C43AB818"
-			optional: true
-			rewards: [
-				{
-					id: "70D604E6891A2582"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2293,67 +1422,11 @@
 					item: "productivetrees:sloe"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A60AF302D902025"
-					item: "productivetrees:sloe"
-					type: "item"
-				}
-			]
-			x: 10.05d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1665687DE76EFB55"
-			optional: true
-			rewards: [
-				{
-					id: "2CDBFCE1B8ACE322"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1F2BC0F69A4D9B2C"
 					item: "productivetrees:black_cherry"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "10EE051D64D8B450"
-					item: "productivetrees:black_cherry"
-					type: "item"
-				}
-			]
-			x: 11.1d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7EB58FA33E6F4BBC"
-			optional: true
-			rewards: [
-				{
-					id: "12A7ED1A4260738D"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2361,101 +1434,17 @@
 					item: "productivetrees:breadfruit"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11A2D5240CBD3516"
-					item: "productivetrees:breadfruit"
-					type: "item"
-				}
-			]
-			x: 12.15d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "28B336B925953C92"
-			optional: true
-			rewards: [
-				{
-					id: "1D3834566036D895"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "16CB6140942FE77A"
 					item: "productivetrees:buddhas_hand"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C5EF00A19F898F2"
-					item: "productivetrees:buddhas_hand"
-					type: "item"
-				}
-			]
-			x: 13.2d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "31427E4AD18F269A"
-			optional: true
-			rewards: [
-				{
-					id: "1A70EC863036D4F9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "5BB685FC7ECAB616"
 					item: "productivetrees:cempedak"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "127D0FB71E62B250"
-					item: "productivetrees:cempedak"
-					type: "item"
-				}
-			]
-			x: 14.25d
-			y: 6.95d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17B9F55E6A3417A9"
-			optional: true
-			rewards: [
-				{
-					id: "32A8E816AD9D09B2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2464,32 +1453,82 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "539E5DD295BE9527"
+					item: "productivetrees:apricot"
+					type: "item"
+				}
+				{
+					id: "51FA8A55630E627A"
+					item: "productivetrees:asai_berry"
+					type: "item"
+				}
+				{
+					id: "36052F80C50527F4"
+					item: "productivetrees:avocado"
+					type: "item"
+				}
+				{
+					id: "1BB487217A9842B4"
+					item: "productivetrees:beliy_naliv_apple"
+					type: "item"
+				}
+				{
+					id: "1A60AF302D902025"
+					item: "productivetrees:sloe"
+					type: "item"
+				}
+				{
+					id: "10EE051D64D8B450"
+					item: "productivetrees:black_cherry"
+					type: "item"
+				}
+				{
+					id: "11A2D5240CBD3516"
+					item: "productivetrees:breadfruit"
+					type: "item"
+				}
+				{
+					id: "1C5EF00A19F898F2"
+					item: "productivetrees:buddhas_hand"
+					type: "item"
+				}
+				{
+					id: "127D0FB71E62B250"
+					item: "productivetrees:cempedak"
+					type: "item"
+				}
 				{
 					id: "15CCDAAADBFBAE36"
 					item: "productivetrees:cherry_plum"
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 8.0d
+			title: "{eternalcraft.q.arboretum.collection.17FD0B7A78CD0193}"
+			x: -7.511d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"133211E2B66D2243"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2ED34D8BEBF80E8A"
 			optional: true
 			rewards: [
 				{
 					id: "1E83055738BDCAEB"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 8
@@ -2497,67 +1536,11 @@
 					item: "productivetrees:citron"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13A29098F38CE313"
-					item: "productivetrees:citron"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "592247A76999FEE5"
-			optional: true
-			rewards: [
-				{
-					id: "136BCAD8B9A408A0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1C88F95554404818"
 					item: "productivetrees:copoazu"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "198B4CBB21BA7381"
-					item: "productivetrees:copoazu"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2B6EFD87E9D27715"
-			optional: true
-			rewards: [
-				{
-					id: "13A0648B6B46FC2F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2565,67 +1548,11 @@
 					item: "productivetrees:pear"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3223F05E12A01BEF"
-					item: "productivetrees:pear"
-					type: "item"
-				}
-			]
-			x: 7.95d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CDDBC5DF37220A6"
-			optional: true
-			rewards: [
-				{
-					id: "17E8A161E59E9AF2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "5B4FB7D15B2D11C2"
 					item: "productivetrees:date"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "154CC0A4C529746B"
-					item: "productivetrees:date"
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "189BC5E892A67C62"
-			optional: true
-			rewards: [
-				{
-					id: "32C3D306E975C262"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2633,67 +1560,11 @@
 					item: "productivetrees:elderberry"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A5B00BBF4811928"
-					item: "productivetrees:elderberry"
-					type: "item"
-				}
-			]
-			x: 10.05d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16C47A348118C591"
-			optional: true
-			rewards: [
-				{
-					id: "3EB37BFD2636622B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "111AF4C09F4EDC16"
 					item: "productivetrees:finger_lime"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1C16804C10C8DF3D"
-					item: "productivetrees:finger_lime"
-					type: "item"
-				}
-			]
-			x: 11.1d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B4CB37169AB9031"
-			optional: true
-			rewards: [
-				{
-					id: "1C2A8447788CF57B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2701,169 +1572,17 @@
 					item: "productivetrees:flowering_crabapple"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "147D3F91CD61985A"
-					item: "productivetrees:flowering_crabapple"
-					type: "item"
-				}
-			]
-			x: 12.15d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17A06B6F6F8D5D0D"
-			optional: true
-			rewards: [
-				{
-					id: "3D22561EDEA81352"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "663F3A1DD1FD73FB"
-					item: "productivetrees:golden_delicious_apple"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16EA458EC09E953B"
-					item: "productivetrees:golden_delicious_apple"
-					type: "item"
-				}
-			]
-			x: 13.2d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CCEB99D6B0DE448"
-			optional: true
-			rewards: [
-				{
-					id: "26F0FBCC42790C82"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1A060DC643781002"
 					item: "productivetrees:baobab_fruit"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11FED97620AB4635"
-					item: "productivetrees:baobab_fruit"
-					type: "item"
-				}
-			]
-			x: 14.25d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "166DB25484148812"
-			optional: true
-			rewards: [
-				{
-					id: "7FB0E6BE92C80A6F"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "7538240AAB8EFAC9"
-					item: "productivetrees:granny_smith_apple"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1937E6D0ED2972FB"
-					item: "productivetrees:granny_smith_apple"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14DE47ABB2353D09"
-			optional: true
-			rewards: [
-				{
-					id: "63CB94AC09F0DA63"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "17470308FCDEAE37"
 					item: "productivetrees:grapefruit"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1872AF43CB969E2B"
-					item: "productivetrees:grapefruit"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CAC1C8CF495DA26"
-			optional: true
-			rewards: [
-				{
-					id: "410FCC6297198347"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2872,32 +1591,82 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "13A29098F38CE313"
+					item: "productivetrees:citron"
+					type: "item"
+				}
+				{
+					id: "198B4CBB21BA7381"
+					item: "productivetrees:copoazu"
+					type: "item"
+				}
+				{
+					id: "3223F05E12A01BEF"
+					item: "productivetrees:pear"
+					type: "item"
+				}
+				{
+					id: "154CC0A4C529746B"
+					item: "productivetrees:date"
+					type: "item"
+				}
+				{
+					id: "1A5B00BBF4811928"
+					item: "productivetrees:elderberry"
+					type: "item"
+				}
+				{
+					id: "1C16804C10C8DF3D"
+					item: "productivetrees:finger_lime"
+					type: "item"
+				}
+				{
+					id: "147D3F91CD61985A"
+					item: "productivetrees:flowering_crabapple"
+					type: "item"
+				}
+				{
+					id: "11FED97620AB4635"
+					item: "productivetrees:baobab_fruit"
+					type: "item"
+				}
+				{
+					id: "1872AF43CB969E2B"
+					item: "productivetrees:grapefruit"
+					type: "item"
+				}
 				{
 					id: "185B82409A833330"
 					item: "productivetrees:haw"
 					type: "item"
 				}
 			]
-			x: 6.9d
-			y: 9.05d
+			title: "{eternalcraft.q.arboretum.collection.2ED34D8BEBF80E8A}"
+			x: -6.231d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"133211E2B66D2243"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1A1447067D14B901"
 			optional: true
 			rewards: [
 				{
 					id: "7D01B9B661AA4A43"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 8
@@ -2905,67 +1674,11 @@
 					item: "productivetrees:jackfruit"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "76D1A7A103855FB0"
-					item: "productivetrees:jackfruit"
-					type: "item"
-				}
-			]
-			x: 7.95d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1ED6195580E8A31C"
-			optional: true
-			rewards: [
-				{
-					id: "6FDF563A00678CF6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "153905E4D138EFBD"
 					item: "productivetrees:key_lime"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2F44605BC674DD39"
-					item: "productivetrees:key_lime"
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "14F933EF3149BD37"
-			optional: true
-			rewards: [
-				{
-					id: "1A5B745392DAC40C"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -2973,169 +1686,11 @@
 					item: "productivetrees:kumquat"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13CD669B41417339"
-					item: "productivetrees:kumquat"
-					type: "item"
-				}
-			]
-			x: 10.05d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5CB0CDD41785A667"
-			optional: true
-			rewards: [
-				{
-					id: "102D2ABB21B3D7DF"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "1D55C84A23C6B0F8"
-					item: "productivetrees:lemon"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13A0E8C5DDC5774A"
-					item: "productivetrees:lemon"
-					type: "item"
-				}
-			]
-			x: 11.1d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "432B91EF3FFA456D"
-			optional: true
-			rewards: [
-				{
-					id: "1C6D015E6F8FD16E"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "112BB0A893011777"
-					item: "productivetrees:lime"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1BA57C5B0FA4CCAF"
-					item: "productivetrees:lime"
-					type: "item"
-				}
-			]
-			x: 12.15d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E884A214CC4A0BF"
-			optional: true
-			rewards: [
-				{
-					id: "16E9A6CE0359564B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "11B41F28643394DB"
 					item: "productivetrees:mandarin"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "39FD512E8963D06D"
-					item: "productivetrees:mandarin"
-					type: "item"
-				}
-			]
-			x: 13.2d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19D76B7F8DCCFFDA"
-			optional: true
-			rewards: [
-				{
-					id: "330B848F4B9C0C2A"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "18332BD1B0177E1D"
-					item: "productivetrees:mango"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "120748D20FCD51AD"
-					item: "productivetrees:mango"
-					type: "item"
-				}
-			]
-			x: 14.25d
-			y: 9.05d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7217667286E8DBC7"
-			optional: true
-			rewards: [
-				{
-					id: "669F9F05C74F116B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3143,101 +1698,11 @@
 					item: "productivetrees:nectarine"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "640246FA97E62166"
-					item: "productivetrees:nectarine"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "494C65FBFF515BF2"
-			optional: true
-			rewards: [
-				{
-					id: "6B7D1189C5F36824"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "75D311D5B5E1F5ED"
-					item: "productivetrees:orange"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11DB8EE905CA3B68"
-					item: "productivetrees:orange"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "57937341C00B7E21"
-			optional: true
-			rewards: [
-				{
-					id: "17E4FC33EA104015"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "2EB197F46D6968A7"
 					item: "productivetrees:osange_orange"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E1FD8F4D55310DC"
-					item: "productivetrees:osange_orange"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "47D851AA56C18260"
-			optional: true
-			rewards: [
-				{
-					id: "72B502DEC6A83498"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3245,101 +1710,17 @@
 					item: "productivetrees:hala_fruit"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6C62416021414A12"
-					item: "productivetrees:hala_fruit"
-					type: "item"
-				}
-			]
-			x: 7.95d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13B67C0E2C89CB11"
-			optional: true
-			rewards: [
-				{
-					id: "138C162FF0AF7532"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1C9717E1F7DD5E96"
 					item: "productivetrees:papaya"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11EEB462439A3A74"
-					item: "productivetrees:papaya"
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A4D8F86DD5E0B1B"
-			optional: true
-			rewards: [
-				{
-					id: "1DDFF8871583BD18"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "26AEEE7DA4B838D7"
 					item: "productivetrees:peach"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7460C735F82FE394"
-					item: "productivetrees:peach"
-					type: "item"
-				}
-			]
-			x: 10.05d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4A4AE8AB81C30263"
-			optional: true
-			rewards: [
-				{
-					id: "2AC891CDBC348AED"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3348,32 +1729,82 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "76D1A7A103855FB0"
+					item: "productivetrees:jackfruit"
+					type: "item"
+				}
+				{
+					id: "2F44605BC674DD39"
+					item: "productivetrees:key_lime"
+					type: "item"
+				}
+				{
+					id: "13CD669B41417339"
+					item: "productivetrees:kumquat"
+					type: "item"
+				}
+				{
+					id: "39FD512E8963D06D"
+					item: "productivetrees:mandarin"
+					type: "item"
+				}
+				{
+					id: "640246FA97E62166"
+					item: "productivetrees:nectarine"
+					type: "item"
+				}
+				{
+					id: "1E1FD8F4D55310DC"
+					item: "productivetrees:osange_orange"
+					type: "item"
+				}
+				{
+					id: "6C62416021414A12"
+					item: "productivetrees:hala_fruit"
+					type: "item"
+				}
+				{
+					id: "11EEB462439A3A74"
+					item: "productivetrees:papaya"
+					type: "item"
+				}
+				{
+					id: "7460C735F82FE394"
+					item: "productivetrees:peach"
+					type: "item"
+				}
 				{
 					id: "6830905F2D094AF5"
 					item: "productivetrees:persimmon"
 					type: "item"
 				}
 			]
-			x: 11.1d
-			y: 10.1d
+			title: "{eternalcraft.q.arboretum.collection.1A1447067D14B901}"
+			x: -4.951d
+			y: 3.0d
 		}
 		{
 			dependencies: [
 				"133211E2B66D2243"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "7BD2386345408A1E"
 			optional: true
 			rewards: [
 				{
 					id: "4D2DD689F609D9AD"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 8
@@ -3381,67 +1812,11 @@
 					item: "productivetrees:plantain"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A39488F13C6D872"
-					item: "productivetrees:plantain"
-					type: "item"
-				}
-			]
-			x: 12.15d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19EFC03BBFBA2AE2"
-			optional: true
-			rewards: [
-				{
-					id: "5919E747A32617F0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "104B9E2B50C85CAA"
 					item: "productivetrees:plum"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "11F9F59AC3A65241"
-					item: "productivetrees:plum"
-					type: "item"
-				}
-			]
-			x: 13.2d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4ECD91A67E3D154C"
-			optional: true
-			rewards: [
-				{
-					id: "1F4A85100943BC81"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3449,67 +1824,11 @@
 					item: "productivetrees:pomegranate"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CE2E7CCF53F7D25"
-					item: "productivetrees:pomegranate"
-					type: "item"
-				}
-			]
-			x: 14.25d
-			y: 10.1d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1055A2CB42100C10"
-			optional: true
-			rewards: [
-				{
-					id: "53769D69D2200EE6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "16CA3C48496CA386"
 					item: "productivetrees:pomelo"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "109257A7A751D99D"
-					item: "productivetrees:pomelo"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "257C228FCB0EC2A1"
-			optional: true
-			rewards: [
-				{
-					id: "128D8E4A21885DE4"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3517,67 +1836,11 @@
 					item: "productivetrees:prairie_crabapple"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FB6C2E7368E5031"
-					item: "productivetrees:prairie_crabapple"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "51DB41545ECECF67"
-			optional: true
-			rewards: [
-				{
-					id: "18ACCF03C213F69F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1498920E35C728C0"
 					item: "productivetrees:red_banana"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "628033DD8C1DF409"
-					item: "productivetrees:red_banana"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1CCED426FF3B4976"
-			optional: true
-			rewards: [
-				{
-					id: "190619B190A7D736"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3585,101 +1848,17 @@
 					item: "productivetrees:rowan"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F832C62C1201696"
-					item: "productivetrees:rowan"
-					type: "item"
-				}
-			]
-			x: 7.95d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1912FF3C49A3B4D1"
-			optional: true
-			rewards: [
-				{
-					id: "1D54D44E1F853D2C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1476D48C31109975"
 					item: "productivetrees:snake_fruit"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "59907176647B6352"
-					item: "productivetrees:snake_fruit"
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13B3D5D54BD59A4E"
-			optional: true
-			rewards: [
-				{
-					id: "788CF92C6F8A89FD"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1C23F33F8D4C4775"
 					item: "productivetrees:sand_pear"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "600EDB3904FDE91E"
-					item: "productivetrees:sand_pear"
-					type: "item"
-				}
-			]
-			x: 10.05d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13B0731BBCB5184A"
-			optional: true
-			rewards: [
-				{
-					id: "75FD4D4A92DE15C2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3688,32 +1867,82 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1A39488F13C6D872"
+					item: "productivetrees:plantain"
+					type: "item"
+				}
+				{
+					id: "11F9F59AC3A65241"
+					item: "productivetrees:plum"
+					type: "item"
+				}
+				{
+					id: "1CE2E7CCF53F7D25"
+					item: "productivetrees:pomegranate"
+					type: "item"
+				}
+				{
+					id: "109257A7A751D99D"
+					item: "productivetrees:pomelo"
+					type: "item"
+				}
+				{
+					id: "1FB6C2E7368E5031"
+					item: "productivetrees:prairie_crabapple"
+					type: "item"
+				}
+				{
+					id: "628033DD8C1DF409"
+					item: "productivetrees:red_banana"
+					type: "item"
+				}
+				{
+					id: "1F832C62C1201696"
+					item: "productivetrees:rowan"
+					type: "item"
+				}
+				{
+					id: "59907176647B6352"
+					item: "productivetrees:snake_fruit"
+					type: "item"
+				}
+				{
+					id: "600EDB3904FDE91E"
+					item: "productivetrees:sand_pear"
+					type: "item"
+				}
 				{
 					id: "793B9B453EA65535"
 					item: "productivetrees:satsuma"
 					type: "item"
 				}
 			]
-			x: 11.1d
-			y: 11.15d
+			title: "{eternalcraft.q.arboretum.collection.7BD2386345408A1E}"
+			x: -7.511d
+			y: 4.28d
 		}
 		{
 			dependencies: [
 				"133211E2B66D2243"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "12724A827997FF09"
 			optional: true
 			rewards: [
 				{
 					id: "3DD72317205FAF56"
 					type: "xp"
-					xp: 5
+					xp: 150
 				}
 				{
 					count: 8
@@ -3721,67 +1950,11 @@
 					item: "productivetrees:soursop"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B3BD43C804F7140"
-					item: "productivetrees:soursop"
-					type: "item"
-				}
-			]
-			x: 12.15d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19D5D89269A0D444"
-			optional: true
-			rewards: [
-				{
-					id: "6DDD13C487766762"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "32EF65CBBFBE39EE"
 					item: "productivetrees:sour_cherry"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EE4AE3B51B821A6"
-					item: "productivetrees:sour_cherry"
-					type: "item"
-				}
-			]
-			x: 13.2d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1951073A86204214"
-			optional: true
-			rewards: [
-				{
-					id: "566C584A5B7736E9"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3789,67 +1962,11 @@
 					item: "productivetrees:star_fruit"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1241B01C34771FFF"
-					item: "productivetrees:star_fruit"
-					type: "item"
-				}
-			]
-			x: 14.25d
-			y: 11.15d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "68AA0D6E8EA81D3A"
-			optional: true
-			rewards: [
-				{
-					id: "1ABCB5F88C502BD9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "16D555E3BB47F3DF"
 					item: "productivetrees:sweetsop"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "69FA612B04A3814B"
-					item: "productivetrees:sweetsop"
-					type: "item"
-				}
-			]
-			x: 4.8d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E7C78C56C42ED01"
-			optional: true
-			rewards: [
-				{
-					id: "4391067574F30858"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3857,67 +1974,11 @@
 					item: "productivetrees:sweet_crabapple"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "68566E384FFF14F9"
-					item: "productivetrees:sweet_crabapple"
-					type: "item"
-				}
-			]
-			x: 5.85d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "55CAC226A6DD2256"
-			optional: true
-			rewards: [
-				{
-					id: "14E45C541385B5BB"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1E1E9143DD1CBCED"
 					item: "productivetrees:fig"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A85E05AB32F380A"
-					item: "productivetrees:fig"
-					type: "item"
-				}
-			]
-			x: 6.9d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B1D5D44FD176ECC"
-			optional: true
-			rewards: [
-				{
-					id: "4A4D5FC503B79CDB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -3925,101 +1986,17 @@
 					item: "productivetrees:tangerine"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6512B18F2DDAF64F"
-					item: "productivetrees:tangerine"
-					type: "item"
-				}
-			]
-			x: 7.95d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "25653F1A89C04E7A"
-			optional: true
-			rewards: [
-				{
-					id: "19081588CBA1F83D"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1E3247C67FE6AB63"
 					item: "productivetrees:wild_cherry"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19A1282192322B25"
-					item: "productivetrees:wild_cherry"
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "5571DB67458D0722"
-			optional: true
-			rewards: [
-				{
-					id: "1FDAF474352603A0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "15A7F334D9EB4D94"
 					item: "productivetrees:sparkling_cherry"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7C22684E409A43C9"
-					item: "productivetrees:sparkling_cherry"
-					type: "item"
-				}
-			]
-			x: 10.05d
-			y: 12.2d
-		}
-		{
-			dependencies: [
-				"133211E2B66D2243"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7650F0A47275054A"
-			optional: true
-			rewards: [
-				{
-					id: "470E0ADC74840E26"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -4028,24 +2005,74 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1B3BD43C804F7140"
+					item: "productivetrees:soursop"
+					type: "item"
+				}
+				{
+					id: "1EE4AE3B51B821A6"
+					item: "productivetrees:sour_cherry"
+					type: "item"
+				}
+				{
+					id: "1241B01C34771FFF"
+					item: "productivetrees:star_fruit"
+					type: "item"
+				}
+				{
+					id: "69FA612B04A3814B"
+					item: "productivetrees:sweetsop"
+					type: "item"
+				}
+				{
+					id: "68566E384FFF14F9"
+					item: "productivetrees:sweet_crabapple"
+					type: "item"
+				}
+				{
+					id: "1A85E05AB32F380A"
+					item: "productivetrees:fig"
+					type: "item"
+				}
+				{
+					id: "6512B18F2DDAF64F"
+					item: "productivetrees:tangerine"
+					type: "item"
+				}
+				{
+					id: "19A1282192322B25"
+					item: "productivetrees:wild_cherry"
+					type: "item"
+				}
+				{
+					id: "7C22684E409A43C9"
+					item: "productivetrees:sparkling_cherry"
+					type: "item"
+				}
 				{
 					id: "1114164A797DFDA5"
 					item: "productivetrees:planet_peach"
 					type: "item"
 				}
 			]
-			x: 11.1d
-			y: 12.2d
+			title: "{eternalcraft.q.arboretum.collection.12724A827997FF09}"
+			x: -6.231d
+			y: 4.28d
 		}
 		{
 			dependencies: [
 				"142E080F97B10280"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_foret.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arboretum.noix.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.noix_recolte.title}"
 			]
 			hide_dependency_lines: true
 			id: "162AC5DD64C09348"
@@ -4068,7 +2095,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "17659495210F7C46"
@@ -4077,23 +2104,27 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.noix.title}"
-			x: 17.0d
-			y: 2.625d
+			x: 5.823d
+			y: 6.08d
 		}
 		{
 			dependencies: [
 				"162AC5DD64C09348"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "2AD944E734C11F1B"
 			optional: true
 			rewards: [
 				{
 					id: "1A15524954AC2063"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					count: 16
@@ -4101,67 +2132,11 @@
 					item: "productivetrees:allspice_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4676B852298D2978"
-					item: "productivetrees:allspice_sapling"
-					type: "item"
-				}
-			]
-			x: 18.6d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "234B72B4D30CFC29"
-			optional: true
-			rewards: [
-				{
-					id: "1E5AB117FF5DC8D8"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1C7AC3C75CC0BDAF"
 					item: "productivetrees:almond_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D81BBCCBB207A18"
-					item: "productivetrees:almond_sapling"
-					type: "item"
-				}
-			]
-			x: 19.65d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4AE35C09605AC2B2"
-			optional: true
-			rewards: [
-				{
-					id: "6142B541D8E6B9DE"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4169,67 +2144,11 @@
 					item: "productivetrees:beech_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "29C0C602266765AE"
-					item: "productivetrees:beech_sapling"
-					type: "item"
-				}
-			]
-			x: 20.7d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D646F8871993AE6"
-			optional: true
-			rewards: [
-				{
-					id: "120A7772518682F7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "169D922A76E09C5F"
 					item: "productivetrees:brazil_nut_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1653D5986F29E35F"
-					item: "productivetrees:brazil_nut_sapling"
-					type: "item"
-				}
-			]
-			x: 21.75d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "19D1F4CF978CE5C5"
-			optional: true
-			rewards: [
-				{
-					id: "6113949AA0B5BC8A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4237,101 +2156,17 @@
 					item: "productivetrees:butternut_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7A28754CB42A33B1"
-					item: "productivetrees:butternut_sapling"
-					type: "item"
-				}
-			]
-			x: 22.8d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17D1E737A3BE1851"
-			optional: true
-			rewards: [
-				{
-					id: "18B2019FB5750D12"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "7F71F1E89BC4748E"
 					item: "productivetrees:cacao_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1AA9D9F2A8FD2097"
-					item: "productivetrees:cacao_sapling"
-					type: "item"
-				}
-			]
-			x: 23.85d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D4585FD72BBC2D0"
-			optional: true
-			rewards: [
-				{
-					id: "5EBAD9F741A69419"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "118BC6B63F14DFB4"
 					item: "productivetrees:candlenut_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1AEF85DD383336AC"
-					item: "productivetrees:candlenut_sapling"
-					type: "item"
-				}
-			]
-			x: 24.9d
-			y: 1.575d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1590EF2981B0DCA0"
-			optional: true
-			rewards: [
-				{
-					id: "1D647E9F1F156692"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4340,32 +2175,72 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "4676B852298D2978"
+					item: "productivetrees:allspice_sapling"
+					type: "item"
+				}
+				{
+					id: "1D81BBCCBB207A18"
+					item: "productivetrees:almond_sapling"
+					type: "item"
+				}
+				{
+					id: "29C0C602266765AE"
+					item: "productivetrees:beech_sapling"
+					type: "item"
+				}
+				{
+					id: "1653D5986F29E35F"
+					item: "productivetrees:brazil_nut_sapling"
+					type: "item"
+				}
+				{
+					id: "7A28754CB42A33B1"
+					item: "productivetrees:butternut_sapling"
+					type: "item"
+				}
+				{
+					id: "1AA9D9F2A8FD2097"
+					item: "productivetrees:cacao_sapling"
+					type: "item"
+				}
+				{
+					id: "1AEF85DD383336AC"
+					item: "productivetrees:candlenut_sapling"
+					type: "item"
+				}
 				{
 					id: "3CE1065EF3F20816"
 					item: "productivetrees:carob_sapling"
 					type: "item"
 				}
 			]
-			x: 25.95d
-			y: 1.575d
+			title: "{eternalcraft.q.arboretum.collection.2AD944E734C11F1B}"
+			x: 5.823d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"162AC5DD64C09348"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1F1ED5A5D3E2764C"
 			optional: true
 			rewards: [
 				{
 					id: "105552B54E28664F"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					count: 16
@@ -4373,67 +2248,11 @@
 					item: "productivetrees:cashew_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16808AB59B847D2C"
-					item: "productivetrees:cashew_sapling"
-					type: "item"
-				}
-			]
-			x: 18.6d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "31C9BEAA91D6937C"
-			optional: true
-			rewards: [
-				{
-					id: "12F96F231846D566"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2048938A569F13FB"
 					item: "productivetrees:cinnamon_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5D6B2CD2EC47E659"
-					item: "productivetrees:cinnamon_sapling"
-					type: "item"
-				}
-			]
-			x: 19.65d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D6075A079CA6272"
-			optional: true
-			rewards: [
-				{
-					id: "2643B99838A041BE"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4441,67 +2260,11 @@
 					item: "productivetrees:clove_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14075A523080B6AE"
-					item: "productivetrees:clove_sapling"
-					type: "item"
-				}
-			]
-			x: 20.7d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B7DA50D0552412E"
-			optional: true
-			rewards: [
-				{
-					id: "1A57D4FBF584AF14"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "5CE887455DE31B24"
 					item: "productivetrees:coconut_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "702F29F27B0A695A"
-					item: "productivetrees:coconut_sapling"
-					type: "item"
-				}
-			]
-			x: 21.75d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FD9B7BD59CD1550"
-			optional: true
-			rewards: [
-				{
-					id: "529B78EB451591A8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4509,101 +2272,17 @@
 					item: "productivetrees:coffea_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1570F16111526644"
-					item: "productivetrees:coffea_sapling"
-					type: "item"
-				}
-			]
-			x: 22.8d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BA795FDC77E01E7"
-			optional: true
-			rewards: [
-				{
-					id: "120E04B718F449A7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2456573FD1FBEED5"
 					item: "productivetrees:copper_beech_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1109A96368B48A9C"
-					item: "productivetrees:copper_beech_sapling"
-					type: "item"
-				}
-			]
-			x: 23.85d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "108448BAC8C2C14F"
-			optional: true
-			rewards: [
-				{
-					id: "4B446E1A599810BA"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "13FAD593BEEF907D"
 					item: "productivetrees:ginkgo_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "102B49718E9A34DF"
-					item: "productivetrees:ginkgo_sapling"
-					type: "item"
-				}
-			]
-			x: 24.9d
-			y: 2.625d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D3C461C316199CC"
-			optional: true
-			rewards: [
-				{
-					id: "28621E0346694F72"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4612,32 +2291,72 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "16808AB59B847D2C"
+					item: "productivetrees:cashew_sapling"
+					type: "item"
+				}
+				{
+					id: "5D6B2CD2EC47E659"
+					item: "productivetrees:cinnamon_sapling"
+					type: "item"
+				}
+				{
+					id: "14075A523080B6AE"
+					item: "productivetrees:clove_sapling"
+					type: "item"
+				}
+				{
+					id: "702F29F27B0A695A"
+					item: "productivetrees:coconut_sapling"
+					type: "item"
+				}
+				{
+					id: "1570F16111526644"
+					item: "productivetrees:coffea_sapling"
+					type: "item"
+				}
+				{
+					id: "1109A96368B48A9C"
+					item: "productivetrees:copper_beech_sapling"
+					type: "item"
+				}
+				{
+					id: "102B49718E9A34DF"
+					item: "productivetrees:ginkgo_sapling"
+					type: "item"
+				}
 				{
 					id: "4ABF2A064D360691"
 					item: "productivetrees:hazel_sapling"
 					type: "item"
 				}
 			]
-			x: 25.95d
-			y: 2.625d
+			title: "{eternalcraft.q.arboretum.collection.1F1ED5A5D3E2764C}"
+			x: 7.103d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"162AC5DD64C09348"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "107ABCDADDB5741B"
 			optional: true
 			rewards: [
 				{
 					id: "1FAFC86BC15126F1"
 					type: "xp"
-					xp: 5
+					xp: 105
 				}
 				{
 					count: 16
@@ -4645,67 +2364,11 @@
 					item: "productivetrees:juniper_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "367E495A5604E276"
-					item: "productivetrees:juniper_sapling"
-					type: "item"
-				}
-			]
-			x: 18.6d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3055807CF30CD202"
-			optional: true
-			rewards: [
-				{
-					id: "12B2A1456C388051"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "13C7C79B2B372BDE"
 					item: "productivetrees:nutmeg_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13C1AA763BBA25F5"
-					item: "productivetrees:nutmeg_sapling"
-					type: "item"
-				}
-			]
-			x: 19.65d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "178A565E2B2C8605"
-			optional: true
-			rewards: [
-				{
-					id: "177993CEAF07E789"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4713,67 +2376,11 @@
 					item: "productivetrees:olive_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13CD6E87A676A392"
-					item: "productivetrees:olive_sapling"
-					type: "item"
-				}
-			]
-			x: 20.7d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1B260BE70524BCFD"
-			optional: true
-			rewards: [
-				{
-					id: "38916C262CA822FB"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "21836D6C58451F45"
 					item: "productivetrees:pecan_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "457503ECDC4C69F8"
-					item: "productivetrees:pecan_sapling"
-					type: "item"
-				}
-			]
-			x: 21.75d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "17765D7D3E12C8C1"
-			optional: true
-			rewards: [
-				{
-					id: "585C872210C7F32B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4781,67 +2388,11 @@
 					item: "productivetrees:pistachio_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CAFE6FE5330C006"
-					item: "productivetrees:pistachio_sapling"
-					type: "item"
-				}
-			]
-			x: 22.8d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "57DDCF5755C5DA7B"
-			optional: true
-			rewards: [
-				{
-					id: "67F526355DEDDA0B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "3ADCE0C11E234AE3"
 					item: "productivetrees:star_anise_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1744B3F5F2F9DCF3"
-					item: "productivetrees:star_anise_sapling"
-					type: "item"
-				}
-			]
-			x: 23.85d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4E293C0233785D49"
-			optional: true
-			rewards: [
-				{
-					id: "1DF592B8A0F92030"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -4850,58 +2401,59 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "367E495A5604E276"
+					item: "productivetrees:juniper_sapling"
+					type: "item"
+				}
+				{
+					id: "13C1AA763BBA25F5"
+					item: "productivetrees:nutmeg_sapling"
+					type: "item"
+				}
+				{
+					id: "13CD6E87A676A392"
+					item: "productivetrees:olive_sapling"
+					type: "item"
+				}
+				{
+					id: "457503ECDC4C69F8"
+					item: "productivetrees:pecan_sapling"
+					type: "item"
+				}
+				{
+					id: "1CAFE6FE5330C006"
+					item: "productivetrees:pistachio_sapling"
+					type: "item"
+				}
+				{
+					id: "1744B3F5F2F9DCF3"
+					item: "productivetrees:star_anise_sapling"
+					type: "item"
+				}
 				{
 					id: "10DB5A937D1A0A02"
 					item: "productivetrees:sweet_chestnut_sapling"
 					type: "item"
 				}
 			]
-			x: 24.9d
-			y: 3.675d
-		}
-		{
-			dependencies: [
-				"162AC5DD64C09348"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "199E8C7BE62B6B29"
-			optional: true
-			rewards: [
-				{
-					id: "13BCC47DE72855A6"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 16
-					id: "5646F1F81D1FB55B"
-					item: "productivetrees:walnut_log"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "25F88CAC52350A00"
-					item: "productivetrees:walnut_sapling"
-					type: "item"
-				}
-			]
-			x: 25.95d
-			y: 3.675d
+			title: "{eternalcraft.q.arboretum.collection.107ABCDADDB5741B}"
+			x: 8.383d
+			y: 7.88d
 		}
 		{
 			dependencies: [
 				"162AC5DD64C09348"
 			]
 			description: [
+				"{image:item:productivetrees:walnut width:32 height:32 align:center}"
+				""
 				"{eternalcraft.q.arboretum.noix_recolte.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.bois.title}"
 			]
 			id: "4788079A2C6740E0"
 			rewards: [
@@ -4923,7 +2475,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.5d
 			tasks: [
 				{
 					id: "284F697C8576F78F"
@@ -4932,23 +2484,27 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.noix_recolte.title}"
-			x: 18.6d
-			y: 6.425d
+			x: 8.073d
+			y: 6.08d
 		}
 		{
 			dependencies: [
 				"4788079A2C6740E0"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1B47EAA999CF305D"
 			optional: true
 			rewards: [
 				{
 					id: "1BA7F8F8F7AE50F6"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					count: 8
@@ -4956,101 +2512,11 @@
 					item: "productivetrees:allspice"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4AA25C1FC3831BC6"
-					item: "productivetrees:allspice"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "75FC2B616FBFE1FC"
-			optional: true
-			rewards: [
-				{
-					id: "336A725D10E885BC"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "10DD4CAB430D0AEC"
-					item: "productivetrees:almond"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "145128BCE8BD502B"
-					item: "productivetrees:almond"
-					type: "item"
-				}
-			]
-			x: 21.25d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "104DA8CDBF2D0E12"
-			optional: true
-			rewards: [
-				{
-					id: "1E649FC7DEBEBE8E"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1CA8DBC82B733C16"
 					item: "productivetrees:beechnut"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "179DB00EDF79F80D"
-					item: "productivetrees:beechnut"
-					type: "item"
-				}
-			]
-			x: 22.3d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1100F20C59C2D6E0"
-			optional: true
-			rewards: [
-				{
-					id: "1F8C1580B912493B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -5058,67 +2524,11 @@
 					item: "productivetrees:brazil_nut"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "23F51522BA781E24"
-					item: "productivetrees:brazil_nut"
-					type: "item"
-				}
-			]
-			x: 23.35d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1318EFDC99C2B61D"
-			optional: true
-			rewards: [
-				{
-					id: "126203E5AB4942BE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "10E4AC1DC83BE803"
 					item: "productivetrees:butternut"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18986A9FA1D1FB54"
-					item: "productivetrees:butternut"
-					type: "item"
-				}
-			]
-			x: 24.4d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "121CD33D9C367206"
-			optional: true
-			rewards: [
-				{
-					id: "1EEFD91C2C1191A3"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -5126,101 +2536,17 @@
 					item: "productivetrees:candlenut"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "123A70112CDEDE5C"
-					item: "productivetrees:candlenut"
-					type: "item"
-				}
-			]
-			x: 25.45d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "133DABC6F7BFC42C"
-			optional: true
-			rewards: [
-				{
-					id: "17A9C302CCFADCEE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "15FCCB954D960453"
 					item: "productivetrees:carob"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4BBAB8433235AA49"
-					item: "productivetrees:carob"
-					type: "item"
-				}
-			]
-			x: 26.5d
-			y: 5.375d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15C55AD59B47E9F9"
-			optional: true
-			rewards: [
-				{
-					id: "7BF573FCD75EEF8C"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "167E45B51E317D96"
 					item: "productivetrees:cashew"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4A60EA60891AEA13"
-					item: "productivetrees:cashew"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 6.425d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "116BAF0D5DCB5519"
-			optional: true
-			rewards: [
-				{
-					id: "181E26622A1D6019"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -5229,66 +2555,72 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "4AA25C1FC3831BC6"
+					item: "productivetrees:allspice"
+					type: "item"
+				}
+				{
+					id: "179DB00EDF79F80D"
+					item: "productivetrees:beechnut"
+					type: "item"
+				}
+				{
+					id: "23F51522BA781E24"
+					item: "productivetrees:brazil_nut"
+					type: "item"
+				}
+				{
+					id: "18986A9FA1D1FB54"
+					item: "productivetrees:butternut"
+					type: "item"
+				}
+				{
+					id: "123A70112CDEDE5C"
+					item: "productivetrees:candlenut"
+					type: "item"
+				}
+				{
+					id: "4BBAB8433235AA49"
+					item: "productivetrees:carob"
+					type: "item"
+				}
+				{
+					id: "4A60EA60891AEA13"
+					item: "productivetrees:cashew"
+					type: "item"
+				}
 				{
 					id: "16CE5396138603FC"
 					item: "productivetrees:clove"
 					type: "item"
 				}
 			]
-			x: 21.25d
-			y: 6.425d
+			title: "{eternalcraft.q.arboretum.collection.1B47EAA999CF305D}"
+			x: 8.073d
+			y: 4.28d
 		}
 		{
 			dependencies: [
 				"4788079A2C6740E0"
 			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12DB1026305DD356"
-			optional: true
-			rewards: [
-				{
-					id: "75E621BB4A410162"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "53A877461A3F701B"
-					item: "productivetrees:coconut"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "191E3A2C062A0244"
-					item: "productivetrees:coconut"
-					type: "item"
-				}
-			]
-			x: 22.3d
-			y: 6.425d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
 			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1AF474F8648EE0BE"
 			optional: true
 			rewards: [
 				{
 					id: "176ECBE081444E1F"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					count: 8
@@ -5296,101 +2628,11 @@
 					item: "productivetrees:coffee_bean"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1EFB5BA408F21A0F"
-					item: "productivetrees:coffee_bean"
-					type: "item"
-				}
-			]
-			x: 23.35d
-			y: 6.425d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "43A72FC22B33352B"
-			optional: true
-			rewards: [
-				{
-					id: "143B082DCA8FF2D0"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "4112CDCA2287A197"
 					item: "productivetrees:ginkgo_nut"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A63DCCFAC29F738"
-					item: "productivetrees:ginkgo_nut"
-					type: "item"
-				}
-			]
-			x: 24.4d
-			y: 6.425d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E169556B8471230"
-			optional: true
-			rewards: [
-				{
-					id: "1A60938E2D60AD48"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "332B53B2180FD5AF"
-					item: "productivetrees:hazelnut"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3CAA2746BD52AF27"
-					item: "productivetrees:hazelnut"
-					type: "item"
-				}
-			]
-			x: 25.45d
-			y: 6.425d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D971F187BC53280"
-			optional: true
-			rewards: [
-				{
-					id: "126D3BAA74D279E1"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -5398,67 +2640,11 @@
 					item: "productivetrees:juniper_berry"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E078498F1982A6F"
-					item: "productivetrees:juniper_berry"
-					type: "item"
-				}
-			]
-			x: 26.5d
-			y: 6.425d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13432A050F912FA1"
-			optional: true
-			rewards: [
-				{
-					id: "75229B65315C9E64"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1FA0BC5DADB904FB"
 					item: "productivetrees:nutmeg"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "48DF9F7AD43ABF61"
-					item: "productivetrees:nutmeg"
-					type: "item"
-				}
-			]
-			x: 20.2d
-			y: 7.475d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12743EBA91A54166"
-			optional: true
-			rewards: [
-				{
-					id: "178AB294595F0788"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -5466,135 +2652,17 @@
 					item: "productivetrees:olive"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "172ADB43DF82739F"
-					item: "productivetrees:olive"
-					type: "item"
-				}
-			]
-			x: 21.25d
-			y: 7.475d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1511A1CFB574EF15"
-			optional: true
-			rewards: [
-				{
-					id: "1985FCD808C8CC67"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "137904997788D5BF"
-					item: "productivetrees:pecan"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "355340047EF64200"
-					item: "productivetrees:pecan"
-					type: "item"
-				}
-			]
-			x: 22.3d
-			y: 7.475d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1131401B82BFA31A"
-			optional: true
-			rewards: [
-				{
-					id: "17CAE38E54672FC1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "62484226F5E517BF"
 					item: "productivetrees:pistachio"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "147640D54F6F2DA0"
-					item: "productivetrees:pistachio"
-					type: "item"
-				}
-			]
-			x: 23.35d
-			y: 7.475d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12EF6FE226EB16AB"
-			optional: true
-			rewards: [
-				{
-					id: "16DC55B599795DD5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 8
 					id: "1E35D8C7B9EEE52B"
 					item: "productivetrees:star_anise"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17AFD7D438648FEC"
-					item: "productivetrees:star_anise"
-					type: "item"
-				}
-			]
-			x: 24.4d
-			y: 7.475d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "121FEF1E9C9F0ABB"
-			optional: true
-			rewards: [
-				{
-					id: "4EB4FEFFD77C56C3"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 8
@@ -5603,58 +2671,64 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1EFB5BA408F21A0F"
+					item: "productivetrees:coffee_bean"
+					type: "item"
+				}
+				{
+					id: "1A63DCCFAC29F738"
+					item: "productivetrees:ginkgo_nut"
+					type: "item"
+				}
+				{
+					id: "1E078498F1982A6F"
+					item: "productivetrees:juniper_berry"
+					type: "item"
+				}
+				{
+					id: "48DF9F7AD43ABF61"
+					item: "productivetrees:nutmeg"
+					type: "item"
+				}
+				{
+					id: "172ADB43DF82739F"
+					item: "productivetrees:olive"
+					type: "item"
+				}
+				{
+					id: "147640D54F6F2DA0"
+					item: "productivetrees:pistachio"
+					type: "item"
+				}
+				{
+					id: "17AFD7D438648FEC"
+					item: "productivetrees:star_anise"
+					type: "item"
+				}
 				{
 					id: "17D877787FA69206"
 					item: "productivetrees:chestnut"
 					type: "item"
 				}
 			]
-			x: 25.45d
-			y: 7.475d
-		}
-		{
-			dependencies: [
-				"4788079A2C6740E0"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "612B6F2E32D0A98E"
-			optional: true
-			rewards: [
-				{
-					id: "15BA2C438C28FB37"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 8
-					id: "13E0B7AFE99E23FB"
-					item: "productivetrees:walnut"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B4740B11F95186C"
-					item: "productivetrees:walnut"
-					type: "item"
-				}
-			]
-			x: 26.5d
-			y: 7.475d
+			title: "{eternalcraft.q.arboretum.collection.1AF474F8648EE0BE}"
+			x: 9.353d
+			y: 4.28d
 		}
 		{
 			dependencies: [
 				"162AC5DD64C09348"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_foret.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arboretum.bois.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.etranges.title}"
 			]
 			hide_dependency_lines: true
 			id: "205590F6C5FE66DD"
@@ -5677,7 +2751,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "47A5749BD2DEA90A"
@@ -5686,23 +2760,27 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.bois.title}"
-			x: 0.0d
-			y: 18.6d
+			x: -9.809d
+			y: 15.31d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "72C06A849DF136FD"
 			optional: true
 			rewards: [
 				{
 					id: "5A4F01C1947FBF36"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -5710,67 +2788,11 @@
 					item: "productivetrees:alder_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2977C8C6EE9E5C5B"
-					item: "productivetrees:alder_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6113D4E21A2F2924"
-			optional: true
-			rewards: [
-				{
-					id: "7AA52183D47EDF5D"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "663C5434A7FC172D"
 					item: "productivetrees:aquilaria_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15A352DF66D27B30"
-					item: "productivetrees:aquilaria_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BF4CD284793F551"
-			optional: true
-			rewards: [
-				{
-					id: "1B26A3CB3A58E114"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -5778,67 +2800,11 @@
 					item: "productivetrees:ash_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "374003D3B0D889B8"
-					item: "productivetrees:ash_sapling"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1A3F2B671EA9BFCB"
-			optional: true
-			rewards: [
-				{
-					id: "7645217CA3B76EE3"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "49A50DA00E683C44"
 					item: "productivetrees:aspen_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3C8ADA1E979099A5"
-					item: "productivetrees:aspen_sapling"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2423752F51D6B9BF"
-			optional: true
-			rewards: [
-				{
-					id: "14A412D442DBE60A"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -5846,67 +2812,11 @@
 					item: "productivetrees:balsa_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2B661A926EA21CDB"
-					item: "productivetrees:balsa_sapling"
-					type: "item"
-				}
-			]
-			x: 5.8d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "7DC40A0E127E6821"
-			optional: true
-			rewards: [
-				{
-					id: "629FBDCF1D3D9E86"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "128F914A70532700"
 					item: "productivetrees:balsam_fir_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4024FAF86676D48A"
-					item: "productivetrees:balsam_fir_sapling"
-					type: "item"
-				}
-			]
-			x: 6.85d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13306D8BCDC8168C"
-			optional: true
-			rewards: [
-				{
-					id: "1600501CBB2D9F2E"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -5914,67 +2824,11 @@
 					item: "productivetrees:black_locust_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18BF6800A337DD43"
-					item: "productivetrees:black_locust_sapling"
-					type: "item"
-				}
-			]
-			x: 7.9d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1E39A49FC9C470D4"
-			optional: true
-			rewards: [
-				{
-					id: "64E26108289CE6A9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "136496639F82F421"
 					item: "productivetrees:blue_mahoe_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "18920756A783B375"
-					item: "productivetrees:blue_mahoe_sapling"
-					type: "item"
-				}
-			]
-			x: 8.95d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "186439C7E0D92383"
-			optional: true
-			rewards: [
-				{
-					id: "5EC9C69F3024F25F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -5983,32 +2837,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "2977C8C6EE9E5C5B"
+					item: "productivetrees:alder_sapling"
+					type: "item"
+				}
+				{
+					id: "15A352DF66D27B30"
+					item: "productivetrees:aquilaria_sapling"
+					type: "item"
+				}
+				{
+					id: "374003D3B0D889B8"
+					item: "productivetrees:ash_sapling"
+					type: "item"
+				}
+				{
+					id: "3C8ADA1E979099A5"
+					item: "productivetrees:aspen_sapling"
+					type: "item"
+				}
+				{
+					id: "2B661A926EA21CDB"
+					item: "productivetrees:balsa_sapling"
+					type: "item"
+				}
+				{
+					id: "4024FAF86676D48A"
+					item: "productivetrees:balsam_fir_sapling"
+					type: "item"
+				}
+				{
+					id: "18BF6800A337DD43"
+					item: "productivetrees:black_locust_sapling"
+					type: "item"
+				}
+				{
+					id: "18920756A783B375"
+					item: "productivetrees:blue_mahoe_sapling"
+					type: "item"
+				}
 				{
 					id: "136730A329097D01"
 					item: "productivetrees:boxwood_sapling"
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 15.45d
+			title: "{eternalcraft.q.arboretum.collection.72C06A849DF136FD}"
+			x: -9.809d
+			y: 17.11d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "167A510D2640231F"
 			optional: true
 			rewards: [
 				{
 					id: "15F61EAF814222A4"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -6016,67 +2915,11 @@
 					item: "productivetrees:brazilwood_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A4F2967E8DD69F7"
-					item: "productivetrees:brazilwood_sapling"
-					type: "item"
-				}
-			]
-			x: 11.05d
-			y: 15.45d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "13633EB8268E3F45"
-			optional: true
-			rewards: [
-				{
-					id: "6A21964151E3C0F5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "3717E5956431B660"
 					item: "productivetrees:bull_pine_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12F53F81A7844A35"
-					item: "productivetrees:bull_pine_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "140F06C07FEE9215"
-			optional: true
-			rewards: [
-				{
-					id: "177F9E0006FA32B1"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6084,67 +2927,11 @@
 					item: "productivetrees:cedar_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5BF9F6CEA170EBD2"
-					item: "productivetrees:cedar_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "196EFDF63D7D3A31"
-			optional: true
-			rewards: [
-				{
-					id: "1603982414400BA1"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1E3BD430B472FAB8"
 					item: "productivetrees:ceylon_ebony_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "51926CC157B2BADD"
-					item: "productivetrees:ceylon_ebony_sapling"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6BC8A884129CEBFD"
-			optional: true
-			rewards: [
-				{
-					id: "51F50D8A55456FFB"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6152,67 +2939,11 @@
 					item: "productivetrees:cocobolo_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17603545A602C2D7"
-					item: "productivetrees:cocobolo_sapling"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "24DC63373412E35C"
-			optional: true
-			rewards: [
-				{
-					id: "15F0B09AA5FA5548"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1B87761AE79EA7FA"
 					item: "productivetrees:cork_oak_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6A3C9679A0917A66"
-					item: "productivetrees:cork_oak_sapling"
-					type: "item"
-				}
-			]
-			x: 5.8d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "161CA639B1EB9A19"
-			optional: true
-			rewards: [
-				{
-					id: "14276F391AB37965"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6220,67 +2951,11 @@
 					item: "productivetrees:dogwood_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "40DE77ADE777BDD3"
-					item: "productivetrees:dogwood_sapling"
-					type: "item"
-				}
-			]
-			x: 6.85d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1FD75655863F7A3D"
-			optional: true
-			rewards: [
-				{
-					id: "126AB5C4801EFAAA"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2B49171AA2F56C06"
 					item: "productivetrees:douglas_fir_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "153E1BFE5F8F7BF6"
-					item: "productivetrees:douglas_fir_sapling"
-					type: "item"
-				}
-			]
-			x: 7.9d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11CAF6BBB7484DC4"
-			optional: true
-			rewards: [
-				{
-					id: "1CF98FFB6EF51D72"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6289,32 +2964,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1A4F2967E8DD69F7"
+					item: "productivetrees:brazilwood_sapling"
+					type: "item"
+				}
+				{
+					id: "12F53F81A7844A35"
+					item: "productivetrees:bull_pine_sapling"
+					type: "item"
+				}
+				{
+					id: "5BF9F6CEA170EBD2"
+					item: "productivetrees:cedar_sapling"
+					type: "item"
+				}
+				{
+					id: "51926CC157B2BADD"
+					item: "productivetrees:ceylon_ebony_sapling"
+					type: "item"
+				}
+				{
+					id: "17603545A602C2D7"
+					item: "productivetrees:cocobolo_sapling"
+					type: "item"
+				}
+				{
+					id: "6A3C9679A0917A66"
+					item: "productivetrees:cork_oak_sapling"
+					type: "item"
+				}
+				{
+					id: "40DE77ADE777BDD3"
+					item: "productivetrees:dogwood_sapling"
+					type: "item"
+				}
+				{
+					id: "153E1BFE5F8F7BF6"
+					item: "productivetrees:douglas_fir_sapling"
+					type: "item"
+				}
 				{
 					id: "19840F9D6425713E"
 					item: "productivetrees:elm_sapling"
 					type: "item"
 				}
 			]
-			x: 8.95d
-			y: 16.5d
+			title: "{eternalcraft.q.arboretum.collection.167A510D2640231F}"
+			x: -8.529d
+			y: 17.11d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "61150C50AFDEB45A"
 			optional: true
 			rewards: [
 				{
 					id: "6E9ADF2DB1B9EFAB"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -6322,67 +3042,11 @@
 					item: "productivetrees:european_larch_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F7CFA9B1942EEF5"
-					item: "productivetrees:european_larch_sapling"
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "114F40E85308EBC4"
-			optional: true
-			rewards: [
-				{
-					id: "1B93BF5483906C9B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "184AB6127E2CD7D0"
 					item: "productivetrees:great_sallow_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "16553E55562F8D61"
-					item: "productivetrees:great_sallow_sapling"
-					type: "item"
-				}
-			]
-			x: 11.05d
-			y: 16.5d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "16FC597D64422E52"
-			optional: true
-			rewards: [
-				{
-					id: "102A46B31DCC66A6"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6390,67 +3054,11 @@
 					item: "productivetrees:greenheart_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14713A85807DEA00"
-					item: "productivetrees:greenheart_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1874DA96C1AC79D6"
-			optional: true
-			rewards: [
-				{
-					id: "45A98116900C97C9"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "16FCB79E8F5A2BEC"
 					item: "productivetrees:holly_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1DC671253E0AFA81"
-					item: "productivetrees:holly_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2DC05D823CC1DC0D"
-			optional: true
-			rewards: [
-				{
-					id: "70AE1945D78AAC26"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6458,67 +3066,11 @@
 					item: "productivetrees:hornbeam_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "555F33D38E37C995"
-					item: "productivetrees:hornbeam_sapling"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "190829F7B95B709B"
-			optional: true
-			rewards: [
-				{
-					id: "155F1EEA59CC1E2F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "5E6E11B46B4BD745"
 					item: "productivetrees:ipe_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "63703D5F557AC08C"
-					item: "productivetrees:ipe_sapling"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "141E3CBD58B9D3B2"
-			optional: true
-			rewards: [
-				{
-					id: "19E9A402980FFCB9"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6526,67 +3078,11 @@
 					item: "productivetrees:white_ipe_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "180FDAEA0A78A855"
-					item: "productivetrees:white_ipe_sapling"
-					type: "item"
-				}
-			]
-			x: 5.8d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15C2F54DE31B6F2E"
-			optional: true
-			rewards: [
-				{
-					id: "1C5CF810E1658774"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "42474896DF1C83E6"
 					item: "productivetrees:pink_ipe_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2990C5EFFA7A01F6"
-					item: "productivetrees:pink_ipe_sapling"
-					type: "item"
-				}
-			]
-			x: 6.85d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2CAFB880652AE689"
-			optional: true
-			rewards: [
-				{
-					id: "359FDEB53749EEC2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6595,32 +3091,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1F7CFA9B1942EEF5"
+					item: "productivetrees:european_larch_sapling"
+					type: "item"
+				}
+				{
+					id: "16553E55562F8D61"
+					item: "productivetrees:great_sallow_sapling"
+					type: "item"
+				}
+				{
+					id: "14713A85807DEA00"
+					item: "productivetrees:greenheart_sapling"
+					type: "item"
+				}
+				{
+					id: "1DC671253E0AFA81"
+					item: "productivetrees:holly_sapling"
+					type: "item"
+				}
+				{
+					id: "555F33D38E37C995"
+					item: "productivetrees:hornbeam_sapling"
+					type: "item"
+				}
+				{
+					id: "63703D5F557AC08C"
+					item: "productivetrees:ipe_sapling"
+					type: "item"
+				}
+				{
+					id: "180FDAEA0A78A855"
+					item: "productivetrees:white_ipe_sapling"
+					type: "item"
+				}
+				{
+					id: "2990C5EFFA7A01F6"
+					item: "productivetrees:pink_ipe_sapling"
+					type: "item"
+				}
 				{
 					id: "1D6DCB7FC9464D38"
 					item: "productivetrees:purple_ipe_sapling"
 					type: "item"
 				}
 			]
-			x: 7.9d
-			y: 17.55d
+			title: "{eternalcraft.q.arboretum.collection.61150C50AFDEB45A}"
+			x: -7.249d
+			y: 17.11d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "101E05E4297AF654"
 			optional: true
 			rewards: [
 				{
 					id: "762C2FE0FDF8C482"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -6628,67 +3169,11 @@
 					item: "productivetrees:iroko_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "712762C08590A186"
-					item: "productivetrees:iroko_sapling"
-					type: "item"
-				}
-			]
-			x: 8.95d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "275FDA96ACE1AFEE"
-			optional: true
-			rewards: [
-				{
-					id: "28EAA6233AD01F5F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "52E70EA1F1A9608D"
 					item: "productivetrees:kapok_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5DE5C70183EB0E56"
-					item: "productivetrees:kapok_sapling"
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C0E46D2C7E0E088"
-			optional: true
-			rewards: [
-				{
-					id: "1B0E95AD022823D8"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6696,67 +3181,11 @@
 					item: "productivetrees:lawson_cypress_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B6AA79503CCE0C2"
-					item: "productivetrees:lawson_cypress_sapling"
-					type: "item"
-				}
-			]
-			x: 11.05d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "41E67AD5FCA05282"
-			optional: true
-			rewards: [
-				{
-					id: "12945383D712ABF2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2FF5CF96D525A332"
 					item: "productivetrees:loblolly_pine_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19C392370A87FD60"
-					item: "productivetrees:loblolly_pine_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10246DB32968E010"
-			optional: true
-			rewards: [
-				{
-					id: "3A72841C7645AD4F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6764,67 +3193,11 @@
 					item: "productivetrees:logwood_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5A2C40E9084EEE29"
-					item: "productivetrees:logwood_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "104A5571C1518673"
-			optional: true
-			rewards: [
-				{
-					id: "1C30CADD442F6BF3"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "3D9A0987E1E18D0B"
 					item: "productivetrees:mahogany_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "291665723D6544FB"
-					item: "productivetrees:mahogany_sapling"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12BFC8EC23D140DF"
-			optional: true
-			rewards: [
-				{
-					id: "1F657AD75B34B487"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6832,67 +3205,11 @@
 					item: "productivetrees:monkey_puzzle_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F3D02C7A82F9DB1"
-					item: "productivetrees:monkey_puzzle_sapling"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "156EF98F23A503F2"
-			optional: true
-			rewards: [
-				{
-					id: "113EC37124ED4401"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1BA8C3BD6DDCBE7C"
 					item: "productivetrees:myrtle_ebony_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "39DCAE616E4C5C0F"
-					item: "productivetrees:myrtle_ebony_sapling"
-					type: "item"
-				}
-			]
-			x: 5.8d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18C192C41CF6235A"
-			optional: true
-			rewards: [
-				{
-					id: "332DDBFE8A503649"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -6901,32 +3218,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "712762C08590A186"
+					item: "productivetrees:iroko_sapling"
+					type: "item"
+				}
+				{
+					id: "5DE5C70183EB0E56"
+					item: "productivetrees:kapok_sapling"
+					type: "item"
+				}
+				{
+					id: "1B6AA79503CCE0C2"
+					item: "productivetrees:lawson_cypress_sapling"
+					type: "item"
+				}
+				{
+					id: "19C392370A87FD60"
+					item: "productivetrees:loblolly_pine_sapling"
+					type: "item"
+				}
+				{
+					id: "5A2C40E9084EEE29"
+					item: "productivetrees:logwood_sapling"
+					type: "item"
+				}
+				{
+					id: "291665723D6544FB"
+					item: "productivetrees:mahogany_sapling"
+					type: "item"
+				}
+				{
+					id: "1F3D02C7A82F9DB1"
+					item: "productivetrees:monkey_puzzle_sapling"
+					type: "item"
+				}
+				{
+					id: "39DCAE616E4C5C0F"
+					item: "productivetrees:myrtle_ebony_sapling"
+					type: "item"
+				}
 				{
 					id: "197C6FA6EFB658A8"
 					item: "productivetrees:old_fustic_sapling"
 					type: "item"
 				}
 			]
-			x: 6.85d
-			y: 18.6d
+			title: "{eternalcraft.q.arboretum.collection.101E05E4297AF654}"
+			x: -5.969d
+			y: 17.11d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "1E1AF8FBCED24BCB"
 			optional: true
 			rewards: [
 				{
 					id: "179B10F1E73765F4"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -6934,67 +3296,11 @@
 					item: "productivetrees:padauk_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1B00EDE07D4F9796"
-					item: "productivetrees:padauk_sapling"
-					type: "item"
-				}
-			]
-			x: 7.9d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "105D81BBD76BB18A"
-			optional: true
-			rewards: [
-				{
-					id: "12BC21799F014892"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "2EDFB21996E54142"
 					item: "productivetrees:pink_ivory_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "347EABE49D1165AB"
-					item: "productivetrees:pink_ivory_sapling"
-					type: "item"
-				}
-			]
-			x: 8.95d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "163DE1F67E1EE1C4"
-			optional: true
-			rewards: [
-				{
-					id: "14BEA86E2D566F15"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7002,67 +3308,11 @@
 					item: "productivetrees:purpleheart_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1A81E4E101C903D3"
-					item: "productivetrees:purpleheart_sapling"
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4B04391EFEBB6794"
-			optional: true
-			rewards: [
-				{
-					id: "18F0A113B8DE2749"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1B528D43A4DF6F70"
 					item: "productivetrees:purple_crepe_myrtle_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1E05F5A78221766C"
-					item: "productivetrees:purple_crepe_myrtle_sapling"
-					type: "item"
-				}
-			]
-			x: 11.05d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1D55E13394C3C22E"
-			optional: true
-			rewards: [
-				{
-					id: "1F99930720DFBAD0"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7070,67 +3320,11 @@
 					item: "productivetrees:red_crepe_myrtle_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7D2B0EC45E080F7C"
-					item: "productivetrees:red_crepe_myrtle_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15941D54B6516FE4"
-			optional: true
-			rewards: [
-				{
-					id: "127E95B5476BF3E5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "10CEC68E28CF4A7C"
 					item: "productivetrees:red_maple_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "152F98C4C522CD33"
-					item: "productivetrees:red_maple_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "32F17BE788FBAA08"
-			optional: true
-			rewards: [
-				{
-					id: "1765D863C552113F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7138,67 +3332,11 @@
 					item: "productivetrees:rosewood_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "19E9F7B55C61F898"
-					item: "productivetrees:rosewood_sapling"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "68ECB6F06EB3DF20"
-			optional: true
-			rewards: [
-				{
-					id: "5A41CA83FC51BE09"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "24ED02296CE857ED"
 					item: "productivetrees:rose_gum_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4E2B6EEB608F6640"
-					item: "productivetrees:rose_gum_sapling"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6093CBCD30014730"
-			optional: true
-			rewards: [
-				{
-					id: "1E827D99E4CB40E6"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7207,32 +3345,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1B00EDE07D4F9796"
+					item: "productivetrees:padauk_sapling"
+					type: "item"
+				}
+				{
+					id: "347EABE49D1165AB"
+					item: "productivetrees:pink_ivory_sapling"
+					type: "item"
+				}
+				{
+					id: "1A81E4E101C903D3"
+					item: "productivetrees:purpleheart_sapling"
+					type: "item"
+				}
+				{
+					id: "1E05F5A78221766C"
+					item: "productivetrees:purple_crepe_myrtle_sapling"
+					type: "item"
+				}
+				{
+					id: "7D2B0EC45E080F7C"
+					item: "productivetrees:red_crepe_myrtle_sapling"
+					type: "item"
+				}
+				{
+					id: "152F98C4C522CD33"
+					item: "productivetrees:red_maple_sapling"
+					type: "item"
+				}
+				{
+					id: "19E9F7B55C61F898"
+					item: "productivetrees:rosewood_sapling"
+					type: "item"
+				}
+				{
+					id: "4E2B6EEB608F6640"
+					item: "productivetrees:rose_gum_sapling"
+					type: "item"
+				}
 				{
 					id: "2B2611AE7E14456E"
 					item: "productivetrees:rubber_tree_sapling"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 19.65d
+			title: "{eternalcraft.q.arboretum.collection.1E1AF8FBCED24BCB}"
+			x: -9.809d
+			y: 18.39d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "104F5BA0A491A11C"
 			optional: true
 			rewards: [
 				{
 					id: "1A91EC59DB1CA4BF"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -7240,67 +3423,11 @@
 					item: "productivetrees:sandalwood_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "4118450EA95D1829"
-					item: "productivetrees:sandalwood_sapling"
-					type: "item"
-				}
-			]
-			x: 6.85d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "10C5384EC819EB68"
-			optional: true
-			rewards: [
-				{
-					id: "415CF9C1FECE84E2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1C46BE8F470D0725"
 					item: "productivetrees:sequoia_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1CD428F2C8C93214"
-					item: "productivetrees:sequoia_sapling"
-					type: "item"
-				}
-			]
-			x: 7.9d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "11DBFBE32573742B"
-			optional: true
-			rewards: [
-				{
-					id: "62BFC7C5F49F6FE2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7308,67 +3435,11 @@
 					item: "productivetrees:silver_fir_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1FF0313E328C0C13"
-					item: "productivetrees:silver_fir_sapling"
-					type: "item"
-				}
-			]
-			x: 8.95d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1759A6AB9BDC9EA6"
-			optional: true
-			rewards: [
-				{
-					id: "1176AE59E982F6AF"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "7AD46E7072604BE7"
 					item: "productivetrees:silver_lime_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F0E8817B42B4167"
-					item: "productivetrees:silver_lime_sapling"
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "173CA943DB48A811"
-			optional: true
-			rewards: [
-				{
-					id: "6793731A90406F1F"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7376,67 +3447,11 @@
 					item: "productivetrees:socotra_dragon_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "110893EB16060FD6"
-					item: "productivetrees:socotra_dragon_sapling"
-					type: "item"
-				}
-			]
-			x: 11.05d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1368D20EB3A73CF8"
-			optional: true
-			rewards: [
-				{
-					id: "597F4B09C4403A07"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "14429DABCDC6A104"
 					item: "productivetrees:sugar_maple_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F4C5F4E8A59EB38"
-					item: "productivetrees:sugar_maple_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "18C2CB28235A9866"
-			optional: true
-			rewards: [
-				{
-					id: "41351261F776CDB9"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7444,101 +3459,11 @@
 					item: "productivetrees:swamp_gum_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "6BE98CE03BF90639"
-					item: "productivetrees:swamp_gum_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1926142868C27721"
-			optional: true
-			rewards: [
-				{
-					id: "3A75B7B51ABA2496"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "31F24F9BF236A950"
 					item: "productivetrees:sweetgum_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "48691F299991D4D3"
-					item: "productivetrees:sweetgum_sapling"
-					type: "item"
-				}
-			]
-			x: 3.7d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2163484C8D3A9031"
-			optional: true
-			rewards: [
-				{
-					id: "1D476B11F3110C00"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 16
-					id: "169A22C6027D272D"
-					item: "productivetrees:teak_log"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1AB20F50702337FD"
-					item: "productivetrees:teak_sapling"
-					type: "item"
-				}
-			]
-			x: 4.75d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "61E646CB6AADB78B"
-			optional: true
-			rewards: [
-				{
-					id: "16706F39D19083A4"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7547,32 +3472,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "4118450EA95D1829"
+					item: "productivetrees:sandalwood_sapling"
+					type: "item"
+				}
+				{
+					id: "1CD428F2C8C93214"
+					item: "productivetrees:sequoia_sapling"
+					type: "item"
+				}
+				{
+					id: "1FF0313E328C0C13"
+					item: "productivetrees:silver_fir_sapling"
+					type: "item"
+				}
+				{
+					id: "1F0E8817B42B4167"
+					item: "productivetrees:silver_lime_sapling"
+					type: "item"
+				}
+				{
+					id: "110893EB16060FD6"
+					item: "productivetrees:socotra_dragon_sapling"
+					type: "item"
+				}
+				{
+					id: "1F4C5F4E8A59EB38"
+					item: "productivetrees:sugar_maple_sapling"
+					type: "item"
+				}
+				{
+					id: "6BE98CE03BF90639"
+					item: "productivetrees:swamp_gum_sapling"
+					type: "item"
+				}
+				{
+					id: "48691F299991D4D3"
+					item: "productivetrees:sweetgum_sapling"
+					type: "item"
+				}
 				{
 					id: "10C2ED7F8C227A56"
 					item: "productivetrees:tuscarora_crepe_myrtle_sapling"
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 20.7d
+			title: "{eternalcraft.q.arboretum.collection.104F5BA0A491A11C}"
+			x: -8.529d
+			y: 18.39d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "14ADD880C0859237"
 			optional: true
 			rewards: [
 				{
 					id: "182AA29BC9ADF60D"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					count: 16
@@ -7580,67 +3550,11 @@
 					item: "productivetrees:wenge_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "5836FD7F55658DD5"
-					item: "productivetrees:wenge_sapling"
-					type: "item"
-				}
-			]
-			x: 6.85d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "142CC117451D726C"
-			optional: true
-			rewards: [
-				{
-					id: "25FC378D30527ED6"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "13A4BC04F9D6570B"
 					item: "productivetrees:western_hemlock_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "3C2F5A0218D215D6"
-					item: "productivetrees:western_hemlock_sapling"
-					type: "item"
-				}
-			]
-			x: 7.9d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1931000EC3F17B6F"
-			optional: true
-			rewards: [
-				{
-					id: "16D0DF3DCE9A42E4"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7648,67 +3562,11 @@
 					item: "productivetrees:whitebeam_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D9A286344FF7C1C"
-					item: "productivetrees:whitebeam_sapling"
-					type: "item"
-				}
-			]
-			x: 8.95d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "2738D01F662CA0D0"
-			optional: true
-			rewards: [
-				{
-					id: "4E4641D8CEF9988F"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "3A101C5CF8137A3B"
 					item: "productivetrees:white_poplar_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "170388E1D53DF8B4"
-					item: "productivetrees:white_poplar_sapling"
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "66F0DE39BDE29E94"
-			optional: true
-			rewards: [
-				{
-					id: "1338BD68B35E2A9B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7716,101 +3574,17 @@
 					item: "productivetrees:white_willow_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "366391749FCB571F"
-					item: "productivetrees:white_willow_sapling"
-					type: "item"
-				}
-			]
-			x: 11.05d
-			y: 20.7d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "455EC8E6148B4BE0"
-			optional: true
-			rewards: [
-				{
-					id: "640526C99270F5F2"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "22D4D1BB479D2FCD"
 					item: "productivetrees:yellow_meranti_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "146418E8C68C8922"
-					item: "productivetrees:yellow_meranti_sapling"
-					type: "item"
-				}
-			]
-			x: 1.6d
-			y: 21.75d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6EA5501D1FE58DBC"
-			optional: true
-			rewards: [
-				{
-					id: "143F68F094E85662"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "16CF6661F9F9456A"
 					item: "productivetrees:yew_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "13460BD1AEE563B1"
-					item: "productivetrees:yew_sapling"
-					type: "item"
-				}
-			]
-			x: 2.65d
-			y: 21.75d
-		}
-		{
-			dependencies: [
-				"205590F6C5FE66DD"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "123DF0A87EFD04EB"
-			optional: true
-			rewards: [
-				{
-					id: "1C1869B11C5124F4"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7819,24 +3593,64 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "5836FD7F55658DD5"
+					item: "productivetrees:wenge_sapling"
+					type: "item"
+				}
+				{
+					id: "3C2F5A0218D215D6"
+					item: "productivetrees:western_hemlock_sapling"
+					type: "item"
+				}
+				{
+					id: "1D9A286344FF7C1C"
+					item: "productivetrees:whitebeam_sapling"
+					type: "item"
+				}
+				{
+					id: "170388E1D53DF8B4"
+					item: "productivetrees:white_poplar_sapling"
+					type: "item"
+				}
+				{
+					id: "366391749FCB571F"
+					item: "productivetrees:white_willow_sapling"
+					type: "item"
+				}
+				{
+					id: "146418E8C68C8922"
+					item: "productivetrees:yellow_meranti_sapling"
+					type: "item"
+				}
+				{
+					id: "13460BD1AEE563B1"
+					item: "productivetrees:yew_sapling"
+					type: "item"
+				}
 				{
 					id: "6F313FF2383880E9"
 					item: "productivetrees:zebrano_sapling"
 					type: "item"
 				}
 			]
-			x: 3.7d
-			y: 21.75d
+			title: "{eternalcraft.q.arboretum.collection.14ADD880C0859237}"
+			x: -7.249d
+			y: 18.39d
 		}
 		{
 			dependencies: [
 				"205590F6C5FE66DD"
 			]
 			description: [
+				"{image:eternalcraft:textures/quests/chapitres/vignette_foret.png width:200 height:50 align:center}"
+				""
 				"{eternalcraft.q.arboretum.etranges.f}"
+				""
+				"{eternalcraft.txt.f3d3f9d8da} {eternalcraft.q.arboretum.fin.title}"
 			]
 			hide_dependency_lines: true
 			id: "4941CE149E6C453D"
@@ -7859,7 +3673,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.8d
 			tasks: [
 				{
 					id: "158BD524E0929893"
@@ -7868,23 +3682,27 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.etranges.title}"
-			x: 13.8d
-			y: 18.6d
+			x: 6.356d
+			y: 15.925d
 		}
 		{
 			dependencies: [
 				"4941CE149E6C453D"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "13117E53DD415526"
 			optional: true
 			rewards: [
 				{
 					id: "16C065A5E0023ABE"
 					type: "xp"
-					xp: 5
+					xp: 135
 				}
 				{
 					count: 16
@@ -7892,67 +3710,11 @@
 					item: "productivetrees:black_ember_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "7ECE7A4853D96A00"
-					item: "productivetrees:black_ember_sapling"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1AF89DB74839E20A"
-			optional: true
-			rewards: [
-				{
-					id: "1349AA6F6993A8AE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "199EC43D4F22A73A"
 					item: "productivetrees:blue_yonder_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "199CFA4E5A5FAEBB"
-					item: "productivetrees:blue_yonder_sapling"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "4F5006F8D3C63987"
-			optional: true
-			rewards: [
-				{
-					id: "1BA93E2904477AF1"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -7960,67 +3722,11 @@
 					item: "productivetrees:brown_amber_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "105DA8925FACF16C"
-					item: "productivetrees:brown_amber_sapling"
-					type: "item"
-				}
-			]
-			x: 17.5d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1175DF566F3AB519"
-			optional: true
-			rewards: [
-				{
-					id: "1C219F6DF2FD53A5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "18763F07EA347413"
 					item: "productivetrees:cave_dweller_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "142C52526550D41C"
-					item: "productivetrees:cave_dweller_sapling"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "566113F48E1511C1"
-			optional: true
-			rewards: [
-				{
-					id: "131B19FFF1D3A5D2"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -8028,67 +3734,11 @@
 					item: "productivetrees:firecracker_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "623A073A3366B509"
-					item: "productivetrees:firecracker_sapling"
-					type: "item"
-				}
-			]
-			x: 19.6d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "12AB855CAB1F7426"
-			optional: true
-			rewards: [
-				{
-					id: "6695EC6BDCD39FCF"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "171CD8F05AB5B87D"
 					item: "productivetrees:flickering_sun_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1D3A84D2F48E86E3"
-					item: "productivetrees:flickering_sun_sapling"
-					type: "item"
-				}
-			]
-			x: 20.65d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "15DD0D609F8A1196"
-			optional: true
-			rewards: [
-				{
-					id: "136B2F2D906B1108"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -8096,67 +3746,11 @@
 					item: "productivetrees:foggy_blast_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "15DE6114DA2B7E31"
-					item: "productivetrees:foggy_blast_sapling"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "6362AD4D6941739B"
-			optional: true
-			rewards: [
-				{
-					id: "1E36867ED0A11F1B"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1D5D26941C2AFD63"
 					item: "productivetrees:moonlight_magic_crepe_myrtle_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "46351B75E8EABF1B"
-					item: "productivetrees:moonlight_magic_crepe_myrtle_sapling"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "31E7F3B9901A0E26"
-			optional: true
-			rewards: [
-				{
-					id: "4DBC811A8DAFD051"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -8165,32 +3759,77 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "7ECE7A4853D96A00"
+					item: "productivetrees:black_ember_sapling"
+					type: "item"
+				}
+				{
+					id: "199CFA4E5A5FAEBB"
+					item: "productivetrees:blue_yonder_sapling"
+					type: "item"
+				}
+				{
+					id: "105DA8925FACF16C"
+					item: "productivetrees:brown_amber_sapling"
+					type: "item"
+				}
+				{
+					id: "142C52526550D41C"
+					item: "productivetrees:cave_dweller_sapling"
+					type: "item"
+				}
+				{
+					id: "623A073A3366B509"
+					item: "productivetrees:firecracker_sapling"
+					type: "item"
+				}
+				{
+					id: "1D3A84D2F48E86E3"
+					item: "productivetrees:flickering_sun_sapling"
+					type: "item"
+				}
+				{
+					id: "15DE6114DA2B7E31"
+					item: "productivetrees:foggy_blast_sapling"
+					type: "item"
+				}
+				{
+					id: "46351B75E8EABF1B"
+					item: "productivetrees:moonlight_magic_crepe_myrtle_sapling"
+					type: "item"
+				}
 				{
 					id: "7438858224738466"
 					item: "productivetrees:night_fuchsia_sapling"
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: 18.6d
+			title: "{eternalcraft.q.arboretum.collection.13117E53DD415526}"
+			x: 6.356d
+			y: 18.075d
 		}
 		{
 			dependencies: [
 				"4941CE149E6C453D"
 			]
+			description: [
+				"{eternalcraft.txt.06728cfefe}"
+			]
 			hide_dependency_lines: true
 			hide_details_until_startable: false
 			hide_lock_icon: true
+			hide_until_deps_complete: true
 			id: "37D39FD75771CFE1"
 			optional: true
 			rewards: [
 				{
 					id: "7C3A34F3611CFB63"
 					type: "xp"
-					xp: 5
+					xp: 120
 				}
 				{
 					count: 16
@@ -8198,67 +3837,11 @@
 					item: "productivetrees:purple_spiral_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1145FC93A98617C5"
-					item: "productivetrees:purple_spiral_sapling"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "373AE0A89EB7AC56"
-			optional: true
-			rewards: [
-				{
-					id: "15E08B002CDFBEB5"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "11DBC742AC7675BD"
 					item: "productivetrees:rainbow_gum_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2138C7289AB608EB"
-					item: "productivetrees:rainbow_gum_sapling"
-					type: "item"
-				}
-			]
-			x: 19.6d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1455289DE311033E"
-			optional: true
-			rewards: [
-				{
-					id: "16CBF92773335B7B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -8266,67 +3849,11 @@
 					item: "productivetrees:rippling_willow_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "14BE9DD152CF980C"
-					item: "productivetrees:rippling_willow_sapling"
-					type: "item"
-				}
-			]
-			x: 20.65d
-			y: 18.6d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1BF2B45DA98FE141"
-			optional: true
-			rewards: [
-				{
-					id: "321DFAB3F10343EE"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "1030D790A8B69C65"
 					item: "productivetrees:slimy_delight_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "1F160A93F2BD57FF"
-					item: "productivetrees:slimy_delight_sapling"
-					type: "item"
-				}
-			]
-			x: 15.4d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1F7E1AE9E318E7E3"
-			optional: true
-			rewards: [
-				{
-					id: "1BF3D99C2FA2294B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -8334,135 +3861,17 @@
 					item: "productivetrees:soul_tree_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "12B1FEAEE3FFD0C4"
-					item: "productivetrees:soul_tree_sapling"
-					type: "item"
-				}
-			]
-			x: 16.45d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "1C6B1CF0A0171AD0"
-			optional: true
-			rewards: [
-				{
-					id: "16F118CB87E206F7"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "179D81643751F6F0"
 					item: "productivetrees:sparkle_cherry_log"
 					type: "item"
 				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17155E973A661F12"
-					item: "productivetrees:sparkle_cherry_sapling"
-					type: "item"
-				}
-			]
-			x: 17.5d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3AAC37FD927CF1B5"
-			optional: true
-			rewards: [
-				{
-					id: "190E1F211A657F05"
-					type: "xp"
-					xp: 5
-				}
 				{
 					count: 16
 					id: "798B1706981D0758"
 					item: "productivetrees:thunder_bolt_log"
 					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "2B419BDE4C088AA2"
-					item: "productivetrees:thunder_bolt_sapling"
-					type: "item"
-				}
-			]
-			x: 18.55d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "3E6543A782601985"
-			optional: true
-			rewards: [
-				{
-					id: "178DB3F65C8FF722"
-					type: "xp"
-					xp: 5
-				}
-				{
-					count: 16
-					id: "139EE05345610729"
-					item: "productivetrees:time_traveller_log"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.9d
-			tasks: [
-				{
-					id: "17035E1C96ED10F6"
-					item: "productivetrees:time_traveller_sapling"
-					type: "item"
-				}
-			]
-			x: 19.6d
-			y: 19.65d
-		}
-		{
-			dependencies: [
-				"4941CE149E6C453D"
-			]
-			hide_dependency_lines: true
-			hide_details_until_startable: false
-			hide_lock_icon: true
-			id: "77777BD5944C3D48"
-			optional: true
-			rewards: [
-				{
-					id: "1197A86BAA62260B"
-					type: "xp"
-					xp: 5
 				}
 				{
 					count: 16
@@ -8471,17 +3880,53 @@
 					type: "item"
 				}
 			]
-			shape: "rsquare"
-			size: 0.9d
+			shape: "diamond"
+			size: 1.1d
 			tasks: [
+				{
+					id: "1145FC93A98617C5"
+					item: "productivetrees:purple_spiral_sapling"
+					type: "item"
+				}
+				{
+					id: "2138C7289AB608EB"
+					item: "productivetrees:rainbow_gum_sapling"
+					type: "item"
+				}
+				{
+					id: "14BE9DD152CF980C"
+					item: "productivetrees:rippling_willow_sapling"
+					type: "item"
+				}
+				{
+					id: "1F160A93F2BD57FF"
+					item: "productivetrees:slimy_delight_sapling"
+					type: "item"
+				}
+				{
+					id: "12B1FEAEE3FFD0C4"
+					item: "productivetrees:soul_tree_sapling"
+					type: "item"
+				}
+				{
+					id: "17155E973A661F12"
+					item: "productivetrees:sparkle_cherry_sapling"
+					type: "item"
+				}
+				{
+					id: "2B419BDE4C088AA2"
+					item: "productivetrees:thunder_bolt_sapling"
+					type: "item"
+				}
 				{
 					id: "2F0D301CA914D074"
 					item: "productivetrees:water_wonder_sapling"
 					type: "item"
 				}
 			]
-			x: 20.65d
-			y: 19.65d
+			title: "{eternalcraft.q.arboretum.collection.37D39FD75771CFE1}"
+			x: 7.636d
+			y: 18.075d
 		}
 		{
 			dependencies: [
@@ -8513,7 +3958,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 2.4d
 			tasks: [
 				{
 					id: "1022860F5A152610"
@@ -8522,8 +3967,8 @@
 				}
 			]
 			title: "{eternalcraft.q.arboretum.fin.title}"
-			x: 15.4d
-			y: 21.85d
+			x: 9.206d
+			y: 15.925d
 		}
 	]
 	subtitle: [

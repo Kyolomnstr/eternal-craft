@@ -7,59 +7,499 @@
 	id: "70DD98FF0A87D272"
 	images: [
 		{
-			height: 1.1d
+			height: 11.55d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 18.754d
+			x: -8.308d
+			y: 5.775d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.754d
+			x: -8.308d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.754d
+			x: -8.308d
+			y: 11.55d
+		}
+		{
+			height: 11.55d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.685d
+			y: 5.775d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.685d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.685d
+			y: 11.55d
+		}
+		{
+			height: 11.55d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 1.069d
+			y: 5.775d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.069d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 1.069d
+			y: 11.55d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bestiaire_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 3.688d
+			width: 12.537d
+			x: -10.866d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 11.55d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 15.416d
+			x: 9.977d
+			y: 5.775d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.416d
+			x: 9.977d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.416d
+			x: 9.977d
+			y: 11.55d
+		}
+		{
+			height: 11.55d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 2.269d
+			y: 5.775d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 2.269d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 2.269d
+			y: 11.55d
+		}
+		{
+			height: 11.55d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.685d
+			y: 5.775d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.685d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.685d
+			y: 11.55d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bestiaire_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 6.1d
-			y: 3.688d
+			width: 7.685d
+			x: 6.661d
+			y: 1.2d
 		}
 		{
-			height: 1.1d
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.252d
+			x: -12.559d
+			y: 16.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.252d
+			x: -12.559d
+			y: 12.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.252d
+			x: -12.559d
+			y: 19.05d
+		}
+		{
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -17.685d
+			y: 16.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.685d
+			y: 12.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -17.685d
+			y: 19.05d
+		}
+		{
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -7.433d
+			y: 16.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.433d
+			y: 12.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -7.433d
+			y: 19.05d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bestiaire_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 12.05d
-			y: 3.688d
+			width: 8.252d
+			x: -13.009d
+			y: 14.15d
 		}
 		{
-			height: 1.1d
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.828d
+			x: -0.319d
+			y: 16.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.828d
+			x: -0.319d
+			y: 12.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 11.828d
+			x: -0.319d
+			y: 19.05d
+		}
+		{
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -6.233d
+			y: 16.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.233d
+			y: 12.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -6.233d
+			y: 19.05d
+		}
+		{
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 5.595d
+			y: 16.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.595d
+			y: 12.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 5.595d
+			y: 19.05d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bestiaire_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: 19.6d
-			y: 3.688d
+			width: 9.828d
+			x: -0.769d
+			y: 14.15d
 		}
 		{
-			height: 1.1d
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.89d
+			x: 12.24d
+			y: 16.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.89d
+			x: 12.24d
+			y: 12.95d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 10.89d
+			x: 12.24d
+			y: 19.05d
+		}
+		{
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 6.795d
+			y: 16.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.795d
+			y: 12.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 6.795d
+			y: 19.05d
+		}
+		{
+			height: 6.1d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 17.685d
+			y: 16.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.685d
+			y: 12.95d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 17.685d
+			y: 19.05d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.bestiaire.sec4}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_5.png"
+			image: "eternalcraft:textures/quests/chapitres/section_bestiaire_4.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.1d
-			x: -1.45d
-			y: 13.902d
+			width: 8.89d
+			x: 11.79d
+			y: 14.15d
+		}
+		{
+			height: 32.395d
+			image: "eternalcraft:textures/quests/chapitres/decor_foret.png"
+			order: -5
+			rotation: 0.0d
+			width: 42.792d
+			x: 0.0d
+			y: 6.025d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_foret.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.206d
+			hover: [
+				"{eternalcraft.ch.bestiaire.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_bestiaire.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 0
@@ -90,8 +530,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.dictionnaire.title}"
-			x: 0.0d
-			y: 3.688d
+			x: -10.846d
+			y: 6.637d
 		}
 		{
 			dependencies: [
@@ -121,8 +561,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.plume_emeu.title}"
-			x: 1.6d
-			y: 0.0d
+			x: -9.296d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -152,8 +592,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.fourrure_ours.title}"
-			x: 1.6d
-			y: 1.475d
+			x: -9.296d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -184,8 +624,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ecaille_croco.title}"
-			x: 1.6d
-			y: 2.825d
+			x: -9.296d
+			y: 5.8d
 		}
 		{
 			dependencies: [
@@ -215,8 +655,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.plastron_croco.title}"
-			x: 3.2d
-			y: 2.825d
+			x: -7.746d
+			y: 5.8d
 		}
 		{
 			dependencies: [
@@ -246,8 +686,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.bois_elan.title}"
-			x: 1.6d
-			y: 4.175d
+			x: -9.296d
+			y: 7.1d
 		}
 		{
 			dependencies: [
@@ -277,8 +717,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.dent_requin.title}"
-			x: 1.6d
-			y: 5.775d
+			x: -9.296d
+			y: 8.65d
 		}
 		{
 			dependencies: [
@@ -310,8 +750,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.plumes_roadrunner.title}"
-			x: 3.2d
-			y: 0.0d
+			x: -7.746d
+			y: 3.075d
 		}
 		{
 			dependencies: [
@@ -343,8 +783,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.gant_fauconnerie.title}"
-			x: 1.6d
-			y: 7.375d
+			x: -9.296d
+			y: 10.2d
 		}
 		{
 			dependencies: [
@@ -376,8 +816,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ambre_gris.title}"
-			x: 3.2d
-			y: 5.775d
+			x: -7.746d
+			y: 8.65d
 		}
 		{
 			dependencies: [
@@ -415,8 +855,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ver_vide.title}"
-			x: 4.8d
-			y: 5.775d
+			x: -6.021d
+			y: 8.65d
 		}
 		{
 			description: [
@@ -443,8 +883,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.lance_tribale.title}"
-			x: 7.55d
-			y: 3.688d
+			x: 5.877d
+			y: 6.7d
 		}
 		{
 			dependencies: [
@@ -474,8 +914,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.masque.title}"
-			x: 9.15d
-			y: 2.888d
+			x: 7.427d
+			y: 5.925d
 		}
 		{
 			dependencies: [
@@ -513,8 +953,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.sol_visage.title}"
-			x: 10.75d
-			y: 2.888d
+			x: 9.027d
+			y: 5.925d
 		}
 		{
 			dependencies: [
@@ -544,8 +984,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.sarbacane.title}"
-			x: 9.15d
-			y: 4.487d
+			x: 7.427d
+			y: 7.475d
 		}
 		{
 			description: [
@@ -580,8 +1020,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.gantelet.title}"
-			x: 7.55d
-			y: 6.543d
+			x: 10.877d
+			y: 5.925d
 		}
 		{
 			description: [
@@ -610,8 +1050,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.croc_naga.title}"
-			x: 7.55d
-			y: 8.723d
+			x: 12.602d
+			y: 5.8d
 		}
 		{
 			description: [
@@ -640,8 +1080,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.gelee.title}"
-			x: 7.55d
-			y: 10.652d
+			x: 14.077d
+			y: 5.675d
 		}
 		{
 			description: [
@@ -670,8 +1110,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.coffre_gele.title}"
-			x: 13.5d
-			y: 3.688d
+			x: -15.121d
+			y: 16.675d
 		}
 		{
 			dependencies: [
@@ -701,8 +1141,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.spinefish.title}"
-			x: 15.1d
-			y: 2.888d
+			x: -13.571d
+			y: 15.9d
 		}
 		{
 			dependencies: [
@@ -734,8 +1174,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.rose_labyrinthe.title}"
-			x: 15.1d
-			y: 4.487d
+			x: -13.571d
+			y: 17.45d
 		}
 		{
 			dependencies: [
@@ -767,8 +1207,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.terrible.title}"
-			x: 16.7d
-			y: 4.487d
+			x: -11.971d
+			y: 17.45d
 		}
 		{
 			dependencies: [
@@ -806,8 +1246,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.abyssale.title}"
-			x: 18.3d
-			y: 4.487d
+			x: -10.246d
+			y: 17.45d
 		}
 		{
 			description: [
@@ -836,8 +1276,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ravageur.title}"
-			x: 21.05d
-			y: 3.688d
+			x: -3.719d
+			y: 16.8d
 		}
 		{
 			dependencies: [
@@ -867,8 +1307,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.griefer.title}"
-			x: 22.65d
-			y: 3.013d
+			x: -2.169d
+			y: 16.15d
 		}
 		{
 			dependencies: [
@@ -900,8 +1340,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.baguette_gel.title}"
-			x: 22.65d
-			y: 4.362d
+			x: -2.169d
+			y: 17.45d
 		}
 		{
 			description: [
@@ -929,8 +1369,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ame_acier.title}"
-			x: 21.05d
-			y: 6.668d
+			x: -0.819d
+			y: 16.65d
 		}
 		{
 			dependencies: [
@@ -962,8 +1402,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.ether.title}"
-			x: 22.65d
-			y: 6.668d
+			x: 0.731d
+			y: 16.65d
 		}
 		{
 			dependencies: [
@@ -1006,8 +1446,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.chasseur.title}"
-			x: 24.25d
-			y: 6.668d
+			x: 2.706d
+			y: 16.65d
 		}
 		{
 			description: [
@@ -1035,8 +1475,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.creepers.title}"
-			x: 0.0d
-			y: 13.902d
+			x: 9.953d
+			y: 16.675d
 		}
 		{
 			description: [
@@ -1064,8 +1504,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.endermen.title}"
-			x: 0.0d
-			y: 15.832d
+			x: 11.303d
+			y: 16.8d
 		}
 		{
 			dependencies: [
@@ -1102,8 +1542,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.perles.title}"
-			x: 1.6d
-			y: 15.832d
+			x: 12.853d
+			y: 16.8d
 		}
 		{
 			dependencies: [
@@ -1136,8 +1576,8 @@
 				}
 			]
 			title: "{eternalcraft.q.bestiaire.lame_corrompue.title}"
-			x: 3.2d
-			y: 15.832d
+			x: 14.403d
+			y: 16.8d
 		}
 	]
 	subtitle: [

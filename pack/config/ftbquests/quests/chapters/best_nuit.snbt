@@ -7,48 +7,406 @@
 	id: "529F9992C793346F"
 	images: [
 		{
-			height: 1.6d
+			height: 11.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 16.325d
+			x: -10.2d
+			y: 5.637d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.325d
+			x: -10.2d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.325d
+			x: -10.2d
+			y: 11.275d
+		}
+		{
+			height: 11.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.362d
+			y: 5.637d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.362d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.362d
+			y: 11.275d
+		}
+		{
+			height: 11.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -2.038d
+			y: 5.637d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.038d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -2.038d
+			y: 11.275d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_nuit.sec0}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_1.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_nuit_0.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 3.45d
+			width: 7.314d
+			x: -14.156d
+			y: 1.2d
 		}
 		{
-			height: 1.6d
+			height: 11.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 19.2d
+			x: 8.762d
+			y: 5.637d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: 8.762d
+			y: 0.0d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 19.2d
+			x: 8.762d
+			y: 11.275d
+		}
+		{
+			height: 11.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -0.838d
+			y: 5.637d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.838d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -0.838d
+			y: 11.275d
+		}
+		{
+			height: 11.275d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.362d
+			y: 5.637d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.362d
+			y: 0.0d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.362d
+			y: 11.275d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_nuit.sec1}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_2.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_nuit_1.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 10.675d
+			width: 10.997d
+			x: 5.211d
+			y: 1.2d
 		}
 		{
-			height: 1.6d
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 21.298d
+			x: -7.714d
+			y: 15.525d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 21.298d
+			x: -7.714d
+			y: 12.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 21.298d
+			x: -7.714d
+			y: 18.375d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: -18.362d
+			y: 15.525d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.362d
+			y: 12.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: -18.362d
+			y: 18.375d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 2.935d
+			y: 15.525d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 2.935d
+			y: 12.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 2.935d
+			y: 18.375d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_nuit.sec2}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_3.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_nuit_2.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 15.225d
+			width: 11.617d
+			x: -12.004d
+			y: 13.875d
 		}
 		{
-			height: 1.6d
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_fond.png"
+			order: 0
+			rotation: 0.0d
+			width: 14.227d
+			x: 11.249d
+			y: 15.525d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.227d
+			x: 11.249d
+			y: 12.675d
+		}
+		{
+			height: 0.22d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_bord.png"
+			order: 1
+			rotation: 0.0d
+			width: 14.227d
+			x: 11.249d
+			y: 18.375d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_g.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 4.135d
+			y: 15.525d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 4.135d
+			y: 12.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_g.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 4.135d
+			y: 18.375d
+		}
+		{
+			height: 5.7d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_d.png"
+			order: 1
+			rotation: 0.0d
+			width: 0.22d
+			x: 18.362d
+			y: 15.525d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.362d
+			y: 12.675d
+		}
+		{
+			height: 0.8d
+			image: "eternalcraft:textures/quests/chapitres/cadre_equinoxe_coin_d.png"
+			order: 2
+			rotation: 0.0d
+			width: 0.8d
+			x: 18.362d
+			y: 18.375d
+		}
+		{
+			height: 1.7d
 			hover: [
 				"{eternalcraft.ch.best_nuit.sec3}"
 			]
-			image: "eternalcraft:textures/quests/equinoxe_4.png"
+			image: "eternalcraft:textures/quests/chapitres/section_best_nuit_3.png"
+			order: 3
 			rotation: 0.0d
-			width: 1.6d
-			x: -2.2d
-			y: 19.075d
+			width: 10.129d
+			x: 9.75d
+			y: 13.875d
+		}
+		{
+			height: 31.652d
+			image: "eternalcraft:textures/quests/chapitres/decor_crepuscule.png"
+			order: -5
+			rotation: 0.0d
+			width: 44.228d
+			x: 0.0d
+			y: 5.688d
+		}
+		{
+			height: 4.8d
+			image: "eternalcraft:textures/quests/chapitres/banniere_crepuscule.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 0.0d
+			y: -3.7d
+		}
+		{
+			height: 2.123d
+			hover: [
+				"{eternalcraft.ch.best_nuit.sub}"
+			]
+			image: "eternalcraft:textures/quests/chapitres/titre_best_nuit.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.84d
+			x: 0.0d
+			y: -3.7d
 		}
 	]
 	order_index: 1
@@ -93,8 +451,8 @@
 				}
 			]
 			title: "{entity.minecraft.zombie}"
-			x: 0.0d
-			y: 3.0d
+			x: -16.737d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -133,8 +491,8 @@
 				}
 			]
 			title: "{entity.minecraft.zombie} II"
-			x: 0.0d
-			y: 1.5d
+			x: -16.737d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -179,8 +537,8 @@
 				}
 			]
 			title: "{entity.minecraft.zombie} III"
-			x: 0.0d
-			y: 0.0d
+			x: -16.737d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -221,8 +579,8 @@
 				}
 			]
 			title: "{entity.minecraft.skeleton}"
-			x: 1.5d
-			y: 3.0d
+			x: -15.237d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -261,8 +619,8 @@
 				}
 			]
 			title: "{entity.minecraft.skeleton} II"
-			x: 1.5d
-			y: 1.5d
+			x: -15.237d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -307,8 +665,8 @@
 				}
 			]
 			title: "{entity.minecraft.skeleton} III"
-			x: 1.5d
-			y: 0.0d
+			x: -15.237d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -349,8 +707,8 @@
 				}
 			]
 			title: "{entity.minecraft.creeper}"
-			x: 3.0d
-			y: 3.0d
+			x: -13.737d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -389,8 +747,8 @@
 				}
 			]
 			title: "{entity.minecraft.creeper} II"
-			x: 3.0d
-			y: 1.5d
+			x: -13.737d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -435,8 +793,8 @@
 				}
 			]
 			title: "{entity.minecraft.creeper} III"
-			x: 3.0d
-			y: 0.0d
+			x: -13.737d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -477,8 +835,8 @@
 				}
 			]
 			title: "{entity.minecraft.spider}"
-			x: 4.5d
-			y: 3.0d
+			x: -12.237d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -517,8 +875,8 @@
 				}
 			]
 			title: "{entity.minecraft.spider} II"
-			x: 4.5d
-			y: 1.5d
+			x: -12.237d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -563,8 +921,8 @@
 				}
 			]
 			title: "{entity.minecraft.spider} III"
-			x: 4.5d
-			y: 0.0d
+			x: -12.237d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -605,8 +963,8 @@
 				}
 			]
 			title: "{entity.minecraft.enderman}"
-			x: 6.0d
-			y: 3.0d
+			x: -10.737d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -645,8 +1003,8 @@
 				}
 			]
 			title: "{entity.minecraft.enderman} II"
-			x: 6.0d
-			y: 1.5d
+			x: -10.737d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -691,8 +1049,8 @@
 				}
 			]
 			title: "{entity.minecraft.enderman} III"
-			x: 6.0d
-			y: 0.0d
+			x: -10.737d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -733,8 +1091,8 @@
 				}
 			]
 			title: "{entity.minecraft.witch}"
-			x: 7.5d
-			y: 3.0d
+			x: -9.237d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -773,8 +1131,8 @@
 				}
 			]
 			title: "{entity.minecraft.witch} II"
-			x: 7.5d
-			y: 1.5d
+			x: -9.237d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -819,8 +1177,8 @@
 				}
 			]
 			title: "{entity.minecraft.witch} III"
-			x: 7.5d
-			y: 0.0d
+			x: -9.237d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -861,8 +1219,8 @@
 				}
 			]
 			title: "{entity.minecraft.phantom}"
-			x: 9.0d
-			y: 3.0d
+			x: -7.737d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -901,8 +1259,8 @@
 				}
 			]
 			title: "{entity.minecraft.phantom} II"
-			x: 9.0d
-			y: 1.5d
+			x: -7.737d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -947,8 +1305,8 @@
 				}
 			]
 			title: "{entity.minecraft.phantom} III"
-			x: 9.0d
-			y: 0.0d
+			x: -7.737d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -989,8 +1347,8 @@
 				}
 			]
 			title: "{entity.minecraft.slime}"
-			x: 10.5d
-			y: 3.0d
+			x: -6.237d
+			y: 6.075d
 		}
 		{
 			dependencies: [
@@ -1029,8 +1387,8 @@
 				}
 			]
 			title: "{entity.minecraft.slime} II"
-			x: 10.5d
-			y: 1.5d
+			x: -6.237d
+			y: 4.575d
 		}
 		{
 			dependencies: [
@@ -1075,8 +1433,8 @@
 				}
 			]
 			title: "{entity.minecraft.slime} III"
-			x: 10.5d
-			y: 0.0d
+			x: -6.237d
+			y: 3.075d
 		}
 		{
 			description: [
@@ -1117,8 +1475,8 @@
 				}
 			]
 			title: "{entity.minecraft.husk}"
-			x: 0.0d
-			y: 4.75d
+			x: -16.737d
+			y: 7.825d
 		}
 		{
 			description: [
@@ -1159,8 +1517,8 @@
 				}
 			]
 			title: "{entity.minecraft.stray}"
-			x: 1.5d
-			y: 4.75d
+			x: -15.237d
+			y: 7.825d
 		}
 		{
 			description: [
@@ -1201,8 +1559,8 @@
 				}
 			]
 			title: "{entity.minecraft.cave_spider}"
-			x: 3.0d
-			y: 4.75d
+			x: -13.737d
+			y: 7.825d
 		}
 		{
 			description: [
@@ -1243,8 +1601,8 @@
 				}
 			]
 			title: "{entity.minecraft.zombie_villager}"
-			x: 4.5d
-			y: 4.75d
+			x: -12.237d
+			y: 7.825d
 		}
 		{
 			description: [
@@ -1285,8 +1643,8 @@
 				}
 			]
 			title: "{entity.minecraft.drowned}"
-			x: 6.0d
-			y: 4.75d
+			x: -10.737d
+			y: 7.825d
 		}
 		{
 			description: [
@@ -1318,8 +1676,8 @@
 				}
 			]
 			title: "{entity.minecraft.silverfish}"
-			x: 7.5d
-			y: 4.75d
+			x: -9.237d
+			y: 7.825d
 		}
 		{
 			description: [
@@ -1367,8 +1725,8 @@
 				}
 			]
 			title: "{entity.minecraft.warden}"
-			x: 0.25d
-			y: 6.6d
+			x: -16.487d
+			y: 9.675d
 		}
 		{
 			dependencies: [
@@ -1432,8 +1790,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.ec65a3f472}"
-			x: 17.0d
-			y: 3.45d
+			x: -4.037d
+			y: 6.525d
 		}
 		{
 			description: [
@@ -1472,8 +1830,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.badlands_creeper}"
-			x: 0.0d
-			y: 9.9d
+			x: 0.662d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1512,8 +1870,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.bamboo_creeper}"
-			x: 1.5d
-			y: 9.9d
+			x: 2.162d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1552,8 +1910,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.beach_creeper}"
-			x: 3.0d
-			y: 9.9d
+			x: 3.662d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1592,8 +1950,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.cave_creeper}"
-			x: 4.5d
-			y: 9.9d
+			x: 5.162d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1632,8 +1990,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.dark_oak_creeper}"
-			x: 6.0d
-			y: 9.9d
+			x: 6.662d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1672,8 +2030,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.desert_creeper}"
-			x: 7.5d
-			y: 9.9d
+			x: 8.162d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1712,8 +2070,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.dripstone_creeper}"
-			x: 9.0d
-			y: 9.9d
+			x: 9.662d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1752,8 +2110,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.hills_creeper}"
-			x: 10.5d
-			y: 9.9d
+			x: 11.162d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1792,8 +2150,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.jungle_creeper}"
-			x: 12.0d
-			y: 9.9d
+			x: 12.662d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1832,8 +2190,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.mushroom_creeper}"
-			x: 13.5d
-			y: 9.9d
+			x: 14.162d
+			y: 5.737d
 		}
 		{
 			description: [
@@ -1872,8 +2230,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.ocean_creeper}"
-			x: 0.0d
-			y: 11.3d
+			x: 0.662d
+			y: 7.137d
 		}
 		{
 			description: [
@@ -1912,8 +2270,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.savannah_creeper}"
-			x: 1.5d
-			y: 11.3d
+			x: 2.162d
+			y: 7.137d
 		}
 		{
 			description: [
@@ -1952,8 +2310,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.snowy_creeper}"
-			x: 3.0d
-			y: 11.3d
+			x: 3.662d
+			y: 7.137d
 		}
 		{
 			description: [
@@ -1992,8 +2350,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.spruce_creeper}"
-			x: 4.5d
-			y: 11.3d
+			x: 5.162d
+			y: 7.137d
 		}
 		{
 			description: [
@@ -2032,8 +2390,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.creeperoverhaul.swamp_creeper}"
-			x: 6.0d
-			y: 11.3d
+			x: 6.662d
+			y: 7.137d
 		}
 		{
 			dependencies: [
@@ -2097,8 +2455,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.fe3178065b}"
-			x: 17.0d
-			y: 10.675d
+			x: 16.362d
+			y: 6.512d
 		}
 		{
 			description: [
@@ -2137,8 +2495,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.badlands_enderman}"
-			x: 0.0d
-			y: 14.45d
+			x: -15.814d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2177,8 +2535,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.cave_enderman}"
-			x: 1.5d
-			y: 14.45d
+			x: -14.314d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2217,8 +2575,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.coral_enderman}"
-			x: 3.0d
-			y: 14.45d
+			x: -12.814d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2257,8 +2615,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.crimson_forest_enderman}"
-			x: 4.5d
-			y: 14.45d
+			x: -11.314d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2297,8 +2655,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.dark_oak_enderman}"
-			x: 6.0d
-			y: 14.45d
+			x: -9.814d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2337,8 +2695,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.desert_enderman}"
-			x: 7.5d
-			y: 14.45d
+			x: -8.314d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2377,8 +2735,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.end_enderman}"
-			x: 9.0d
-			y: 14.45d
+			x: -6.814d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2417,8 +2775,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.end_islands_enderman}"
-			x: 10.5d
-			y: 14.45d
+			x: -5.314d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2457,8 +2815,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.flower_fields_enderman}"
-			x: 12.0d
-			y: 14.45d
+			x: -3.814d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2497,8 +2855,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.ice_spikes_enderman}"
-			x: 13.5d
-			y: 14.45d
+			x: -2.314d
+			y: 15.625d
 		}
 		{
 			description: [
@@ -2537,8 +2895,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.mushroom_fields_enderman}"
-			x: 0.0d
-			y: 15.85d
+			x: -15.814d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2577,8 +2935,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.nether_wastes_enderman}"
-			x: 1.5d
-			y: 15.85d
+			x: -14.314d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2617,8 +2975,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.savanna_enderman}"
-			x: 3.0d
-			y: 15.85d
+			x: -12.814d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2657,8 +3015,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.snowy_enderman}"
-			x: 4.5d
-			y: 15.85d
+			x: -11.314d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2697,8 +3055,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.soulsand_valley_enderman}"
-			x: 6.0d
-			y: 15.85d
+			x: -9.814d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2737,8 +3095,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.swamp_enderman}"
-			x: 7.5d
-			y: 15.85d
+			x: -8.314d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2777,8 +3135,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.warped_forest_enderman}"
-			x: 9.0d
-			y: 15.85d
+			x: -6.814d
+			y: 17.025d
 		}
 		{
 			description: [
@@ -2817,8 +3175,8 @@
 				}
 			]
 			title: "{eternalcraft.mob.endermanoverhaul.windswept_hills_enderman}"
-			x: 10.5d
-			y: 15.85d
+			x: -5.314d
+			y: 17.025d
 		}
 		{
 			dependencies: [
@@ -2885,8 +3243,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.9d5200e917}"
-			x: 17.0d
-			y: 15.225d
+			x: -0.114d
+			y: 16.4d
 		}
 		{
 			description: [
@@ -2927,8 +3285,8 @@
 				}
 			]
 			title: "{entity.mekanismadditions.baby_creeper}"
-			x: 0.0d
-			y: 19.0d
+			x: 6.899d
+			y: 16.25d
 		}
 		{
 			description: [
@@ -2967,8 +3325,8 @@
 				}
 			]
 			title: "{entity.mekanismadditions.baby_enderman}"
-			x: 1.5d
-			y: 19.0d
+			x: 8.399d
+			y: 16.25d
 		}
 		{
 			description: [
@@ -3007,8 +3365,8 @@
 				}
 			]
 			title: "{entity.mekanismadditions.baby_skeleton}"
-			x: 3.0d
-			y: 19.0d
+			x: 9.899d
+			y: 16.25d
 		}
 		{
 			description: [
@@ -3047,8 +3405,8 @@
 				}
 			]
 			title: "{entity.mekanismadditions.baby_stray}"
-			x: 4.5d
-			y: 19.0d
+			x: 11.399d
+			y: 16.25d
 		}
 		{
 			description: [
@@ -3087,8 +3445,8 @@
 				}
 			]
 			title: "{entity.mekanismadditions.baby_wither_skeleton}"
-			x: 6.0d
-			y: 19.0d
+			x: 12.899d
+			y: 16.25d
 		}
 		{
 			dependencies: [
@@ -3142,8 +3500,8 @@
 				}
 			]
 			title: "{eternalcraft.txt.48a5192c46}"
-			x: 17.0d
-			y: 19.075d
+			x: 15.099d
+			y: 16.325d
 		}
 	]
 	subtitle: [
