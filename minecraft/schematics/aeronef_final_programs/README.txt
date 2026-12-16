@@ -18,3 +18,6 @@ or manage them from the game chat when you are near the ship (max 8):
    messages starting with $ are hidden from the other players' chat.)
 It calibrates once on its first trip (4 s forward, 3 s turning) and saves "pilot.cal";
 delete that file to calibrate again.
+
+The full source of the pilot program is in programs/pilot/airship-pilot.lua (same file as the one
+built into the computers).

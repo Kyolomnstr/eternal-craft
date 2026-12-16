@@ -10,7 +10,8 @@
  * En cas d'erreur, les titres restent en anglais.
  */
 const $EcQuestFile = Java.loadClass('dev.ftb.mods.ftbquests.client.ClientQuestFile')
-const $EcIcon = Java.loadClass('dev.ftb.mods.ftblibrary.icon.Icon')
+const $EcImageIcon = Java.loadClass('dev.ftb.mods.ftblibrary.icon.ImageIcon')
+const $EcRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
 const EC_BASE = 'eternalcraft:textures/quests/chapitres/'
 const EC_FR = EC_BASE + 'fr_fr/'
@@ -30,7 +31,7 @@ function ecImagesDuLivre(livre, francais) {
       if (fichier.indexOf('titre_') != 0 && fichier.indexOf('section_') != 0) return
       let voulu = (francais ? EC_FR : EC_BASE) + fichier
       if (nom != voulu) {
-        image.setImage($EcIcon.getIcon(voulu))
+        image.setImage(new $EcImageIcon(new $EcRL(voulu))) // pas Icon.getIcon : ses surcharges sont ambigues pour Rhino
         n++
       }
     })

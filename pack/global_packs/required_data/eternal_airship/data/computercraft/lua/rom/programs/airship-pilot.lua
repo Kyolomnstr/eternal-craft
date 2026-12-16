@@ -39,7 +39,10 @@ local TOLERANCE       = math.rad(4) -- heading error ignored
 local ALLOW_EMPTY     = false -- true = the ship may fly with nobody aboard
 local ABOARD_RADIUS   = 40    -- distance (blocks) from the ship centre to count as "aboard"
 local CHAT_RADIUS     = 64    -- only players closer than this get the airship's chat messages
-local CHAT_PREFIX     = "Airship"
+local SECTION         = "\167"           -- Minecraft formatting sign
+local CHAT_PREFIX     = SECTION .. "9Airship"   -- [Airship] in blue
+local CHAT_BRACKETS_COLOR = SECTION .. "9"
+local CHAT_TEXT_COLOR = "yellow"                -- message text in yellow
 
 local helm  = peripheral.find("vs_eureka:ship_helm") or peripheral.find("ship_helm")
 local mon   = peripheral.find("monitor")
@@ -47,9 +50,23 @@ local chat  = peripheral.find("chatBox")
 local radar = peripheral.find("playerDetector")
 assert(helm, "Ship helm not found: the computer must touch the helm.")
 
+-- Biggest text scale (0.5 to 5) that still fits needW x needH characters on the monitor.
+local function fitScale(m, needW, needH)
+  for s = 5, 0.5, -0.5 do
+    m.setTextScale(s)
+    local w, h = m.getSize()
+    if w >= needW and h >= needH then
+      local mid = math.floor(s + 1) / 2   -- halfway between 0.5 and the biggest scale that fits
+      m.setTextScale(mid); return mid
+    end
+  end
+  m.setTextScale(0.5); return 0.5
+end
+
 -- Wait until the ship is assembled (helm > Assemble).
+if mon then fitScale(mon, 26, 3) end
 while not (ship and pcall(ship.getId)) do
-  if mon then mon.setTextScale(0.5); mon.clear(); mon.setCursorPos(2, 2); mon.setTextColor(colors.orange); mon.write("Waiting for assembly...") end
+  if mon then mon.clear(); mon.setCursorPos(2, 2); mon.setTextColor(colors.orange); mon.write("Waiting for assembly...") end
   sleep(2)
 end
 
@@ -69,6 +86,10 @@ local function playersNear(radius)
     if ok2 and p and p.x then
       local d = math.sqrt((p.x-x)^2 + (p.y-y)^2 + (p.z-z)^2)
       if d < radius then near[#near+1] = name end
+    elseif ok2 and p == nil then
+      -- player in another dimension: simply not near
+    else
+      return nil   -- detector error or cooldown: we do not know, so never conclude "nobody"
     end
   end
   return near
@@ -76,8 +97,10 @@ end
 
 -- Chat messages are queued and sent one by one (the Chat Box has a short cooldown).
 local outbox = {}
-local function announce(text) if chat then outbox[#outbox+1] = { text = text } end end
-local function reply(player, text) if chat then outbox[#outbox+1] = { text = text, to = player } end end
+-- Colours: yellow by default, green for departures/arrivals/success, red for stops and errors.
+local CODES = { yellow = "e", green = "a", red = "c", aqua = "b", gold = "6", white = "f" }
+local function announce(text, color) if chat then outbox[#outbox+1] = { text = text, color = color } end end
+local function reply(player, text, color) if chat then outbox[#outbox+1] = { text = text, to = player, color = color } end end
 local function chatSender()
   while true do
     local msg = table.remove(outbox, 1)
@@ -86,7 +109,10 @@ local function chatSender()
       local targets = msg.to and { msg.to } or (playersNear(CHAT_RADIUS) or {})
       for _, name in ipairs(targets) do
         for _ = 1, 5 do
-          local ok, sent = pcall(chat.sendMessageToPlayer, text, name, CHAT_PREFIX)
+          local color = msg.color or CHAT_TEXT_COLOR
+          local json = textutils.serializeJSON({ text = text, color = color })
+          local ok, sent = pcall(chat.sendFormattedMessageToPlayer, json, name, CHAT_PREFIX, "[]", CHAT_BRACKETS_COLOR)
+          if not (ok and sent) then ok, sent = pcall(chat.sendMessageToPlayer, SECTION .. (CODES[color] or "e") .. text, name, CHAT_PREFIX, "[]", CHAT_BRACKETS_COLOR) end
           if ok and sent then break end
           sleep(0.5)   -- cooldown: try again
         end
@@ -118,6 +144,7 @@ local function heading()
 end
 
 local target, status = nil, "Idle"
+local MAX_SHOWN = 8   -- destinations the screen (and the list) can hold
 
 local function someoneAboard()
   if ALLOW_EMPTY then return true end
@@ -126,14 +153,22 @@ local function someoneAboard()
   return #near > 0
 end
 
+local scaleKey
 local function draw()
   if not mon then return end
-  mon.setTextScale(0.5); mon.setBackgroundColor(colors.black); mon.clear()
+  -- text as big as the monitor allows: re-fitted only when the destination list changes
+  local shown = math.min(#DESTINATIONS, MAX_SHOWN)
+  local longest = 0
+  for i = 1, shown do longest = math.max(longest, #DESTINATIONS[i].name) end
+  local needW, needH = math.max(17, longest + 4), shown + 5
+  local key = needW .. "x" .. needH
+  if key ~= scaleKey then fitScale(mon, needW, needH); scaleKey = key end
+  mon.setBackgroundColor(colors.black); mon.clear()
+  local w, h = mon.getSize()
   mon.setCursorPos(2, 1); mon.setTextColor(colors.orange); mon.write("AUTOPILOT")
-  mon.setCursorPos(2, 2); mon.setTextColor(colors.lightGray); mon.write(status)
-  local _, h = mon.getSize()
+  mon.setCursorPos(2, 2); mon.setTextColor(colors.lightGray); mon.write(status:sub(1, w - 2))
   for i, d in ipairs(DESTINATIONS) do
-    if 3 + i < h then
+    if i <= MAX_SHOWN and 3 + i < h then
       mon.setCursorPos(2, 3 + i)
       mon.setTextColor(target == d and colors.yellow or colors.white)
       mon.write("> " .. d.name)
@@ -167,17 +202,21 @@ end
 
 local function fly()
   local lastHeading = heading()
-  announce("Departing for " .. target.name)
+  announce("Departing for " .. target.name, "green")
   local tick = 0
+  local emptyChecks = 0
   while target do
     sleep(0.25)
     local dest = target
     if not dest then break end   -- STOP pressed while waiting
     tick = tick + 1
-    if tick % 8 == 0 and not someoneAboard() then
+    if tick % 8 == 0 then
+      if someoneAboard() then emptyChecks = 0 else emptyChecks = emptyChecks + 1 end
+    end
+    if emptyChecks >= 8 then   -- nobody aboard for 8 checks in a row (about 16 s), not just one lag spike
       pcall(helm.move, 0, 0, 0); target = nil
-      status = "Stopped: nobody aboard"; draw()
-      announce("Nobody aboard: stopping here")
+      status = "Nobody aboard"; draw()
+      announce("Nobody aboard: stopping here", "red")
       break
     end
     local x, y, z = pos()
@@ -186,7 +225,7 @@ local function fly()
     local up = clamp((CRUISE_ALTITUDE - y) / 8, -1, 1)
     if dist < ARRIVAL_RADIUS then
       helm.move(0, 0, up); status = "Arrived: " .. dest.name; target = nil; draw()
-      announce("Arrived at " .. dest.name); break
+      announce("Arrived at " .. dest.name, "green"); break
     end
     local c = heading()
     local turnRate = wrap(c - lastHeading) / 0.25   -- rad/s
@@ -201,7 +240,7 @@ local function fly()
     if dist < 80 then forward = forward * math.max(0.3, dist / 80) end
     if target ~= dest then break end
     helm.move(forward, turn, up)
-    status = string.format("%s: %d blocks, alt %d", dest.name, math.floor(dist), math.floor(y))
+    status = string.format("%d b, alt %d", math.floor(dist), math.floor(y))
     draw()
   end
 end
@@ -217,7 +256,6 @@ local function findDest(name)
   for i, d in ipairs(DESTINATIONS) do if d.name:lower() == name then return d, i end end
 end
 
-local MAX_SHOWN = 8
 local HELP = {
   "$airship list - show destinations",
   "$airship add <name> [x z] - add (no x z = ship position)",
@@ -228,17 +266,17 @@ local HELP = {
 }
 
 local function command(player, text)
-  local cmd, rest = text:match("^%$airship%s*(%S*)%s*(.-)%s*$")
+  local cmd, rest = text:match("^%$?[Aa][Ii][Rr][Ss][Hh][Ii][Pp]%s*(%S*)%s*(.-)%s*$")
   if not cmd then return end
   cmd = cmd:lower()
   local near = playersNear(CHAT_RADIUS)
   if near then
     local ok = false
     for _, n in ipairs(near) do if n == player then ok = true end end
-    if not ok then reply(player, "You must be near the airship to command it."); return end
+    if not ok then reply(player, "You must be near the airship to command it.", "red"); return end
   end
   if cmd == "" or cmd == "help" then
-    for _, l in ipairs(HELP) do reply(player, l) end
+    for _, l in ipairs(HELP) do reply(player, l, "white") end
   elseif cmd == "list" then
     if #DESTINATIONS == 0 then reply(player, "No destinations.") end
     for i, d in ipairs(DESTINATIONS) do reply(player, string.format("%d. %s (%d, %d)", i, d.name, math.floor(d.x), math.floor(d.z))) end
@@ -248,42 +286,44 @@ local function command(player, text)
       local px, _, pz = pos(); name, x, z = rest, px, pz
     end
     x, z = tonumber(x), tonumber(z)
-    if not name or name == "" or not x then reply(player, "Usage: $airship " .. cmd .. " <name> <x> <z>"); return end
+    if not name or name == "" or not x then reply(player, "Usage: $airship " .. cmd .. " <name> <x> <z>", "red"); return end
     local d = findDest(name)
-    if cmd == "add" and d then reply(player, name .. " already exists: use $airship set"); return end
-    if cmd == "set" and not d then reply(player, "Unknown destination: " .. name); return end
-    if cmd == "add" and #DESTINATIONS >= MAX_SHOWN then reply(player, "The screen holds " .. MAX_SHOWN .. " destinations: delete one first."); return end
+    if cmd == "add" and d then reply(player, name .. " already exists: use $airship set", "red"); return end
+    if cmd == "set" and not d then reply(player, "Unknown destination: " .. name, "red"); return end
+    if cmd == "add" and #DESTINATIONS >= MAX_SHOWN then reply(player, "The screen holds " .. MAX_SHOWN .. " destinations: delete one first.", "red"); return end
     if d then d.x, d.z = x, z else DESTINATIONS[#DESTINATIONS+1] = { name = name, x = x, z = z } end
     saveDestinations(); draw()
-    reply(player, string.format("%s %s (%d, %d)", cmd == "add" and "Added" or "Moved", name, math.floor(x), math.floor(z)))
+    reply(player, string.format("%s %s (%d, %d)", cmd == "add" and "Added" or "Moved", name, math.floor(x), math.floor(z)), "green")
   elseif cmd == "rename" then
     local old, new = rest:match("^(.-)%s*=%s*(.+)$")
     local d = old and findDest(old)
-    if not d then reply(player, "Usage: $airship rename <old> = <new>"); return end
-    if findDest(new) then reply(player, new .. " already exists."); return end
-    d.name = new; saveDestinations(); draw(); reply(player, "Renamed to " .. new)
+    if not d then reply(player, "Usage: $airship rename <old> = <new>", "red"); return end
+    if findDest(new) then reply(player, new .. " already exists.", "red"); return end
+    d.name = new; saveDestinations(); draw(); reply(player, "Renamed to " .. new, "green")
   elseif cmd == "del" or cmd == "delete" or cmd == "remove" then
     local d, i = findDest(rest)
-    if not d then reply(player, "Unknown destination: " .. rest); return end
+    if not d then reply(player, "Unknown destination: " .. rest, "red"); return end
     if target == d then target = nil; pcall(helm.move, 0, 0, 0); status = "Stopped"; end
-    table.remove(DESTINATIONS, i); saveDestinations(); draw(); reply(player, "Deleted " .. d.name)
+    table.remove(DESTINATIONS, i); saveDestinations(); draw(); reply(player, "Deleted " .. d.name, "red")
   elseif cmd == "go" then
     local d = findDest(rest)
-    if not d then reply(player, "Unknown destination: " .. rest); return end
+    if not d then reply(player, "Unknown destination: " .. rest, "red"); return end
     target = d; draw()
   elseif cmd == "stop" then
-    target = nil; pcall(helm.move, 0, 0, 0); status = "Stopped"; draw(); announce("Stop requested by " .. player)
+    target = nil; pcall(helm.move, 0, 0, 0); status = "Stopped"; draw(); announce("Stop requested by " .. player, "red")
   else
-    reply(player, "Unknown command. Type $airship help")
+    reply(player, "Unknown command. Type $airship help", "red")
   end
 end
 
 local function chatCommands()
   while true do
-    local _, player, text = os.pullEvent("chat")
-    if type(text) == "string" and text:sub(1, 8):lower() == "$airship" then
+    -- Advanced Peripherals hides chat messages that start with "$" and removes the "$"
+    -- before the event, so "$airship list" arrives as "airship list" with hidden = true.
+    local _, player, text, _, hidden = os.pullEvent("chat")
+    if type(text) == "string" and (text:sub(1, 8):lower() == "$airship" or (hidden and text:sub(1, 7):lower() == "airship")) then
       local ok, err = pcall(command, player, text)
-      if not ok then reply(player, "Error: " .. tostring(err)) end
+      if not ok then reply(player, "Error: " .. tostring(err), "red") end
     end
   end
 end
@@ -292,7 +332,7 @@ local function listen()
   while true do
     local _, _, tx, ty = os.pullEvent("monitor_touch")
     local _, h = mon.getSize()
-    if ty == h then target = nil; pcall(helm.move, 0, 0, 0); status = "Stopped"; draw(); announce("Stop requested")
+    if ty == h then target = nil; pcall(helm.move, 0, 0, 0); status = "Stopped"; draw(); announce("Stop requested", "red")
     else
       local d = (ty - 3 <= MAX_SHOWN) and DESTINATIONS[ty - 3] or nil
       if d then target = d; draw() end
