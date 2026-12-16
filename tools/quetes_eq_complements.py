@@ -82,8 +82,8 @@ def _deco(M, c):
         "Domum Ornamentum : colombages, bardeaux et piliers, dans les matériaux de ton choix.", "Domum Ornamentum: timber frames, shingles and pillars, in the materials of your choice.")
     c.a("foyer", "Cheminées et parquets", "Chimneys and Parquet", ["hearth_and_home:brick_chimney", "hearth_and_home:oak_parquet"], (), 1,
         "Hearth and Home : de quoi rendre une maison chaleureuse.", "Hearth and Home: everything to make a house cosy.")
-    c.a("scierie_bois", "La scierie de Woodworks", "The Woodworks Sawmill", "woodworks:sawmill", (), 1,
-        "Le bois coupé à la bonne forme, sans gaspiller.", "Wood cut to the right shape, without waste.")
+    c.a("scierie_bois", "Les planches de Woodworks", "Woodworks Boards", ("woodworks:oak_boards", 16), (), 1,
+        "Des planches posées en long, pour des sols et des murs plus beaux.", "Boards laid lengthwise, for nicer floors and walls.")
     c.a("lanternes", "Lanternes et plaques", "Lanterns and Plaques", ["suppsquared:copper_lantern", "suppsquared:item_shelf_dark_oak"], (), 1,
         "Supplementaries Squared : encore plus de petits objets de déco.", "Supplementaries Squared: even more little decorations.", opt=True)
     c.a("musique", "Un instrument de musique", "A Musical Instrument", ["xercamusic:guitar", "xercamusic:music_sheet"], (), 1,

@@ -8,8 +8,8 @@ def terramity(M):
                "Gems, trinkets, firearms, gnomes, fairies and legendary monsters: a world of hidden treasures.")
     c.sec("Les gemmes", "Gems")
     c.a("rubis", "Le rubis", "Ruby", ("terramity:ruby", 4), (), 1,
-        "Une pierre rouge comme une braise.|Terramity ajoute de nouveaux minerais : rubis, saphir, topaze sous terre, onyx dans l'End.",
-        "A stone red as an ember.|Terramity adds new ores: ruby, sapphire, topaz underground, onyx in the End.")
+        "Une pierre rouge comme une braise.|Terramity ajoute de nouveaux minerais : le rubis dans le Nether, le saphir dans les biomes enneigés, la topaze dans les biomes arides, l'onyx dans l'End.",
+        "A stone red as an ember.|Terramity adds new ores: ruby in the Nether, sapphire in snowy biomes, topaz in arid biomes, onyx in the End.")
     c.a("saphir", "Le saphir", "Sapphire", ("terramity:sapphire", 4), (), 1,
         "Bleu comme une nuit claire.", "Blue as a clear night.")
     c.a("topaze", "La topaze", "Topaz", ("terramity:topaz", 4), (), 1,
@@ -19,12 +19,14 @@ def terramity(M):
     c.a("armure_topaze", "L'armure en topaze", "Topaz Armour",
         ["terramity:topaz_armor_helmet", "terramity:topaz_armor_chestplate", "terramity:topaz_armor_leggings", "terramity:topaz_armor_boots"], "topaze", 1,
         "Une armure qui brille au soleil.", "Armour that shines in the sun.", opt=True)
-    c.a("iridium", "L'iridium", "Iridium", ("terramity:iridium", 4), "outils_gemmes", 1,
-        "Un métal rare des profondeurs, du Nether et de l'End.", "A rare metal from the depths, the Nether and the End.")
-    c.a("onyx", "L'onyx", "Onyx", ("terramity:onyx", 4), "iridium", 2,
+    c.a("iridium", "L'iridium", "Iridium", ("terramity:iridium", 4), "dimlite", 1,
+        "Un métal rare des profondeurs, du Nether et de l'End.|Son minerai ne se mine qu'avec une pioche en dimlite, en cosmilite ou en virentium.",
+        "A rare metal from the depths, the Nether and the End.|Its ore can only be mined with a dimlite, cosmilite or virentium pickaxe.")
+    c.a("onyx", "L'onyx", "Onyx", ("terramity:onyx", 4), "outils_gemmes", 2,
         "Une pierre noire de l'End, dure comme la nuit.", "A black stone from the End, hard as the night.")
-    c.a("dimlite", "La dimlite", "Dimlite", ("terramity:dimlite_ingot", 4), "iridium", 2,
-        "Un métal qui semble absorber la lumière.", "A metal that seems to swallow light.")
+    c.a("dimlite", "La dimlite", "Dimlite", ("terramity:dimlite_ingot", 4), "outils_gemmes", 2,
+        "Un métal qui semble absorber la lumière.|La dimlite brute (untapped dimlite) se trouve tout au fond, et se mine avec une pioche en netherite. Regarde ensuite sa recette dans JEI.",
+        "A metal that seems to swallow light.|Untapped dimlite lies at the very bottom of the world and needs a netherite pickaxe. Then check its recipe in JEI.")
     c.sec("Les bijoux", "Trinkets")
     c.a("anneau", "Un anneau de diamant", "A Diamond Ring", "terramity:diamond_ring", "outils_gemmes", 1,
         "Terramity a des dizaines de bijoux, chacun avec un pouvoir.|Ils se portent dans les emplacements de bijoux (Curios).",
@@ -61,42 +63,48 @@ def terramity(M):
     c.a("fees", "La poussière de fée", "Fairy Dust", ("terramity:fairy_dust", 4), (), 1,
         "Les fées volent la nuit, loin des lumières. Leur poussière est magique.|Elles aussi fuient la Mega Torch.",
         "Fairies fly at night, far from the lights. Their dust is magical.|They too avoid the Mega Torch.")
-    c.a("roi_gnome", "La garde royale", "The Royal Guard", M.kill("terramity:royal_gnome", 1, "terramity:blue_gnome_hat_helmet"), "gnome", 2,
+    c.a("roi_gnome", "La garde royale", "The Royal Guard", M.kill("terramity:royal_gnome", 1, "terramity:blue_gnome_hat_helmet"), "gob", 2,
         "Les gnomes royaux ne quittent jamais leur roi.|On les croise quand Gob se bat : il les appelle à l'aide.",
-        "Royal gnomes never leave their king.|You meet them when Gob fights: he calls them for help.")
-    c.a("statue", "La statue de gnome dorée", "The Golden Gnome Statue", "terramity:golden_gnome_statue", "roi_gnome", 1,
+        "Royal gnomes never leave their king.|You meet them when Gob fights: he calls them for help.", opt=True)
+    c.a("statue", "La statue de gnome dorée", "The Golden Gnome Statue", "terramity:golden_gnome_statue", "gnome", 1,
         "Elle dort au milieu de la Cour des gnomes, dans les forêts sombres et les marais.|C'est elle qui réveille Gob : clic droit avec un chapeau de gnome rouge.", "It sleeps in the middle of the Court of Gnomes, in dark forests and swamps.|It is what awakens Gob: right-click it with a red gnome hat.", opt=True)
-    c.a("super_renifleur", "Le super renifleur", "The Super Sniffer", M.kill("terramity:super_sniffer", 1, "terramity:super_sniffers_pelt"), "fees", 2,
-        "Un renifleur géant et furieux. Sa fourrure est un trésor.|Pour l'invoquer, fais tomber la foudre juste à côté d'un renifleur.", "A giant, furious sniffer. Its pelt is a treasure.|To summon it, strike lightning right next to a sniffer.", opt=True)
-    c.a("gob", "Gob", "Gob", M.kill("terramity:gob", 1, "terramity:gobs_claymore"), "gnome", 2,
-        "Le roi des gnomes, et le premier grand boss de Terramity.|Clic droit sur la statue dorée de la Cour des gnomes avec un chapeau de gnome rouge.", "The King of Gnomes, and Terramity's first great boss.|Right-click the golden statue in the Court of Gnomes with a red gnome hat.", opt=True)
-    c.a("gundalf", "Gundalf", "Gundalf", M.kill("terramity:gundalf", 1, "terramity:gundalfs_hat_helmet"), "gob", 3,
-        "Un sorcier qui préfère les armes à feu aux baguettes.|Il arrive pendant le combat contre Merlin et Circé, dans une Cathédrale chthonienne, sur le toit du Nether.", "A wizard who prefers firearms to wands.|He arrives during the fight against Merlin and Circe, in a Chthonic Cathedral on the Nether roof.", opt=True)
-    c.a("duskrok", "Duskrok", "Duskrok", M.kill("terramity:duskrok", 1, "terramity:duskrok_greatsword"), "onyx", 3,
-        "Un géant de pierre du crépuscule. Il ne se bat pas, il écrase.", "A dusk stone giant. It doesn't fight, it crushes.")
-    c.a("hellrok", "Hellrok", "Hellrok", M.kill("terramity:hellrok", 1, "terramity:hellrok_gigaton_hammer"), "duskrok", 3,
-        "Le frère infernal de Duskrok, né dans le Nether.", "Duskrok's infernal brother, born in the Nether.")
+    c.a("super_renifleur", "Le super renifleur", "The Super Sniffer", M.kill("terramity:super_sniffer", 1, "terramity:super_sniffers_pelt"), "i_foudre", 3,
+        "Un renifleur géant et furieux, plus dur encore que Gundalf. Sa fourrure est un trésor.|Défi facultatif, après Gundalf : fais tomber la foudre juste à côté d'un renifleur. C'est le seul à laisser le patron de forge en cosmilite.",
+        "A giant, furious sniffer, even tougher than Gundalf. Its pelt is a treasure.|Optional challenge, after Gundalf: strike lightning right next to a sniffer. It is the only one that drops the cosmilite smithing template.", opt=True)
+    c.a("gob", "Gob", "Gob", M.kill("terramity:gob", 1, "terramity:gobs_claymore"), ["gnome", "i_gob"], 3,
+        "Le roi des gnomes, et le premier grand boss de Terramity.|Clic droit sur la statue dorée de la Cour des gnomes avec un chapeau de gnome rouge.", "The King of Gnomes, and Terramity's first great boss.|Right-click the golden statue in the Court of Gnomes with a red gnome hat.")
+    c.a("gundalf", "Gundalf", "Gundalf", M.kill("terramity:gundalf", 1, "terramity:gundalfs_hat_helmet"), "i_merlin", 4,
+        "Le maître des sorciers de l'ombre, et le dernier boss de Terramity.|Il arrive à la fin du combat contre Merlin et Circé, dans une Cathédrale chthonienne, sur le toit du Nether. Il laisse l'antiprisme.",
+        "Master of the Shadow Wizards, and Terramity's last boss.|He arrives at the end of the fight against Merlin and Circe, in a Chthonic Cathedral on the Nether roof. He drops the antiprism.")
+    c.a("duskrok", "Duskrok", "Duskrok", M.kill("terramity:duskrok", 1, "terramity:duskrok_greatsword"), (), 2,
+        "Un géant de pierre du crépuscule. Il ne se bat pas, il écrase.|Il rôde dans les déserts, les badlands et les vallées de sable des âmes.",
+        "A dusk stone giant. It doesn't fight, it crushes.|It roams deserts, badlands and soul sand valleys.")
+    c.a("hellrok", "Hellrok", "Hellrok", M.kill("terramity:hellrok", 1, "terramity:hellrok_gigaton_hammer"), "duskrok", 2,
+        "Le frère infernal de Duskrok, né dans le Nether.|On le croise dans les étendues du Nether et les forêts carmin.",
+        "Duskrok's infernal brother, born in the Nether.|It wanders the Nether wastes and crimson forests.")
     c.a("ultra_renifleur", "L'ultra renifleur", "The Ultra Sniffer", M.kill("terramity:ultra_sniffer", 1, "terramity:ultra_sniffers_pelt"), "super_renifleur", 3,
-        "Si le super renifleur t'a fait peur, celui-ci va te faire rire... jaune.|Refais tomber la foudre sur le super renifleur en phase 2, quand il a moins de 10 % de sa vie.", "If the super sniffer scared you, this one will make you laugh... nervously.|Strike the super sniffer with lightning again in phase 2, below 10% health.", opt=True)
-    c.a("gardien", "Le gardien des épreuves", "The Trial Guardian", M.kill("terramity:trial_guardian"), "gob", 3,
-        "Le dernier obstacle avant les métaux légendaires.|Dans une Flèche des épreuves, en plein océan : insère une clé de la flèche dans la serrure.", "The last obstacle before the legendary metals.|In a Trial Spire, out in the ocean: put a spire key in the lock.", opt=True)
+        "Le défi le plus dur de Terramity, facultatif.|Refais tomber la foudre sur le super renifleur en phase 2, quand il a moins de 10 % de sa vie.", "Terramity's hardest challenge, optional.|Strike the super sniffer with lightning again in phase 2, below 10% health.", opt=True)
+    c.a("gardien", "Le gardien des épreuves", "The Trial Guardian", M.kill("terramity:trial_guardian"), "i_sentinelle", 3,
+        "Le deuxième grand boss, après Gob.|Dans une Flèche des épreuves, en plein océan : insère une clé de la flèche dans la serrure. Son bâton ouvre la matière noire.",
+        "The second great boss, after Gob.|In a Trial Spire, out in the ocean: put a spire key in the lock. Its staff opens up black matter.")
     c.sec("Les métaux légendaires", "Legendary Metals")
     c.a("cosmilite", "La cosmilite", "Cosmilite", ("terramity:cosmilite_ingot", 4), "onyx", 2,
         "Un métal tombé du ciel, qui scintille comme les étoiles.", "A metal fallen from the sky, twinkling like the stars.")
-    c.a("hellspec", "L'alliage hellspec", "Hellspec Alloy", ("terramity:hellspec_alloy", 4), "hellrok", 2,
+    c.a("hellspec", "L'alliage hellspec", "Hellspec Alloy", ("terramity:hellspec_alloy", 4), "i_matiere", 2,
         "Forgé dans la chaleur du Nether.", "Forged in the heat of the Nether.")
-    c.a("nyxium", "Le nyxium", "Nyxium", ("terramity:nyxium", 4), "dimlite", 2,
-        "Le métal de la nuit, pour les chevaliers de la Lune.", "The metal of night, for knights of the Moon.")
+    c.a("nyxium", "Le nyxium", "Nyxium", ("terramity:nyxium", 4), ["i_antiprisme", "hellspec"], 2,
+        "Le métal de la nuit, pour les chevaliers de la Lune.|Il demande un antiprisme et du profanum (miné avec une pioche en hellspec).",
+        "The metal of night, for knights of the Moon.|It needs an antiprism and profanum (mined with a hellspec pickaxe).")
     c.a("armure_nyxium", "L'armure du chevalier de Nyx", "The Nyxium Knight Armour",
         ["terramity:nyxium_knight_helmet", "terramity:nyxium_knight_chestplate", "terramity:nyxium_knight_leggings", "terramity:nyxium_knight_boots"], "nyxium", 3,
         "Une armure noire comme la nuit sans lune.", "Armour black as a moonless night.")
-    c.a("reverium", "Le reverium", "Reverium", ("terramity:reverium", 4), "cosmilite", 2,
+    c.a("reverium", "Le reverium", "Reverium", ("terramity:reverium", 4), ["i_antiprisme", "hellspec"], 2,
         "Un métal sacré, pour les paladins.", "A holy metal, for paladins.", opt=True)
     c.a("virentium", "L'alliage de virentium", "Virentium Alloy", ("terramity:virentium_alloy_ingot", 4), "cosmilite", 2,
         "Vert comme la vie, solide comme la pierre.", "Green as life, sturdy as stone.", opt=True)
     c.a("vide", "L'alliage du vide", "Void Alloy", ("terramity:void_alloy", 4), ["cosmilite", "hellspec"], 3,
         "Un métal qui n'existe pas tout à fait.", "A metal that doesn't quite exist.")
-    c.a("exodium", "Le superalliage d'exodium", "Exodium Superalloy", ("terramity:exodium_superalloy", 2), "vide", 3,
+    c.a("exodium", "Le superalliage d'exodium", "Exodium Superalloy", ("terramity:exodium_superalloy", 2), ["vide", "i_antiprisme"], 3,
         "Le métal ultime de Terramity.", "Terramity's ultimate metal.")
     c.a("sorcier_exodium", "L'armure du sorcier d'exodium", "The Exodium Warlock Armour",
         ["terramity:exodium_warlock_helmet", "terramity:exodium_warlock_chestplate", "terramity:exodium_warlock_leggings", "terramity:exodium_warlock_boots"],

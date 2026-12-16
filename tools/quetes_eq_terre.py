@@ -51,10 +51,10 @@ def abeilles(M):
         "Des milliers d'ailes qui bourdonnent pour toi, du lever au coucher du soleil.", "Thousands of wings buzzing for you from sunrise to sunset.")
     c.sec("Les vergers", "Orchards")
     c.a("pollen", "Le pollen", "Pollen", "productivetrees:pollen", (), 1,
-        "Productive Trees : les arbres se croisent comme les abeilles, grâce au pollen.|Récolte le pollen des feuilles en fleur avec le tamis à pollen.",
-        "Productive Trees: trees cross-breed like bees, thanks to pollen.|Collect pollen from flowering leaves with the pollen sifter.")
-    c.a("tamis", "Le tamis à pollen", "The Pollen Sifter", "productivetrees:pollen_sifter", "pollen", 1,
-        "Il trie le pollen des feuilles.", "It sifts pollen out of leaves.")
+        "Productive Trees : les arbres se croisent comme les abeilles, grâce au pollen.|Récolte le pollen des feuilles en fleur.",
+        "Productive Trees: trees cross-breed like bees, thanks to pollen.|Collect pollen from flowering leaves.")
+    c.a("tamis", "L'écorceuse", "The Wood Stripper", "productivetrees:stripper", "pollen", 1,
+        "Elle écorce les bûches à ta place.", "It strips logs for you.")
     c.a("pomme", "Des pommes de toutes sortes", "Apples of Every Kind", ["productivetrees:granny_smith_apple", "productivetrees:golden_delicious_apple"], "pollen", 1,
         "Granny Smith, Golden : le pommier a bien des cousins.", "Granny Smith, Golden: the apple tree has many cousins.")
     c.a("agrumes", "Des agrumes", "Citrus Fruits", ["productivetrees:orange", "productivetrees:lemon", "productivetrees:lime"], "pollen", 1,

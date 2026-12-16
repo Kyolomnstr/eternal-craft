@@ -429,7 +429,7 @@ def etoiles(M):
     c.a("jet_suit", "La combinaison à réaction", "The Jet Suit",
         ["ad_astra:jet_suit_helmet", "ad_astra:jet_suit", "ad_astra:jet_suit_pants", "ad_astra:jet_suit_boots"], "calorite", 3,
         "Une combinaison spatiale qui vole. Le sommet d'Ad Astra.", "A space suit that flies. The peak of Ad Astra.")
-    c.a("globes", "Tous les globes", "Every Globe", ["ad_astra:earth_globe", "ad_astra:moon_globe", "ad_astra:mars_globe", "ad_astra:venus_globe",
-                                                     "ad_astra:mercury_globe", "ad_astra:glacio_globe"], "glacio", 2,
-        "Un petit système solaire sur ton étagère.", "A little solar system on your shelf.", opt=True)
+    c.a("globes", "Planter un drapeau", "Plant a Flag", ["ad_astra:white_flag", "ad_astra:red_flag", "ad_astra:blue_flag", "ad_astra:green_flag",
+                                                     "ad_astra:yellow_flag", "ad_astra:black_flag"], "glacio", 2,
+        "Une planète n'est vraiment visitée qu'avec un drapeau planté dessus.", "A planet isn't really visited until a flag stands on it.", opt=True)
     return c

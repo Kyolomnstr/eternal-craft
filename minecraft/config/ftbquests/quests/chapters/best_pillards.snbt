@@ -92,8 +92,8 @@
 			image: "eternalcraft:textures/quests/chapitres/section_best_pillards_0.png"
 			order: 3
 			rotation: 0.0d
-			width: 7.706d
-			x: -14.447d
+			width: 8.491d
+			x: -14.111d
 			y: 1.2d
 		}
 		{
@@ -182,8 +182,8 @@
 			image: "eternalcraft:textures/quests/chapitres/section_best_pillards_1.png"
 			order: 3
 			rotation: 0.0d
-			width: 15.206d
-			x: -11.233d
+			width: 17.065d
+			x: -10.436d
 			y: 15.275d
 		}
 		{
@@ -272,8 +272,8 @@
 			image: "eternalcraft:textures/quests/chapitres/section_best_pillards_2.png"
 			order: 3
 			rotation: 0.0d
-			width: 11.404d
-			x: 7.537d
+			width: 12.685d
+			x: 8.086d
 			y: 15.275d
 		}
 		{
@@ -295,7 +295,7 @@
 			y: -3.7d
 		}
 		{
-			height: 2.447d
+			height: 1.614d
 			image: "eternalcraft:textures/quests/chapitres/titre_best_pillards.png"
 			order: 2
 			rotation: 0.0d
@@ -315,7 +315,6 @@
 			]
 			icon: "minecraft:pillager_spawn_egg"
 			id: "57203EAD30F5CF00"
-			optional: true
 			rewards: [
 				{
 					id: "169F4B0A1006F7C0"
@@ -348,7 +347,6 @@
 			]
 			icon: "minecraft:pillager_spawn_egg"
 			id: "3BC183FE4F72A645"
-			optional: true
 			rewards: [
 				{
 					id: "1D7691AE6A262B03"
@@ -382,7 +380,6 @@
 			]
 			icon: "minecraft:pillager_spawn_egg"
 			id: "11B8C59D3E7EE2EA"
-			optional: true
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -429,7 +426,6 @@
 			]
 			icon: "minecraft:vindicator_spawn_egg"
 			id: "5C8997A1E7FBE7F9"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -471,7 +467,6 @@
 			]
 			icon: "minecraft:evoker_spawn_egg"
 			id: "12A35C1C0ED0D447"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -510,7 +505,6 @@
 			]
 			icon: "minecraft:vex_spawn_egg"
 			id: "1D31D40D2FFC0D46"
-			optional: true
 			rewards: [
 				{
 					id: "1F5C9FCE11983D66"
@@ -544,7 +538,6 @@
 			]
 			icon: "minecraft:ravager_spawn_egg"
 			id: "772123639618CB9E"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -584,7 +577,6 @@
 			]
 			icon: "savage_and_ravage:griefer_spawn_egg"
 			id: "1A6C08F088D7CF9D"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -624,7 +616,6 @@
 			]
 			icon: "savage_and_ravage:executioner_spawn_egg"
 			id: "2E2CDE772076A837"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -664,7 +655,6 @@
 			]
 			icon: "savage_and_ravage:iceologer_spawn_egg"
 			id: "40EC499C259607FA"
-			optional: true
 			rewards: [
 				{
 					id: "1DE092CF9510DE4B"
@@ -698,7 +688,6 @@
 			]
 			icon: "savage_and_ravage:trickster_spawn_egg"
 			id: "3164F8563CE94285"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -738,7 +727,6 @@
 			]
 			icon: "savage_and_ravage:skeleton_villager_spawn_egg"
 			id: "116A065A40524161"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -778,7 +766,6 @@
 			]
 			icon: "conjurer_illager:conjurer_spawn_egg"
 			id: "1A029642BE670462"
-			optional: true
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -825,7 +812,6 @@
 			]
 			icon: "hunters_return:spawnegg_hunter"
 			id: "532B3565509DFC67"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -865,7 +851,6 @@
 			]
 			icon: "immersiveengineering:fusilier_spawn_egg"
 			id: "6BABAD87C08992E8"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -905,7 +890,6 @@
 			]
 			icon: "immersiveengineering:commando_spawn_egg"
 			id: "1EE848230A110CF0"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -945,7 +929,6 @@
 			]
 			icon: "immersiveengineering:bulwark_spawn_egg"
 			id: "4D3D9792009EF17F"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -984,7 +967,6 @@
 			]
 			icon: "minecraft:skeleton_skull"
 			id: "12C1A92E7D5F4D3C"
-			optional: true
 			rewards: [
 				{
 					id: "1B017B26BD908118"
@@ -1039,7 +1021,6 @@
 			icon: "ftbquests:lootcrate"
 			id: "5958C904451E99BF"
 			min_required_dependencies: 10
-			optional: true
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1086,7 +1067,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "11597E766641AC7C"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1126,7 +1106,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "1902FC45603FCB90"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1166,7 +1145,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "1FB5FE8779243CA9"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -1206,7 +1184,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "1BB4B4032E40134A"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1246,7 +1223,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "1606DD9C2F928A39"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1286,7 +1262,6 @@
 			]
 			icon: "minecolonies:pirate_leggins"
 			id: "1C245A0F0086E891"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -1326,7 +1301,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "1B41FE77095C86C7"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1366,7 +1340,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "121363AB84240AA1"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1406,7 +1379,6 @@
 			]
 			icon: "minecolonies:pirate_leggins"
 			id: "35B4BA0FA0F8A67F"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -1446,7 +1418,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "140A9AF0E32EDE83"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1486,7 +1457,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "169A5BDCC27F6EE2"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1526,7 +1496,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "24FD52FF0986A297"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -1566,7 +1535,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "440A614683A61558"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1606,7 +1574,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "173E809ACD61806E"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1646,7 +1613,6 @@
 			]
 			icon: "minecraft:arrow"
 			id: "1FBA5BA71C4B625A"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -1686,7 +1652,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "435EE33F65BBCA77"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1726,7 +1691,6 @@
 			]
 			icon: "minecolonies:ancienttome"
 			id: "12203F7FF214362A"
-			optional: true
 			rewards: [
 				{
 					count: 4
@@ -1766,7 +1730,6 @@
 			]
 			icon: "minecraft:leather"
 			id: "38CC31ABF8E3D1B9"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -1829,7 +1792,6 @@
 			icon: "ftbquests:lootcrate"
 			id: "11601FDD433AECD3"
 			min_required_dependencies: 11
-			optional: true
 			rewards: [
 				{
 					exclude_from_claim_all: true
@@ -1877,7 +1839,6 @@
 			]
 			icon: "goblintraders:goblin_trader_spawn_egg"
 			id: "1B006FB62094A170"
-			optional: true
 			rewards: [
 				{
 					id: "3FBEC0DBB6001717"
@@ -1914,7 +1875,6 @@
 			]
 			icon: "goblintraders:vein_goblin_trader_spawn_egg"
 			id: "1A1F4D94C62EA51D"
-			optional: true
 			rewards: [
 				{
 					id: "74405715DE07313B"
@@ -1950,7 +1910,6 @@
 			]
 			icon: "guardvillagers:guard_spawn_egg"
 			id: "1C56EBDB31CA7109"
-			optional: true
 			rewards: [
 				{
 					id: "7487B93A5F8F2677"
@@ -1987,7 +1946,6 @@
 			]
 			icon: "create:andesite_alloy"
 			id: "1FBFF1FAB6C38C25"
-			optional: true
 			rewards: [
 				{
 					id: "1AFA614C3F70A4B5"
@@ -2023,7 +1981,6 @@
 			]
 			icon: "minecraft:spyglass"
 			id: "1A1DB67F5C528B6B"
-			optional: true
 			rewards: [
 				{
 					id: "1C447A26BF9238D7"
@@ -2061,7 +2018,6 @@
 			]
 			icon: "minecraft:spyglass"
 			id: "2B420375A75CE3AF"
-			optional: true
 			rewards: [
 				{
 					id: "1FF5F107EDBFF77F"
@@ -2099,7 +2055,6 @@
 			]
 			icon: "ribbits:ribbit_nitwit_spawn_egg"
 			id: "1817A7E2BBA41FD6"
-			optional: true
 			rewards: [
 				{
 					id: "194AE72C0A78E2C6"
@@ -2135,7 +2090,6 @@
 			]
 			icon: "vinery:mule_spawn_egg"
 			id: "1F5E3AAF4159721E"
-			optional: true
 			rewards: [
 				{
 					id: "5CFEAF21C05DE5A1"
@@ -2184,7 +2138,6 @@
 			icon: "ftbquests:lootcrate"
 			id: "1544360C63FC871F"
 			min_required_dependencies: 5
-			optional: true
 			rewards: [
 				{
 					exclude_from_claim_all: true

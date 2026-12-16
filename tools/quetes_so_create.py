@@ -227,9 +227,9 @@ def usines(M):
         ["bras", "assembleur", "moteur"], 3,
         "Le bruit des engrenages, le cliquetis des tapis : la musique du Soleil.",
         "The noise of gears, the clatter of belts: the music of the Sun.")
-    c.a("radiance", "Radiance et acier d'ombre", "Radiance and Shadow Steel", ["create:refined_radiance", "create:shadow_steel"], "usine", 3,
-        "Le composé chromatique, lancé dans le ciel ou dans le vide, devient lumière ou ombre.|Le composé chromatique devient radiance raffinée s'il est jeté près d'une forte lumière en hauteur, et acier d'ombre s'il tombe dans le vide.",
-        "Chromatic compound, thrown towards the sky or into the void, becomes light or shadow.|Chromatic compound turns into refined radiance near strong light high up, and into shadow steel if it falls into the void.")
+    c.a("radiance", "Maîtriser la vitesse", "Mastering Speed", ["create:rotation_speed_controller", "create:sequenced_gearshift"], "usine", 3,
+        "Une usine qui tourne juste, à la bonne vitesse et dans le bon ordre.|Le contrôleur de vitesse règle la vitesse de rotation au tour près ; le changement de vitesse séquencé enchaîne les mouvements tout seul.",
+        "A factory that runs true, at the right speed and in the right order.|The rotation speed controller sets the exact rotation speed; the sequenced gearshift chains movements on its own.")
     return c
 
 

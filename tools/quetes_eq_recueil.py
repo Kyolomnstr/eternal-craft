@@ -141,7 +141,7 @@ def arsenal(M):
     c.grid("p3", "o3", outils("minecraft:netherite", "mekanismtools:refined_glowstone", "mekanismtools:refined_obsidian",
                               "aether:gravitite", "aether:valkyrie", "lost_aether_content:phoenix", "botania:elementium",
                               "malum:soul_stained_steel", "undergarden:utherium", "undergarden:forgotten",
-                              "deeperdarker:resonarium", "deeperdarker:warden", "forbidden_arcanus:reinforced_deorum",
+                              "deeperdarker:resonarium", "deeperdarker:warden",
                               "forbidden_arcanus:draco_arcanus", "aquaculture:neptunium", "enlightened_end:adamantite",
                               "nourished_nether:necronium", "sons_of_sins:sinful",
                               manque={"aether:valkyrie": {"sword": "aether:valkyrie_lance"},

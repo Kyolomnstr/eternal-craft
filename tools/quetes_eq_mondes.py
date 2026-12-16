@@ -293,8 +293,8 @@ def undergarden(M):
         "Only the forgotten guardians carry it. It's devastating against Undergarden monsters.")
     c.a("hache_oubliee", "La hache de bataille oubliée", "The Forgotten Battleaxe", "undergarden:forgotten_battleaxe", "oublie", 2,
         "Une arme d'un autre âge.", "A weapon from another age.")
-    c.a("masticateur", "Les écailles du masticateur", "Masticator Scales", "undergarden:masticator_scales", "armure_cloggrum", 2,
-        "Le masticateur mange tout. Même les aventuriers imprudents.", "The masticator eats everything. Even careless adventurers.")
+    c.a("masticateur", "La boomgourde", "The Boomgourd", "undergarden:boomgourd", "armure_cloggrum", 2,
+        "Une courge qui explose. Ne la mets pas dans la soupe.", "A gourd that explodes. Keep it out of the soup.")
     c.a("maitre_profondeurs", "Celui qui n'a pas besoin du ciel", "One Who Needs No Sky", M.t_check("Je connais l'Undergarden", "I know the Undergarden"),
         ["hache_oubliee", "masticateur", "regalium", "fronde"], 3,
         "Tu as appris à vivre sans soleil ni lune. Et pourtant, tu remontes toujours les voir.",

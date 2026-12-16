@@ -1,6 +1,8 @@
 """Images du livre de quetes (0.11.0), toutes dessinees ici : bannieres, decors, cadres, titres de section,
 chemin de la ligne principale et fleches. Theme de l'equinoxe : soleil orange jaunatre, lune bleu violace leger.
-Les titres sont dans les deux langues (francais puis anglais), car une image de chapitre ne se traduit pas."""
+Une image de chapitre ne se traduit pas toute seule : chaque image avec du texte existe donc en deux fichiers de
+meme taille, une seule langue par fichier. Le livre ne cite que l'anglais (chapitres/X.png) ; si le jeu est en
+francais, kubejs/client_scripts/quetes_images_langue.js affiche chapitres/fr_fr/X.png a la place."""
 import hashlib
 import math
 import random
@@ -284,7 +286,7 @@ class Images:
     def __init__(self, M, dest: Path):
         self.M, self.dest = M, dest
         self.faites = set()
-        (dest / "chapitres").mkdir(parents=True, exist_ok=True)
+        (dest / "chapitres" / "fr_fr").mkdir(parents=True, exist_ok=True)
 
     def ecrire(self, nom, im, couleurs=0):
         if nom not in self.faites:
@@ -299,17 +301,24 @@ class Images:
              "image": f"{self.M.NS}:textures/quests/chapitres/{nom}.png", "order": ordre}
         c.images.append(d)
 
+    def textes(self, nom, dessine):
+        """Ecrit une image avec texte dans chaque langue : dessine(lang) -> image. Les deux ont la meme taille."""
+        tailles = set()
+        for lang, chemin in (("en_us", nom), ("fr_fr", f"fr_fr/{nom}")):
+            im = dessine(lang)
+            tailles.add(im.size)
+            self.ecrire(chemin, im, 96)
+        if len(tailles) > 1:
+            raise SystemExit(f"image {nom} : tailles differentes selon la langue {tailles}")
+
     def nu(self, texte, lang):
         return NU.sub("", self.M.LANG[lang][texte.strip("{}")[0:]]).strip()
 
     def plaque(self, c, s):
-        """Titre d'une section : numero, nom francais, nom anglais dessous. Renvoie (image, largeur)."""
+        """Titre d'une section : numero et nom, dans une seule langue par image. Renvoie (image, largeur)."""
         nom = f"section_{c.key}_{s}"
-        fr, en = self.nu(c.sections[s], "fr_fr"), self.nu(c.sections[s], "en_us")
-        tf, te = ecrit(fr, 40), ecrit(en, 25, "ital", clair=0.6) if en != fr else None
-        larg = 96 + max(tf.width, te.width if te else 0) + 14
-        im = Image.new("RGBA", (larg, 96), (0, 0, 0, 0))
-        dr = ImageDraw.Draw(im)
+        mots = {lang: ecrit(self.nu(c.sections[s], lang), 46) for lang in ("en_us", "fr_fr")}
+        larg = 96 + max(t.width for t in mots.values()) + 14
         rond = Image.new("L", (96, 96), 0)
         ImageDraw.Draw(rond).ellipse((6, 6, 90, 90), fill=255)
         g = Image.new("RGB", (96, 96))
@@ -318,18 +327,20 @@ class Images:
         for x in range(96):
             for y in range(96):
                 px[x, y] = C.fusion((x + y) / 190, a, b)
-        im.paste(g, (0, 0), rond)
-        dr.ellipse((6, 6, 90, 90), outline=C.LISERE + (255,), width=4)
-        n = ImageDraw.Draw(im)
-        f = police("titre", 40 if len(self.M.ROMAN[min(s, 9)]) < 3 else 30)
-        bx = n.textbbox((0, 0), self.M.ROMAN[min(s, 9)], font=f)
-        n.text((48 - (bx[0] + bx[2]) / 2, 48 - (bx[1] + bx[3]) / 2), self.M.ROMAN[min(s, 9)], font=f, fill=(24, 18, 40, 255))
-        if te:
-            im.alpha_composite(tf, (100, 4))
-            im.alpha_composite(te, (102, 92 - te.height))
-        else:
-            im.alpha_composite(tf, (100, 48 - tf.height // 2))
-        self.ecrire(nom, im, 96)
+
+        def dessine(lang):
+            im = Image.new("RGBA", (larg, 96), (0, 0, 0, 0))
+            im.paste(g, (0, 0), rond)
+            n = ImageDraw.Draw(im)
+            n.ellipse((6, 6, 90, 90), outline=C.LISERE + (255,), width=4)
+            num = self.M.ROMAN[min(s, 9)]
+            f = police("titre", 40 if len(num) < 3 else 30)
+            bx = n.textbbox((0, 0), num, font=f)
+            n.text((48 - (bx[0] + bx[2]) / 2, 48 - (bx[1] + bx[3]) / 2), num, font=f, fill=(24, 18, 40, 255))
+            im.alpha_composite(mots[lang], (100, max(0, 48 - mots[lang].height // 2)))
+            return im
+
+        self.textes(nom, dessine)
         return nom, 1.7 * larg / 96
 
     def cadre(self, c, x, y, w, h):
@@ -428,18 +439,19 @@ class Images:
             ImageDraw.Draw(m).rounded_rectangle((30, 30, 969, 769), radius=34, fill=225)
             d.putalpha(m.filter(ImageFilter.GaussianBlur(12)))
             self.ecrire(f"decor_{theme}", d.resize((640, 512), Image.LANCZOS))
-        fr, en = self.nu(c.title, "fr_fr"), self.nu(c.title, "en_us")
-        t1, t2 = ecrit(fr, 92), (ecrit(en, 46, "ital", clair=0.6) if en != fr else None)
-        W, H = max(t1.width, t2.width if t2 else 0), t1.height + (t2.height + 2 if t2 else 0)
-        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        im.alpha_composite(t1, ((W - t1.width) // 2, 0))
-        if t2:
-            im.alpha_composite(t2, ((W - t2.width) // 2, t1.height + 2))
-        self.ecrire(f"titre_{c.key}", im, 96)
+        mots = {lang: ecrit(self.nu(c.title, lang), 92) for lang in ("en_us", "fr_fr")}
+        W, H = max(t.width for t in mots.values()), max(t.height for t in mots.values())
+
+        def dessine(lang):
+            im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            im.alpha_composite(mots[lang], ((W - mots[lang].width) // 2, (H - mots[lang].height) // 2))
+            return im
+
+        self.textes(f"titre_{c.key}", dessine)
         w = min(24.0, max(18.0, largeur * 0.72))
         h = w / 5
         y = haut - 1.3 - h / 2
-        k = min(h * 0.74 / H, w * 0.66 / W)
+        k = min(h * 0.5 / H, w * 0.66 / W)
         self.pose(c, f"decor_{theme}", 0.0, (bas + haut - 2.2 - h) / 2, (largeur + 5.0) * 1.06, (bas - haut + h + 5.6) * 1.1, -5)
         self.pose(c, nom, 0.0, y, w, h, 1)
         self.pose(c, f"titre_{c.key}", 0.0, y, W * k, H * k, 2)

@@ -3,10 +3,10 @@ Les quetes existantes gardent leurs IDs : tout s'ajoute dans de nouvelles sectio
 Chaque objet liste ici existe dans le registre du jeu et s'obtient par une recette, un butin ou une creature."""
 
 
-def G(c, key, fr, en, ns, noms, dfr, den, deps=(), tier=1, cols=None, butin=None, choix=None):
+def G(c, key, fr, en, ns, noms, dfr, den, deps=(), tier=1, cols=None, butin=None, choix=None, opt=False):
     """Une quete centrale (le premier objet) et sa collection (les suivants)."""
     ids = [n if ":" in n else f"{ns}:{n}" for n in noms.split()]
-    c.a(key, fr, en, ids[0], deps, tier, dfr, den)
+    c.a(key, fr, en, ids[0], deps, tier, dfr, den, opt=opt)
     if len(ids) > 1:
         butin = butin or (c.butin if tier >= 3 or not c.butin else c.butin.replace("_rare", ""))  # rare : quetes cles seulement
         c.grid(key, key, ids[1:], cols=cols, butin=butin, choix=choix)
@@ -141,14 +141,14 @@ def _terramity(M, c):
       "With this on your head, the gnomes would almost take you for one of them.|Give a gnome a diamond and it hands you its hat. It's the key to the first boss: right-click the golden statue in the Court of Gnomes.", (), 2)
     G(c, "i_foudre", "Le bâton de foudre", "The Lightning Staff", t, "lightning_staff lightning_sceptre",
       "Le ciel, au bout de ton bras.|Le moyen le plus simple de réveiller le super renifleur. Vise à côté de lui, pas dessus.",
-      "The sky at your fingertips.|The easiest way to awaken the super sniffer. Aim next to it, not at it.", "i_gob", 2)
+      "The sky at your fingertips.|The easiest way to awaken the super sniffer. Aim next to it, not at it.", "gundalf", 2, opt=True)
     G(c, "i_cle", "La clé de la flèche", "The Spire Key", t, "spire_key giant_dungeon_slab untapped_dimlite",
       "La porte est grande. La serrure aussi.|Elle se trouve dans la Flèche des épreuves, au milieu des océans.",
-      "The door is big. So is the lock.|Found inside the Trial Spire, in the middle of the oceans.", "i_foudre", 2)
+      "The door is big. So is the lock.|Found inside the Trial Spire, in the middle of the oceans.", "gob", 2)
     c.a("i_sentinelle", "Les sentinelles de la flèche", "Sentries of the Spire",
         [M.kill("terramity:dungeon_sentry", 3), M.kill("terramity:dungeon_effigy", 3)], "i_cle", 2,
         "Elles ne dorment pas. Elles n'ont même pas de paupières.", "They never sleep. They don't even have eyelids.")
-    c.a("i_matiere", "La matière noire", "Black Matter", ["terramity:perish_staff", ("terramity:black_matter", 4)], "i_sentinelle", 3,
+    c.a("i_matiere", "La matière noire", "Black Matter", ["terramity:perish_staff", ("terramity:black_matter", 4)], "gardien", 3,
         "Le gardien tombe, la roche cède.|Le bâton du gardien des épreuves fait pourrir le minerai de matière noire de la roche-mère : on peut enfin le miner.",
         "The guardian falls, the rock gives way.|The Trial Guardian's staff decays bedrock black matter ore, so it can finally be mined.")
     G(c, "i_tissu", "Le tissu occulte", "Occult Fabric", t, "occult_fabric chthonic_crystal chthonic_nectar chthonic_cursemark chthonic_shell_casing",
@@ -161,11 +161,12 @@ def _terramity(M, c):
         [M.kill("terramity:enchanter_merlin", 1, "terramity:occult_fabric"), M.kill("terramity:sorceress_circe", 1, "terramity:conjuror_helmet")], "i_tissu", 3,
         "Un malaise flotte dans la cathédrale.|Cathédrale chthonienne, sur le toit du Nether. Leur maître Gundalf arrive ensuite.",
         "Unease brews in the cathedral.|Chthonic Cathedral, on the Nether roof. Their master Gundalf comes next.")
-    c.a("i_antiprisme", "L'antiprisme", "The Antiprism", "terramity:antiprism", "i_merlin", 3,
-        "Il avale les couleurs.|Les sorciers de l'ombre en laissent : il faut des antiprismes pour les tout derniers métaux.",
-        "It swallows colours.|Dropped by the Shadow Wizards: the very last metals need antiprisms.")
-    c.a("i_vertu", "La Vertu", "The Virtue", M.kill("terramity:virtue", 1, "terramity:archangel_halo"), "i_antiprisme", 4,
-        "L'adversaire que même les anges évitent.|Elle répond à l'appel de la lance impie.", "The opponent even angels avoid.|It answers the call of the unholy lance.")
+    c.a("i_antiprisme", "L'antiprisme", "The Antiprism", "terramity:antiprism", "gundalf", 3,
+        "Il avale les couleurs.|Gundalf en laisse : il faut des antiprismes pour les tout derniers métaux.",
+        "It swallows colours.|Dropped by Gundalf: the very last metals need antiprisms.")
+    c.a("i_vertu", "La Vertu", "The Virtue", M.kill("terramity:virtue", 1, "terramity:archangel_halo"), "hellspec", 3,
+        "L'adversaire que même les anges évitent.|Facultatif. Elle répond à l'appel de la lance impie (alliage hellspec et profanum) et laisse des plumes d'ange pour le reverium.",
+        "The opponent even angels avoid.|Optional. It answers the call of the unholy lance (hellspec alloy and profanum) and drops angel feathers for reverium.", opt=True)
 
     c.sec("La mine des merveilles", "The Mine of Wonders")
     G(c, "m_metaux", "Les minerais rares", "Rare Ores", t,

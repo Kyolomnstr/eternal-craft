@@ -33,7 +33,7 @@ def _undergarden(M, c):
         "Trois armures complètes, et celle des anciens qu'on ne fabrique pas.", "Three full sets, and the ancients' one that can't be crafted.")
     c.grid("armures_bas", "a", ug(*[f"{m}_{p}" for m in ("cloggrum", "froststeel", "utherium")
                                     for p in ("helmet", "chestplate", "leggings", "boots")],
-                                  "ancient_helmet", "ancient_chestplate", "ancient_leggings", "masticated_chestplate"), cols=4, butin="forge_2", choix="choix_forge_2")
+                                  "ancient_helmet", "ancient_chestplate", "ancient_leggings"), cols=4, butin="forge_2", choix="choix_forge_2")
     c.a("disques_bas", "La musique des cavernes", "Music of the Caverns", "undergarden:music_disc_mammoth", "regalium", 2,
         "Cinq disques que seule l'Undergarden connaît.", "Five discs only the Undergarden knows.", opt=True)
     c.grid("disques_bas", "d", ug("music_disc_mammoth", "music_disc_limax_maximus", "music_disc_relict", "music_disc_gloomper_anthem",
@@ -139,8 +139,8 @@ def _fin(M, c):
         "Enlightened End : des forêts bleues et violettes au milieu du vide.", "Enlightened End: blue and purple forests in the middle of the void.")
     c.a("baies_azur", "Les fruits du vide", "Fruits of the Void", ["enlightened_end:azure_berries", "enlightened_end:frost_fruit", "enlightened_end:glow_gourd_slice"],
         "indigo", 1, "Trois fruits. Un seul est froid.", "Three fruits. Only one is cold.")
-    c.a("soupe_chorus", "La soupe de chorus", "Chorus Soup", "enlightened_end:chorus_soup", "baies_azur", 1,
-        "Elle ne te téléporte pas. Enfin, normalement.", "It won't teleport you. Well, normally.")
+    c.a("soupe_chorus", "La lanterne au xénon", "The Xenon Lantern", "enlightened_end:xenon_lantern", "baies_azur", 1,
+        "Une lumière froide pour les nuits du vide.", "A cold light for nights in the void.")
     c.a("gelee_bulles", "La gelée de bulles", "Bubble Jelly", "enlightened_end:bubble_jelly_bottle", "baies_azur", 1,
         "Ça saute, ça brille, ça se mange.", "It bounces, it glows, it's edible.", opt=True)
     c.a("totem_gel", "Le totem du gel", "The Freezing Totem", "enlightened_end:freezing_totem", "irradium", 2,
@@ -152,7 +152,7 @@ def _fin(M, c):
     c.a("adamantite_outils", "Le métal du bout du monde", "Metal from the World's Edge", "enlightened_end:adamantite_sword", "adamantite", 3,
         "Après elle, il ne reste que l'Éternité.", "After it, only Eternity remains.")
     c.grid("adamantite_outils", "o", [f"enlightened_end:adamantite_{x}" for x in (
-        "sword", "pickaxe", "axe", "shovel", "hoe", "knife", "armor_helmet", "armor_chestplate", "armor_leggings", "armor_boots")],
+        "sword", "pickaxe", "axe", "shovel", "hoe", "armor_helmet", "armor_chestplate", "armor_leggings", "armor_boots")],
         cols=5, butin="forge_3", choix="choix_forge_3")
 
 
@@ -162,12 +162,12 @@ def _nether(M, c):
         "Nourished Nether : les vallées des âmes ont leur propre quartz.", "Nourished Nether: soul valleys have their own quartz.")
     c.a("charbon_ame", "Le charbon des âmes", "Soul Coal", ("nourished_nether:soul_coal", 8), "quartz_ame", 1,
         "Il brûle bleu, et il brûle longtemps.", "It burns blue, and it burns long.")
-    c.a("elixir", "L'étrange élixir", "The Strange Elixir", "nourished_nether:strange_elixir", "charbon_ame", 2,
-        "Personne ne sait ce qu'il y a dedans. Bois quand même.", "Nobody knows what's in it. Drink it anyway.")
+    c.a("elixir", "La boue d'âmes riche", "Rich Soul Sludge", "nourished_nether:rich_soul_sludge", "charbon_ame", 2,
+        "Personne ne sait ce qu'il y a dedans. Mieux vaut ne pas goûter.", "Nobody knows what's in it. Better not taste it.")
     c.a("totem_posthume", "Le totem posthume", "The Post-Mortem Totem", "nourished_nether:totem_of_post_mortem", "elixir", 2,
         "Le totem de ceux qui avaient oublié leur totem.", "The totem for those who forgot their totem.")
-    c.a("reacteur", "Le réacteur du Nether", "The Nether Reactor", "nourished_nether:nether_reactor_core", "quartz_ame", 2,
-        "Un souvenir d'une autre époque du jeu.", "A keepsake from another age of the game.")
+    c.a("reacteur", "La peau de hoglin", "Hoglin Hide", "nourished_nether:hoglin_hide", "quartz_ame", 2,
+        "Solide, chaude, et pas très parfumée.", "Tough, warm, and not very fragrant.")
     c.a("necronium_outils", "Les outils de nécronium", "Necronium Tools", "nourished_nether:necronium_pickaxe", "necronium", 2,
         "Forgés avec ce que le Nether a de plus sombre.", "Forged with the darkest thing the Nether has.")
     c.grid("necronium_outils", "o", [f"nourished_nether:necronium_{x}" for x in ("sword", "pickaxe", "axe", "shovel", "hoe")], cols=5,

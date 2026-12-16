@@ -969,6 +969,7 @@ def banner(dest: Path, logo: Path):
 # ------------------------------------------------------------------ refonte 0.11.0
 def refonte(chaps: list[Chapter], dest: Path):
     """Doublons, collections, ligne principale, cadres, images, guide (voir quetes_refonte.py)."""
+    import quetes_ordre as O
     import quetes_refonte as R
     from quetes_images import DE_CHAPITRE, Images
 
@@ -977,6 +978,7 @@ def refonte(chaps: list[Chapter], dest: Path):
         shutil.rmtree(dest / "chapitres")
     images = Images(me, dest)
     images.fleche()
+    O.avant(me, chaps)
     retires, liens = R.doublons(me, chaps)
     carres = [R.collections(me, c) for c in chaps]
     R.separe(me, chaps, "terramity", 7, "terramity_tresors", "Les trésors de Terramity", "Treasures of Terramity",
@@ -992,10 +994,12 @@ def refonte(chaps: list[Chapter], dest: Path):
             c.attach()
         lignes = R.mise_en_page(me, c, images)
         aides += R.guide(me, c, lignes, rec, R.ordre(c, lignes), DE_CHAPITRE[c.key])
+    obligatoires = O.apres(me, chaps)
     a = next(c for c in chaps if c.key == "accueil")
     images.pose(a, "decor_equinoxe", 0.0, 1.6, 26.0, 17.0, -5)
     print(f"refonte : {retires} doublons retires, {liens} liens, {sum(a for a, _ in carres)} carres en "
-          f"{sum(b for _, b in carres)} collections, {aides} recompenses pour la suite")
+          f"{sum(b for _, b in carres)} collections, {aides} recompenses pour la suite, "
+          f"{obligatoires} quetes de collection rendues obligatoires")
 
 
 # ------------------------------------------------------------------ sortie
@@ -1028,6 +1032,8 @@ def main(argv: list[str]):
             for dep in q.get("dependencies", []):
                 if dep not in ids:
                     raise SystemExit(f"dependance inconnue dans {c.key} : {q['title']}")
+    import quetes_verifie
+    quetes_verifie.verifie(sys.modules[__name__], chaps, assets / "textures" / "quests")
     errs = [e for c in chaps for e in check_format({"title": c.title, "subtitle": c.subtitle, "quests": c.quests,
                                                     "images": c.images}, c.key)]
     errs += [e for lang, d in LANG.items() for k, v in d.items() for e in check_format(v, f"{lang}:{k}")]

@@ -286,10 +286,10 @@ def forbidden(M):
         "Autour de la forge, ils portent les ingrédients du rituel.", "Around the forge, they hold the ritual's ingredients.")
     c.a("forge2", "La forge de palier 2", "The Tier 2 Forge", M.t_check("Ma forge est au palier 2", "My forge is tier 2"), "forge", 2,
         "Plus de rituels, plus d'essences.", "More rituals, more essences.", icon="forbidden_arcanus:hephaestus_forge")
-    c.a("marteau", "Le marteau de forgeron", "The Blacksmith Gavel", "forbidden_arcanus:reinforced_deorum_blacksmith_gavel", "deorum", 1,
-        "Pour donner des modificateurs aux outils.", "To give modifiers to tools.")
-    c.a("outils_deorum", "Les outils renforcés", "Reinforced Tools", ["forbidden_arcanus:reinforced_deorum_pickaxe", "forbidden_arcanus:reinforced_deorum_sword"], "marteau", 1,
-        "Des outils divins, presque indestructibles.", "Divine tools, almost indestructible.", opt=True)
+    c.a("marteau", "La lumière du deorum", "Deorum Light", ["forbidden_arcanus:deorum_lantern", "forbidden_arcanus:deorum_soul_lantern"], "deorum", 1,
+        "Le métal des dieux éclaire aussi les ateliers.", "The metal of the gods lights up workshops too.")
+    c.a("outils_deorum", "L'œuf du dragon arcanique", "The Arcane Dragon Egg", "forbidden_arcanus:arcane_dragon_egg", "marteau", 1,
+        "Un œuf de dragon changé par la magie arcanique.", "A dragon egg changed by arcane magic.", opt=True)
     c.a("stellarite", "La stellarite", "Stellarite", "forbidden_arcanus:stellarite_piece", "forge", 3,
         "Un éclat d'étoile, tombé il y a très longtemps.", "A shard of star, fallen long ago.")
     c.sec("Âmes et reliques", "Souls and Relics")
